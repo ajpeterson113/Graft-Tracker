@@ -2,13 +2,13 @@
 
 # Patient to-do
 
-**BIOT Chicago West** · 130 patients · updated Fri 11/27, 1:07 PM CT
+**BIOT Chicago West** · 130 patients · updated Sat 11/28, 6:50 AM CT
 
 | [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;27](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | <ins>**👥&nbsp;Patients**</ins> | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 
 
-| [👥&nbsp;All&nbsp;patients&nbsp;·&nbsp;130](../Patients.md) | [📅&nbsp;This&nbsp;week](../patients/week.md) | <ins>**✅&nbsp;To&nbsp;do&nbsp;·&nbsp;35**</ins> |
+| [👥&nbsp;All&nbsp;patients&nbsp;·&nbsp;130](../Patients.md) | [📅&nbsp;This&nbsp;week](../patients/week.md) | <ins>**✅&nbsp;To&nbsp;do&nbsp;·&nbsp;39**</ins> |
 |:-:|:-:|:-:|
 
 [Grafting 37](../patients/grafting.md) · [Potential New Start 0](../patients/potential-new-start.md) · [Pending 3](../patients/pending.md) · [Potential IVR 0](../patients/potential-ivr.md) · [On hold 12](../patients/on-hold.md) · [OR 43](../patients/or.md) · [Done 29](../patients/done.md) · [Denied 6](../patients/denied.md)
@@ -17,16 +17,19 @@
 
 <a name="verify"></a>
 
-## 🟠 Verify · 2
+## 🟠 Verify · 5
 
 | Patient | Clinic | Graft | Check |
 | :-- | :-- | :-- | :-- |
+| **J.B.** | Alexian WCC · Adelstein | GRAFIX 2x3 | Not confirmed with the office yet: Wed 12/2 2:20 PM |
+| **D.V.** | Alexian WCC · Hussain | OASIS Wound 3x7 (4 sheets) | Not confirmed with the office yet: Wed 12/2 1:45 PM |
 | **D.S.** | Alexian WCC · Joshi | GRAFIX 3x4 | Not confirmed with the office yet: Tue 12/1 9:15 AM |
+| **G.H.** | Alexian WCC · Lucas | GRAFIX | Not confirmed with the office yet: Fri 12/4 12:40 PM |
 | **E.N.** | Alexian WCC · Turayhi | OASIS Wound 3x3.5 | Not confirmed with the office yet: Wed 12/2 9:15 AM |
 
 <a name="nofu"></a>
 
-## 🔴 No Follow-Up · 30
+## 🔴 No Follow-Up · 31
 
 | Patient | Clinic | Graft | Why |
 | :-- | :-- | :-- | :-- |
@@ -39,9 +42,7 @@
 | **L.D.** | Good Sam · Luetkehans | GRAFIX 1.5x2 | Verify: Assumed weekly (AJ 11/6): Thu 11/26 2:45 PM · usually Thu |
 | **P.J.** | Good Sam · Luetkehans | GRAFIX (2) 16mm | Verify: Assumed weekly (AJ 11/6): Tue 12/1 11:00 AM · usually Thu |
 | **P.P.** | Good Sam · Patni | GRAFIX 16mm | Next 12/8, nothing booked next week · usually Tue |
-| **J.B.** | Alexian WCC · Adelstein | GRAFIX 2x3 | Last appt 11/25 passed, nothing new booked · usually Thu |
 | **C.B.** | Alexian WCC · Goldkind | GRAFIX 2x3 | Verify: Assumed weekly (AJ 11/6): Mon 11/30 2:00 PM · usually Mon |
-| **D.V.** | Alexian WCC · Hussain | OASIS Wound 3x7 (4 sheets) | Last appt 11/25 passed, nothing new booked · usually Wed |
 | **C.P.** | Alexian WCC · Joshi | GRAFIX 1.5x2 | Verify: Assumed weekly (AJ 11/6): Mon 11/30 1:15 PM · usually Mon |
 | **D.K.** | Alexian WCC · Lucas | GRAFIX 16mm | Verify: Assumed weekly (AJ 11/6): Tue 11:40 AM · usually Thu |
 | **J.L.** | Alexian WCC · Lucas | GRAFIX 16mm | Verify: Assumed weekly (AJ 11/6): Tue 9:40 AM · usually Tue |
@@ -50,9 +51,12 @@
 | **H.P.** | Alexian Ambulatory · Ramani | OASIS Wound 3x3.5 | Verify: Assumed weekly (AJ 11/6): Thu 11/26 1:30 PM · usually Thu |
 | **C.C.** | NW Suburban F&A · Adelstein | OASIS Ultra 3x3.5 | Verify: Assumed weekly (AJ 11/6): Mon 11/30 10:45 AM · usually Mon |
 | **G.K.** | NW Suburban F&A · Adelstein | OASIS Ultra 3x3.5 | Verify: Assumed weekly (AJ 11/6): Mon 11/30 9:30 AM · usually Mon |
+| **L.W.** | NW Suburban F&A · Adelstein | OASIS Ultra 3x3.5 | Last appt 11/27 passed, nothing new booked · usually Thu |
 | **P.M.** | NW Suburban F&A · Adelstein | OASIS Wound 3x3.5 | Verify: Assumed weekly (AJ 11/6): Mon 11/30 10:15 AM · usually Mon |
 | **D.R.** | NW Suburban F&A · Goldkind | GRAFIX 3x3 | Last appt 11/25 passed, nothing new booked · usually Wed |
 | **E.P.** | NW Suburban F&A · Goldkind | OASIS Wound 3x3.5 | Last appt 11/25 passed, nothing new booked · usually Wed |
+| **M.A.** | NW Suburban F&A · Goldkind | GRAFIX 16mm | Last appt 11/27 passed, nothing new booked · usually Thu |
+| **MZ (L)** | NW Suburban F&A · Goldkind | OASIS Ultra 3x7 | Last appt 11/27 passed, nothing new booked · usually Fri |
 | **J.D.** | NW Suburban F&A · Hussain | GRAFIX 3x4 | Verify: Assumed weekly (AJ 11/6): Mon 11/30 10:30 AM · usually Mon |
 | **R.E.** | NW Suburban F&A · Hussain | OASIS Ultra 3x3.5 | Verify: Assumed weekly (AJ 11/6): Mon 11/30 10:30 AM · usually Mon |
 | **J.C.** | St. Joseph Elgin · Bhagat | OASIS Wound 3x3.5 | Last appt 11/19 passed, nothing new booked · usually Thu |
@@ -67,9 +71,9 @@
 
 | Patient | Clinic | IVR | Coverage / notes |
 | :-- | :-- | :-- | :-- |
-| **K.B.** | Good Sam · Ayesh | 🔴 Added 10/6 · 52 days ago · follow up | Denied for GRAFIX (Aetna); rerunning for OASIS · Denied for GRAFIX with Aetna at the Wellness Center. Dr. Ayesh is having K.B. come to the WCC to get coverage for OASIS (rerun). Emailed … |
-| **R.S.** | Alexian WCC · Srivastava | 🔴 Added 11/2 · 25 days ago · follow up | New 11/2 |
-| **J.D.** | St. Joseph Elgin · Bhagat | 🔴 IVR sent 9/9 · 79 days ago · follow up | Prior auth Grafix first, then Oasis if denied · Confirmed Thu 11/5 2:30 PM (moved from 3:00; St. Joe's text, AJ 11/4): Humana IVR with Dr. Bhagat. Ran on 9/9/26, needs additional clinic… |
+| **K.B.** | Good Sam · Ayesh | 🔴 Added 10/6 · 53 days ago · follow up | Denied for GRAFIX (Aetna); rerunning for OASIS · Denied for GRAFIX with Aetna at the Wellness Center. Dr. Ayesh is having K.B. come to the WCC to get coverage for OASIS (rerun). Emailed … |
+| **R.S.** | Alexian WCC · Srivastava | 🔴 Added 11/2 · 26 days ago · follow up | New 11/2 |
+| **J.D.** | St. Joseph Elgin · Bhagat | 🔴 IVR sent 9/9 · 80 days ago · follow up | Prior auth Grafix first, then Oasis if denied · Confirmed Thu 11/5 2:30 PM (moved from 3:00; St. Joe's text, AJ 11/4): Humana IVR with Dr. Bhagat. Ran on 9/9/26, needs additional clinic… |
 
 <a name="hold"></a>
 
