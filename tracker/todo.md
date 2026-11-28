@@ -2,7 +2,7 @@
 
 # To do
 
-**BIOT Chicago West** · P11 · day 18 of 18 · updated Sat 11/28, 6:50 AM CT
+**BIOT Chicago West** · P12 · day 0 of 23 · updated Sat 11/28, 7:09 AM CT
 
 | [🏠&nbsp;Home](../README.md) | <ins>**✅&nbsp;To&nbsp;do&nbsp;·&nbsp;27**</ins> | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | [👥&nbsp;Patients](../Patients.md) | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
@@ -91,25 +91,19 @@ Upload an SFDC report in the app and Claude marks what shows up.
 | 11/4 | [S.G.](../case-sheets/sg-1104.md) | Romano Lombard · Rojas | Grafix 3x3 | Account not set up in SFDC yet · can't submit PO SG110426 |
 
 <a name="sheets"></a>
-## ⏳ Case sheets to come · 7
+## ⏳ Case sheets to come · 1
 
 Sale orders already billed. Add the case sheet after the visit so the lot/SN gets filed.
 
 | Date | Pt | Account | Graft | PO | Visit |
 | :-- | :-- | :-- | :-- | :-- | :-- |
-| 10/22 | [H.P.](../case-sheets/hp-1022.md) | Alexian Ambulatory · Ramani | OASIS Wound 3x3.5 · 10 sheets = 1 box | …286994 | Seen Thu 10/22 |
-| 11/2 | J.S. | NW Suburban F&A | Grafix 1.5x2 | JS071626 | Seen Mon 11/2 |
 | 11/24 | D.S. | Alexian WCC · Joshi | Grafix 3x4 |   | Seen Tue 11/24 |
-| 12/2 | D.R. | NW Suburban F&A · Goldkind | Grafix 3x3 | DR120226 | Coming up Wed 12/2 |
-| 12/9 | D.R. | NW Suburban F&A · Goldkind | Grafix 3x3 | DR120926 | Coming up Wed 12/9 |
-| 12/3 | M.A. | NW Suburban F&A · Goldkind | Grafix 16mm | MA120326 | Coming up Thu 12/3 |
-| 12/10 | M.A. | NW Suburban F&A · Goldkind | Grafix 16mm | MA121026 | Coming up Thu 12/10 |
 
 <a name="stock"></a>
 ## 📦 Stock · 4
 
 > [!CAUTION]
-> - **Grafix 3x4: 2 expire 12/18/26** · 1 patient(s) on it · \$5,700 of consignment · [Alexian WCC](stock.md#alexian)
+> - **Grafix 3x4: 3 expire 12/18/26** · 1 patient(s) on it · \$5,700 of consignment · [Alexian WCC](stock.md#alexian)
 
 > [!WARNING]
 > - **Grafix 16mm: 1 on hand (target 5–15)** · Order 14 now · runs out week of 11/23 · [Alexian WCC](stock.md#alexian)
