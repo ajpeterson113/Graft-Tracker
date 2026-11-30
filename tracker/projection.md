@@ -2,7 +2,7 @@
 
 # P12 projection
 
-**BIOT Chicago West** · P12 · day 0 of 23 · updated Mon 11/30, 6:50 AM CT
+**BIOT Chicago West** · P12 · day 0 of 23 · updated Mon 11/30, 7:00 AM CT
 
 | [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;27](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | <ins>**📈&nbsp;Projection**</ins> | [📦&nbsp;Stock](../tracker/stock.md) | [👥&nbsp;Patients](../Patients.md) | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
@@ -11,18 +11,18 @@
 |  | Upside | Downside |
 | :-- | --: | --: |
 | Sold so far (December tab) | \$23,758 | \$23,758 |
-| \+ Projected Grafix, net of WCC stock | \$38,868 | \$26,357 |
+| \+ Projected Grafix, net of WCC stock | \$38,088 | \$25,931 |
 | \+ Upcoming Stravix | \$2,656 | \$1,695 |
 | \+ Potential new starts | \$16,050 | \$0 |
-| \+ OASIS reorders (estimated) | \$16,519 | \$7,576 |
-| **P12 forecast** | **\$97,851** | **\$59,386** |
+| \+ OASIS reorders (estimated) | \$15,415 | \$7,576 |
+| **P12 forecast** | **\$95,967** | **\$58,961** |
 | P12 target | \$0 | \$0 |
 | % of target | — | — |
-| Gap to target | ✅ over by \$97,851 | ✅ over by \$59,386 |
+| Gap to target | ✅ over by \$95,967 | ✅ over by \$58,961 |
 | **Projected commission** | **—** | **—** |
 
 
-<sub>Scheduled visits this week count until they're filed; once a visit is in December sales it isn't projected again. Upside = current plan; a patient never goes back up a size once they move down. Downside: sizes &gt;16mm with more than 4 applications drop one size from next week; 16mm with more than 4 applications have one last application; Dr. Bach patients start next week, every 2 weeks. Projected from 11/26.</sub>
+<sub>Scheduled visits this week count until they're filed; once a visit is in December sales it isn't projected again. Upside = current plan; a patient never goes back up a size once they move down. Downside: sizes &gt;16mm with more than 4 applications drop one size from next week; 16mm with more than 4 applications have one last application; Dr. Bach patients start next week, every 2 weeks. Projected from 11/30.</sub>
 
 <a name="accounts"></a>
 
@@ -30,8 +30,8 @@
 
 | Account | Sold | To come (up) | To come (down) | Upside | Downside |
 | :-- | --: | --: | --: | --: | --: |
-| [Alexian WCC](#alexian-wcc) | \$6,120 | \$28,930 | \$13,984 | **\$35,050** | **\$20,104** |
-| [Good Sam](#good-sam) | — | \$29,191 | \$12,973 | **\$29,191** | **\$12,973** |
+| [Alexian WCC](#alexian-wcc) | \$6,120 | \$27,826 | \$13,984 | **\$33,946** | **\$20,104** |
+| [Good Sam](#good-sam) | — | \$28,411 | \$12,547 | **\$28,411** | **\$12,547** |
 | [St. Joseph Elgin](#st-joseph-elgin) | \$1,650 | \$6,047 | \$2,700 | **\$7,697** | **\$4,350** |
 | [Romano Lombard](#romano-lombard) | \$2,945 | \$4,275 | \$4,275 | **\$7,220** | **\$7,220** |
 | [NW Suburban F&A](#nw-suburban-f-a) | \$190 | \$5,651 | \$1,697 | **\$5,841** | **\$1,887** |
@@ -43,13 +43,13 @@
 | Sherman | — | — | — | — | — |
 | GlenOaks | — | — | — | — | — |
 | Alexian Main OR | — | — | — | — | — |
-| **Total** | **\$23,758** | **\$74,093** | **\$35,628** | **\$97,851** | **\$59,386** |
+| **Total** | **\$23,758** | **\$72,209** | **\$35,203** | **\$95,967** | **\$58,961** |
 
 
 ## Account by account
 
 <a name="alexian-wcc"></a>
-<details><summary><b>Alexian WCC</b> · upside &#36;35,050 · downside &#36;20,104</summary>
+<details><summary><b>Alexian WCC</b> · upside &#36;33,946 · downside &#36;20,104</summary>
 
 Sold so far: **\$6,120** · 12 cases
 
@@ -88,13 +88,13 @@ Sold so far: **\$6,120** · 12 cases
 | :-- | :-- | --: | --: | :-- |
 | **Dr. Hussain** | OASIS Wound 3x7 · 2 up / 1 down boxes · D.V. (started 10/7) | \$4,412 | \$2,206 | PO 660040000286884 (11/4): 1 box ordered, now in November sales (booked). |
 | **Dr. Adelstein** | OASIS Burn 3x7 · 0 up / 0 down boxes · B.P. (J.B. done for now 11/2) | — | — |   |
-| **Dr. Lucas** | OASIS Wound 3x3.5 · 1 up / 0 down box · E.N. (started 11/4; D.S., M.I. done) | \$1,104 | \$0 | Stock tab: 7 on the shelf as of 10/12 (D.S. A8 10/9), 1 a week. |
+| **Dr. Lucas** | OASIS Wound 3x3.5 · 0 up / 0 down boxes · E.N. (started 11/4; D.S., M.I. done) | — | — |   |
 | **Dr. Joshi** | OASIS Burn 5x7 meshed · 0 up / 0 down boxes · B.P. (new start 10/5) | — | — |   |
 
 </details>
 
 <a name="good-sam"></a>
-<details><summary><b>Good Sam</b> · upside &#36;29,191 · downside &#36;12,973</summary>
+<details><summary><b>Good Sam</b> · upside &#36;28,411 · downside &#36;12,547</summary>
 
 **Weekly and biweekly patients**
 
@@ -107,7 +107,7 @@ Sold so far: **\$6,120** · 12 cases
 | **C.B. · Dr. Ayesh** | 1.5x2 · Biweekly · 3 visits | \$2,340 | \$2,340 | P11: A4 Thu 11/5 at 3x4 (LYA-250625\_34014 from the Good Sam shelf; AJ set the size to 3x4 on 11/5). |
 | **P.J. · Dr. Luetkehans** | 2× 16mm · Weekly · 5 visits · from 12/1 → 16mm ×1 | \$4,255 | \$851 | P12 (11/28): next visit and A# from the Chi West Patients app; projected weekly from it through 12/31. |
 | **D.F. · Dr. Luetkehans** | ON HOLD 11/12 (AJ, Chi West): not grafted Thu 11/12 and set On hold, so nothing projected (upside or downside) until she's back on the schedule. | — | — |   |
-| **L.D. · Dr. Luetkehans** | 1.5x2 · Weekly · 6 visits → 16mm | \$4,680 | \$2,553 | P12 (11/28): next visit and A# from the Chi West Patients app; projected weekly from it through 12/31. |
+| **L.D. · Dr. Luetkehans** | 1.5x2 · Weekly · 5 visits → 16mm | \$3,900 | \$2,128 | P12 (11/28): next visit and A# from the Chi West Patients app; projected weekly from it through 12/31. |
 
 **Less Good Sam WCC stock already sold**
 
@@ -117,7 +117,7 @@ Sold so far: **\$6,120** · 12 cases
 | **WCC stock** | Grafix 16mm · 4 on the shelf cover 13 projected · PO005986967 + PO006025726 + PO006063828 + PO006102148 + PO006130658 + PO006180799 (11/6) + PO006220787 (11/16) + PO006257655 (11/20) | -\$1,702 | -\$1,702 | SFDC 11/24: PO006220787 shipped 11/16 with 3 x 16mm, then 1 x 16mm on PO006257655 (11/20), in November sales (already sold). |
 | **WCC stock** | Grafix 3x4 · 3 on the shelf cover 3 projected · PO005986967 + earlier + PO006102148 (10/23) + PO006220787 (11/16) | -\$3,632 | -\$3,632 | SFDC 11/24: PO006220787 shipped 11/16 with 2 x 3x4, in November sales (already sold). |
 | **WCC stock** | Grafix 2x3 · 1 on the shelf cover 0 projected · PO006130658 (10/29) | — | — |   |
-| **WCC stock** | Grafix 1.5x2 · 1 on the shelf cover 9 projected · PO006130658 (10/29) + PO006180799 (11/6) + PO006220787 (11/16) | -\$780 | -\$780 | SFDC 11/24: PO006220787 shipped 11/16 with 1 x 1.5x2, in November sales (already sold). |
+| **WCC stock** | Grafix 1.5x2 · 1 on the shelf cover 8 projected · PO006130658 (10/29) + PO006180799 (11/6) + PO006220787 (11/16) | -\$780 | -\$780 | SFDC 11/24: PO006220787 shipped 11/16 with 1 x 1.5x2, in November sales (already sold). |
 
 **Upcoming Stravix**
 
@@ -291,11 +291,11 @@ Sold so far: **\$190** · 1 case
 
 | Type | Lines | Upside | Downside |
 | :-- | --: | --: | --: |
-| Weekly and biweekly patients | 28 | \$51,512 | \$34,270 |
+| Weekly and biweekly patients | 28 | \$50,732 | \$33,845 |
 | Less Good Sam WCC stock already sold | 8 | -\$12,645 | -\$7,914 |
 | Upcoming Stravix | 3 | \$2,656 | \$1,695 |
 | Potential new starts | 17 | \$16,050 | \$0 |
-| OASIS reorders (estimated) | 9 | \$16,519 | \$7,576 |
+| OASIS reorders (estimated) | 9 | \$15,415 | \$7,576 |
 
 
 <details><summary><b>OASIS patients</b> · 20 · reorders come from the OASIS lines above</summary>
@@ -326,6 +326,6 @@ Sold so far: **\$190** · 1 case
 </details>
 
 
-<sub>OASIS reorders (estimated, by the box) for P12 (11/26 - 12/31, five visit weeks): NWSFA from the 11/15 shelf count plus the boxes shipped 11/20-11/25; Alexian WCC comes from the Stock tab; Good Sam from the last shelf photo (11/5) and the boxes since. Other accounts still wait for stock levels</sub>
-
 <sub>Good Sam WCC stock on hand and St. Joe Elgin clinic stock, already sold (Good Sam: 11/5 shelf photo + the PO006180799, PO006220787 and PO006257655 shipments, less the units used since; Elgin: 3x3 and 2x3 on the shelf): covers the first projected P12 visits of the patients on those shelves, so nothing is counted twice. Units in stock (J) are the last known counts and need a fresh Good Sam shelf count for P12.</sub>
+
+<sub>OASIS reorders (estimated, by the box) for P12 (11/26 - 12/31, five visit weeks): NWSFA from the 11/15 shelf count plus the boxes shipped 11/20-11/25; Alexian WCC comes from the Stock tab; Good Sam from the last shelf photo (11/5) and the boxes since. Other accounts still wait for stock levels</sub>
