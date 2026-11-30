@@ -2,7 +2,7 @@
 
 # Stock
 
-**BIOT Chicago West** · P12 · day 0 of 23 · updated Mon 11/30, 2:29 PM CT
+**BIOT Chicago West** · P12 · day 1 of 24 · updated Mon 11/30, 2:58 PM CT
 
 | [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;25](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | <ins>**📦&nbsp;Stock**</ins> | [👥&nbsp;Patients](../Patients.md) | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
@@ -242,14 +242,14 @@ Wound care center shelf. Bought on Good Sam POs, so it counts as a sale when it 
 **Bill & replace** · counted 11/12/26 · 19 grafts
 
 > [!WARNING]
-> - **Stravix 3x6: 4 on the shelf (target 7)**
-> - **Stravix 2x4: 3 on the shelf (target 7)** · Restock not counted in the forecast
+> - **Stravix 3x6: 4 on the shelf (target 8)**
+> - **Stravix 2x4: 3 on the shelf (target 4)** · Restock not counted in the forecast
 
 | Size | On hand | Status | Use and dates |
 | :-- | --: | :-- | :-- |
-| **5x5**<br>Grafix | **12**<br>target&nbsp;7 | — | next exp 6/18/27<br><sub>12 on the shelf (photo 11/12): 8 bill & replace (LYA-260412\_55005-55012, exp 5/20/28, the M.P. 10/29 replacements on PO 660080000213959) + 4 pulls, still count…</sub> |
-| **3x6**<br>Stravix | 🟠 **4**<br>target&nbsp;7 | — | +5 incoming · next exp 6/16/27<br><sub>4 on the shelf after the 11/18 cases: 2 bill & replace (LYU-260766\_36002, LYU-260755\_36002, exp 3/16/28) + 2 pulls, still counted until AJ pulls them (LYU-2514…</sub> |
-| **2x4**<br>Stravix | 🟠 **3**<br>target&nbsp;7 | — | next exp 3/16/28<br><sub>3 on the shelf (photo 11/12): LYU-260718\_24001, LYU-260719\_24002 (exp 3/16/28) + LYU-260924\_24005 (exp 4/10/28, the M.P. 10/29 replacement on PO 66008000021395…</sub> |
+| **5x5**<br>Grafix | **12**<br>target&nbsp;8 | — | next exp 6/18/27<br><sub>12 on the shelf (photo 11/12): 8 bill & replace (LYA-260412\_55005-55012, exp 5/20/28, the M.P. 10/29 replacements on PO 660080000213959) + 4 pulls, still count…</sub> |
+| **3x6**<br>Stravix | 🟠 **4**<br>target&nbsp;8 | — | +5 incoming · next exp 6/16/27<br><sub>4 on the shelf after the 11/18 cases: 2 bill & replace (LYU-260766\_36002, LYU-260755\_36002, exp 3/16/28) + 2 pulls, still counted until AJ pulls them (LYU-2514…</sub> |
+| **2x4**<br>Stravix | 🟠 **3**<br>target&nbsp;4 | — | next exp 3/16/28<br><sub>3 on the shelf (photo 11/12): LYU-260718\_24001, LYU-260719\_24002 (exp 3/16/28) + LYU-260924\_24005 (exp 4/10/28, the M.P. 10/29 replacement on PO 66008000021395…</sub> |
 
 <details><summary><b>Units on the shelf</b> · 19</summary>
 
