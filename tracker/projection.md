@@ -2,7 +2,7 @@
 
 # P12 projection
 
-**BIOT Chicago West** · P12 · day 0 of 23 · updated Mon 11/30, 2:20 PM CT
+**BIOT Chicago West** · P12 · day 0 of 23 · updated Mon 11/30, 2:29 PM CT
 
 | [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;25](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | <ins>**📈&nbsp;Projection**</ins> | [📦&nbsp;Stock](../tracker/stock.md) | [👥&nbsp;Patients](../Patients.md) | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
@@ -12,13 +12,13 @@
 | :-- | --: | --: |
 | Sold so far (December tab) | \$23,758 | \$23,758 |
 | \+ Projected Grafix, net of WCC stock | \$38,088 | \$25,931 |
-| \+ Upcoming Stravix | \$2,656 | \$1,695 |
+| \+ Upcoming Stravix | \$5,125 | \$3,248 |
 | \+ Potential new starts | \$16,050 | \$0 |
 | \+ OASIS reorders (estimated) | \$15,415 | \$7,576 |
-| **P12 forecast** | **\$95,967** | **\$58,961** |
+| **P12 forecast** | **\$98,436** | **\$60,514** |
 | P12 target | \$0 | \$0 |
 | % of target | — | — |
-| Gap to target | ✅ over by \$95,967 | ✅ over by \$58,961 |
+| Gap to target | ✅ over by \$98,436 | ✅ over by \$60,514 |
 | **Projected commission** | **—** | **—** |
 
 
@@ -43,7 +43,7 @@
 | Sherman | — | — | — | — | — |
 | GlenOaks | — | — | — | — | — |
 | Alexian Main OR | — | — | — | — | — |
-| **Total** | **\$23,758** | **\$72,209** | **\$35,203** | **\$95,967** | **\$58,961** |
+| **Total** | **\$23,758** | **\$74,678** | **\$36,756** | **\$98,436** | **\$60,514** |
 
 
 ## Account by account
