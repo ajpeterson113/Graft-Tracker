@@ -2,7 +2,7 @@
 
 # P12 projection
 
-**BIOT Chicago West** · P12 · day 0 of 23 · updated Sun 11/29, 9:51 PM CT
+**BIOT Chicago West** · P12 · day 0 of 23 · updated Mon 11/30, 6:50 AM CT
 
 | [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;27](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | <ins>**📈&nbsp;Projection**</ins> | [📦&nbsp;Stock](../tracker/stock.md) | [👥&nbsp;Patients](../Patients.md) | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
@@ -64,7 +64,7 @@ Sold so far: **\$6,120** · 12 cases
 | **A.N. · Dr. Joshi** | Done: healed Tue 10/27 (marked Done in the Patients app 11/3), no follow-up booked; nothing projected (upside or downside). | — | — |   |
 | **D.C. · Dr. Adelstein** | P11: marked done for now (AJ 11/2) and off the Thu 11/5 schedule, so nothing projected (units/visit 0, upside and downside). | — | — |   |
 | **A.P. · Dr. Hussain** | Done: A8 Thu 11/5 (16mm LYA-260221\_16005) is in November sales — the last one under the Alexian cap of 8; marked Done in Chi West 11/5, nothing more projected \| P11: A7 … | — | — |   |
-| **C.P. · Dr. Joshi** | 1.5x2 · Weekly · 4 visits · from 11/30 | \$2,400 | \$2,400 | P12 (11/28): next visit and A# from the Chi West Patients app; projected weekly from it through 12/31. |
+| **C.P. · Dr. Joshi** | 1.5x2 · Weekly · 4 visits | \$2,400 | \$2,400 | P12 (11/28): next visit and A# from the Chi West Patients app; projected weekly from it through 12/31. |
 | **O.O. · Dr. Vedantham** | 16mm · Weekly · 2 visits · from 12/1 → 16mm ×1 | \$720 | \$360 | P12 (11/28): next visit and A# from the Chi West Patients app; projected weekly from it through 12/31. |
 | **D.S. · Dr. Joshi** | 3x4 · Weekly · 2 visits · from 12/1 → 3x3 | \$2,280 | \$2,231 | P12 (11/28): next visit and A# from the Chi West Patients app; projected weekly from it through 12/31. |
 | **D.K. · Dr. Lucas** | 16mm · Weekly · 3 visits · from 12/1 → 16mm ×1 | \$1,080 | \$360 | P12 (11/28): next visit and A# from the Chi West Patients app; projected weekly from it through 12/31. |
@@ -79,7 +79,7 @@ Sold so far: **\$6,120** · 12 cases
 | **V.T. · Dr. Halihan** | 1.5x2 · Weekly · 5 visits · from 12/3 | \$3,000 | \$0 | AJ moved the next visit to Thu 12/3 1:00 PM (Chi West 11/20), so nothing more in P11. |
 | **G.M. · Dr. Goldkind** | PA approved 10/27/26–2/15/27 (BCBS Illinois; OASIS Wound up to 130 sq cm / 12 applications, Dr. Goldkind). | — | — |   |
 | **D.L. · Dr. Joshi** | Approved (OASIS Burn, Dr. Joshi). | — | — |   |
-| **C.B. · Dr. Goldkind** | 2x3 · Weekly · 5 visits · from 11/30 | \$4,627 | \$0 | P12 (11/28): next visit and A# from the Chi West Patients app; projected weekly from it through 12/31. |
+| **C.B. · Dr. Goldkind** | 2x3 · Weekly · 5 visits | \$4,627 | \$0 | P12 (11/28): next visit and A# from the Chi West Patients app; projected weekly from it through 12/31. |
 | **E.J. · Dr. Lucas** | 16mm · Weekly · 4 visits · from 12/4 | \$1,440 | \$0 | P12 (11/28): next visit and A# from the Chi West Patients app; projected weekly from it through 12/31. |
 
 **OASIS reorders (estimated)**
