@@ -2,34 +2,22 @@
 
 # Patient to-do
 
-**BIOT Chicago West** · 130 patients · updated Mon 11/30, 7:00 AM CT
+**BIOT Chicago West** · 130 patients · updated Mon 11/30, 10:50 AM CT
 
 | [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;27](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | <ins>**👥&nbsp;Patients**</ins> | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 
 
-| [👥&nbsp;All&nbsp;patients&nbsp;·&nbsp;130](../Patients.md) | [📅&nbsp;This&nbsp;week](../patients/week.md) | <ins>**✅&nbsp;To&nbsp;do&nbsp;·&nbsp;24**</ins> |
+| [👥&nbsp;All&nbsp;patients&nbsp;·&nbsp;130](../Patients.md) | [📅&nbsp;This&nbsp;week](../patients/week.md) | <ins>**✅&nbsp;To&nbsp;do&nbsp;·&nbsp;14**</ins> |
 |:-:|:-:|:-:|
 
 [Grafting 37](../patients/grafting.md) · [Potential New Start 0](../patients/potential-new-start.md) · [Pending 3](../patients/pending.md) · [Potential IVR 0](../patients/potential-ivr.md) · [On hold 12](../patients/on-hold.md) · [OR 43](../patients/or.md) · [Done 29](../patients/done.md) · [Denied 6](../patients/denied.md)
 
 <a href="https://github.com/ajpeterson113/Graft-Tracker/new/main/inbox/new-patients?filename=new-patient.md&value=Initials%3A%0AName%3A%0AAccount%3A%0ASurgeon%3A%0AStatus%3A+Pending%0AProduct%3A%0ASuggested+size%3A%0ANext+appointment+%28date+and+time%29%3A%0ANotes%3A%0A"><img src="../view/btn_new.png" width="139" alt="+ New patient"></a> <a href="https://github.com/ajpeterson113/Graft-Tracker/upload/main/inbox/associate-notes"><img src="../view/btn_notes.png" width="92" alt="+ Notes"></a>
 
-<a name="verify"></a>
-
-## 🟠 Verify · 5
-
-| Patient | Clinic | Graft | Check |
-| :-- | :-- | :-- | :-- |
-| **J.B.** | Alexian WCC · Adelstein | GRAFIX 2x3 | Not confirmed with the office yet: Wed 12/2 2:20 PM |
-| **D.V.** | Alexian WCC · Hussain | OASIS Wound 3x7 (4 sheets) | Not confirmed with the office yet: Wed 12/2 1:45 PM |
-| **D.S.** | Alexian WCC · Joshi | GRAFIX 3x4 | Not confirmed with the office yet: Tue 12/1 9:15 AM |
-| **G.H.** | Alexian WCC · Lucas | GRAFIX | Not confirmed with the office yet: Fri 12/4 12:40 PM |
-| **E.N.** | Alexian WCC · Turayhi | OASIS Wound 3x3.5 | Not confirmed with the office yet: Wed 12/2 9:15 AM |
-
 <a name="nofu"></a>
 
-## 🔴 No Follow-Up · 16
+## 🔴 No Follow-Up · 11
 
 | Patient | Clinic | Graft | Why |
 | :-- | :-- | :-- | :-- |
@@ -41,11 +29,6 @@
 | **D.F.** | Good Sam · Luetkehans | GRAFIX 5x5 | Verify: Assumed weekly (AJ 11/6): Thu 11/12 1:00 PM · usually Thu |
 | **L.D.** | Good Sam · Luetkehans | GRAFIX 1.5x2 | Verify: Assumed from past Thursday visits (AJ 11/29): Thu 12/3 2:45 PM · usually Thu |
 | **P.J.** | Good Sam · Luetkehans | GRAFIX (2) 16mm | Verify: Assumed from past Thursday visits (AJ 11/29): Thu 12/3 2:00 PM · usually Thu |
-| **C.B.** | Alexian WCC · Goldkind | GRAFIX 2x3 | Verify: Assumed weekly (AJ 11/6): Mon 11/30 2:00 PM · usually Mon |
-| **C.P.** | Alexian WCC · Joshi | GRAFIX 1.5x2 | Verify: Assumed weekly (AJ 11/6): Mon 11/30 1:15 PM · usually Mon |
-| **D.K.** | Alexian WCC · Lucas | GRAFIX 16mm | Verify: Assumed weekly (AJ 11/6): Tue 11:40 AM · usually Thu |
-| **J.L.** | Alexian WCC · Lucas | GRAFIX 16mm | Verify: Assumed weekly (AJ 11/6): Tue 9:40 AM · usually Tue |
-| **O.O.** | Alexian WCC · Vedantham | GRAFIX 16mm | Verify: Assumed weekly (AJ 11/6): Tue 12:50 PM · usually Tue |
 | **M.C.** | Alexian Ambulatory · Lucas | STRAVIX 3x6 | Verify: Assumed weekly (AJ 11/6): Fri 12/4 9:45 AM · usually Fri |
 | **J.C.** | St. Joseph Elgin · Bhagat | OASIS Wound 3x3.5 | Last appt 11/19 passed, nothing new booked · usually Thu |
 | **S.G.** | Romano Lombard · Rojas | GRAFIX 3x3 | Verify: Assumed weekly (AJ 11/6): Wed 12/2 10:00 AM · usually Wed |
