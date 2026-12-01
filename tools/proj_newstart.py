@@ -21,9 +21,10 @@ stock" list (the Alexian WCC shelf and its reorder math): status Pending for a p
 approved one with a first visit (so its weekly use counts toward the next order), Approved without one
 (--stock-status overrides).
 
-It inserts each row at the end of its section, re-points every formula in the workbook that refers to rows
+It fills the first blank row of its section (rows are left blank when a new start moves to the Weekly / biweekly
+table) and, when none is free, inserts a row at the end of the section, re-points every formula in the workbook that refers to rows
 below it, widens the section's sums, SUMIFs, formatting and dropdowns to take the new row, and copies the
-row formulas from the row above. Recalculate the Excel afterwards (the xlsx skill's recalc.py), then build as
+row formulas from the nearest filled row. Recalculate the Excel afterwards (the xlsx skill's recalc.py), then build as
 usual.
 """
 import argparse
@@ -153,8 +154,18 @@ def main():
     price = a.price if a.price is not None else price_for(ws, a.acct, size, range(lk + 2, lk + 40) if lk else [])
     if price is None:
         sys.exit(f'no price on the sheet for {size} at {a.acct}: pass --price')
-    at, prev = total, total - 1
-    insert_rows(wb, at, 1, t + 2)
+    # Rows are left blank when a new start moves to the Weekly / biweekly table (AJ 11/30): reuse the first blank
+    # row, and only insert one when the section is full. Formulas and styles come from the nearest filled row.
+    isf = lambda r: isinstance(ws.cell(r, 9).value, str) and ws.cell(r, 9).value.startswith('=IF(G')
+    filled = [r for r in range(t + 2, total) if ws.cell(r, 1).value not in (None, '') and isf(r)]
+    assert filled, 'no filled row in Potential new starts to copy the formulas from'
+    blank = [r for r in range(t + 2, total) if all(ws.cell(r, c).value in (None, '') for c in range(1, 18))]
+    if blank:
+        at = blank[0]
+    else:
+        at = total
+        insert_rows(wb, at, 1, t + 2)
+    prev = min(filled, key=lambda r: (abs(r - at), r))
     for col in range(1, 18):
         src = ws.cell(prev, col)
         dst = ws.cell(at, col)

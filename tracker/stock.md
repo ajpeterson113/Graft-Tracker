@@ -2,7 +2,7 @@
 
 # Stock
 
-**BIOT Chicago West** · P12 · day 2 of 24 · updated Tue 12/1, 10:51 AM CT
+**BIOT Chicago West** · P12 · day 2 of 24 · updated Tue 12/1, 10:56 AM CT
 
 | [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;28](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | <ins>**📦&nbsp;Stock**</ins> | [👥&nbsp;Patients](../Patients.md) | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
@@ -28,10 +28,10 @@
 
 | Size | On hand | Status | Use and dates |
 | :-- | --: | :-- | :-- |
-| **16mm**<br>Grafix | 🟠 **1**<br>target&nbsp;5⁠–⁠15 | On order | 5/wk · 2.2 wks left · out week of 12/14 · next exp 3/20/28<br><sub>On order: 10 arriving Tue 12/1 (AJ 11/30: being delivered tomorrow).</sub> |
+| **16mm**<br>Grafix | 🟠 **1**<br>target&nbsp;5⁠–⁠15 | On order | 7/wk · 1.6 wks left · out week of 12/7 · next exp 3/20/28<br><sub>On order: 10 arriving Tue 12/1 (AJ 11/30: being delivered tomorrow).</sub> |
 | **1.5x2**<br>Grafix | **5**<br>target&nbsp;5⁠–⁠10 | On order | 2/wk · 4.0 wks left · out week of 12/28 · next exp 1/13/28<br><sub>On order: 3 arriving Tue 12/1 (AJ 11/30: being delivered tomorrow).</sub> |
 | **2x3**<br>Grafix | **6**<br>target&nbsp;5⁠–⁠10 | 🟢 OK | 2/wk · 3.0 wks left · out week of 12/21 · next exp 6/18/27 |
-| **3x3**<br>Grafix | **7**<br>target&nbsp;5⁠–⁠10 | No patients on it | next exp 5/2/27 |
+| **3x3**<br>Grafix | **7**<br>target&nbsp;5⁠–⁠10 | 🟢 OK | 1/wk · 7.0 wks left · out week of 1/18 · next exp 5/2/27 |
 | **3x4**<br>Grafix | 🟠 **4**<br>target&nbsp;5⁠–⁠10 | 🔴 2 expire before use | 1/wk · 7.0 wks left · out week of 1/18 · next exp 12/18/26<br><sub>On order: 3 arriving Tue 12/1 (AJ 11/30: being delivered tomorrow).</sub> |
 | **5x5**<br>Grafix | **9**<br>target&nbsp;5⁠–⁠10 | No patients on it | next exp 11/3/27 |
 | **3x3.5**<br>OASIS&nbsp;Wound | **4** sheets | 🟢 OK | 1/wk · 4.0 wks left · box of 10 · out week of 12/28 · next exp 1/31/28<br><sub>Box price from the 8/31 Alexian Ambulatory order</sub> |
@@ -56,13 +56,13 @@
 | Grafix | 2x3 | LYA-250866\_23007 | 11/3/27 | 12/15 | On shelf |   |
 | Grafix | 2x3 | LYA-250866\_23008 | 11/3/27 | 12/18 | On shelf |   |
 | Grafix | 2x3 | LYA-250866\_23002 | 11/3/27 | 12/22 | On shelf |   |
-| Grafix | 3x3 | LYA-250533\_33004 | 5/2/27 |   | On shelf |   |
-| Grafix | 3x3 | LYA-250742\_33003 | 8/12/27 |   | On shelf |   |
-| Grafix | 3x3 | LYA-260073\_33009 | 11/25/27 |   | On shelf |   |
-| Grafix | 3x3 | LYA-260073\_33010 | 11/25/27 |   | On shelf |   |
-| Grafix | 3x3 | LYA-260074\_33003 | 11/25/27 |   | On shelf |   |
-| Grafix | 3x3 | LYA-260074\_33004 | 11/25/27 |   | On shelf |   |
-| Grafix | 3x3 | LYA-260074\_33005 | 11/25/27 |   | On shelf |   |
+| Grafix | 3x3 | LYA-250533\_33004 | 5/2/27 | 12/8 | On shelf |   |
+| Grafix | 3x3 | LYA-250742\_33003 | 8/12/27 | 12/15 | On shelf |   |
+| Grafix | 3x3 | LYA-260073\_33009 | 11/25/27 | 12/22 | On shelf |   |
+| Grafix | 3x3 | LYA-260073\_33010 | 11/25/27 | 12/29 | On shelf |   |
+| Grafix | 3x3 | LYA-260074\_33003 | 11/25/27 | 1/5 | On shelf |   |
+| Grafix | 3x3 | LYA-260074\_33004 | 11/25/27 | 1/12 | On shelf |   |
+| Grafix | 3x3 | LYA-260074\_33005 | 11/25/27 | 1/19 | On shelf |   |
 | Grafix | 3x4 | LYA-250012\_34013 | 12/18/26 | 12/8 | On shelf |   |
 | Grafix | 3x4 | LYA-250012\_34012 | 12/18/26 | 12/15 | On shelf |   |
 | Grafix | 3x4 | LYA-250008\_34013 | 12/18/26 | 12/22 | On shelf | 🔴 Expires before use |
@@ -94,7 +94,7 @@
 
 </details>
 
-<details><summary><b>Patients using this shelf</b> · 18 active</summary>
+<details><summary><b>Patients using this shelf</b> · 21 active</summary>
 
 | Pt | Surgeon | Graft | Status | Use / wk | Note |
 | :-- | :-- | :-- | :-- | :-- | :-- |
@@ -125,6 +125,9 @@
 | **G.H.** | Lucas | Grafix 16mm | Active | 1 | A3 Fri 11/20 12:40 PM, 16mm LYA-260256\_16012 from the WCC shelf (case sheet gh-1120). A2 Fri 11/13 12:40 PM, 16mm LYA-260294\_16021 from the WCC shelf (case sheet gh-1113). A1 Fri 11/6 12:40 PM, 16mm LYA-260256\_16008 from the WCC shelf (case sheet in Chi West 11/6). Weekly 16mm |
 | **C.B.** | Goldkind | Grafix 2x3 | Active | 1 | A4 Mon 11/30 1:45 PM, 16mm LYA-260344\_16011 (case sheet cb-1130; Caroline covered; patient size still 2x3 in the Patients app). A3 Mon 11/23 2:00 PM, 16mm LYA-260306\_16030 (case sheet cb-1123; patient size still 2x3 in the Patients app). A1 Mon 11/9 2:15 PM, 2x3 LYA-250558\_23005 from the WCC shelf (case sheet in Chi West 11/9). Weekly 2x3; next Mon 11/16 (not confirmed with the office yet) |
 | **E.J.** | Lucas | Grafix 16mm | Active | 1 | New start Fri 11/27 (AJ 11/27): A1 Grafix 16mm with Dr. Lucas (December tab, P12), covered by Ron Sangha; next Fri 12/4 1:40 PM. Alexian cap 8. |
+| **J.S.** | Joshi | Grafix 16mm | Starting | 1 | Approved new start (AJ 12/1): binder filled out; first visit Wed 12/2 1:45 PM |
+| **C.S.** | Lucas | Grafix 3x3 | Starting | 1 | Approved new start (AJ 12/1): binder filled out; first visit Fri 12/4 12:30 PM |
+| **S.M.** | Goldkind | Grafix 16mm | Starting | 1 | Approved new start (AJ 12/1): binder filled out; first visit Mon 12/7 1:30 PM |
 | **** |   | OASIS Boxes |   | — |   |
 | **Lot** | REF | Product Size | Sheets left | — | Flag |
 | **LB1741499** | 8213-1000-33 | OASIS Wound 3x3.5 | 4 | 426 |   |
