@@ -2,7 +2,7 @@
 
 # P12 projection
 
-**BIOT Chicago West** · P12 · day 1 of 24 · updated Mon 11/30, 11:22 PM CT
+**BIOT Chicago West** · P12 · day 1 of 24 · updated Mon 11/30, 11:25 PM CT
 
 | [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;27](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | <ins>**📈&nbsp;Projection**</ins> | [📦&nbsp;Stock](../tracker/stock.md) | [👥&nbsp;Patients](../Patients.md) | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
@@ -12,18 +12,18 @@
 | :-- | --: | --: |
 | Sold so far (December tab) | \$24,718 | \$24,718 |
 | \+ Projected Grafix, net of WCC stock | \$32,488 | \$21,265 |
-| \+ Upcoming Stravix | \$5,125 | \$3,248 |
+| \+ Upcoming Stravix | \$7,780 | \$4,943 |
 | \+ Potential new starts | \$15,125 | \$0 |
 | \+ OASIS reorders (estimated) | \$16,885 | \$7,576 |
-| **P12 forecast** | **\$94,341** | **\$56,807** |
+| **P12 forecast** | **\$96,996** | **\$58,502** |
 | P12 target | \$118,694 | \$118,694 |
-| % of target | 79% | 48% |
-| Gap to target | \$24,353 | \$61,887 |
-| **Projected commission** | **\$6,604** | **\$3,977** |
+| % of target | 82% | 49% |
+| Gap to target | \$21,698 | \$60,192 |
+| **Projected commission** | **\$6,790** | **\$4,095** |
 
 
 > [!NOTE]
-> Hitting target pays 10% on everything. Closing the \$61,887 downside gap adds about **\$7,893** in commission.
+> Hitting target pays 10% on everything. Closing the \$60,192 downside gap adds about **\$7,774** in commission.
 
 
 <sub>Scheduled visits this week count until they're filed; once a visit is in December sales it isn't projected again. Upside = current plan; a patient never goes back up a size once they move down. Downside: sizes &gt;16mm with more than 4 applications drop one size from next week; 16mm with more than 4 applications have one last application; Dr. Bach patients start next week, every 2 weeks. Projected from 11/30.</sub>
@@ -35,7 +35,7 @@
 | Account | Sold | To come (up) | To come (down) | Upside | Downside |
 | :-- | --: | --: | --: | --: | --: |
 | [Alexian WCC](#alexian-wcc) | \$7,080 | \$27,770 | \$12,664 | **\$34,850** | **\$19,744** |
-| [Good Sam](#good-sam) | — | \$23,411 | \$9,201 | **\$23,411** | **\$9,201** |
+| [Good Sam](#good-sam) | — | \$26,067 | \$10,896 | **\$26,067** | **\$10,896** |
 | [St. Joseph Elgin](#st-joseph-elgin) | \$1,650 | \$6,047 | \$2,700 | **\$7,697** | **\$4,350** |
 | [Romano Lombard](#romano-lombard) | \$2,945 | \$4,275 | \$4,275 | **\$7,220** | **\$7,220** |
 | [NW Suburban F&A](#nw-suburban-f-a) | \$190 | \$5,651 | \$1,697 | **\$5,841** | **\$1,887** |
@@ -48,7 +48,7 @@
 | Sherman | — | — | — | — | — |
 | GlenOaks | — | — | — | — | — |
 | Alexian Main OR | — | — | — | — | — |
-| **Total** | **\$24,718** | **\$69,623** | **\$32,089** | **\$94,341** | **\$56,807** |
+| **Total** | **\$24,718** | **\$72,278** | **\$33,784** | **\$96,996** | **\$58,502** |
 
 
 ## Account by account
@@ -99,7 +99,7 @@ Sold so far: **\$7,080** · 14 cases
 </details>
 
 <a name="good-sam"></a>
-<details><summary><b>Good Sam</b> · upside &#36;23,411 · downside &#36;9,201</summary>
+<details><summary><b>Good Sam</b> · upside &#36;26,067 · downside &#36;10,896</summary>
 
 **Weekly and biweekly patients**
 
@@ -128,6 +128,7 @@ Sold so far: **\$7,080** · 14 cases
 
 | Who | Plan | Upside | Downside | Note |
 | :-- | :-- | --: | --: | :-- |
+| **Dr. Taha** | Stravix 3x6 (assumed) · Fri 12/11 | \$2,656 | \$1,695 | Upcoming OR case Fri 12/11 8:00 AM at Good Sam OR (Dr. Taha): right Achilles tendon repair; the OR schedule asks for an amniotic graft (scheduler's text, sent by AJ 11/30). |
 | **Dr. Luetkehans** | Stravix 3x6 (assumed) · Fri 12/4 | \$2,656 | \$1,695 | Upcoming OR case Fri 12/4 12:00 PM at Good Sam OR (Dr. Luetkehans), from the OR schedule AJ sent 11/25: right foot, Stravix requested, patient and size not given. |
 
 **Potential new starts**
@@ -309,7 +310,7 @@ Sold so far: **\$190** · 1 case
 | :-- | --: | --: | --: |
 | Weekly and biweekly patients | 28 | \$39,001 | \$25,547 |
 | Less Good Sam WCC stock already sold | 8 | -\$6,513 | -\$4,282 |
-| Upcoming Stravix | 4 | \$5,125 | \$3,248 |
+| Upcoming Stravix | 5 | \$7,780 | \$4,943 |
 | Potential new starts | 17 | \$15,125 | \$0 |
 | OASIS reorders (estimated) | 9 | \$16,885 | \$7,576 |
 

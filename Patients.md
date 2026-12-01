@@ -2,26 +2,26 @@
 
 # Patients
 
-**BIOT Chicago West** · 131 patients · updated Mon 11/30, 11:22 PM CT
+**BIOT Chicago West** · 132 patients · updated Mon 11/30, 11:25 PM CT
 
 | [🏠&nbsp;Home](README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;27](tracker/todo.md) | [📋&nbsp;Cases](tracker/cases.md) | [📈&nbsp;Projection](tracker/projection.md) | [📦&nbsp;Stock](tracker/stock.md) | <ins>**👥&nbsp;Patients**</ins> | [🎯&nbsp;Targets](Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 
 
-| <ins>**👥&nbsp;All&nbsp;patients&nbsp;·&nbsp;131**</ins> | [📅&nbsp;This&nbsp;week](patients/week.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;20](patients/todo.md) |
+| <ins>**👥&nbsp;All&nbsp;patients&nbsp;·&nbsp;132**</ins> | [📅&nbsp;This&nbsp;week](patients/week.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;20](patients/todo.md) |
 |:-:|:-:|:-:|
 
-[Grafting 37](patients/grafting.md) · [Potential New Start 0](patients/potential-new-start.md) · [Pending 3](patients/pending.md) · [Potential IVR 0](patients/potential-ivr.md) · [On hold 13](patients/on-hold.md) · [OR 44](patients/or.md) · [Done 28](patients/done.md) · [Denied 6](patients/denied.md)
+[Grafting 37](patients/grafting.md) · [Potential New Start 0](patients/potential-new-start.md) · [Pending 3](patients/pending.md) · [Potential IVR 0](patients/potential-ivr.md) · [On hold 13](patients/on-hold.md) · [OR 45](patients/or.md) · [Done 28](patients/done.md) · [Denied 6](patients/denied.md)
 
 <a href="https://github.com/ajpeterson113/Graft-Tracker/new/main/inbox/new-patients?filename=new-patient.md&value=Initials%3A%0AName%3A%0AAccount%3A%0ASurgeon%3A%0AStatus%3A+Pending%0AProduct%3A%0ASuggested+size%3A%0ANext+appointment+%28date+and+time%29%3A%0ANotes%3A%0A"><img src="view/btn_new.png" width="139" alt="+ New patient"></a> <a href="https://github.com/ajpeterson113/Graft-Tracker/upload/main/inbox/associate-notes"><img src="view/btn_notes.png" width="92" alt="+ Notes"></a>
 
 
-**Accounts:** [Good Sam 34](#good-sam) · [Alexian WCC 33](#alexian-wcc) · [Alexian Ambulatory 3](#alexian-ambulatory) · [Alexian Main OR 1](#alexian-main-or) · [NW Suburban F&A 21](#nw-suburban-f-a) · [St. Joseph Elgin 10](#st-joseph-elgin) · [Sherman 4](#sherman) · [St. Alexius 9](#st-alexius) · [Central DuPage 2](#central-dupage) · [Elmhurst 2](#elmhurst) · [GlenOaks 5](#glenoaks) · [Suburban F&A 2](#suburban-f-a) · [Romano Lombard 3](#romano-lombard) · [Hoffman Surgery Ctr 1](#hoffman-surgery-ctr)
+**Accounts:** [Good Sam 35](#good-sam) · [Alexian WCC 33](#alexian-wcc) · [Alexian Ambulatory 3](#alexian-ambulatory) · [Alexian Main OR 1](#alexian-main-or) · [NW Suburban F&A 21](#nw-suburban-f-a) · [St. Joseph Elgin 10](#st-joseph-elgin) · [Sherman 4](#sherman) · [St. Alexius 9](#st-alexius) · [Central DuPage 2](#central-dupage) · [Elmhurst 2](#elmhurst) · [GlenOaks 5](#glenoaks) · [Suburban F&A 2](#suburban-f-a) · [Romano Lombard 3](#romano-lombard) · [Hoffman Surgery Ctr 1](#hoffman-surgery-ctr)
 
 Click initials to show a name. Apps: 🟢 0–9 · 🟡 10–11 · 🔴 12+ (Alexian WCC stops at 8: 🟡 7 · 🔴 8). Each clinic lists upcoming visits first, then pending, denied, on hold and done.
 
 <a name="good-sam"></a>
-<details open><summary><b>Good Sam</b> · 7 grafting · 34 total</summary>
+<details open><summary><b>Good Sam</b> · 7 grafting · 35 total</summary>
 
 | Patient | Graft · next visit | Apps | Notes |
 | :-- | :-- | :-- | :-- |
@@ -33,6 +33,7 @@ Click initials to show a name. Apps: 🟢 0–9 · 🟡 10–11 · 🔴 12+ (Ale
 | **L.D.**<br>Grafting<br>🔴&nbsp;No&nbsp;follow-up | GRAFIX&nbsp;1.5x2 · Weekly · Dr.&nbsp;Luetkehans<br>**Next&nbsp;Thu&nbsp;12/3&nbsp;2:45&nbsp;PM · Caroline&nbsp;covering** | 🔴 29 | 🔴 Verify: Assumed from past Thursday visits (AJ 11/29): Thu 12/3 2:45 PM<br>Done 10/8 after A23 (1.5x2): no more grafting recommended. |
 | **Upcoming · Dr. Luetkehans**<br>OR | STRAVIX · Dr.&nbsp;Luetkehans<br>**OR&nbsp;Fri&nbsp;12/4 · OR&nbsp;in&nbsp;4&nbsp;days** |   | Upcoming OR case Fri 12/4 12:00 PM at Good Sam OR (Dr. Luetkehans, STRAVIX), from the OR schedule AJ sent 11/25; the schedule asks for the Smith+Nephew STRAVIX graft. Patient name and size not given. Projected 3x6 upside / 2x4 downside at Good Sam's rates (P12). |
 | **P.P.**<br>Grafting | GRAFIX&nbsp;16mm · Weekly · Dr.&nbsp;Patni<br>**Next&nbsp;Tue&nbsp;12/8&nbsp;10:15&nbsp;AM** | 🟢 3 |   |
+| **Upcoming · Dr. Taha**<br>OR | STRAVIX · Dr.&nbsp;Taha<br>**OR&nbsp;Fri&nbsp;12/11 · OR&nbsp;in&nbsp;11&nbsp;days** |   | Upcoming OR case Fri 12/11 8:00 AM at Good Sam OR (Dr. Taha): right Achilles tendon repair, excision of enthesopathy, Haglund's resection, possible gastroc recession; the OR schedule asks for an amniotic graft (about 2 h 20 min). From the OR scheduler's text, sent by AJ 11/30. Patient initials and size not given; product assumed STRAVIX. Projected 3x6 upside / 2x4 downside (P12). |
 | **D.F.**<br>OR | STRAVIX&nbsp;3x6 · Dr.&nbsp;Luetkehans<br>**OR&nbsp;Thu&nbsp;11/19 · 1&nbsp;wk&nbsp;4&nbsp;d&nbsp;post-op** |   | OR case Thu 11/19 at Good Sam (Dr. Luetkehans): STRAVIX 3x6 LYU-260834\_36003 (exp 4/10/28) from the OR shelf. November row 72; Owens & Minor PO to come. Same patient as the wound center record (D.F., on hold for Grafix). |
 | **Upcoming · Dr. Luetkehans**<br>OR | STRAVIX&nbsp;3x6 · Dr.&nbsp;Luetkehans<br>**OR&nbsp;Wed&nbsp;11/18 · 1&nbsp;wk&nbsp;5&nbsp;d&nbsp;post-op** |   | OR case Wed 11/18 at Good Sam (Dr. Luetkehans), right foot: STRAVIX 3x6 LYU-260692\_36005 (exp 3/16/28) from the OR shelf. November row 73; Owens & Minor PO to come. No patient initials for this case (AJ 11/20). |
 | **C.W.**<br>OR | STRAVIX&nbsp;2x4 · Dr.&nbsp;Malik<br>**OR&nbsp;Mon&nbsp;11/16 · 2&nbsp;wks&nbsp;post-op** |   | OR case Mon 11/16 at Good Sam (Dr. Malik): STRAVIX 2x4 LYU-260474\_24001 (exp 2/16/28) from the OR shelf. PO006237839 in 11/17. Sticker photo from AJ 11/24; typed case sheet made 11/24 (cw-1116). Ready to submit.<br>_11/24:_ AJ 11/24: sticker photo sent (Stravix PL 2x4 LYU-260474\_24001, matches the PO); typed case sheet made at AJ's request. Ready to submit. |
