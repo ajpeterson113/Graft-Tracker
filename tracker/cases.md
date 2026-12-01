@@ -2,9 +2,9 @@
 
 # Cases
 
-**BIOT Chicago West** · P12 · day 1 of 24 · updated Mon 11/30, 2:58 PM CT
+**BIOT Chicago West** · P12 · day 1 of 24 · updated Mon 11/30, 10:39 PM CT
 
-| [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;25](../tracker/todo.md) | <ins>**📋&nbsp;Cases**</ins> | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | [👥&nbsp;Patients](../Patients.md) | [🎯&nbsp;Targets](../Prospects.md) |
+| [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;27](../tracker/todo.md) | <ins>**📋&nbsp;Cases**</ins> | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | [👥&nbsp;Patients](../Patients.md) | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 
 
@@ -13,10 +13,12 @@
 <a name="2026-12"></a>
 ## P12 · December
 
-**27 entries · \$23,758** · 🟡 22 Needs PO · 🔵 2 Submitted · 🔴 3 Check
+**29 entries · \$25,283** · 🟡 24 Needs PO · 🔵 2 Submitted · 🔴 3 Check
 
 | Date | Case | Amount | Status |
 | :-- | :-- | --: | :-- |
+| **11/30** | **C.P.** · Alexian WCC · Joshi<br>Grafix 1.5x2 · no PO yet<details><summary><sub>Notes</sub></summary>App #5, Mon 11/30 1:15 PM, Dr. Joshi (Grafted tap in Chi West 11/30; Caroline covered): 1 x Grafix 1.5x2 from the Alexian WCC shelf, \$600 (Alexian 1.5x2 rate). Lot/SN to come (no sticker or case sheet photo yet). Bill-only PO to come (Alexian ID 0002759724, same as A1-A4).</details> | \$600 | 🟡&nbsp;Needs&nbsp;PO<br>⏳&nbsp;Lot/SN&nbsp;to&nbsp;come |
+|   | **C.B.** · Alexian WCC · Goldkind<br>Grafix 2x3 · no PO yet<details><summary><sub>Notes</sub></summary>App #4, Mon 11/30 1:45 PM, Dr. Goldkind (Grafted tap in Chi West 11/30; Caroline covered): 1 x Grafix 2x3 from the Alexian WCC shelf, \$925.35 (Alexian 2x3 rate). Lot/SN to come (no sticker or case sheet photo yet). Bill-only PO to come (Alexian ID 0003103740, same as A1 and A3).</details> | \$925.35 | 🟡&nbsp;Needs&nbsp;PO<br>⏳&nbsp;Lot/SN&nbsp;to&nbsp;come |
 | **11/27** | [**M.C.**](../case-sheets/mc-1127.md) 📄 · Alexian Ambulatory · Lucas<br>Stravix 3x6 · no PO yet · LYU-251697\_36004<details><summary><sub>Notes</sub></summary>Stravix follow up Fri 11/27 9:45 AM at Alexian Ambulatory (Dr. Lucas), M.C. A14: Stravix PL 3x6 LYU-251697\_36004 (exp 8/11/27) from the Alexian Ambulatory shelf, \$2,469.00 (Ascension rate, on the case sheet). Ron Sangha covered and signed the case sheet. Case sheet photo from AJ 11/27 (patient label covered on the copy). P12 (period from 11/26). Bill-only PO to come. Case sheet page: case-sheets/mc-1127.</details> | \$2,469 | 🟡&nbsp;Needs&nbsp;PO |
 |   | [**E.J.**](../case-sheets/ej-1127.md) 📄 · Alexian WCC · Lucas<br>Grafix 16mm · no PO yet · LYA-260309\_16006<details><summary><sub>Notes</sub></summary>NEW START. App #1, Fri 11/27, Dr. Lucas: Grafix 16mm LYA-260309\_16006 (exp 3/20/28) from the Alexian WCC shelf, \$360 (Alexian 16mm rate; case sheet \$360). Ron Sangha covered. Case sheet photo from AJ 11/27. Unit LYA-260309\_16006 isn't on the Stock tab's shelf list yet (from a newer restock, like D.K.'s 16008). Alexian patient ID to come (needed to match the PO). P12 (period from 11/26). Bill-only PO to come. Case sheet page: case-sheets/ej-1127.</details> | \$360 | 🟡&nbsp;Needs&nbsp;PO |
 | **11/25** | [**S.G.**](../case-sheets/sg-1125.md) 📄 · Romano Lombard · Rojas<br>Grafix 1.5x2 · no PO yet · LYA-260159\_15003<details><summary><sub>Notes</sub></summary>App #4 Wed 11/25 10:00 AM, Dr. Rojas: Grafix PL Prime 1.5x2 LYA-260159\_15003 (exp 1/13/28), \$285 (Romano \$95/cm2 x 3 cm2; the Chi West tap showed the \$780 list price). Grafted tap and sticker photo from Chi West 11/25. The unit is on the Alexian WCC shelf list (TRANSFER to Romano, Transfers tab, as on 11/4, 11/11 and 11/18). Case sheet made from the sticker photo (case-sheets/sg-1125). Waiting on the sale-order PO (Romano account not set up in SFDC yet, AJ 11/24). \| Moved from the November tab at P11 close (11/28): not submitted by Wed 11/25, so it counts in P12 once its PO is in and submitted (AJ's 10/30 period close rule).</details> | \$285 | 🟡&nbsp;Needs&nbsp;PO<br>🔁&nbsp;Transfer |
