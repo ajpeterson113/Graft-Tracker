@@ -2,13 +2,13 @@
 
 # Patient to-do
 
-**BIOT Chicago West** · 131 patients · updated Mon 11/30, 11:10 PM CT
+**BIOT Chicago West** · 131 patients · updated Mon 11/30, 11:18 PM CT
 
 | [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;27](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | <ins>**👥&nbsp;Patients**</ins> | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 
 
-| [👥&nbsp;All&nbsp;patients&nbsp;·&nbsp;131](../Patients.md) | [📅&nbsp;This&nbsp;week](../patients/week.md) | <ins>**✅&nbsp;To&nbsp;do&nbsp;·&nbsp;18**</ins> |
+| [👥&nbsp;All&nbsp;patients&nbsp;·&nbsp;131](../Patients.md) | [📅&nbsp;This&nbsp;week](../patients/week.md) | <ins>**✅&nbsp;To&nbsp;do&nbsp;·&nbsp;17**</ins> |
 |:-:|:-:|:-:|
 
 [Grafting 38](../patients/grafting.md) · [Potential New Start 0](../patients/potential-new-start.md) · [Pending 3](../patients/pending.md) · [Potential IVR 0](../patients/potential-ivr.md) · [On hold 12](../patients/on-hold.md) · [OR 44](../patients/or.md) · [Done 28](../patients/done.md) · [Denied 6](../patients/denied.md)
@@ -28,15 +28,14 @@
 
 <a name="nofu"></a>
 
-## 🔴 No Follow-Up · 11
+## 🔴 No Follow-Up · 10
 
 | Patient | Clinic | Graft | Why |
 | :-- | :-- | :-- | :-- |
-| **C.B.** | Good Sam · Ayesh | GRAFIX 1.5x2 | Last appt 11/5 passed, nothing new booked · usually Thu |
-| **K.P.** | Good Sam · Ayesh | GRAFIX 5x5 + 3x4 | Last appt 11/5 passed, nothing new booked · usually Thu |
-| **W.K.** | Good Sam · Ayesh | GRAFIX 16mm | Last appt 11/5 passed, nothing new booked · usually Thu |
-| **Z.G.** | Good Sam · Ayesh | GRAFIX 16mm | Last appt 11/19 passed, nothing new booked · usually Thu |
-| **L.J.** | Good Sam · Bach | OASIS Ultra 7x10 (x2) | Last appt 11/25 passed, nothing new booked · usually Wed |
+| **C.B.** | Good Sam · Ayesh | GRAFIX 1.5x2 | Verify: Dr. Ayesh's clinic Thu 12/3 (AJ 11/30), time from the last visit: Thu 12/3 10:00 AM · usually Thu |
+| **K.P.** | Good Sam · Ayesh | GRAFIX 5x5 + 3x4 | Verify: Dr. Ayesh's clinic Thu 12/3 (AJ 11/30), time from the last visit: Thu 12/3 10:15 AM · usually Thu |
+| **W.K.** | Good Sam · Ayesh | GRAFIX 16mm | Verify: Dr. Ayesh's clinic Thu 12/3 (AJ 11/30), time from the last visit: Thu 12/3 8:30 AM · usually Thu |
+| **Z.G.** | Good Sam · Ayesh | GRAFIX 16mm | Verify: Dr. Ayesh's clinic Thu 12/3 (AJ 11/30): time not set · usually Thu |
 | **D.F.** | Good Sam · Luetkehans | GRAFIX 5x5 | Verify: Assumed weekly (AJ 11/6): Thu 11/12 1:00 PM · usually Thu |
 | **L.D.** | Good Sam · Luetkehans | GRAFIX 1.5x2 | Verify: Assumed from past Thursday visits (AJ 11/29): Thu 12/3 2:45 PM · usually Thu |
 | **P.J.** | Good Sam · Luetkehans | GRAFIX (2) 16mm | Verify: Assumed from past Thursday visits (AJ 11/29): Thu 12/3 2:00 PM · usually Thu |
