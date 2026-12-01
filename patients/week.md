@@ -2,13 +2,13 @@
 
 # This week
 
-**BIOT Chicago West** · 135 patients · updated Tue 12/1, 10:56 AM CT
+**BIOT Chicago West** · 135 patients · updated Tue 12/1, 12:50 PM CT
 
 | [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;28](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | <ins>**👥&nbsp;Patients**</ins> | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 
 
-| [👥&nbsp;All&nbsp;patients&nbsp;·&nbsp;135](../Patients.md) | <ins>**📅&nbsp;This&nbsp;week**</ins> | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;20](../patients/todo.md) |
+| [👥&nbsp;All&nbsp;patients&nbsp;·&nbsp;135](../Patients.md) | <ins>**📅&nbsp;This&nbsp;week**</ins> | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;21](../patients/todo.md) |
 |:-:|:-:|:-:|
 
 [Grafting 36](../patients/grafting.md) · [Potential New Start 3](../patients/potential-new-start.md) · [Pending 2](../patients/pending.md) · [Potential IVR 0](../patients/potential-ivr.md) · [On hold 13](../patients/on-hold.md) · [OR 45](../patients/or.md) · [Done 29](../patients/done.md) · [Denied 7](../patients/denied.md)
@@ -43,13 +43,13 @@
 <a name="tue"></a>
 ### Tuesday, Dec 1 · Today
 
-6 visits · 3 logged · **Grafts:** GRAFIX 16mm ×2 · GRAFIX 3x3 · **Covering:** Pete 1
+6 visits · 4 logged · **Grafts:** GRAFIX 16mm ×2
 
 | Time | Patient | Visit | Clinic | Status |
 | :-- | :-- | :-- | :-- | :-- |
 | **8:00&nbsp;AM** | **M.B.** | **Done** · GRAFIX 2x3 | St.&nbsp;Joseph&nbsp;Elgin<br>Veronica&nbsp;Pappas | ➖ Not grafted · Other: Wasn’t progressing with grafix |
 | **9:15&nbsp;AM** | **D.S.** | **A7** · GRAFIX 3x4 | Alexian&nbsp;WCC<br>Dr.&nbsp;Joshi | ✅ Grafted A7 · GRAFIX 3x4 LYA-250008\_34012 (AJ's case sheet photo from Chi West 12/1). Bill-only PO to come |
-| **9:15&nbsp;AM** | **P.H.** | **A8** · GRAFIX 3x3 | St.&nbsp;Joseph&nbsp;Elgin · Elgin<br>Veronica&nbsp;Pappas | 👤&nbsp;Pete&nbsp;covering |
+| **9:15&nbsp;AM** | **P.H.** | **A8** · GRAFIX 3x3 | St.&nbsp;Joseph&nbsp;Elgin · Elgin<br>Veronica&nbsp;Pappas | ✅ Grafted A8 · Grafix 3x3 from shelf stock (no new sale) |
 | **9:40&nbsp;AM** | **J.L.** | GRAFIX 16mm | Alexian&nbsp;WCC<br>Dr.&nbsp;Lucas | ➖&nbsp;Not&nbsp;grafted&nbsp;·&nbsp;Infection |
 | **11:30&nbsp;AM** | **D.K.** | **A6** · GRAFIX 16mm | Alexian&nbsp;WCC<br>Dr.&nbsp;Lucas · MA&nbsp;Maria |   |
 | **12:50&nbsp;PM** | **O.O.** | **A7** · GRAFIX 16mm | Alexian&nbsp;WCC<br>Dr.&nbsp;Vedantham · MA&nbsp;Maria |   |
@@ -131,10 +131,10 @@
 | **All clinics** | **8** | **6** | **8** | **11** | **8** | **41** | GRAFIX 16mm ×10 · OASIS Wound 3x3.5 ×6 · GRAFIX 1.5x2 ×4 · GRAFIX 3x3 ×4 · OASIS Ultra 3x3.5 ×4 · OASIS Wound 3x7 ×4 · GRAFIX 3x4 ×2 · OASIS Ultra 7x10 ×2 · GRAFIX ×1 · GRAFIX 2x3 ×1 · GRAFIX/OASIS ×1 · OASIS Burn 3x3.5 ×1 · OASIS Ultra 3x7 ×1 · OASIS Wound Matrix 3x3.5 ×1 · STRAVIX ×1 · STRAVIX 3x6 ×1 |
 
 
-**Covering this week:** Caroline 2 · Not covered 1 · Pete 9
+**Covering this week:** Caroline 2 · Not covered 1 · Pete 8
 
 
-<details><summary><b>Next week</b> · 13 visits booked so far</summary>
+<details><summary><b>Next week</b> · 14 visits booked so far</summary>
 
 <a name="next-mon"></a>
 ### Monday, Dec 7
@@ -156,11 +156,12 @@
 <a name="next-tue"></a>
 ### Tuesday, Dec 8
 
-3 visits · **Grafts:** GRAFIX 16mm ×2 · GRAFIX 3x4
+4 visits · **Grafts:** GRAFIX 16mm ×2 · GRAFIX 3x3 · GRAFIX 3x4
 
 | Time | Patient | Visit | Clinic | Status |
 | :-- | :-- | :-- | :-- | :-- |
 | **9:15&nbsp;AM** | **D.S.** | **A8** · GRAFIX 3x4 | Alexian&nbsp;WCC<br>Dr.&nbsp;Joshi · MA&nbsp;Mallory | 🟠 Verify: Not confirmed with the office yet: Tue 12/8 9:15 AM |
+| **9:15&nbsp;AM** | **P.H.** | **A9** · GRAFIX 3x3 | St.&nbsp;Joseph&nbsp;Elgin · Elgin<br>Veronica&nbsp;Pappas |   |
 | **9:40&nbsp;AM** | **J.L.** | **A3** · GRAFIX 16mm | Alexian&nbsp;WCC<br>Dr.&nbsp;Lucas · MA&nbsp;Maria | 🟠 Verify: Not confirmed with the office yet: Tue 12/8 9:40 AM |
 | **10:15&nbsp;AM** | **P.P.** | **A4** · GRAFIX 16mm | Good&nbsp;Sam<br>Dr.&nbsp;Patni |   |
 

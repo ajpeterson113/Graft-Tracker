@@ -2,13 +2,13 @@
 
 # Patient to-do
 
-**BIOT Chicago West** · 135 patients · updated Tue 12/1, 10:56 AM CT
+**BIOT Chicago West** · 135 patients · updated Tue 12/1, 12:50 PM CT
 
 | [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;28](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | <ins>**👥&nbsp;Patients**</ins> | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 
 
-| [👥&nbsp;All&nbsp;patients&nbsp;·&nbsp;135](../Patients.md) | [📅&nbsp;This&nbsp;week](../patients/week.md) | <ins>**✅&nbsp;To&nbsp;do&nbsp;·&nbsp;20**</ins> |
+| [👥&nbsp;All&nbsp;patients&nbsp;·&nbsp;135](../Patients.md) | [📅&nbsp;This&nbsp;week](../patients/week.md) | <ins>**✅&nbsp;To&nbsp;do&nbsp;·&nbsp;21**</ins> |
 |:-:|:-:|:-:|
 
 [Grafting 36](../patients/grafting.md) · [Potential New Start 3](../patients/potential-new-start.md) · [Pending 2](../patients/pending.md) · [Potential IVR 0](../patients/potential-ivr.md) · [On hold 13](../patients/on-hold.md) · [OR 45](../patients/or.md) · [Done 29](../patients/done.md) · [Denied 7](../patients/denied.md)
@@ -30,7 +30,7 @@
 
 <a name="nofu"></a>
 
-## 🔴 No Follow-Up · 12
+## 🔴 No Follow-Up · 13
 
 | Patient | Clinic | Graft | Why |
 | :-- | :-- | :-- | :-- |
@@ -46,6 +46,7 @@
 | **P.M.** | NW Suburban F&A · Adelstein | OASIS Wound 3x3.5 | Verify: Assumed for the following week (AJ 11/30): Mon 12/7 11:45 AM · usually Mon |
 | **J.D.** | NW Suburban F&A · Hussain | GRAFIX 3x4 | Verify: Assumed for the following week (AJ 11/30): Mon 12/7 11:00 AM · usually Mon |
 | **R.E.** | NW Suburban F&A · Hussain | OASIS Ultra 3x3.5 | Verify: Assumed for the following week (AJ 11/30): Mon 12/7 10:30 AM · usually Mon |
+| **P.H.** | St. Joseph Elgin · Veronica Pappas | GRAFIX 3x3 | Verify: Assumed weekly (AJ 11/6): Tue 12/8 9:15 AM · usually Tue |
 
 <a name="ns"></a>
 

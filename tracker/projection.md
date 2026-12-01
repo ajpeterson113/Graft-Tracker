@@ -2,7 +2,7 @@
 
 # P12 projection
 
-**BIOT Chicago West** · P12 · day 2 of 24 · updated Tue 12/1, 10:56 AM CT
+**BIOT Chicago West** · P12 · day 2 of 24 · updated Tue 12/1, 12:50 PM CT
 
 | [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;28](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | <ins>**📈&nbsp;Projection**</ins> | [📦&nbsp;Stock](../tracker/stock.md) | [👥&nbsp;Patients](../Patients.md) | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
@@ -346,6 +346,6 @@ Sold so far: **\$190** · 1 case
 </details>
 
 
-<sub>Good Sam WCC stock on hand and St. Joe Elgin clinic stock, already sold (Good Sam: 11/5 shelf photo + the PO006180799, PO006220787 and PO006257655 shipments, less the units used since; Elgin: 3x3 and 2x3 on the shelf): covers the first projected P12 visits of the patients on those shelves, so nothing is counted twice. Units in stock (J) are the last known counts and need a fresh Good Sam shelf count for P12.</sub>
-
 <sub>OASIS reorders (estimated, by the box) for P12 (11/26 - 12/31, five visit weeks): NWSFA from the 11/15 shelf count plus the boxes shipped 11/20-11/25; Alexian WCC comes from the Stock tab; Good Sam from the last shelf photo (11/5) and the boxes since. Other accounts still wait for stock levels</sub>
+
+<sub>Good Sam WCC stock on hand and St. Joe Elgin clinic stock, already sold (Good Sam: 11/5 shelf photo + the PO006180799, PO006220787 and PO006257655 shipments, less the units used since; Elgin: 3x3 and 2x3 on the shelf): covers the first projected P12 visits of the patients on those shelves, so nothing is counted twice. Units in stock (J) are the last known counts and need a fresh Good Sam shelf count for P12.</sub>
