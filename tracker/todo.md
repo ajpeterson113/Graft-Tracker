@@ -2,7 +2,7 @@
 
 # To do
 
-**BIOT Chicago West** · P12 · day 2 of 24 · updated Tue 12/1, 3:39 PM CT
+**BIOT Chicago West** · P12 · day 2 of 24 · updated Tue 12/1, 3:59 PM CT
 
 | [🏠&nbsp;Home](../README.md) | <ins>**✅&nbsp;To&nbsp;do&nbsp;·&nbsp;30**</ins> | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | [👥&nbsp;Patients](../Patients.md) | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
@@ -51,7 +51,7 @@ Not in the sales number, quota, commission or projection (AJ 11/24). Listed so t
 | 12/1 | [O.O.](../case-sheets/oo-1201.md) | Alexian WCC · Vedantham | Grafix 16mm | — | 0003052679 | \$360 |
 
 <a name="submitted"></a>
-## 🔵 Submitted, not in SFDC yet · 28 · \$51,511
+## 🔵 Submitted, not in SFDC yet · 31 · \$58,190
 
 Upload an SFDC report in the app and Claude marks what shows up.
 
@@ -81,6 +81,9 @@ Upload an SFDC report in the app and Claude marks what shows up.
 | 11/20 | [G.H.](../case-sheets/gh-1120.md) | Alexian WCC · Lucas | Grafix 16mm | …288174 | \$360 |
 | 11/24 | — | NW Suburban F&A | OASIS Ultra 3x3.5 (2 boxes of 5) | Oasis11/27 | \$1,543.50 |
 | 11/24 | — | NW Suburban F&A | OASIS Wound 3x3.5 · 1 box of 10 | Oasis11/27 | \$1,126.50 |
+| 12/1 | — | Good Sam | Grafix 1.5x2 ×2, 16mm ×3, 3x4 ×1 | PO006300784 | \$4,047 |
+| 12/1 | — | Sherman | Grafix 16mm | PO006307706 | \$425.50 |
+| 12/1 | — | Alexian WCC | OASIS Wound 3x7 · 10 sheets = 1 box | …288877 | \$2,206.20 |
 | 12/2 | D.R. | NW Suburban F&A · Goldkind | Grafix 3x3 | DR120226 | \$855 |
 | 12/3 | M.A. | NW Suburban F&A · Goldkind | Grafix 16mm | MA120326 | \$190 |
 | 12/9 | D.R. | NW Suburban F&A · Goldkind | Grafix 3x3 | DR120926 | \$855 |
@@ -105,13 +108,12 @@ Sale orders already billed. Add the case sheet after the visit so the lot/SN get
 | 11/24 | D.S. | Alexian WCC · Joshi | Grafix 3x4 |   | Seen Tue 11/24 |
 
 <a name="stock"></a>
-## 📦 Stock · 4
+## 📦 Stock · 3
 
 > [!CAUTION]
 > - **Grafix 3x4: 2 expire 12/18/26** · 1 patient(s) on it · \$4,560 of consignment · [Alexian WCC](stock.md#alexian)
 
 > [!WARNING]
-> - **OASIS Wound 3x7: 3 sheets** · Order 2 boxes now · runs out week of 11/30 · [Alexian WCC](stock.md#alexian)
 > - **Stravix 3x6: 4 on the shelf (target 8)** · [St. Alexius OR](stock.md#stalexius)
 > - **Stravix 2x4: 3 on the shelf (target 4)** · Restock not counted in the forecast · [St. Alexius OR](stock.md#stalexius)
 

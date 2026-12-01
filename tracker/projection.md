@@ -2,7 +2,7 @@
 
 # P12 projection
 
-**BIOT Chicago West** · P12 · day 2 of 24 · updated Tue 12/1, 3:39 PM CT
+**BIOT Chicago West** · P12 · day 2 of 24 · updated Tue 12/1, 3:59 PM CT
 
 | [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;30](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | <ins>**📈&nbsp;Projection**</ins> | [📦&nbsp;Stock](../tracker/stock.md) | [👥&nbsp;Patients](../Patients.md) | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
@@ -10,20 +10,20 @@
 
 |  | Upside | Downside |
 | :-- | --: | --: |
-| Sold so far (December tab) | \$26,578 | \$26,578 |
-| \+ Projected Grafix, net of WCC stock | \$39,211 | \$26,933 |
+| Sold so far (December tab) | \$33,257 | \$33,257 |
+| \+ Projected Grafix, net of WCC stock | \$36,375 | \$24,096 |
 | \+ Upcoming Stravix | \$7,780 | \$4,943 |
 | \+ Potential new starts | \$11,544 | \$5,737 |
-| \+ OASIS reorders (estimated) | \$20,195 | \$12,357 |
-| **P12 forecast** | **\$105,308** | **\$76,547** |
+| \+ OASIS reorders (estimated) | \$17,989 | \$10,151 |
+| **P12 forecast** | **\$106,944** | **\$78,183** |
 | P12 target | \$118,694 | \$118,694 |
-| % of target | 89% | 64% |
-| Gap to target | \$13,386 | \$42,147 |
-| **Projected commission** | **\$7,372** | **\$5,358** |
+| % of target | 90% | 66% |
+| Gap to target | \$11,750 | \$40,511 |
+| **Projected commission** | **\$7,486** | **\$5,473** |
 
 
 > [!NOTE]
-> Hitting target pays 10% on everything. Closing the \$42,147 downside gap adds about **\$6,511** in commission.
+> Hitting target pays 10% on everything. Closing the \$40,511 downside gap adds about **\$6,397** in commission.
 
 
 <sub>Scheduled visits this week count until they're filed; once a visit is in December sales it isn't projected again. Upside = current plan; a patient never goes back up a size once they move down. Downside: sizes &gt;16mm with more than 4 applications drop one size from next week; 16mm with more than 4 applications have one last application; Dr. Bach patients start next week, every 2 weeks. Projected from 11/30.</sub>
@@ -34,8 +34,8 @@
 
 | Account | Sold | To come (up) | To come (down) | Upside | Downside |
 | :-- | --: | --: | --: | --: | --: |
-| [Alexian WCC](#alexian-wcc) | \$8,940 | \$36,922 | \$29,941 | **\$45,862** | **\$38,881** |
-| [Good Sam](#good-sam) | — | \$26,067 | \$13,449 | **\$26,067** | **\$13,449** |
+| [Alexian WCC](#alexian-wcc) | \$11,146 | \$34,716 | \$27,735 | **\$45,863** | **\$38,881** |
+| [Good Sam](#good-sam) | \$4,047 | \$23,230 | \$10,612 | **\$27,277** | **\$14,659** |
 | [Romano Lombard](#romano-lombard) | \$2,945 | \$4,275 | \$4,275 | **\$7,220** | **\$7,220** |
 | [NW Suburban F&A](#nw-suburban-f-a) | \$190 | \$5,651 | \$2,552 | **\$5,841** | **\$2,742** |
 | [St. Joseph Elgin](#st-joseph-elgin) | \$1,650 | \$3,347 | -\$1,800 | **\$4,997** | **-\$150** |
@@ -44,19 +44,19 @@
 | [Hoffman Surgery Ctr](#hoffman-surgery-ctr) | — | \$2,469 | \$1,553 | **\$2,469** | **\$1,553** |
 | [Elmhurst](#elmhurst) | \$1,767 | \$0 | \$0 | **\$1,767** | **\$1,767** |
 | [Central DuPage](#central-dupage) | \$1,020 | \$0 | \$0 | **\$1,020** | **\$1,020** |
+| [Sherman](#sherman) | \$426 | \$0 | \$0 | **\$426** | **\$426** |
 | [Suburban F&A](#suburban-f-a) | \$190 | \$0 | \$0 | **\$190** | **\$190** |
-| Sherman | — | — | — | — | — |
 | GlenOaks | — | — | — | — | — |
 | Alexian Main OR | — | — | — | — | — |
-| **Total** | **\$26,578** | **\$78,730** | **\$49,969** | **\$105,308** | **\$76,547** |
+| **Total** | **\$33,257** | **\$73,688** | **\$44,927** | **\$106,944** | **\$78,183** |
 
 
 ## Account by account
 
 <a name="alexian-wcc"></a>
-<details><summary><b>Alexian WCC</b> · upside &#36;45,862 · downside &#36;38,881</summary>
+<details><summary><b>Alexian WCC</b> · upside &#36;45,863 · downside &#36;38,881</summary>
 
-Sold so far: **\$8,940** · 17 cases
+Sold so far: **\$11,146** · 18 cases
 
 **Weekly and biweekly patients**
 
@@ -94,7 +94,7 @@ Sold so far: **\$8,940** · 17 cases
 
 | Who | Plan | Upside | Downside | Note |
 | :-- | :-- | --: | --: | :-- |
-| **Dr. Hussain** | OASIS Wound 3x7 · 3 up / 2 down boxes · D.V. (started 10/7) | \$6,618 | \$4,412 | PO 660040000286884 (11/4): 1 box ordered, now in November sales (booked). |
+| **Dr. Hussain** | OASIS Wound 3x7 · 2 up / 1 down boxes · D.V. (started 10/7) | \$4,412 | \$2,206 | PO 660040000288877 (12/1): 1 box ordered, now in December sales (booked); on hand here now includes what is on order on the Stock tab, so this box is not projected again. |
 | **Dr. Adelstein** | OASIS Burn 3x7 · 1 up / 1 down box · B.P. (J.B. done for now 11/2) | \$1,470 | \$1,470 | P11: J.B. (OASIS) marked done for now (AJ 11/2), so B.P. is the only Burn 3x7 patient (1 a week, 4 in P11). |
 | **Dr. Lucas** | OASIS Wound 3x3.5 · 1 up / 1 down box · E.N. (started 11/4; D.S., M.I. done) | \$1,104 | \$1,104 | Stock tab: 7 on the shelf as of 10/12 (D.S. A8 10/9), 1 a week. |
 | **Dr. Joshi** | OASIS Burn 5x7 meshed · 0 up / 0 down boxes · B.P. (new start 10/5) | — | — |   |
@@ -102,7 +102,9 @@ Sold so far: **\$8,940** · 17 cases
 </details>
 
 <a name="good-sam"></a>
-<details><summary><b>Good Sam</b> · upside &#36;26,067 · downside &#36;13,449</summary>
+<details><summary><b>Good Sam</b> · upside &#36;27,277 · downside &#36;14,659</summary>
+
+Sold so far: **\$4,047** · 1 case
 
 **Weekly and biweekly patients**
 
@@ -123,10 +125,10 @@ Sold so far: **\$8,940** · 17 cases
 | Who | Plan | Upside | Downside | Note |
 | :-- | :-- | --: | --: | :-- |
 | **WCC stock** | Grafix 5x5 · 1 on the shelf cover 0 projected · PO006025726 (10/9) + PO006063828 (10/16) + PO006102148 (10/23) + PO006130658 (10/29) + PO006180799 (11/6) + PO006220787 (11/16) | — | — |   |
-| **WCC stock** | Grafix 16mm · 4 on the shelf cover 13 projected · PO005986967 + PO006025726 + PO006063828 + PO006102148 + PO006130658 + PO006180799 (11/6) + PO006220787 (11/16) + PO006257655 (11/20) | -\$1,702 | -\$1,702 | SFDC 11/24: PO006220787 shipped 11/16 with 3 x 16mm, then 1 x 16mm on PO006257655 (11/20), in November sales (already sold). |
-| **WCC stock** | Grafix 3x4 · 3 on the shelf cover 0 projected · PO005986967 + earlier + PO006102148 (10/23) + PO006220787 (11/16) | — | — |   |
+| **WCC stock** | Grafix 16mm · 7 on the shelf cover 13 projected · PO005986967 + PO006025726 + PO006063828 + PO006102148 + PO006130658 + PO006180799 (11/6) + PO006220787 (11/16) + PO006257655 (11/20) + PO006300784 (12/1) | -\$2,979 | -\$2,979 | 12/1: PO006300784 shipped 3 x 16mm, in December sales (already sold), so units in stock 4 -&gt; 7. Still needs a current Good Sam shelf count \| SFDC 11/24: PO006220787 shipped 11/16 with 3 x 16mm, then 1 x 16mm on PO006257… |
+| **WCC stock** | Grafix 3x4 · 4 on the shelf cover 0 projected · PO005986967 + earlier + PO006102148 (10/23) + PO006220787 (11/16) + PO006300784 (12/1) | — | — |   |
 | **WCC stock** | Grafix 2x3 · 1 on the shelf cover 0 projected · PO006130658 (10/29) | — | — |   |
-| **WCC stock** | Grafix 1.5x2 · 1 on the shelf cover 8 projected · PO006130658 (10/29) + PO006180799 (11/6) + PO006220787 (11/16) | -\$780 | -\$780 | SFDC 11/24: PO006220787 shipped 11/16 with 1 x 1.5x2, in November sales (already sold). |
+| **WCC stock** | Grafix 1.5x2 · 3 on the shelf cover 8 projected · PO006130658 (10/29) + PO006180799 (11/6) + PO006220787 (11/16) + PO006300784 (12/1) | -\$2,340 | -\$2,340 | 12/1: PO006300784 shipped 2 x 1.5x2, in December sales (already sold), so units in stock 1 -&gt; 3. Still needs a current Good Sam shelf count \| SFDC 11/24: PO006220787 shipped 11/16 with 1 x 1.5x2, in November sales (alre… |
 
 **Upcoming Stravix**
 
@@ -282,6 +284,13 @@ Sold so far: **\$1,020** · 1 case
 
 </details>
 
+<a name="sherman"></a>
+<details><summary><b>Sherman</b> · upside &#36;426 · downside &#36;426</summary>
+
+Sold so far: **\$426** · 1 case
+
+</details>
+
 <a name="suburban-f-a"></a>
 <details><summary><b>Suburban F&amp;A</b> · upside &#36;190 · downside &#36;190</summary>
 
@@ -312,10 +321,10 @@ Sold so far: **\$190** · 1 case
 | Type | Lines | Upside | Downside |
 | :-- | --: | --: | --: |
 | Weekly and biweekly patients | 33 | \$43,924 | \$31,215 |
-| Less Good Sam WCC stock already sold | 8 | -\$4,713 | -\$4,282 |
+| Less Good Sam WCC stock already sold | 8 | -\$7,550 | -\$7,119 |
 | Upcoming Stravix | 5 | \$7,780 | \$4,943 |
 | Potential new starts | 15 | \$11,544 | \$5,737 |
-| OASIS reorders (estimated) | 9 | \$20,195 | \$12,357 |
+| OASIS reorders (estimated) | 9 | \$17,989 | \$10,151 |
 
 
 <details><summary><b>OASIS patients</b> · 20 · reorders come from the OASIS lines above</summary>

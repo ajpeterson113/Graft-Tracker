@@ -2,7 +2,7 @@
 
 # Stock
 
-**BIOT Chicago West** · P12 · day 2 of 24 · updated Tue 12/1, 3:39 PM CT
+**BIOT Chicago West** · P12 · day 2 of 24 · updated Tue 12/1, 3:59 PM CT
 
 | [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;30](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | <ins>**📦&nbsp;Stock**</ins> | [👥&nbsp;Patients](../Patients.md) | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
@@ -18,13 +18,10 @@
 
 **Consignment shelf** · counted 11/30/26 · 32 grafts · 12 OASIS sheets
 
-32 Grafix units on hand (\$42,206 consignment). 1 size(s) to reorder now. \$2,280 expiring before it can be used.
+32 Grafix units on hand (\$42,206 consignment). 0 size(s) to reorder now. \$2,280 expiring before it can be used.
 
 > [!CAUTION]
 > - **Grafix 3x4: 2 expire 12/18/26** · 1 patient(s) on it · \$4,560 of consignment
-
-> [!WARNING]
-> - **OASIS Wound 3x7: 3 sheets** · Order 2 boxes now · runs out week of 11/30
 
 | Size | On hand | Status | Use and dates |
 | :-- | --: | :-- | :-- |
@@ -35,7 +32,7 @@
 | **3x4**<br>Grafix | 🟠 **4**<br>target&nbsp;5⁠–⁠10 | 🔴 2 expire before use | 1/wk · 7.0 wks left · out week of 1/18 · next exp 12/18/26<br><sub>On order: 3 arriving Tue 12/1 (AJ 11/30: being delivered tomorrow).</sub> |
 | **5x5**<br>Grafix | **9**<br>target&nbsp;5⁠–⁠10 | No patients on it | next exp 11/3/27 |
 | **3x3.5**<br>OASIS&nbsp;Wound | **4** sheets | 🟢 OK | 1/wk · 4.0 wks left · box of 10 · out week of 12/28 · next exp 1/31/28<br><sub>Box price from the 8/31 Alexian Ambulatory order</sub> |
-| **3x7**<br>OASIS&nbsp;Wound | **3** sheets | 🟠 Reorder now · order 2 boxes | 4/wk · 0.8 wks left · box of 10 · out week of 11/30 · next exp 9/24/28<br><sub>Box of 10 on the shelf per AJ 10/5; lot and expiry to come with the photos</sub> |
+| **3x7**<br>OASIS&nbsp;Wound | **3** sheets | On order | 4/wk · 3.2 wks left · box of 10 · out week of 12/21 · next exp 9/24/28<br><sub>On order: 10 sheets (1 box) shipped 12/1 on PO 660040000288877 (FedEx Priority 10:30), arriving Wed 12/2.</sub> |
 | **3x3.5**<br>OASIS&nbsp;Burn | **2** sheets | No patients on it | box of 5 · next exp 4/3/28 |
 | **3x7**<br>OASIS&nbsp;Burn | **2** sheets | 🟢 OK | 1/wk · 2.0 wks left · box of 5 · out week of 12/14 · next exp 8/18/27<br><sub>Box price from the 9/17 Alexian Ambulatory order</sub> |
 | **5x7 meshed**<br>OASIS&nbsp;Burn | **1** sheet | No patients on it | box of 5 · next exp 7/11/27 |
@@ -220,15 +217,15 @@ OASIS is counted in sheets and bought by the box, so update Sheets left when you
 
 ## Good Sam WCC
 
-**Clinic stock (already sold)** · 10 grafts · 1 OASIS sheet
+**Clinic stock (already sold)** · 16 grafts · 1 OASIS sheet
 
 | Size | On hand | Status | Use and dates |
 | :-- | --: | :-- | :-- |
 | **5x5**<br>Grafix | **1** | — | 0 projected use through 12/31 · PO006025726 (10/9) + PO006063828 (10/16) + PO006102148 (10/23) + PO006130658 (10/29) + PO006180799 (11/6) + PO006220787 (11/16)<br><sub>SFDC 11/24: PO006220787 shipped 11/16 with 1 x 5x5, in November sales (already sold).</sub> |
-| **16mm**<br>Grafix | **4** | — | 13 projected use through 12/31 · PO005986967 + PO006025726 + PO006063828 + PO006102148 + PO006130658 + PO006180799 (11/6) + PO006220787 (11/16) + PO006257655 (11/20)<br><sub>SFDC 11/24: PO006220787 shipped 11/16 with 3 x 16mm, then 1 x 16mm on PO006257655 (11/20), in November sales (already sold).</sub> |
-| **3x4**<br>Grafix | **3** | — | 0 projected use through 12/31 · PO005986967 + earlier + PO006102148 (10/23) + PO006220787 (11/16)<br><sub>SFDC 11/24: PO006220787 shipped 11/16 with 2 x 3x4, in November sales (already sold).</sub> |
+| **16mm**<br>Grafix | **7** | — | 13 projected use through 12/31 · PO005986967 + PO006025726 + PO006063828 + PO006102148 + PO006130658 + PO006180799 (11/6) + PO006220787 (11/16) + PO006257655 (11/20) + PO006300784 (12/1)<br><sub>12/1: PO006300784 shipped 3 x 16mm, in December sales (already sold), so units in stock 4 -&gt; 7. Still needs a current Good Sam shelf count \| SFDC 11/24: PO0062…</sub> |
+| **3x4**<br>Grafix | **4** | — | 0 projected use through 12/31 · PO005986967 + earlier + PO006102148 (10/23) + PO006220787 (11/16) + PO006300784 (12/1)<br><sub>12/1: PO006300784 shipped 1 x 3x4, in December sales (already sold), so units in stock 3 -&gt; 4. Still needs a current Good Sam shelf count \| SFDC 11/24: PO00622…</sub> |
 | **2x3**<br>Grafix | **1** | — | 0 projected use through 12/31 · PO006130658 (10/29)<br><sub>11/5 shelf photo before today's grafts: 2 x 5x5, 5 x 3x4, 3 x 16mm (W.K.'s LYA-260268\_16013 wasn't in it), 1 x 2x3, 1 x 1.5x2.</sub> |
-| **1.5x2**<br>Grafix | **1** | — | 8 projected use through 12/31 · PO006130658 (10/29) + PO006180799 (11/6) + PO006220787 (11/16)<br><sub>SFDC 11/24: PO006220787 shipped 11/16 with 1 x 1.5x2, in November sales (already sold).</sub> |
+| **1.5x2**<br>Grafix | **3** | — | 8 projected use through 12/31 · PO006130658 (10/29) + PO006180799 (11/6) + PO006220787 (11/16) + PO006300784 (12/1)<br><sub>12/1: PO006300784 shipped 2 x 1.5x2, in December sales (already sold), so units in stock 1 -&gt; 3. Still needs a current Good Sam shelf count \| SFDC 11/24: PO006…</sub> |
 | **3x3.5**<br>OASIS&nbsp;Wound | **1** sheet | — | box of 10<br><sub>P12: no Wound 3x3.5 box projected at Good Sam (L.J. is on Ultra 7x10, nobody on Wound 3x3.5) \| P11: no OASIS Wound 3x3.5 box projected.</sub> |
 | **7x10 meshed**<br>OASIS&nbsp;Ultra | **0** sheets | Order 2 box (upside) | 2/wk · box of 5<br><sub>P12 (11/28): L.J. gets two Ultra 7x10 a visit, weekly Wed 12/2-12/30 = 10 sheets = two boxes of 5 (\$4,243.75 each) if the shelf is empty after 11/25 (the 11/5 …</sub> |
 
