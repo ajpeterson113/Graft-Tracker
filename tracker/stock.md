@@ -2,7 +2,7 @@
 
 # Stock
 
-**BIOT Chicago West** · P12 · day 1 of 24 · updated Mon 11/30, 11:41 PM CT
+**BIOT Chicago West** · P12 · day 1 of 24 · updated Mon 11/30, 11:43 PM CT
 
 | [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;27](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | <ins>**📦&nbsp;Stock**</ins> | [👥&nbsp;Patients](../Patients.md) | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
@@ -18,10 +18,13 @@
 
 **Consignment shelf** · counted 11/30/26 · 33 grafts · 12 OASIS sheets
 
-33 Grafix units on hand (\$43,346 consignment). 0 size(s) to reorder now. \$3,420 expiring before it can be used.
+33 Grafix units on hand (\$43,346 consignment). 1 size(s) to reorder now. \$3,420 expiring before it can be used.
 
 > [!CAUTION]
 > - **Grafix 3x4: 3 expire 12/18/26** · 1 patient(s) on it · \$5,700 of consignment
+
+> [!WARNING]
+> - **OASIS Wound 3x7: 3 sheets** · Order 2 boxes now · runs out week of 11/30
 
 | Size | On hand | Status | Use and dates |
 | :-- | --: | :-- | :-- |
@@ -32,7 +35,7 @@
 | **3x4**<br>Grafix | **5**<br>target&nbsp;5⁠–⁠10 | 🔴 3 expire before use | 1/wk · 8.0 wks left · out week of 1/25 · next exp 12/18/26<br><sub>On order: 3 arriving Tue 12/1 (AJ 11/30: being delivered tomorrow).</sub> |
 | **5x5**<br>Grafix | **9**<br>target&nbsp;5⁠–⁠10 | No patients on it | next exp 11/3/27 |
 | **3x3.5**<br>OASIS&nbsp;Wound | **4** sheets | 🟢 OK | 1/wk · 4.0 wks left · box of 10 · out week of 12/28 · next exp 1/31/28<br><sub>Box price from the 8/31 Alexian Ambulatory order</sub> |
-| **3x7**<br>OASIS&nbsp;Wound | **3** sheets | 🟢 OK | 4/wk · 0.8 wks left · box of 10 · out week of 11/30 · next exp 9/24/28<br><sub>Box of 10 on the shelf per AJ 10/5; lot and expiry to come with the photos</sub> |
+| **3x7**<br>OASIS&nbsp;Wound | **3** sheets | 🟠 Reorder now · order 2 boxes | 4/wk · 0.8 wks left · box of 10 · out week of 11/30 · next exp 9/24/28<br><sub>Box of 10 on the shelf per AJ 10/5; lot and expiry to come with the photos</sub> |
 | **3x3.5**<br>OASIS&nbsp;Burn | **2** sheets | No patients on it | box of 5 · next exp 4/3/28 |
 | **3x7**<br>OASIS&nbsp;Burn | **2** sheets | 🟢 OK | 1/wk · 2.0 wks left · box of 5 · out week of 12/14 · next exp 8/18/27<br><sub>Box price from the 9/17 Alexian Ambulatory order</sub> |
 | **5x7 meshed**<br>OASIS&nbsp;Burn | **1** sheet | No patients on it | box of 5 · next exp 7/11/27 |
