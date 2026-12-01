@@ -2,7 +2,7 @@
 
 # P12 projection
 
-**BIOT Chicago West** · P12 · day 1 of 24 · updated Mon 11/30, 11:34 PM CT
+**BIOT Chicago West** · P12 · day 1 of 24 · updated Mon 11/30, 11:41 PM CT
 
 | [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;27](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | <ins>**📈&nbsp;Projection**</ins> | [📦&nbsp;Stock](../tracker/stock.md) | [👥&nbsp;Patients](../Patients.md) | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
@@ -14,16 +14,16 @@
 | \+ Projected Grafix, net of WCC stock | \$43,771 | \$32,548 |
 | \+ Upcoming Stravix | \$7,780 | \$4,943 |
 | \+ Potential new starts | \$3,842 | \$1,706 |
-| \+ OASIS reorders (estimated) | \$16,885 | \$7,576 |
-| **P12 forecast** | **\$96,996** | **\$71,492** |
+| \+ OASIS reorders (estimated) | \$20,195 | \$12,357 |
+| **P12 forecast** | **\$100,306** | **\$76,272** |
 | P12 target | \$118,694 | \$118,694 |
-| % of target | 82% | 60% |
-| Gap to target | \$21,698 | \$47,203 |
-| **Projected commission** | **\$6,790** | **\$5,004** |
+| % of target | 85% | 64% |
+| Gap to target | \$18,388 | \$42,422 |
+| **Projected commission** | **\$7,021** | **\$5,339** |
 
 
 > [!NOTE]
-> Hitting target pays 10% on everything. Closing the \$47,203 downside gap adds about **\$6,865** in commission.
+> Hitting target pays 10% on everything. Closing the \$42,422 downside gap adds about **\$6,530** in commission.
 
 
 <sub>Scheduled visits this week count until they're filed; once a visit is in December sales it isn't projected again. Upside = current plan; a patient never goes back up a size once they move down. Downside: sizes &gt;16mm with more than 4 applications drop one size from next week; 16mm with more than 4 applications have one last application; Dr. Bach patients start next week, every 2 weeks. Projected from 11/30.</sub>
@@ -34,7 +34,7 @@
 
 | Account | Sold | To come (up) | To come (down) | Upside | Downside |
 | :-- | --: | --: | --: | --: | --: |
-| [Alexian WCC](#alexian-wcc) | \$7,080 | \$27,770 | \$22,245 | **\$34,850** | **\$29,325** |
+| [Alexian WCC](#alexian-wcc) | \$7,080 | \$31,080 | \$27,025 | **\$38,160** | **\$34,105** |
 | [Good Sam](#good-sam) | — | \$26,067 | \$13,449 | **\$26,067** | **\$13,449** |
 | [St. Joseph Elgin](#st-joseph-elgin) | \$1,650 | \$6,047 | \$2,700 | **\$7,697** | **\$4,350** |
 | [Romano Lombard](#romano-lombard) | \$2,945 | \$4,275 | \$4,275 | **\$7,220** | **\$7,220** |
@@ -48,13 +48,13 @@
 | Sherman | — | — | — | — | — |
 | GlenOaks | — | — | — | — | — |
 | Alexian Main OR | — | — | — | — | — |
-| **Total** | **\$24,718** | **\$72,278** | **\$46,774** | **\$96,996** | **\$71,492** |
+| **Total** | **\$24,718** | **\$75,588** | **\$51,554** | **\$100,306** | **\$76,272** |
 
 
 ## Account by account
 
 <a name="alexian-wcc"></a>
-<details><summary><b>Alexian WCC</b> · upside &#36;34,850 · downside &#36;29,325</summary>
+<details><summary><b>Alexian WCC</b> · upside &#36;38,160 · downside &#36;34,105</summary>
 
 Sold so far: **\$7,080** · 14 cases
 
@@ -91,9 +91,9 @@ Sold so far: **\$7,080** · 14 cases
 
 | Who | Plan | Upside | Downside | Note |
 | :-- | :-- | --: | --: | :-- |
-| **Dr. Hussain** | OASIS Wound 3x7 · 2 up / 1 down boxes · D.V. (started 10/7) | \$4,412 | \$2,206 | PO 660040000286884 (11/4): 1 box ordered, now in November sales (booked). |
-| **Dr. Adelstein** | OASIS Burn 3x7 · 1 up / 0 down box · B.P. (J.B. done for now 11/2) | \$1,470 | \$0 | P11: J.B. (OASIS) marked done for now (AJ 11/2), so B.P. is the only Burn 3x7 patient (1 a week, 4 in P11). |
-| **Dr. Lucas** | OASIS Wound 3x3.5 · 0 up / 0 down boxes · E.N. (started 11/4; D.S., M.I. done) | — | — |   |
+| **Dr. Hussain** | OASIS Wound 3x7 · 3 up / 2 down boxes · D.V. (started 10/7) | \$6,618 | \$4,412 | PO 660040000286884 (11/4): 1 box ordered, now in November sales (booked). |
+| **Dr. Adelstein** | OASIS Burn 3x7 · 1 up / 1 down box · B.P. (J.B. done for now 11/2) | \$1,470 | \$1,470 | P11: J.B. (OASIS) marked done for now (AJ 11/2), so B.P. is the only Burn 3x7 patient (1 a week, 4 in P11). |
+| **Dr. Lucas** | OASIS Wound 3x3.5 · 1 up / 1 down box · E.N. (started 11/4; D.S., M.I. done) | \$1,104 | \$1,104 | Stock tab: 7 on the shelf as of 10/12 (D.S. A8 10/9), 1 a week. |
 | **Dr. Joshi** | OASIS Burn 5x7 meshed · 0 up / 0 down boxes · B.P. (new start 10/5) | — | — |   |
 
 </details>
@@ -312,7 +312,7 @@ Sold so far: **\$190** · 1 case
 | Less Good Sam WCC stock already sold | 8 | -\$6,513 | -\$4,282 |
 | Upcoming Stravix | 5 | \$7,780 | \$4,943 |
 | Potential new starts | 12 | \$3,842 | \$1,706 |
-| OASIS reorders (estimated) | 9 | \$16,885 | \$7,576 |
+| OASIS reorders (estimated) | 9 | \$20,195 | \$12,357 |
 
 
 <details><summary><b>OASIS patients</b> · 20 · reorders come from the OASIS lines above</summary>

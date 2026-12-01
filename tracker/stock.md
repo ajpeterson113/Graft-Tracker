@@ -2,7 +2,7 @@
 
 # Stock
 
-**BIOT Chicago West** · P12 · day 1 of 24 · updated Mon 11/30, 11:34 PM CT
+**BIOT Chicago West** · P12 · day 1 of 24 · updated Mon 11/30, 11:41 PM CT
 
 | [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;27](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | <ins>**📦&nbsp;Stock**</ins> | [👥&nbsp;Patients](../Patients.md) | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
@@ -16,28 +16,25 @@
 
 ## Alexian WCC
 
-**Consignment shelf** · counted 11/3/26 · 33 grafts · 31 OASIS sheets
+**Consignment shelf** · counted 11/30/26 · 33 grafts · 12 OASIS sheets
 
-33 Grafix units on hand (\$43,346 consignment). 1 size(s) to reorder now. \$3,420 expiring before it can be used.
+33 Grafix units on hand (\$43,346 consignment). 0 size(s) to reorder now. \$3,420 expiring before it can be used.
 
 > [!CAUTION]
 > - **Grafix 3x4: 3 expire 12/18/26** · 1 patient(s) on it · \$5,700 of consignment
 
-> [!WARNING]
-> - **Grafix 16mm: 1 on hand (target 5–15)** · Order 14 now · runs out week of 11/30
-
 | Size | On hand | Status | Use and dates |
 | :-- | --: | :-- | :-- |
-| **16mm**<br>Grafix | 🟠 **1**<br>target&nbsp;5⁠–⁠15 | 🟠 Reorder now · order 14 | 5/wk · 0.2 wks left · out week of 11/30 · next exp 3/20/28 |
-| **1.5x2**<br>Grafix | **5**<br>target&nbsp;5⁠–⁠10 | 🟢 OK | 2/wk · 2.5 wks left · out week of 12/14 · next exp 1/13/28<br><sub>C.P. started on 1.5x2 10/26.</sub> |
+| **16mm**<br>Grafix | 🟠 **1**<br>target&nbsp;5⁠–⁠15 | On order | 5/wk · 2.2 wks left · out week of 12/14 · next exp 3/20/28<br><sub>On order: 10 arriving Tue 12/1 (AJ 11/30: being delivered tomorrow).</sub> |
+| **1.5x2**<br>Grafix | **5**<br>target&nbsp;5⁠–⁠10 | On order | 2/wk · 4.0 wks left · out week of 12/28 · next exp 1/13/28<br><sub>On order: 3 arriving Tue 12/1 (AJ 11/30: being delivered tomorrow).</sub> |
 | **2x3**<br>Grafix | **6**<br>target&nbsp;5⁠–⁠10 | 🟢 OK | 2/wk · 3.0 wks left · out week of 12/21 · next exp 6/18/27 |
 | **3x3**<br>Grafix | **7**<br>target&nbsp;5⁠–⁠10 | No patients on it | next exp 5/2/27 |
-| **3x4**<br>Grafix | **5**<br>target&nbsp;5⁠–⁠10 | 🔴 3 expire before use | 1/wk · 5.0 wks left · out week of 1/4 · next exp 12/18/26<br><sub>All 7 expire 12/18/26</sub> |
+| **3x4**<br>Grafix | **5**<br>target&nbsp;5⁠–⁠10 | 🔴 3 expire before use | 1/wk · 8.0 wks left · out week of 1/25 · next exp 12/18/26<br><sub>On order: 3 arriving Tue 12/1 (AJ 11/30: being delivered tomorrow).</sub> |
 | **5x5**<br>Grafix | **9**<br>target&nbsp;5⁠–⁠10 | No patients on it | next exp 11/3/27 |
-| **3x3.5**<br>OASIS&nbsp;Wound | **7** sheets | 🟢 OK | 1/wk · 7.0 wks left · box of 10 · out week of 1/18 · next exp 1/31/28<br><sub>Box price from the 8/31 Alexian Ambulatory order</sub> |
-| **3x7**<br>OASIS&nbsp;Wound | **15** sheets | 🟢 OK | 4/wk · 3.8 wks left · box of 10 · out week of 12/21 · next exp 8/1/28<br><sub>Box of 10 on the shelf per AJ 10/5; lot and expiry to come with the photos</sub> |
-| **3x3.5**<br>OASIS&nbsp;Burn | **3** sheets | No patients on it | box of 5 · next exp 4/3/28 |
-| **3x7**<br>OASIS&nbsp;Burn | **5** sheets | 🟢 OK | 1/wk · 5.0 wks left · box of 5 · out week of 1/4 · next exp 8/18/27<br><sub>Box price from the 9/17 Alexian Ambulatory order</sub> |
+| **3x3.5**<br>OASIS&nbsp;Wound | **4** sheets | 🟢 OK | 1/wk · 4.0 wks left · box of 10 · out week of 12/28 · next exp 1/31/28<br><sub>Box price from the 8/31 Alexian Ambulatory order</sub> |
+| **3x7**<br>OASIS&nbsp;Wound | **3** sheets | 🟢 OK | 4/wk · 0.8 wks left · box of 10 · out week of 11/30 · next exp 9/24/28<br><sub>Box of 10 on the shelf per AJ 10/5; lot and expiry to come with the photos</sub> |
+| **3x3.5**<br>OASIS&nbsp;Burn | **2** sheets | No patients on it | box of 5 · next exp 4/3/28 |
+| **3x7**<br>OASIS&nbsp;Burn | **2** sheets | 🟢 OK | 1/wk · 2.0 wks left · box of 5 · out week of 12/14 · next exp 8/18/27<br><sub>Box price from the 9/17 Alexian Ambulatory order</sub> |
 | **5x7 meshed**<br>OASIS&nbsp;Burn | **1** sheet | No patients on it | box of 5 · next exp 7/11/27 |
 
 <details><summary><b>Units on the shelf</b> · 33</summary>
@@ -84,18 +81,18 @@
 
 | Product | Size | Lot | Sheets left | Expiry | Flag |
 | :-- | :-- | :-- | :-- | :-- | :-- |
-| OASIS Wound | 3x3.5 | LB1741499 | 7 of 10 sheets | 1/31/28 |   |
-| OASIS Burn | 3x3.5 | LB1732662 | 3 of 5 sheets | 4/3/28 |   |
+| OASIS Wound | 3x3.5 | LB1741499 | 4 of 10 sheets | 1/31/28 |   |
+| OASIS Burn | 3x3.5 | LB1732662 | 2 of 5 sheets | 4/3/28 |   |
 | OASIS Burn | 3x7 | LB1732663 | 0 of 5 sheets | 11/8/27 |   |
 | OASIS Burn | 5x7 meshed | LB1639811 | 1 of 5 sheets | 7/11/27 |   |
-| OASIS Wound | 3x7 | LB1754906 | 10 of 10 sheets | 9/24/28 |   |
-| OASIS Wound | 3x7 | LB1745837 | 5 of 10 sheets | 8/1/28 |   |
-| OASIS Burn | 3x7 | LB1704636 | 5 of 5 sheets | 8/18/27 |   |
+| OASIS Wound | 3x7 | LB1754906 | 3 of 10 sheets | 9/24/28 |   |
+| OASIS Wound | 3x7 | LB1745837 | 0 of 10 sheets | 8/1/28 |   |
+| OASIS Burn | 3x7 | LB1704636 | 2 of 5 sheets | 8/18/27 |   |
 | OASIS Wound | 3x7 | Shipped 10/29 (consignment) | 0 of 10 sheets |   |   |
 
 </details>
 
-<details><summary><b>Patients using this shelf</b> · 19 active</summary>
+<details><summary><b>Patients using this shelf</b> · 18 active</summary>
 
 | Pt | Surgeon | Graft | Status | Use / wk | Note |
 | :-- | :-- | :-- | :-- | :-- | :-- |
@@ -128,13 +125,13 @@
 | **E.J.** | Lucas | Grafix 16mm | Active | 1 | New start Fri 11/27 (AJ 11/27): A1 Grafix 16mm with Dr. Lucas (December tab, P12), covered by Ron Sangha; next Fri 12/4 1:40 PM. Alexian cap 8. |
 | **** |   | OASIS Boxes |   | — |   |
 | **Lot** | REF | Product Size | Sheets left | — | Flag |
-| **LB1741499** | 8213-1000-33 | OASIS Wound 3x3.5 | 7 | 427 |   |
-| **LB1732662** | 8213-3000-16 | OASIS Burn 3x3.5 | 3 | 490 |   |
+| **LB1741499** | 8213-1000-33 | OASIS Wound 3x3.5 | 4 | 427 |   |
+| **LB1732662** | 8213-3000-16 | OASIS Burn 3x3.5 | 2 | 490 |   |
 | **LB1732663** | 8213-3000-18 | OASIS Burn 3x7 | 0 | — |   |
 | **LB1639811** | 8213-3000-13 | OASIS Burn 5x7 meshed | 1 | 223 |   |
-| **LB1754906** | 8213-1000-37 | OASIS Wound 3x7 | 10 | 664 |   |
-| **LB1745837** | 8213-1000-37 | OASIS Wound 3x7 | 5 | 610 |   |
-| **LB1704636** | 8213-3000-18 | OASIS Burn 3x7 | 5 | 261 |   |
+| **LB1754906** | 8213-1000-37 | OASIS Wound 3x7 | 3 | 664 |   |
+| **LB1745837** | 8213-1000-37 | OASIS Wound 3x7 | 0 | — |   |
+| **LB1704636** | 8213-3000-18 | OASIS Burn 3x7 | 2 | 261 |   |
 | **Shipped 10/29 (consignment)** | 8213-1000-37 | OASIS Wound 3x7 | 0 | — |   |
 
 </details>
@@ -203,7 +200,7 @@
 
 <details><summary><b>About this shelf</b></summary>
 
-Alexian Brothers Wound Center shelf. Grafix on hand updates itself as Alexian cases are filed (lot + SN); use per week comes from the patient list below. 10/5: 10 x 16mm restock shipped. 10/14: 10 more 16mm received (LYA-260221 x9, LYA-260220 x1, exp 3/3/28). 16mm recounted 10/14 1:45 PM: 14 on the shelf. 10/26: 3x3 LYA-250533\_33002 transferred out to Dr. George (another rep's territory). 11/9: the restock shipped 11/6 landed (AJ's photos): 5 x 16mm LYA-260294 (SN 16017-16021, exp 3/20/28) and 5 x 3x3 (LYA-260073 SN 33009, 33010; LYA-260074 SN 33003-33005; exp 11/25/27), all on the shelf list; the OASIS Wound 3x7 box ordered 11/4 came in too (lot LB1754906, exp 9/24/28). Every Alexian Grafix unit filed since 11/3 is accounted for in the box list.
+Alexian Brothers Wound Center shelf. Grafix on hand updates itself as Alexian cases are filed (lot + SN); use per week comes from the patient list below. 10/5: 10 x 16mm restock shipped. 10/14: 10 more 16mm received (LYA-260221 x9, LYA-260220 x1, exp 3/3/28). 16mm recounted 10/14 1:45 PM: 14 on the shelf. 10/26: 3x3 LYA-250533\_33002 transferred out to Dr. George (another rep's territory). 11/9: the restock shipped 11/6 landed (AJ's photos): 5 x 16mm LYA-260294 (SN 16017-16021, exp 3/20/28) and 5 x 3x3 (LYA-260073 SN 33009, 33010; LYA-260074 SN 33003-33005; exp 11/25/27), all on the shelf list; the OASIS Wound 3x7 box ordered 11/4 came in too (lot LB1754906, exp 9/24/28). Every Alexian Grafix unit filed since 11/30 is accounted for in the box list.
 
 Grafix: Reorder now = on hand is below your target min (16mm 5-15 (AJ 11/6), other sizes 5-10). The order fills back up to the max; a few over the max is fine. OASIS: Reorder now = under 2 weeks of stock at the current use; the order fills back to 4 weeks. On order (column U) is a restock already shipped: a size with stock on order shows On order instead of a reorder (AJ 11/6) and counts toward the weeks left until it lands, then it moves to the shelf list and U is cleared.
 
