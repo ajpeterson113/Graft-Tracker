@@ -2,21 +2,21 @@
 
 # Patients
 
-**BIOT Chicago West** · 135 patients · updated Tue 12/1, 3:59 PM CT
+**BIOT Chicago West** · 136 patients · updated Tue 12/1, 4:16 PM CT
 
 | [🏠&nbsp;Home](README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;30](tracker/todo.md) | [📋&nbsp;Cases](tracker/cases.md) | [📈&nbsp;Projection](tracker/projection.md) | [📦&nbsp;Stock](tracker/stock.md) | <ins>**👥&nbsp;Patients**</ins> | [🎯&nbsp;Targets](Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 
 
-| <ins>**👥&nbsp;All&nbsp;patients&nbsp;·&nbsp;135**</ins> | [📅&nbsp;This&nbsp;week](patients/week.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;23](patients/todo.md) |
+| <ins>**👥&nbsp;All&nbsp;patients&nbsp;·&nbsp;136**</ins> | [📅&nbsp;This&nbsp;week](patients/week.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;23](patients/todo.md) |
 |:-:|:-:|:-:|
 
-[Grafting 36](patients/grafting.md) · [Potential New Start 3](patients/potential-new-start.md) · [Pending 2](patients/pending.md) · [Potential IVR 0](patients/potential-ivr.md) · [On hold 13](patients/on-hold.md) · [OR 45](patients/or.md) · [Done 29](patients/done.md) · [Denied 7](patients/denied.md)
+[Grafting 36](patients/grafting.md) · [Potential New Start 3](patients/potential-new-start.md) · [Pending 2](patients/pending.md) · [Potential IVR 0](patients/potential-ivr.md) · [On hold 13](patients/on-hold.md) · [OR 46](patients/or.md) · [Done 29](patients/done.md) · [Denied 7](patients/denied.md)
 
 <a href="https://github.com/ajpeterson113/Graft-Tracker/new/main/inbox/new-patients?filename=new-patient.md&value=Initials%3A%0AName%3A%0AAccount%3A%0ASurgeon%3A%0AStatus%3A+Pending%0AProduct%3A%0ASuggested+size%3A%0ANext+appointment+%28date+and+time%29%3A%0ANotes%3A%0A"><img src="view/btn_new.png" width="139" alt="+ New patient"></a> <a href="https://github.com/ajpeterson113/Graft-Tracker/upload/main/inbox/associate-notes"><img src="view/btn_notes.png" width="92" alt="+ Notes"></a>
 
 
-**Accounts:** [Good Sam 35](#good-sam) · [Alexian WCC 36](#alexian-wcc) · [Alexian Ambulatory 3](#alexian-ambulatory) · [Alexian Main OR 1](#alexian-main-or) · [NW Suburban F&A 21](#nw-suburban-f-a) · [St. Joseph Elgin 10](#st-joseph-elgin) · [Sherman 4](#sherman) · [St. Alexius 9](#st-alexius) · [Central DuPage 2](#central-dupage) · [Elmhurst 2](#elmhurst) · [GlenOaks 5](#glenoaks) · [Suburban F&A 2](#suburban-f-a) · [Romano Lombard 3](#romano-lombard) · [Hoffman Surgery Ctr 1](#hoffman-surgery-ctr)
+**Accounts:** [Good Sam 35](#good-sam) · [Alexian WCC 36](#alexian-wcc) · [Alexian Ambulatory 3](#alexian-ambulatory) · [Alexian Main OR 1](#alexian-main-or) · [NW Suburban F&A 21](#nw-suburban-f-a) · [St. Joseph Elgin 10](#st-joseph-elgin) · [Sherman 4](#sherman) · [St. Alexius 10](#st-alexius) · [Central DuPage 2](#central-dupage) · [Elmhurst 2](#elmhurst) · [GlenOaks 5](#glenoaks) · [Suburban F&A 2](#suburban-f-a) · [Romano Lombard 3](#romano-lombard) · [Hoffman Surgery Ctr 1](#hoffman-surgery-ctr)
 
 Click initials to show a name. Apps: 🟢 0–9 · 🟡 10–11 · 🔴 12+ (Alexian WCC stops at 8: 🟡 7 · 🔴 8). Each clinic lists upcoming visits first, then pending, denied, on hold and done.
 
@@ -187,10 +187,11 @@ Click initials to show a name. Apps: 🟢 0–9 · 🟡 10–11 · 🔴 12+ (Ale
 </details>
 
 <a name="st-alexius"></a>
-<details open><summary><b>St. Alexius</b> · 0 grafting · 9 total</summary>
+<details open><summary><b>St. Alexius</b> · 0 grafting · 10 total</summary>
 
 | Patient | Graft · next visit | Apps | Notes |
 | :-- | :-- | :-- | :-- |
+| **I.A.**<br>OR | STRAVIX · Dr.&nbsp;Adam&nbsp;Bryniczka<br>**OR&nbsp;Wed&nbsp;12/16 · OR&nbsp;in&nbsp;15&nbsp;days** |   | Upcoming OR case Wed 12/16 8:00 AM at St. Alexius, Hoffman Estates (Dr. Adam Bryniczka, STRAVIX PL): left Achilles tendon repair, excision of retrocalcaneal exostosis, fascial defect repair. Equipment request email from Barb at Northwest Podiatry Center-Streamwood (630-830-2155), sent by AJ 12/1; she asked for an email confirmation. Size not given. Bill & replace from the OR shelf. Projected 3x6 upside / 2x4 downside (P12). |
 | **G.D.**<br>OR | STRAVIX&nbsp;3x6 · Dr.&nbsp;Adam&nbsp;Bryniczka<br>**OR&nbsp;Wed&nbsp;11/18 · 1&nbsp;wk&nbsp;6&nbsp;d&nbsp;post-op** |   | Upcoming OR case Wed 11/18 10:30-11:30 AM at Saint Alexius Medical Center (Dr. Adam Bryniczka, STRAVIX), confirmed on AJ's Outlook 11/5. Bill & replace from the OR shelf; patient and size not given. Projected 3x6 upside / 2x4 downside.<br>_11/30:_ PO 660080000215969 (11/30) from AJ: bill & replace PO for the two 11/18 Stravix 3x6 cases, registered on the tracker; nothing to submit, a replacement 3x6 ships to the shelf. |
 | **T.A.**<br>OR | STRAVIX&nbsp;3x6 · Dr.&nbsp;Greg&nbsp;Bryniczka<br>**OR&nbsp;Wed&nbsp;11/18 · 1&nbsp;wk&nbsp;6&nbsp;d&nbsp;post-op** |   | Upcoming OR case Wed 11/18 8:00 AM at Ascension Saint Alexius (Dr. Greg Bryniczka), from AJ's Outlook calendar 11/2. STRAVIX assumed (bill & replace from the OR shelf); patient and size not given. Projected 3x6 upside / 2x4 downside.<br>_11/30:_ PO 660080000215969 (11/30) from AJ: bill & replace PO for the two 11/18 Stravix 3x6 cases, registered on the tracker; nothing to submit, a replacement 3x6 ships to the shelf. |
 | **T.B.**<br>OR | STRAVIX&nbsp;3x6 · Dr.&nbsp;Singh<br>**OR&nbsp;Fri&nbsp;11/6 · 3&nbsp;wks&nbsp;4&nbsp;d&nbsp;post-op** |   | OR case Fri 11/6 at St. Alexius (left side), bill & replace (AJ 11/12): 3 x STRAVIX 3x6 LYU-251434\_36001, \_36002, \_36004 (exp 7/7/27) from the St. Alexius OR shelf; 3 replacements ship to the shelf on the PO. PO to come. |
