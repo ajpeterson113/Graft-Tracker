@@ -170,7 +170,9 @@ def main():
         vals.update({13: norm_size(a.down_size), 15: a.down_price,
                      16: f'=IF(O{at}="",0,MAX(0,I{at}*J{at}-N{at})*O{at})'})
     else:
-        vals[16] = 0
+        # AJ 11/30: with no downside size given, the downside is the same size starting two weeks later
+        vis = vals[9][len(f'=IF(G{at}="",0,'):-1].replace(f'G{at}', f'(G{at}+14)') if str(vals[9]).startswith(f'=IF(G{at}="",0,') else None
+        vals[16] = f'=IF(OR(G{at}="",K{at}=""),0,MAX(0,({vis})*J{at}-N{at})*K{at})' if vis else 0
     for col, v in vals.items():
         ws.cell(at, col).value = v
     print(f'{SHEET} row {at}: {ini} {a.acct} {prod} {size} {a.freq} from {a.start or "TBD"} at ${price:,.2f} '
