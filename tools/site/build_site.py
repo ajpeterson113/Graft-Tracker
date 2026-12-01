@@ -100,6 +100,11 @@ TODAY = ''      # 'YYYY-MM-DD'
 
 
 # ---------------------------------------------------------------- small helpers
+
+def cover_txt(c):
+    """Coverage label: "Pete covering", but "Not covered" as is (AJ 12/1)."""
+    return c if c.strip().lower() == 'not covered' else f"{c} covering"
+
 def num(v):
     if v is None or v == '' or isinstance(v, bool):
         return None
@@ -1778,7 +1783,7 @@ def when_line(p, pt):
     if p.get('next'):
         nx = p['next']
         return (f"{'Was due' if nx < TODAY else 'Next'} {dshort(nx)}" + (f" {ftime(p['nextTime'])}" if p.get('nextTime') else '') +
-                (f" · {p['nextLoc']}" if p.get('nextLoc') else '') + (f" · {p['cover']} covering" if p.get('cover') and nx >= TODAY else ''))
+                (f" · {p['nextLoc']}" if p.get('nextLoc') else '') + (f" · {cover_txt(p['cover'])}" if p.get('cover') and nx >= TODAY else ''))
     if p.get('last'):
         return 'Last graft ' + md(p['last'])
     return ''
@@ -1910,7 +1915,7 @@ def visit_cells(pt, v, day, page):
     if not e and v['kind'] == 'next' and not v['time']:
         res.append('🔴 No time')
     if v['cover'] and not e:
-        res.append(f"👤 {v['cover']} covering")
+        res.append(f"👤 {cover_txt(v['cover'])}")
     if p.get('status') == 'or' and okd(p.get('caseDate')) and not is_or:
         res.append(postop(p['caseDate']))
     loc = LOC_SHORT.get(v['loc'], v['loc'])
