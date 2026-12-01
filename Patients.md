@@ -2,7 +2,7 @@
 
 # Patients
 
-**BIOT Chicago West** · 136 patients · updated Tue 12/1, 4:24 PM CT
+**BIOT Chicago West** · 136 patients · updated Tue 12/1, 4:38 PM CT
 
 | [🏠&nbsp;Home](README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;30](tracker/todo.md) | [📋&nbsp;Cases](tracker/cases.md) | [📈&nbsp;Projection](tracker/projection.md) | [📦&nbsp;Stock](tracker/stock.md) | <ins>**👥&nbsp;Patients**</ins> | [🎯&nbsp;Targets](Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
@@ -71,7 +71,7 @@ Click initials to show a name. Apps: 🟢 0–9 · 🟡 10–11 · 🔴 12+ (Ale
 | **E.N.**<br>Grafting | OASIS&nbsp;Wound&nbsp;3x3.5 · Weekly · Dr.&nbsp;Turayhi<br>**Next&nbsp;Wed&nbsp;12/2&nbsp;9:00&nbsp;AM · Pete&nbsp;covering** | 🟢 3 of 8 | Next assumed Wed 10/28 9:15 AM (same time as the Wed 10/21 visit; AJ 10/25) — verify with the office. Suggest oasis |
 | **D.V.**<br>Grafting | OASIS&nbsp;Wound&nbsp;3x7&nbsp;(4&nbsp;sheets) · Weekly · Dr.&nbsp;Hussain<br>**Next&nbsp;Wed&nbsp;12/2&nbsp;1:45&nbsp;PM** | 🟢 6 of 8 | Next assumed Wed 10/28 1:45 PM (same time as the Wed 10/21 visit; AJ 10/25) — verify with the office. A1 10/7: 3 sheets OASIS Wound 3x7 from the WCC shelf. 3 a visit, weekly. |
 | **J.S.**<br>Potential&nbsp;New&nbsp;Start | GRAFIX&nbsp;16mm&nbsp;suggested · Weekly · Dr.&nbsp;Joshi<br>**Next&nbsp;Wed&nbsp;12/2&nbsp;1:45&nbsp;PM** | 🟢 0 of 8 | Potential new start (AJ 12/1): approved, binder filled out. First visit Wed 12/2 1:45 PM with Dr. Joshi, Grafix 16mm.<br>_12/1:_ Approved new start (AJ's list 12/1): binder filled out; first visit Wed 12/2 1:45 PM, Grafix 16mm. |
-| **J.B.**<br>Grafting | GRAFIX&nbsp;2x3 · Weekly · Dr.&nbsp;Adelstein<br>**Next&nbsp;Thu&nbsp;12/3&nbsp;8:30&nbsp;AM · Not&nbsp;covered** | 🟢 2 of 8 | Started: A1 Thu 10/29 8:00 AM, Dr. Adelstein: Grafix 2x3 LYA-250516\_23003 from the WCC shelf (case sheet in the app; filed in the tracker 10/29, October row 101). PO 660040000286395 (10/29, bill only, patient ID 0002601103) — ready to submit. Weekly; next assumed Thu 11/5 8:00 AM — verify with the office. PA UM108247795 approved for Q4133 × 60 units, 15275 × 12 units and 15276 × 36 units, 10/26/2026–1/25/2027 (approval letter attached). Alexian WCC stops at 8. |
+| **J.B.**<br>Grafting | GRAFIX&nbsp;2x3 · Weekly · Dr.&nbsp;Adelstein<br>**Next&nbsp;Thu&nbsp;12/3&nbsp;8:30&nbsp;AM · Caroline&nbsp;covering** | 🟢 2 of 8 | Started: A1 Thu 10/29 8:00 AM, Dr. Adelstein: Grafix 2x3 LYA-250516\_23003 from the WCC shelf (case sheet in the app; filed in the tracker 10/29, October row 101). PO 660040000286395 (10/29, bill only, patient ID 0002601103) — ready to submit. Weekly; next assumed Thu 11/5 8:00 AM — verify with the office. PA UM108247795 approved for Q4133 × 60 units, 15275 × 12 units and 15276 × 36 units, 10/26/2026–1/25/2027 (approval letter attached). Alexian WCC stops at 8. |
 | **V.T.**<br>Grafting | GRAFIX&nbsp;1.5x2 · Dr.&nbsp;Halihan<br>**Next&nbsp;Thu&nbsp;12/3&nbsp;1:00&nbsp;PM · Pete&nbsp;covering** | 🟢 1 of 8 |   |
 | **C.S.**<br>Potential&nbsp;New&nbsp;Start | GRAFIX&nbsp;3x3&nbsp;suggested · Weekly · Dr.&nbsp;Lucas<br>**Next&nbsp;Fri&nbsp;12/4&nbsp;12:30&nbsp;PM** | 🟢 0 of 8 | Potential new start (AJ 12/1): approved, binder filled out. First visit Fri 12/4 12:30 PM with Dr. Lucas, Grafix 3x3.<br>_12/1:_ Approved new start (AJ's list 12/1): binder filled out; first visit Fri 12/4 12:30 PM, Grafix 3x3. |
 | **G.H.**<br>Grafting | GRAFIX · Dr.&nbsp;Lucas<br>**Next&nbsp;Fri&nbsp;12/4&nbsp;12:40&nbsp;PM** | 🟢 3 of 8 |   |
