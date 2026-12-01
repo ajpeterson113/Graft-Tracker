@@ -2,16 +2,16 @@
 
 # Patients
 
-**BIOT Chicago West** · 131 patients · updated Mon 11/30, 10:39 PM CT
+**BIOT Chicago West** · 131 patients · updated Mon 11/30, 11:10 PM CT
 
 | [🏠&nbsp;Home](README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;27](tracker/todo.md) | [📋&nbsp;Cases](tracker/cases.md) | [📈&nbsp;Projection](tracker/projection.md) | [📦&nbsp;Stock](tracker/stock.md) | <ins>**👥&nbsp;Patients**</ins> | [🎯&nbsp;Targets](Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 
 
-| <ins>**👥&nbsp;All&nbsp;patients&nbsp;·&nbsp;131**</ins> | [📅&nbsp;This&nbsp;week](patients/week.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;17](patients/todo.md) |
+| <ins>**👥&nbsp;All&nbsp;patients&nbsp;·&nbsp;131**</ins> | [📅&nbsp;This&nbsp;week](patients/week.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;18](patients/todo.md) |
 |:-:|:-:|:-:|
 
-[Grafting 37](patients/grafting.md) · [Potential New Start 0](patients/potential-new-start.md) · [Pending 3](patients/pending.md) · [Potential IVR 0](patients/potential-ivr.md) · [On hold 12](patients/on-hold.md) · [OR 44](patients/or.md) · [Done 29](patients/done.md) · [Denied 6](patients/denied.md)
+[Grafting 38](patients/grafting.md) · [Potential New Start 0](patients/potential-new-start.md) · [Pending 3](patients/pending.md) · [Potential IVR 0](patients/potential-ivr.md) · [On hold 12](patients/on-hold.md) · [OR 44](patients/or.md) · [Done 28](patients/done.md) · [Denied 6](patients/denied.md)
 
 <a href="https://github.com/ajpeterson113/Graft-Tracker/new/main/inbox/new-patients?filename=new-patient.md&value=Initials%3A%0AName%3A%0AAccount%3A%0ASurgeon%3A%0AStatus%3A+Pending%0AProduct%3A%0ASuggested+size%3A%0ANext+appointment+%28date+and+time%29%3A%0ANotes%3A%0A"><img src="view/btn_new.png" width="139" alt="+ New patient"></a> <a href="https://github.com/ajpeterson113/Graft-Tracker/upload/main/inbox/associate-notes"><img src="view/btn_notes.png" width="92" alt="+ Notes"></a>
 
@@ -63,7 +63,7 @@ Click initials to show a name. Apps: 🟢 0–9 · 🟡 10–11 · 🔴 12+ (Ale
 </details>
 
 <a name="alexian-wcc"></a>
-<details open><summary><b>Alexian WCC</b> · 12 grafting · 33 total</summary>
+<details open><summary><b>Alexian WCC</b> · 13 grafting · 33 total</summary>
 
 | Patient | Graft · next visit | Apps | Notes |
 | :-- | :-- | :-- | :-- |
@@ -77,6 +77,7 @@ Click initials to show a name. Apps: 🟢 0–9 · 🟡 10–11 · 🔴 12+ (Ale
 | **V.T.**<br>Grafting | GRAFIX&nbsp;1.5x2 · Dr.&nbsp;Halihan<br>**Next&nbsp;Thu&nbsp;12/3&nbsp;1:00&nbsp;PM** | 🟢 1 of 8 |   |
 | **G.H.**<br>Grafting | GRAFIX · Dr.&nbsp;Lucas<br>**Next&nbsp;Fri&nbsp;12/4&nbsp;12:40&nbsp;PM** | 🟢 3 of 8 |   |
 | **E.J.**<br>Grafting | GRAFIX&nbsp;16mm · Weekly · Dr.&nbsp;Lucas<br>**Next&nbsp;Fri&nbsp;12/4&nbsp;1:40&nbsp;PM** | 🟢 1 of 8 | New start Fri 11/27 (AJ 11/27): A1 Grafix 16mm with Dr. Lucas, covered by Ron Sangha. Next Fri 12/4 1:40 PM (Ron's text 11/27). First name as Ron texted it; AJ's message spelled it differently (confirm).<br>_11/27:_ New start (AJ 11/27): A1 Grafix 16mm, Dr. Lucas. Next Fri 12/4 1:40 PM per Ron Sangha. |
+| **B.P.**<br>Grafting<br>🟠&nbsp;Verify | OASIS&nbsp;Burn&nbsp;Oasis&nbsp;burn&nbsp;3x7 · Weekly · Dr.&nbsp;Joshi<br>**Next&nbsp;Mon&nbsp;12/7&nbsp;1:00&nbsp;PM** | 🔴 9 of 8 | 🟠 **Verify:** Not confirmed with the office yet: Mon 12/7 1:00 PM<br>Next assumed Mon 10/26 1:20 PM (same time as the Mon 10/19 visit; AJ 10/25) — verify with the office. A1 10/5: OASIS Burn 5x7 meshed from the WCC shelf.<br>_11/30:_ Back on the schedule (AJ 11/30): grafted A9 today. Alexian patients can go past 8 applications when the clinic asks Holly for medical necessity |
 | **C.P.**<br>Grafting<br>🟠&nbsp;Verify | GRAFIX&nbsp;1.5x2 · Weekly · Dr.&nbsp;Joshi<br>**Next&nbsp;Mon&nbsp;12/7&nbsp;1:15&nbsp;PM** | 🟢 5 of 8 | 🟠 **Verify:** Not confirmed with the office yet: Mon 12/7 1:15 PM<br>A4 Mon 11/16, Dr. Joshi (Caroline covered): GRAFIX 1.5x2, LYA-250733\_15011 from the WCC shelf (case sheet from AJ 11/24; PO 660040000287797; November row 64). A3 Mon 11/9 1:15 PM, Dr. Joshi: GRAFIX 1.5x2 LYA-250668\_15009 from the WCC shelf (AJ's case sheet photo in Chi West 11/9; November row 37; bill-only PO to come). A2 Mon 11/2 1:15 PM, Dr. Joshi: GRAFIX 1.5x2 LYA-260068\_15005 from the WCC shelf (case sheet uploaded 11/2; filed in the tracker 11/2, November row 17; bill-only PO to come). A1 Mon 10/26: 1.5x2 LYA-260068\_15002 (PO 660040000286148, in SFDC). Weekly; next Mon 11/9 1:15 PM. Alexian WCC stops at 8. |
 | **C.B.**<br>Grafting<br>🟠&nbsp;Verify | GRAFIX&nbsp;2x3 · Weekly · Dr.&nbsp;Goldkind<br>**Next&nbsp;Mon&nbsp;12/7&nbsp;1:45&nbsp;PM** | 🟢 4 of 8 | 🟠 **Verify:** Not confirmed with the office yet: Mon 12/7 1:45 PM<br>A1 Mon 11/9 2:15 PM, Dr. Goldkind: GRAFIX 2x3 LYA-250558\_23005 from the WCC shelf (AJ's case sheet photo in Chi West 11/9; November row 40; bill-only PO to come, Alexian ID 0003103740). New patient added in Chi West 11/5 (approved): Dr. Goldkind, GRAFIX weekly, first visit Mon 11/9. Will start with either a 2x3 or 3x3 size (entered as 2x3). |
 | **R.S.**<br>Pending | Oasis · Dr.&nbsp;Srivastava |   | New 11/2 |
@@ -89,7 +90,6 @@ Click initials to show a name. Apps: 🟢 0–9 · 🟡 10–11 · 🔴 12+ (Ale
 | **A.P.**<br>Done | GRAFIX&nbsp;16mm · Weekly · Dr.&nbsp;Hussain<br>**Was&nbsp;due&nbsp;Thu&nbsp;11/5&nbsp;10:30&nbsp;AM** | 🔴 8 of 8 | A7 Wed 10/28 2:00 PM: 16mm LYA-260221\_16015 (case sheet filed to the tracker 10/28; Dr. Joshi on the sheet). Alexian WCC stops at 8, so 1 application left. A6 Wed 10/21: 16mm LYA-260159\_16003 (case sheet photo 10/27, PO …285709). A5 Wed 10/14 2:00 PM: 16mm LYA-260146\_16008 (PO …285130, case sheet ap-1014). A4 10/7 (PO …284690). Case sheet on file (LYA-260174\_16009). |
 | **M.D.**<br>Done | GRAFIX&nbsp;16mm · Dr.&nbsp;Hussain<br>**Last&nbsp;graft&nbsp;9/16** | 🟢 6 of 8 | Patient complaining about bills, no longer grafting |
 | **M.O.**<br>Done | OASIS&nbsp;Burn&nbsp;3x3.5 · Dr.&nbsp;Hussain | 🔴 8 of 8 | Healed |
-| **B.P.**<br>Done | OASIS&nbsp;Burn&nbsp;Oasis&nbsp;burn&nbsp;3x7 · Weekly · Dr.&nbsp;Joshi<br>**Was&nbsp;due&nbsp;Mon&nbsp;11/23&nbsp;1:00&nbsp;PM** | 🔴 8 of 8 | Next assumed Mon 10/26 1:20 PM (same time as the Mon 10/19 visit; AJ 10/25) — verify with the office. A1 10/5: OASIS Burn 5x7 meshed from the WCC shelf. |
 | **M.L.**<br>Done | GRAFIX&nbsp;16mm · Weekly · Dr.&nbsp;Joshi<br>**Was&nbsp;due&nbsp;Tue&nbsp;11/17&nbsp;1:00&nbsp;PM** | 🔴 8 of 8 | A6 Tue 11/3 2:15 PM, Dr. Joshi: 16mm LYA-260221\_16006 (case sheet uploaded in the app 11/3; filed in the tracker 11/4, November row 20; bill-only PO to come). A5 Tue 10/27: 16mm LYA-260221\_16001 (case sheet photo 10/27, PO …286199). A4 Tue 10/20: 16mm LYA-260146\_16005 (case sheet photo 10/27, PO …285612). A3 Tue 10/13: 16mm LYA-260174\_16007 (PO …285020). A2 10/7 (PO …284689). Case sheet on file (LYA-260174\_16010). Weekly; next Tue 11/10 2:15 PM. Alexian WCC stops at 8, so 2 applications left. |
 | **A.N.**<br>Done | GRAFIX&nbsp;16mm · Weekly · Dr.&nbsp;Joshi<br>**Last&nbsp;graft&nbsp;10/6** | 🟢 4 of 8 | Next assumed Tue 10/27 12:50 PM (same time as the Tue 10/20 visit; AJ 10/25) — verify with the office. A4 10/6 (LYA-260159\_16026, PO …284482). |
 | **D.L.**<br>Done | Oasis&nbsp;Burn · Weekly · Dr.&nbsp;Joshi<br>**Was&nbsp;due&nbsp;Wed&nbsp;11/11&nbsp;3:30&nbsp;PM** |   | Next assumed Tue 10/27 10:15 AM (same time as the Tue 10/20 visit; AJ 10/25) — verify with the office. Suggest oasis |
