@@ -2,9 +2,9 @@
 
 # Cases
 
-**BIOT Chicago West** · P12 · day 2 of 24 · updated Tue 12/1, 9:46 AM CT
+**BIOT Chicago West** · P12 · day 2 of 24 · updated Tue 12/1, 10:51 AM CT
 
-| [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;27](../tracker/todo.md) | <ins>**📋&nbsp;Cases**</ins> | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | [👥&nbsp;Patients](../Patients.md) | [🎯&nbsp;Targets](../Prospects.md) |
+| [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;28](../tracker/todo.md) | <ins>**📋&nbsp;Cases**</ins> | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | [👥&nbsp;Patients](../Patients.md) | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 
 
@@ -13,10 +13,11 @@
 <a name="2026-12"></a>
 ## P12 · December
 
-**29 entries · \$24,718** · 🟡 24 Needs PO · 🔵 2 Submitted · 🔴 3 Check
+**30 entries · \$25,858** · 🟡 25 Needs PO · 🔵 2 Submitted · 🔴 3 Check
 
 | Date | Case | Amount | Status |
 | :-- | :-- | --: | :-- |
+| **12/1** | [**D.S.**](../case-sheets/ds-1201.md) 📄 · Alexian WCC · Joshi<br>Grafix 3x4 · no PO yet · LYA-250008\_34012<details><summary><sub>Notes</sub></summary>App #7, Tue 12/1 9:15 AM, Dr. Joshi: Grafix 3x4 LYA-250008\_34012 (exp 12/18/26) from the Alexian WCC shelf, \$1,140 (Alexian 3x4 rate; case sheet \$1,140). AJ's Grafted tap and case sheet photo from Chi West 12/1. Bill-only PO to come (Alexian ID 0003081837, same as A1-A6).</details> | \$1,140 | 🟡&nbsp;Needs&nbsp;PO |
 | **11/30** | [**C.P.**](../case-sheets/cp-1130.md) 📄 · Alexian WCC · Joshi<br>Grafix 1.5x2 · no PO yet · LYA-260159\_15020<details><summary><sub>Notes</sub></summary>App #5, Mon 11/30 1:15 PM, Dr. Joshi (Caroline covered): Grafix 1.5x2 LYA-260159\_15020 (exp 1/13/28) from the Alexian WCC shelf, \$600 (Alexian 1.5x2 rate; case sheet \$600). AJ's Grafted tap and case sheet photo from Chi West 11/30. Bill-only PO to come (Alexian ID 0002759724, same as A1-A4).</details> | \$600 | 🟡&nbsp;Needs&nbsp;PO |
 |   | [**C.B.**](../case-sheets/cb-1130.md) 📄 · Alexian WCC · Goldkind<br>Grafix 16mm · no PO yet · LYA-260344\_16011<details><summary><sub>Notes</sub></summary>App #4, Mon 11/30 1:45 PM, Dr. Goldkind (Caroline covered): Grafix 16mm LYA-260344\_16011 (exp 3/20/28) from the Alexian WCC shelf, \$360 (Alexian 16mm rate; case sheet \$360). AJ's Grafted tap and case sheet photo from Chi West 11/30; the tap said Grafix 2x3 (\$925.35), but the case sheet sticker is a 16mm at \$360, so the row follows the case sheet. Unit LYA-260344\_16011 isn't on the Stock tab's shelf list yet (from a newer restock). Bill-only PO to come (Alexian ID 0003103740, same as A1 and A3).</details> | \$360 | 🟡&nbsp;Needs&nbsp;PO |
 | **11/27** | [**M.C.**](../case-sheets/mc-1127.md) 📄 · Alexian Ambulatory · Lucas<br>Stravix 3x6 · no PO yet · LYU-251697\_36004<details><summary><sub>Notes</sub></summary>Stravix follow up Fri 11/27 9:45 AM at Alexian Ambulatory (Dr. Lucas), M.C. A14: Stravix PL 3x6 LYU-251697\_36004 (exp 8/11/27) from the Alexian Ambulatory shelf, \$2,469.00 (Ascension rate, on the case sheet). Ron Sangha covered and signed the case sheet. Case sheet photo from AJ 11/27 (patient label covered on the copy). P12 (period from 11/26). Bill-only PO to come. Case sheet page: case-sheets/mc-1127.</details> | \$2,469 | 🟡&nbsp;Needs&nbsp;PO |
