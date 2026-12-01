@@ -2,13 +2,13 @@
 
 # Patient to-do
 
-**BIOT Chicago West** · 131 patients · updated Mon 11/30, 11:21 PM CT
+**BIOT Chicago West** · 131 patients · updated Mon 11/30, 11:22 PM CT
 
 | [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;27](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | <ins>**👥&nbsp;Patients**</ins> | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 
 
-| [👥&nbsp;All&nbsp;patients&nbsp;·&nbsp;131](../Patients.md) | [📅&nbsp;This&nbsp;week](../patients/week.md) | <ins>**✅&nbsp;To&nbsp;do&nbsp;·&nbsp;16**</ins> |
+| [👥&nbsp;All&nbsp;patients&nbsp;·&nbsp;131](../Patients.md) | [📅&nbsp;This&nbsp;week](../patients/week.md) | <ins>**✅&nbsp;To&nbsp;do&nbsp;·&nbsp;20**</ins> |
 |:-:|:-:|:-:|
 
 [Grafting 37](../patients/grafting.md) · [Potential New Start 0](../patients/potential-new-start.md) · [Pending 3](../patients/pending.md) · [Potential IVR 0](../patients/potential-ivr.md) · [On hold 13](../patients/on-hold.md) · [OR 44](../patients/or.md) · [Done 28](../patients/done.md) · [Denied 6](../patients/denied.md)
@@ -28,7 +28,7 @@
 
 <a name="nofu"></a>
 
-## 🔴 No Follow-Up · 9
+## 🔴 No Follow-Up · 13
 
 | Patient | Clinic | Graft | Why |
 | :-- | :-- | :-- | :-- |
@@ -39,7 +39,11 @@
 | **L.D.** | Good Sam · Luetkehans | GRAFIX 1.5x2 | Verify: Assumed from past Thursday visits (AJ 11/29): Thu 12/3 2:45 PM · usually Thu |
 | **P.J.** | Good Sam · Luetkehans | GRAFIX (2) 16mm | Verify: Assumed from past Thursday visits (AJ 11/29): Thu 12/3 2:00 PM · usually Thu |
 | **M.C.** | Alexian Ambulatory · Lucas | STRAVIX 3x6 | Verify: Assumed weekly (AJ 11/6): Fri 12/4 9:45 AM · usually Fri |
+| **C.C.** | NW Suburban F&A · Adelstein | OASIS Ultra 3x3.5 | Verify: Assumed for the following week (AJ 11/30): Mon 12/7 2:15 PM · usually Mon |
 | **G.K.** | NW Suburban F&A · Adelstein | OASIS Ultra 3x3.5 | Verify: Assumed weekly (AJ 11/6): Mon 12/7 11:00 AM · usually Mon |
+| **P.M.** | NW Suburban F&A · Adelstein | OASIS Wound 3x3.5 | Verify: Assumed for the following week (AJ 11/30): Mon 12/7 11:45 AM · usually Mon |
+| **J.D.** | NW Suburban F&A · Hussain | GRAFIX 3x4 | Verify: Assumed for the following week (AJ 11/30): Mon 12/7 11:00 AM · usually Mon |
+| **R.E.** | NW Suburban F&A · Hussain | OASIS Ultra 3x3.5 | Verify: Assumed for the following week (AJ 11/30): Mon 12/7 10:30 AM · usually Mon |
 | **S.G.** | Romano Lombard · Rojas | GRAFIX 3x3 | Verify: Assumed weekly (AJ 11/6): Wed 12/2 10:00 AM · usually Wed |
 
 <a name="pending"></a>
