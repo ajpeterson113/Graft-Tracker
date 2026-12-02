@@ -2,9 +2,9 @@
 
 # Stock
 
-**BIOT Chicago West** · P12 · day 3 of 24 · updated Wed 12/2, 3:24 PM CT
+**BIOT Chicago West** · P12 · day 3 of 24 · updated Wed 12/2, 3:52 PM CT
 
-| [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;34](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | <ins>**📦&nbsp;Stock**</ins> | [👥&nbsp;Patients](../Patients.md) | [🎯&nbsp;Targets](../Prospects.md) |
+| [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;35](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | <ins>**📦&nbsp;Stock**</ins> | [👥&nbsp;Patients](../Patients.md) | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 
 
@@ -16,7 +16,7 @@
 
 ## Alexian WCC
 
-**Consignment shelf** · counted 11/30/26 · 30 grafts · 12 OASIS sheets
+**Consignment shelf** · counted 11/30/26 · 30 grafts · 8 OASIS sheets
 
 30 Grafix units on hand (\$40,466 consignment). 0 size(s) to reorder now. \$1,140 expiring before it can be used.
 
@@ -31,8 +31,8 @@
 | **3x3**<br>Grafix | **7**<br>target&nbsp;5⁠–⁠10 | 🟢 OK | 1/wk · 7.0 wks left · out week of 1/18 · next exp 5/2/27 |
 | **3x4**<br>Grafix | 🟠 **3**<br>target&nbsp;5⁠–⁠10 | 🔴 1 expire before use | 1/wk · 6.0 wks left · out week of 1/11 · next exp 12/18/26<br><sub>On order: 3 arriving Tue 12/1 (AJ 11/30: being delivered tomorrow).</sub> |
 | **5x5**<br>Grafix | **9**<br>target&nbsp;5⁠–⁠10 | No patients on it | next exp 11/3/27 |
-| **3x3.5**<br>OASIS&nbsp;Wound | **4** sheets | 🟢 OK | 1/wk · 4.0 wks left · box of 10 · out week of 12/28 · next exp 1/31/28<br><sub>Box price from the 8/31 Alexian Ambulatory order</sub> |
-| **3x7**<br>OASIS&nbsp;Wound | **3** sheets | On order | 4/wk · 3.2 wks left · box of 10 · out week of 12/21 · next exp 9/24/28<br><sub>On order: 10 sheets (1 box) shipped 12/1 on PO 660040000288877 (FedEx Priority 10:30), arriving Wed 12/2.</sub> |
+| **3x3.5**<br>OASIS&nbsp;Wound | **3** sheets | 🟢 OK | 1/wk · 3.0 wks left · box of 10 · out week of 12/21 · next exp 1/31/28<br><sub>Box price from the 8/31 Alexian Ambulatory order</sub> |
+| **3x7**<br>OASIS&nbsp;Wound | **0** sheets | On order | 4/wk · 2.5 wks left · box of 10 · out week of 12/14<br><sub>On order: 10 sheets (1 box) shipped 12/1 on PO 660040000288877 (FedEx Priority 10:30), arriving Wed 12/2.</sub> |
 | **3x3.5**<br>OASIS&nbsp;Burn | **2** sheets | No patients on it | box of 5 · next exp 4/3/28 |
 | **3x7**<br>OASIS&nbsp;Burn | **2** sheets | 🟢 OK | 1/wk · 2.0 wks left · box of 5 · out week of 12/14 · next exp 8/18/27<br><sub>Box price from the 9/17 Alexian Ambulatory order</sub> |
 | **5x7 meshed**<br>OASIS&nbsp;Burn | **1** sheet | No patients on it | box of 5 · next exp 7/11/27 |
@@ -78,18 +78,18 @@
 
 | Product | Size | Lot | Sheets left | Expiry | Flag |
 | :-- | :-- | :-- | :-- | :-- | :-- |
-| OASIS Wound | 3x3.5 | LB1741499 | 4 of 10 sheets | 1/31/28 |   |
+| OASIS Wound | 3x3.5 | LB1741499 | 3 of 10 sheets | 1/31/28 |   |
 | OASIS Burn | 3x3.5 | LB1732662 | 2 of 5 sheets | 4/3/28 |   |
 | OASIS Burn | 3x7 | LB1732663 | 0 of 5 sheets | 11/8/27 |   |
 | OASIS Burn | 5x7 meshed | LB1639811 | 1 of 5 sheets | 7/11/27 |   |
-| OASIS Wound | 3x7 | LB1754906 | 3 of 10 sheets | 9/24/28 |   |
+| OASIS Wound | 3x7 | LB1754906 | 0 of 10 sheets | 9/24/28 |   |
 | OASIS Wound | 3x7 | LB1745837 | 0 of 10 sheets | 8/1/28 |   |
 | OASIS Burn | 3x7 | LB1704636 | 2 of 5 sheets | 8/18/27 |   |
 | OASIS Wound | 3x7 | Shipped 10/29 (consignment) | 0 of 10 sheets |   |   |
 
 </details>
 
-<details><summary><b>Patients using this shelf</b> · 21 active</summary>
+<details><summary><b>Patients using this shelf</b> · 20 active</summary>
 
 | Pt | Surgeon | Graft | Status | Use / wk | Note |
 | :-- | :-- | :-- | :-- | :-- | :-- |
@@ -106,7 +106,7 @@
 | **G.C.** | Joshi | Grafix | Pending | — | New 10/22 (pending); product and size not set, no visit booked. (Row was X.S., denied 10/11) |
 | **J.T.** | Lucas | Grafix | Done | — | Done per the Patients app (needed notes for prior auth; not grafting) |
 | **D.S.** | Lucas | OASIS Wound 3x3.5 | Done | — | Done (AJ, Chi West 11/6: not grafted Fri 11/6, status Done). A8 10/9 was the last application |
-| **D.V.** | Hussain | OASIS Wound 3x7 | Active | 4 | A6 Wed 11/11 1:45 PM: 4 sheets OASIS Wound 3x7 from the WCC shelf (Grafted in Chi West; no PO, box lot not given). A2 10/14: 4 sheets (A1 10/7: 3). 4 a visit, weekly |
+| **D.V.** | Hussain | OASIS Wound 3x7 | Active | 4 | A7 Wed 12/2 1:45 PM: 3 sheets OASIS Wound 3x7 LB1754906 + 1 sheet 3x3.5 LB1741499 (sticker photo, Chi West 12/2). Was: A6 Wed 11/11 1:45 PM: 4 sheets OASIS Wound 3x7 from the WCC shelf (Grafted in Chi West; no PO, box lot not given). A2 10/14: 4 sheets (A1 10/7: 3). 4 a visit, weekly |
 | **J.B.** | Adelstein | OASIS Burn 3x7 | Done | — | Done for now (AJ 11/2). A3 10/8 from the shelf (Burn 3x7); no-show Thu 10/15 (Caroline covered); not grafted 10/22 or 10/29 |
 | **B.P.** | Joshi | OASIS Burn 3x7 | Active | 1 | Back on the schedule (AJ 11/30): A9 Mon 11/30 1:30 PM, OASIS Burn 3x3.5 lot LB1732662 from the shelf box, no PO (past 8 with medical necessity through Holly). Next assumed Mon 12/7 1:00 PM (not confirmed with the office yet). \| Done (AJ, Chi West 11/23): A8 Mon 11/23 OASIS Burn 3x7 from the shelf box, no PO. A6 Mon 11/9 (Grafted in Chi West; Burn 3x7 from the shelf box, no PO). Moved down to Burn 3x7 at A3 10/19 (never back up); A1 10/5 and A2 10/12 were Burn 5x7 meshed from the shelf. The only Burn 3x7 patient now (J.B. done for now 11/2) |
 | **J.B.** | Adelstein | Grafix 2x3 | Active | 1 | A3 Wed 11/25, 1.5x2 LYA-260159\_15010 with Dr. Hussain (case sheet jb-1125, sent 12/1). Still listed on 2x3. A2 Thu 11/5 8:00 AM, 2x3 LYA-250516\_23004 (case sheet in Chi West 11/5). Started: A1 Thu 10/29 8:00 AM, 2x3 LYA-250516\_23003 from the WCC shelf (case sheet in the Patients app; PO 660040000286395). Weekly. Not the OASIS Burn J.B. |
@@ -120,16 +120,16 @@
 | **G.H.** | Lucas | Grafix 16mm | Active | 1 | A4 Fri 11/27, 16mm LYA-260344\_16010 from the WCC shelf (case sheet gh-1127, sent 12/1). A3 Fri 11/20 12:40 PM, 16mm LYA-260256\_16012 from the WCC shelf (case sheet gh-1120). A2 Fri 11/13 12:40 PM, 16mm LYA-260294\_16021 from the WCC shelf (case sheet gh-1113). A1 Fri 11/6 12:40 PM, 16mm LYA-260256\_16008 from the WCC shelf (case sheet in Chi West 11/6). Weekly 16mm |
 | **C.B.** | Goldkind | Grafix 2x3 | Active | 1 | A4 Mon 11/30 1:45 PM, 16mm LYA-260344\_16011 (case sheet cb-1130; Caroline covered; patient size still 2x3 in the Patients app). A3 Mon 11/23 2:00 PM, 16mm LYA-260306\_16030 (case sheet cb-1123; patient size still 2x3 in the Patients app). A1 Mon 11/9 2:15 PM, 2x3 LYA-250558\_23005 from the WCC shelf (case sheet in Chi West 11/9). Weekly 2x3; next Mon 11/16 (not confirmed with the office yet) |
 | **E.J.** | Lucas | Grafix 16mm | Active | 1 | New start Fri 11/27 (AJ 11/27): A1 Grafix 16mm with Dr. Lucas (December tab, P12), covered by Ron Sangha; next Fri 12/4 1:40 PM. Alexian cap 8. |
-| **J.S.** | Joshi | Grafix 16mm | Starting | 1 | Approved new start (AJ 12/1): binder filled out; first visit Wed 12/2 1:45 PM |
+| **J.S.** | Joshi | Grafix 16mm | Active | 1 | A1 Wed 12/2 1:45 PM, 16mm (Grafted tap in Chi West 12/2; unit lot/SN to come, so the shelf list still counts it). Was: Approved new start (AJ 12/1): binder filled out; first visit Wed 12/2 1:45 PM |
 | **C.S.** | Lucas | Grafix 3x3 | Starting | 1 | Approved new start (AJ 12/1): binder filled out; first visit Fri 12/4 12:30 PM |
 | **S.M.** | Goldkind | Grafix 16mm | Starting | 1 | Approved new start (AJ 12/1): binder filled out; first visit Mon 12/7 1:30 PM |
 | **** |   | OASIS Boxes |   | — |   |
 | **Lot** | REF | Product Size | Sheets left | — | Flag |
-| **LB1741499** | 8213-1000-33 | OASIS Wound 3x3.5 | 4 | 425 |   |
+| **LB1741499** | 8213-1000-33 | OASIS Wound 3x3.5 | 3 | 425 |   |
 | **LB1732662** | 8213-3000-16 | OASIS Burn 3x3.5 | 2 | 488 |   |
 | **LB1732663** | 8213-3000-18 | OASIS Burn 3x7 | 0 | — |   |
 | **LB1639811** | 8213-3000-13 | OASIS Burn 5x7 meshed | 1 | 221 |   |
-| **LB1754906** | 8213-1000-37 | OASIS Wound 3x7 | 3 | 662 |   |
+| **LB1754906** | 8213-1000-37 | OASIS Wound 3x7 | 0 | — |   |
 | **LB1745837** | 8213-1000-37 | OASIS Wound 3x7 | 0 | — |   |
 | **LB1704636** | 8213-3000-18 | OASIS Burn 3x7 | 2 | 259 |   |
 | **Shipped 10/29 (consignment)** | 8213-1000-37 | OASIS Wound 3x7 | 0 | — |   |

@@ -2,9 +2,9 @@
 
 # To do
 
-**BIOT Chicago West** · P12 · day 3 of 24 · updated Wed 12/2, 3:24 PM CT
+**BIOT Chicago West** · P12 · day 3 of 24 · updated Wed 12/2, 3:52 PM CT
 
-| [🏠&nbsp;Home](../README.md) | <ins>**✅&nbsp;To&nbsp;do&nbsp;·&nbsp;34**</ins> | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | [👥&nbsp;Patients](../Patients.md) | [🎯&nbsp;Targets](../Prospects.md) |
+| [🏠&nbsp;Home](../README.md) | <ins>**✅&nbsp;To&nbsp;do&nbsp;·&nbsp;35**</ins> | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | [👥&nbsp;Patients](../Patients.md) | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 
 
@@ -41,7 +41,7 @@ Not in the sales number, quota, commission or projection (AJ 11/24). Listed so t
 | 11/6 | [M.C.](../case-sheets/mc-1106-versajet.md) | Alexian Ambulatory · Lucas | VERSAJET II Exact handpiece 45° 14 mm | 660040000287570 | \$550 | Ready to submit |
 
 <a name="needspo"></a>
-## 🟡 Waiting on a PO · 14 · \$9,632
+## 🟡 Waiting on a PO · 15 · \$9,992
 
 | Date | Pt | Account | Graft | Since the case | Alexian ID | Amount |
 | :-- | :-- | :-- | :-- | :-- | :-- | --: |
@@ -59,6 +59,7 @@ Not in the sales number, quota, commission or projection (AJ 11/24). Listed so t
 | 11/20 | [J.B.](../case-sheets/jb-1120.md) | St. Joseph Elgin · Bryniczka | Stravix 2x4 | 🟠 12 days |   | \$1,650 |
 | 11/25 | [S.G.](../case-sheets/sg-1125.md) | Romano Lombard · Rojas | Grafix 1.5x2 | 🟠 7 days |   | \$285 |
 | 12/2 | [S.G.](../case-sheets/sg-1202.md) | Romano Lombard · Rojas | Grafix 1.5x2 | — |   | \$285 |
+| 12/2 | J.S. | Alexian WCC · Joshi | Grafix 16mm | — |   | \$360 |
 
 <a name="submitted"></a>
 ## 🔵 Submitted, not in SFDC yet · 32 · \$59,743
@@ -111,6 +112,15 @@ Upload an SFDC report in the app and Claude marks what shows up.
 | 11/17 | [M.L.](../case-sheets/ml-1117.md) | Alexian WCC · Joshi | Grafix 16mm | PO match: Not certain |
 | 12/2 | — | St. Alexius | Stravix 2x4 | PO match: Not certain |
 
+<a name="sheets"></a>
+## ⏳ Case sheets to come · 1
+
+Sale orders already billed. Add the case sheet after the visit so the lot/SN gets filed.
+
+| Date | Pt | Account | Graft | PO | Visit |
+| :-- | :-- | :-- | :-- | :-- | :-- |
+| 12/2 | J.S. | Alexian WCC · Joshi | Grafix 16mm |   | Seen Wed 12/2 |
+
 <a name="stock"></a>
 ## 📦 Stock · 3
 
@@ -122,6 +132,6 @@ Upload an SFDC report in the app and Claude marks what shows up.
 > - **Stravix 2x4: 3 on the shelf (target 4)** · Restock not counted in the forecast · [St. Alexius OR](stock.md#stalexius)
 
 <a name="patients"></a>
-## 👥 Patients · 20
+## 👥 Patients · 22
 
-9 to verify · 10 with no follow-up booked · 1 IVR to follow up → [Patient to-do](../patients/todo.md)
+11 to verify · 10 with no follow-up booked · 1 IVR to follow up → [Patient to-do](../patients/todo.md)
