@@ -1,29 +1,34 @@
 #!/usr/bin/env python3
-"""Build the Chi West app's data (db collection `data`) from the sources the other apps already keep.
+"""Build the Chi West app's data (db collection `data`) from Chi West's own collections and the tracker build.
 
-    python3 -I tools/chiwest_sync.py --gt GTDB --patients Chi_West_Patient_List.xlsx \
-        [--pdb PDB | --overlay OVERLAY.json] --targets Chi_West_Surgeon_Targets.xlsx \
-        --outreach TGTDB/outreach --cw CWDB OUT
+    python3 -I tools/chiwest_sync.py --gt OUT --todos CW/todos --patients Chi_West_Patient_List.xlsx \
+        --pdb CW --targets Chi_West_Surgeon_Targets.xlsx --outreach CW/outreach --plans CW/plans --cw CW OUT_CW
 
-GTDB      Graft Tracker app db download (or the build's OUT folder plus GTDB/todos): meta/snap.json,
-          meta/forecast.json, meta/stock.json, months/*.json, todos/*.json
+Since 12/2/2026 (AJ retired the Graft Tracker, Chi West Patients and Chi West Targets apps) everything below is
+read from Chi West itself (https://claude.ai/artifact/HzjrjSVDB4oF6oAfWUuwDN): CW = one ArtifactData export of its
+collections `data`, `patients`, `events`, `outreach`, `plans`, `intel` and `todos` into one folder (out_dir=CW).
+
+--gt        the tracker build's OUT folder (graft_app.py build ... OUT), or an export of Chi West's `meta` and
+            `months` collections: meta/snap.json, meta/forecast.json, meta/stock.json, months/*.json
+--todos     Chi West `todos` collection export (default: todos/ under --gt)
 --patients  the patient list Excel the refresh just built (initials, notes, visits, log, day notes)
---pdb       Patients app db export (ArtifactData list with out_dir: PDB/patients/*.json, PDB/events/*.json).
+--pdb       folder holding Chi West's `patients` and `events` collections (PDB/patients/*.json, PDB/events/*.json).
             Adds what the Excel leaves out: names, who covers each visit, next-visit location, verify flags,
             and AJ's events. Preferred when the export is allowed.
 --overlay   when the export isn't allowed: a JSON file {"patients":[{id,name,cover,status,apps,next,nextTime,
             nextLoc,verify,fuVerify,ivrDate,paExp}], "events":[{id,title,kind,place,date,time,end,note}]} written from an
             inline ArtifactData list of the same collections.
 --targets   Chi_West_Surgeon_Targets.xlsx from the repo
---outreach  Targets app `outreach` collection download (one json per target)
---intel     Targets app `intel/latest` doc (the Monday web refresh). Default: intel/latest.json next to the --outreach
-            folder (export TGT `intel` into the same TGTDB). Feeds `data/events` (Grow > Targets > Recent events).
---cw        Chi West db download (data/*.json with their versions, actions/*, uploads/*); optional
-OUT       writes OUT/data/<doc>.json and prints the ArtifactData batch(es) for the changed docs
+--outreach  Chi West `outreach` collection export (one json per target)
+--plans     Chi West `plans` collection export
+--intel     Chi West `intel/latest` doc (the Monday web refresh). Default: intel/latest.json next to the --outreach
+            folder. Feeds `data/events` (Grow > Targets > Recent events).
+--cw        Chi West db export (data/*.json with their versions); optional
+OUT_CW    writes OUT_CW/data/<doc>.json and OUT_CW/batches.json, the ArtifactData batch(es) for the changed docs
 
-Chi West (https://claude.ai/artifact/HzjrjSVDB4oF6oAfWUuwDN) only reads `data/*`; AJ's taps there go to
-`actions` and `uploads`, which the refresh applies to the tracker / Patients app / Targets app, then marks
-"applied" / "filed" (see chiwest/HOWTO.md).
+The page reads `data/*`; AJ's taps there go to `actions` and `uploads`, which the refresh applies to the tracker
+Excel and to Chi West's `patients` / `outreach` / `todos` collections, then marks "applied" / "filed" in the same
+batch as the refreshed data (see tools/chiwest_HOWTO.md).
 """
 import argparse, datetime as dt, glob, hashlib, json, os, re, sys
 import openpyxl
@@ -182,12 +187,12 @@ def stock_users(stock, patients, today=None):
     return stock
 
 
-def build_tracker(gt):
+def build_tracker(gt, todos_dir=None):
     snap = load(os.path.join(gt, 'meta', 'snap.json'))
     fc = load(os.path.join(gt, 'meta', 'forecast.json'))
     stock = load(os.path.join(gt, 'meta', 'stock.json'))
     months = sorted(loadall(os.path.join(gt, 'months')).values(), key=lambda m: m['ym'])
-    todos = loadall(os.path.join(gt, 'todos'))
+    todos = loadall(todos_dir or os.path.join(gt, 'todos'))
     if not snap or not months:
         sys.exit('STOP: --gt needs meta/snap.json and months/*.json')
     core = {k: snap.get(k) for k in ('updated', 'today', 'period', 'sales', 'forecast', 'accounts', 'year', 'months', 'periods', 'tabs', 'weekly')}
@@ -615,10 +620,10 @@ def main():
     ap.add_argument('--gt', required=True); ap.add_argument('--patients', required=True)
     ap.add_argument('--targets', required=True); ap.add_argument('--outreach'); ap.add_argument('--plans'); ap.add_argument('--cw')
     ap.add_argument('--pdb'); ap.add_argument('--overlay')
-    ap.add_argument('--intel')
+    ap.add_argument('--intel'); ap.add_argument('--todos')
     ap.add_argument('out')
     a = ap.parse_args()
-    core, cases, fc, stock = build_tracker(a.gt)
+    core, cases, fc, stock = build_tracker(a.gt, a.todos)
     today = core.get('today') or dt.date.today().isoformat()
     docs = {'core': core, 'cases': cases, 'forecast': fc, 'stock': stock,
             'patients': build_patients(a.patients, today, *load_extra(a.pdb, a.overlay)), 'targets': build_targets(a.targets, a.outreach, a.plans)}

@@ -10,7 +10,7 @@ ACCOUNTS.tsv   the facility "Account Name / Brand / Potential / Volume" export f
                (Project doc "Copy_of_AWM_Sales_Call (4).xlsx"), saved the same way
 --targets      the targets workbook: its "Claims - all providers" sheet maps each provider name to an NPI and its
                "By hospital" sheet says who is already a target
-OUT            one JSON document, written as is to Chi West `data/potential` and to the Targets app `intel/potential`
+OUT            one JSON document, written as is to Chi West `data/potential`
 
 The document: {updated, src, floor, by: {<npi>: {n, s, g, v, o}}, off: [...], acct: [...]}. s / g / v / o are
 [dollars a year, cases] for STRAVIX, GRAFIX, VERSAJET and OASIS. `off` lists the surgeons with real volume who are
