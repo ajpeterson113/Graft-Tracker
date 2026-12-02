@@ -2,7 +2,7 @@
 
 # P12 projection
 
-**BIOT Chicago West** · P12 · day 2 of 24 · updated Tue 12/1, 6:06 PM CT
+**BIOT Chicago West** · P12 · day 2 of 24 · updated Tue 12/1, 6:08 PM CT
 
 | [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;32](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | <ins>**📈&nbsp;Projection**</ins> | [📦&nbsp;Stock](../tracker/stock.md) | [👥&nbsp;Patients](../Patients.md) | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
@@ -62,7 +62,7 @@ Sold so far: **\$12,106** · 20 cases
 
 | Who | Plan | Upside | Downside | Note |
 | :-- | :-- | --: | --: | :-- |
-| **J.B. · Dr. Adelstein** | 2x3 · Weekly · 5 visits · from 12/2 | \$4,627 | \$4,627 | P12 (11/28): next visit and A# from the Chi West Patients app; projected weekly from it through 12/31. |
+| **J.B. · Dr. Adelstein** | 2x3 · Weekly · 5 visits · from 12/3 | \$4,627 | \$4,627 | A3 Wed 11/25 (1.5x2, Dr. Hussain) filed 12/1 from AJ's case sheet (December row 45, PO in, ready to submit), so 3 applications done; next visit Thu 12/3 8:30 AM per the Patients app \| P12 (11/28): next visit and A# from… |
 | **D.G. · Dr. Lucas** | DONE 11/17 (AJ, Chi West: healed, not grafted Tue 11/17); no more visits projected. | — | — |   |
 | **J.L. · Dr. Lucas** | 16mm · Weekly · 5 visits | \$1,800 | \$1,800 | P12 (11/28): next visit and A# from the Chi West Patients app; projected weekly from it through 12/31. |
 | **M.L. · Dr. Joshi** | DONE 11/17 (AJ, Chi West): A8 Tue 11/17 16mm (November row 62), the Alexian cap of 8; no more visits projected. | — | — |   |

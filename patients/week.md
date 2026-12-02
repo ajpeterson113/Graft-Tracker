@@ -2,7 +2,7 @@
 
 # This week
 
-**BIOT Chicago West** · 136 patients · updated Tue 12/1, 6:06 PM CT
+**BIOT Chicago West** · 136 patients · updated Tue 12/1, 6:08 PM CT
 
 | [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;32](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | <ins>**👥&nbsp;Patients**</ins> | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
@@ -80,7 +80,7 @@
 | Time | Patient | Visit | Clinic | Status |
 | :-- | :-- | :-- | :-- | :-- |
 | **8:30&nbsp;AM** | **W.K.** | **A8** · GRAFIX 16mm | Good&nbsp;Sam<br>Dr.&nbsp;Ayesh |   |
-| **8:30&nbsp;AM** | **J.B.** | **A3** · GRAFIX 2x3 | Alexian&nbsp;WCC<br>Dr.&nbsp;Adelstein · MA&nbsp;Joe | 👤&nbsp;Caroline&nbsp;covering |
+| **8:30&nbsp;AM** | **J.B.** | **A4** · GRAFIX 2x3 | Alexian&nbsp;WCC<br>Dr.&nbsp;Adelstein · MA&nbsp;Joe | 👤&nbsp;Caroline&nbsp;covering |
 | **9:00&nbsp;AM** | **Z.G.** | **A1** · GRAFIX 16mm | Good&nbsp;Sam<br>Dr.&nbsp;Ayesh |   |
 | **10:00&nbsp;AM** | **C.B.** | **A5** · GRAFIX 1.5x2 | Good&nbsp;Sam<br>Dr.&nbsp;Ayesh |   |
 | **1:00&nbsp;PM** | **V.T.** | **A2** · GRAFIX 1.5x2 | Alexian&nbsp;WCC<br>Dr.&nbsp;Halihan | 👤&nbsp;Pete&nbsp;covering |
