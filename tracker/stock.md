@@ -2,7 +2,7 @@
 
 # Stock
 
-**BIOT Chicago West** · P12 · day 3 of 24 · updated Wed 12/2, 3:52 PM CT
+**BIOT Chicago West** · P12 · day 3 of 24 · updated Wed 12/2, 4:35 PM CT
 
 | [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;35](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | <ins>**📦&nbsp;Stock**</ins> | [👥&nbsp;Patients](../Patients.md) | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
@@ -217,7 +217,7 @@ OASIS is counted in sheets and bought by the box, so update Sheets left when you
 
 ## Good Sam WCC
 
-**Clinic stock (already sold)** · 16 grafts · 1 OASIS sheet
+**Clinic stock (already sold)** · 16 grafts · 2 OASIS sheets
 
 | Size | On hand | Status | Use and dates |
 | :-- | --: | :-- | :-- |
@@ -227,7 +227,7 @@ OASIS is counted in sheets and bought by the box, so update Sheets left when you
 | **2x3**<br>Grafix | **1** | — | 0 projected use through 12/31 · PO006130658 (10/29)<br><sub>11/5 shelf photo before today's grafts: 2 x 5x5, 5 x 3x4, 3 x 16mm (W.K.'s LYA-260268\_16013 wasn't in it), 1 x 2x3, 1 x 1.5x2.</sub> |
 | **1.5x2**<br>Grafix | **3** | — | 8 projected use through 12/31 · PO006130658 (10/29) + PO006180799 (11/6) + PO006220787 (11/16) + PO006300784 (12/1)<br><sub>12/1: PO006300784 shipped 2 x 1.5x2, in December sales (already sold), so units in stock 1 -&gt; 3. Still needs a current Good Sam shelf count \| SFDC 11/24: PO006…</sub> |
 | **3x3.5**<br>OASIS&nbsp;Wound | **1** sheet | — | box of 10<br><sub>P12: no Wound 3x3.5 box projected at Good Sam (L.J. is on Ultra 7x10, nobody on Wound 3x3.5) \| P11: no OASIS Wound 3x3.5 box projected.</sub> |
-| **7x10 meshed**<br>OASIS&nbsp;Ultra | **0** sheets | Order 2 box (upside) | 2/wk · box of 5<br><sub>P12 (11/28): L.J. gets two Ultra 7x10 a visit, weekly Wed 12/2-12/30 = 10 sheets = two boxes of 5 (\$4,243.75 each) if the shelf is empty after 11/25 (the 11/5 …</sub> |
+| **7x10 meshed**<br>OASIS&nbsp;Ultra | **1** sheet | Order 2 box (upside) | 2/wk · box of 5<br><sub>AJ 12/2: 1 OASIS Ultra 7x10 left on the Good Sam WCC shelf after L.J.'s A5 Wed 12/2, so Good Sam has to reorder for next week.</sub> |
 
 <details><summary><b>About this shelf</b></summary>
 

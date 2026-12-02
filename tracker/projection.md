@@ -2,7 +2,7 @@
 
 # P12 projection
 
-**BIOT Chicago West** · P12 · day 3 of 24 · updated Wed 12/2, 3:52 PM CT
+**BIOT Chicago West** · P12 · day 3 of 24 · updated Wed 12/2, 4:35 PM CT
 
 | [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;35](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | <ins>**📈&nbsp;Projection**</ins> | [📦&nbsp;Stock](../tracker/stock.md) | [👥&nbsp;Patients](../Patients.md) | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
@@ -165,7 +165,7 @@ Sold so far: **\$4,047** · 1 case
 | Who | Plan | Upside | Downside | Note |
 | :-- | :-- | --: | --: | :-- |
 | **Dr. Patni** | OASIS Wound 3x3.5 · 0 up / 0 down boxes · L.J. (I.S. healed 10/13) | — | — |   |
-| **Dr. Bach** | OASIS Ultra 7x10 meshed · 2 up / 1 down boxes · L.J. | \$8,488 | \$4,244 | P12 (11/28): L.J. gets two Ultra 7x10 a visit, weekly Wed 12/2-12/30 = 10 sheets = two boxes of 5 (\$4,243.75 each) if the shelf is empty after 11/25 (the 11/5 box was used up by 11/25; whether the box asked for before 1… |
+| **Dr. Bach** | OASIS Ultra 7x10 meshed · 2 up / 1 down boxes · L.J. | \$8,488 | \$4,244 | AJ 12/2: 1 OASIS Ultra 7x10 left on the Good Sam WCC shelf after L.J.'s A5 Wed 12/2, so Good Sam has to reorder for next week. |
 
 </details>
 
