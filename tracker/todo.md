@@ -2,7 +2,7 @@
 
 # To do
 
-**BIOT Chicago West** · P12 · day 3 of 24 · updated Wed 12/2, 3:01 PM CT
+**BIOT Chicago West** · P12 · day 3 of 24 · updated Wed 12/2, 3:24 PM CT
 
 | [🏠&nbsp;Home](../README.md) | <ins>**✅&nbsp;To&nbsp;do&nbsp;·&nbsp;34**</ins> | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | [👥&nbsp;Patients](../Patients.md) | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
@@ -122,6 +122,6 @@ Upload an SFDC report in the app and Claude marks what shows up.
 > - **Stravix 2x4: 3 on the shelf (target 4)** · Restock not counted in the forecast · [St. Alexius OR](stock.md#stalexius)
 
 <a name="patients"></a>
-## 👥 Patients · 21
+## 👥 Patients · 20
 
-9 to verify · 10 with no follow-up booked · 2 IVRs to follow up → [Patient to-do](../patients/todo.md)
+9 to verify · 10 with no follow-up booked · 1 IVR to follow up → [Patient to-do](../patients/todo.md)

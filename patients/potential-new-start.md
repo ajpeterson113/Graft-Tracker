@@ -2,16 +2,16 @@
 
 # Potential New Start
 
-**BIOT Chicago West** · 136 patients · updated Wed 12/2, 3:01 PM CT
+**BIOT Chicago West** · 136 patients · updated Wed 12/2, 3:24 PM CT
 
 | [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;34](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | <ins>**👥&nbsp;Patients**</ins> | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 
 
-| [👥&nbsp;All&nbsp;patients&nbsp;·&nbsp;136](../Patients.md) | [📅&nbsp;This&nbsp;week](../patients/week.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;21](../patients/todo.md) |
+| [👥&nbsp;All&nbsp;patients&nbsp;·&nbsp;136](../Patients.md) | [📅&nbsp;This&nbsp;week](../patients/week.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;20](../patients/todo.md) |
 |:-:|:-:|:-:|
 
-[Grafting 35](../patients/grafting.md) · **Potential New Start 3** · [Pending 2](../patients/pending.md) · [Potential IVR 0](../patients/potential-ivr.md) · [On hold 14](../patients/on-hold.md) · [OR 46](../patients/or.md) · [Done 29](../patients/done.md) · [Denied 7](../patients/denied.md)
+[Grafting 35](../patients/grafting.md) · **Potential New Start 4** · [Pending 1](../patients/pending.md) · [Potential IVR 0](../patients/potential-ivr.md) · [On hold 14](../patients/on-hold.md) · [OR 46](../patients/or.md) · [Done 29](../patients/done.md) · [Denied 7](../patients/denied.md)
 
 <a href="https://github.com/ajpeterson113/Graft-Tracker/new/main/inbox/new-patients?filename=new-patient.md&value=Initials%3A%0AName%3A%0AAccount%3A%0ASurgeon%3A%0AStatus%3A+Pending%0AProduct%3A%0ASuggested+size%3A%0ANext+appointment+%28date+and+time%29%3A%0ANotes%3A%0A"><img src="../view/btn_new.png" width="139" alt="+ New patient"></a> <a href="https://github.com/ajpeterson113/Graft-Tracker/upload/main/inbox/associate-notes"><img src="../view/btn_notes.png" width="92" alt="+ Notes"></a>
 
@@ -23,5 +23,14 @@
 | **J.S.** | GRAFIX&nbsp;16mm&nbsp;suggested · Weekly · Dr.&nbsp;Joshi<br>**Next&nbsp;Wed&nbsp;12/2&nbsp;1:45&nbsp;PM** | 🟢 0 of 8 | Potential new start (AJ 12/1): approved, binder filled out. First visit Wed 12/2 1:45 PM with Dr. Joshi, Grafix 16mm.<br>_12/1:_ Approved new start (AJ's list 12/1): binder filled out; first visit Wed 12/2 1:45 PM, Grafix 16mm. |
 | **C.S.** | GRAFIX&nbsp;3x3&nbsp;suggested · Weekly · Dr.&nbsp;Lucas<br>**Next&nbsp;Fri&nbsp;12/4&nbsp;12:30&nbsp;PM** | 🟢 0 of 8 | Potential new start (AJ 12/1): approved, binder filled out. First visit Fri 12/4 12:30 PM with Dr. Lucas, Grafix 3x3.<br>_12/1:_ Approved new start (AJ's list 12/1): binder filled out; first visit Fri 12/4 12:30 PM, Grafix 3x3. |
 | **S.M.** | GRAFIX&nbsp;16mm&nbsp;suggested · Weekly · Dr.&nbsp;Goldkind<br>**Next&nbsp;Mon&nbsp;12/7&nbsp;1:30&nbsp;PM** | 🟢 0 of 8 | Potential new start (AJ 12/1): approved, binder filled out. First visit Mon 12/7 1:30 PM with Dr. Goldkind, Grafix 16mm.<br>_12/1:_ Approved new start (AJ's list 12/1): binder filled out; first visit Mon 12/7 1:30 PM, Grafix 16mm. |
+
+</details>
+
+<a name="st-joseph-elgin"></a>
+<details open><summary><b>St. Joseph Elgin</b> · 1</summary>
+
+| Patient | Graft · next visit | Apps | Notes |
+| :-- | :-- | :-- | :-- |
+| **J.D.** | GRAFIX&nbsp;2x&nbsp;5x5&nbsp;+&nbsp;3x4&nbsp;+&nbsp;2x3&nbsp;suggested · Weekly · Dr.&nbsp;Bhagat<br>**Next&nbsp;Thu&nbsp;12/3&nbsp;2:30&nbsp;PM** | 🟢 – | PA approved 12/3/26 to 3/2/27 (AJ 12/2). Grafting both wounds, weekly. Starting sizes: two 5x5, one 3x4, one 2x3. Earlier: Confirmed Thu 11/5 2:30 PM (moved from 3:00; St. Joe's text, AJ 11/4): Humana IVR with Dr. Bhagat. Ran on 9/9/26, needs additional clinicals, needs referral |
 
 </details>
