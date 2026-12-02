@@ -2,14 +2,14 @@
 
 # To do
 
-**BIOT Chicago West** · P12 · day 2 of 24 · updated Tue 12/1, 5:55 PM CT
+**BIOT Chicago West** · P12 · day 2 of 24 · updated Tue 12/1, 6:06 PM CT
 
 | [🏠&nbsp;Home](../README.md) | <ins>**✅&nbsp;To&nbsp;do&nbsp;·&nbsp;32**</ins> | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | [👥&nbsp;Patients](../Patients.md) | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 
 
 <a name="ready"></a>
-## 🟢 Submit to SFDC · 8 · \$3,900
+## 🟢 Submit to SFDC · 9 · \$4,260
 
 Case sheet and PO matched. Submit, then tap **Submitted** in the Graft Tracker app (or tell Claude).
 
@@ -20,6 +20,7 @@ Case sheet and PO matched. Submit, then tap **Submitted** in the Graft Tracker a
 | 11/24 | [O.O.](../case-sheets/oo-1124.md) | Alexian WCC · Vedantham | Grafix 16mm | 660040000288882 | \$360 |
 | 11/24 | [D.K.](../case-sheets/dk-1124.md) | Alexian WCC · Lucas | Grafix 16mm | 660040000288881 | \$360 |
 | 11/27 | [E.J.](../case-sheets/ej-1127.md) | Alexian WCC · Lucas | Grafix 16mm | 660040000288884 | \$360 |
+| 11/27 | [G.H.](../case-sheets/gh-1127.md) | Alexian WCC · Lucas | Grafix 16mm | 660040000288885 | \$360 |
 | 11/30 | [C.P.](../case-sheets/cp-1130.md) | Alexian WCC · Joshi | Grafix 1.5x2 | 660040000288886 | \$600 |
 | 12/1 | [D.S.](../case-sheets/ds-1201.md) | Alexian WCC · Joshi | Grafix 3x4 | 660040000288887 | \$1,140 |
 | 12/1 | [D.K.](../case-sheets/dk-1201.md) | Alexian WCC · Lucas | Grafix 16mm | 660040000288889 | \$360 |
@@ -96,7 +97,7 @@ Upload an SFDC report in the app and Claude marks what shows up.
 | 12/10 | M.A. | NW Suburban F&A · Goldkind | Grafix 16mm | MA121026 | \$190 |
 
 <a name="look"></a>
-## 🔴 Needs a look · 7
+## 🔴 Needs a look · 6
 
 | Date | Pt | Account | Graft | Why |
 | :-- | :-- | :-- | :-- | :-- |
@@ -106,10 +107,9 @@ Upload an SFDC report in the app and Claude marks what shows up.
 | 11/17 | [M.L.](../case-sheets/ml-1117.md) | Alexian WCC · Joshi | Grafix 16mm | PO match: Not certain |
 | 11/24 | D.S. | Alexian WCC · Joshi | Grafix 3x4 | Status unclear, open to check |
 | 11/25 | J.B. | Alexian WCC · Hussain | Grafix 1.5x2 | PO received, no graft matched yet |
-| 11/27 | G.H. | Alexian WCC · Lucas | Grafix 16mm | PO received, no graft matched yet |
 
 <a name="sheets"></a>
-## ⏳ Case sheets to come · 3
+## ⏳ Case sheets to come · 2
 
 Sale orders already billed. Add the case sheet after the visit so the lot/SN gets filed.
 
@@ -117,7 +117,6 @@ Sale orders already billed. Add the case sheet after the visit so the lot/SN get
 | :-- | :-- | :-- | :-- | :-- | :-- |
 | 11/24 | D.S. | Alexian WCC · Joshi | Grafix 3x4 | …288879 | Seen Tue 11/24 |
 | 11/25 | J.B. | Alexian WCC · Hussain | Grafix 1.5x2 | …288883 | Seen Wed 11/25 |
-| 11/27 | G.H. | Alexian WCC · Lucas | Grafix 16mm | …288885 | Seen Fri 11/27 |
 
 <a name="stock"></a>
 ## 📦 Stock · 3

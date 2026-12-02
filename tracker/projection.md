@@ -2,7 +2,7 @@
 
 # P12 projection
 
-**BIOT Chicago West** · P12 · day 2 of 24 · updated Tue 12/1, 5:55 PM CT
+**BIOT Chicago West** · P12 · day 2 of 24 · updated Tue 12/1, 6:06 PM CT
 
 | [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;32](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | <ins>**📈&nbsp;Projection**</ins> | [📦&nbsp;Stock](../tracker/stock.md) | [👥&nbsp;Patients](../Patients.md) | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
@@ -73,7 +73,7 @@ Sold so far: **\$12,106** · 20 cases
 | **O.O. · Dr. Vedantham** | 16mm · Weekly · 1 visit · from 12/8 | \$360 | \$360 | P12: A7 Tue 12/1 is on the December tab (row 41, waiting on the PO), so it is in current sales; weekly Tuesdays from 12/8 (not confirmed with the office yet) \| P12 (11/28): next visit and A# from the Chi West Patients a… |
 | **D.S. · Dr. Joshi** | 3x4 · Weekly · 1 visit · from 12/8 → 3x3 | \$1,140 | \$1,116 | P12: A7 Tue 12/1 is on the December tab (row 39, waiting on the PO), so it is in current sales; weekly Tuesdays from 12/8 (not confirmed with the office yet) (A# and next visit brought in line with the Patients app) \| P… |
 | **D.K. · Dr. Lucas** | 16mm · Weekly · 2 visits · from 12/8 → 16mm ×1 | \$720 | \$360 | P12: A6 Tue 12/1 is on the December tab (row 40, waiting on the PO), so it is in current sales; weekly Tuesdays from 12/8 (not confirmed with the office yet) \| P12 (11/28): next visit and A# from the Chi West Patients a… |
-| **G.H. · Dr. Lucas** | 16mm · Weekly · 4 visits · from 12/4 | \$1,440 | \$1,440 | Moved from Potential new starts (AJ 11/30: already grafting, so projected with the regular patients). |
+| **G.H. · Dr. Lucas** | 16mm · Weekly · 4 visits · from 12/4 | \$1,440 | \$1,440 | A4 Fri 11/27 filed 12/1 from AJ's case sheet (December row 46, PO in, ready to submit), so 4 applications done \| Moved from Potential new starts (AJ 11/30: already grafting, so projected with the regular patients). |
 | **V.T. · Dr. Halihan** | 1.5x2 · Weekly · 5 visits · from 12/3 | \$3,000 | \$3,000 | Moved from Potential new starts (AJ 11/30: already grafting, so projected with the regular patients). |
 | **C.B. · Dr. Goldkind** | 2x3 · Weekly · 4 visits · from 12/7 | \$3,701 | \$3,701 | Moved from Potential new starts (AJ 11/30: already grafting, so projected with the regular patients). |
 | **E.J. · Dr. Lucas** | 16mm · Weekly · 4 visits · from 12/4 | \$1,440 | \$1,440 | Moved from Potential new starts (AJ 11/30: already grafting, so projected with the regular patients). |
