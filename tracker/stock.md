@@ -2,7 +2,7 @@
 
 # Stock
 
-**BIOT Chicago West** · P12 · day 3 of 24 · updated Wed 12/2, 8:00 AM CT
+**BIOT Chicago West** · P12 · day 3 of 24 · updated Wed 12/2, 10:51 AM CT
 
 | [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;33](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | <ins>**📦&nbsp;Stock**</ins> | [👥&nbsp;Patients](../Patients.md) | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
@@ -222,7 +222,7 @@ OASIS is counted in sheets and bought by the box, so update Sheets left when you
 | Size | On hand | Status | Use and dates |
 | :-- | --: | :-- | :-- |
 | **5x5**<br>Grafix | **1** | — | 0 projected use through 12/31 · PO006025726 (10/9) + PO006063828 (10/16) + PO006102148 (10/23) + PO006130658 (10/29) + PO006180799 (11/6) + PO006220787 (11/16)<br><sub>SFDC 11/24: PO006220787 shipped 11/16 with 1 x 5x5, in November sales (already sold).</sub> |
-| **16mm**<br>Grafix | **7** | — | 13 projected use through 12/31 · PO005986967 + PO006025726 + PO006063828 + PO006102148 + PO006130658 + PO006180799 (11/6) + PO006220787 (11/16) + PO006257655 (11/20) + PO006300784 (12/1)<br><sub>12/1: PO006300784 shipped 3 x 16mm, in December sales (already sold), so units in stock 4 -&gt; 7. Still needs a current Good Sam shelf count \| SFDC 11/24: PO0062…</sub> |
+| **16mm**<br>Grafix | **7** | — | 10 projected use through 12/31 · PO005986967 + PO006025726 + PO006063828 + PO006102148 + PO006130658 + PO006180799 (11/6) + PO006220787 (11/16) + PO006257655 (11/20) + PO006300784 (12/1)<br><sub>12/1: PO006300784 shipped 3 x 16mm, in December sales (already sold), so units in stock 4 -&gt; 7. Still needs a current Good Sam shelf count \| SFDC 11/24: PO0062…</sub> |
 | **3x4**<br>Grafix | **4** | — | 0 projected use through 12/31 · PO005986967 + earlier + PO006102148 (10/23) + PO006220787 (11/16) + PO006300784 (12/1)<br><sub>12/1: PO006300784 shipped 1 x 3x4, in December sales (already sold), so units in stock 3 -&gt; 4. Still needs a current Good Sam shelf count \| SFDC 11/24: PO00622…</sub> |
 | **2x3**<br>Grafix | **1** | — | 0 projected use through 12/31 · PO006130658 (10/29)<br><sub>11/5 shelf photo before today's grafts: 2 x 5x5, 5 x 3x4, 3 x 16mm (W.K.'s LYA-260268\_16013 wasn't in it), 1 x 2x3, 1 x 1.5x2.</sub> |
 | **1.5x2**<br>Grafix | **3** | — | 8 projected use through 12/31 · PO006130658 (10/29) + PO006180799 (11/6) + PO006220787 (11/16) + PO006300784 (12/1)<br><sub>12/1: PO006300784 shipped 2 x 1.5x2, in December sales (already sold), so units in stock 1 -&gt; 3. Still needs a current Good Sam shelf count \| SFDC 11/24: PO006…</sub> |

@@ -2,16 +2,16 @@
 
 # Patients
 
-**BIOT Chicago West** · 136 patients · updated Wed 12/2, 8:00 AM CT
+**BIOT Chicago West** · 136 patients · updated Wed 12/2, 10:51 AM CT
 
 | [🏠&nbsp;Home](README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;33](tracker/todo.md) | [📋&nbsp;Cases](tracker/cases.md) | [📈&nbsp;Projection](tracker/projection.md) | [📦&nbsp;Stock](tracker/stock.md) | <ins>**👥&nbsp;Patients**</ins> | [🎯&nbsp;Targets](Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 
 
-| <ins>**👥&nbsp;All&nbsp;patients&nbsp;·&nbsp;136**</ins> | [📅&nbsp;This&nbsp;week](patients/week.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;23](patients/todo.md) |
+| <ins>**👥&nbsp;All&nbsp;patients&nbsp;·&nbsp;136**</ins> | [📅&nbsp;This&nbsp;week](patients/week.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;18](patients/todo.md) |
 |:-:|:-:|:-:|
 
-[Grafting 36](patients/grafting.md) · [Potential New Start 3](patients/potential-new-start.md) · [Pending 2](patients/pending.md) · [Potential IVR 0](patients/potential-ivr.md) · [On hold 13](patients/on-hold.md) · [OR 46](patients/or.md) · [Done 29](patients/done.md) · [Denied 7](patients/denied.md)
+[Grafting 35](patients/grafting.md) · [Potential New Start 3](patients/potential-new-start.md) · [Pending 2](patients/pending.md) · [Potential IVR 0](patients/potential-ivr.md) · [On hold 14](patients/on-hold.md) · [OR 46](patients/or.md) · [Done 29](patients/done.md) · [Denied 7](patients/denied.md)
 
 <a href="https://github.com/ajpeterson113/Graft-Tracker/new/main/inbox/new-patients?filename=new-patient.md&value=Initials%3A%0AName%3A%0AAccount%3A%0ASurgeon%3A%0AStatus%3A+Pending%0AProduct%3A%0ASuggested+size%3A%0ANext+appointment+%28date+and+time%29%3A%0ANotes%3A%0A"><img src="view/btn_new.png" width="139" alt="+ New patient"></a> <a href="https://github.com/ajpeterson113/Graft-Tracker/upload/main/inbox/associate-notes"><img src="view/btn_notes.png" width="92" alt="+ Notes"></a>
 
@@ -21,16 +21,15 @@
 Click initials to show a name. Apps: 🟢 0–9 · 🟡 10–11 · 🔴 12+ (Alexian WCC stops at 8: 🟡 7 · 🔴 8). Each clinic lists upcoming visits first, then pending, denied, on hold and done.
 
 <a name="good-sam"></a>
-<details open><summary><b>Good Sam</b> · 7 grafting · 35 total</summary>
+<details open><summary><b>Good Sam</b> · 6 grafting · 35 total</summary>
 
 | Patient | Graft · next visit | Apps | Notes |
 | :-- | :-- | :-- | :-- |
 | **L.J.**<br>Grafting | OASIS&nbsp;Ultra&nbsp;7x10&nbsp;(x2) · Dr.&nbsp;Bach<br>**Next&nbsp;Wed&nbsp;12/2&nbsp;9:00&nbsp;AM** | 🟢 4 | Getting two OASIS Ultra 7x10 a visit (AJ 11/2), so the 5-sheet box arriving 11/3 covers about two visits. Held Wed 10/28; grafting again next week, Wed 11/4 9:45 AM (AJ 10/28). Good Sam to order 1 box OASIS Ultra 7x10 meshed on Fri 10/30 (in the P10 projections). A3 Wed 10/21: last 7x10 Ultra sheet + 2 OASIS Wound 3x3.5. A1 10/7: 2 sheets OASIS Ultra 7x10 from the box of 5 bought 10/2.<br>[📄 IVR](ivr/gs-lj.md) |
-| **W.K.**<br>Grafting<br>🔴&nbsp;No&nbsp;follow-up | GRAFIX&nbsp;16mm · Every&nbsp;2&nbsp;weeks · Dr.&nbsp;Ayesh<br>**Next&nbsp;Thu&nbsp;12/3&nbsp;8:30&nbsp;AM** | 🟢 7 | 🔴 Verify: Dr. Ayesh's clinic Thu 12/3 (AJ 11/30), time from the last visit: Thu 12/3 8:30 AM<br>Next Thu 11/5 9:45 AM per AJ 10/18 (Dr. Ayesh moved to 11/5). |
-| **Z.G.**<br>Grafting<br>🔴&nbsp;No&nbsp;follow-up | GRAFIX&nbsp;16mm · Every&nbsp;2&nbsp;weeks · Dr.&nbsp;Ayesh<br>**Next&nbsp;Thu&nbsp;12/3&nbsp;9:00&nbsp;AM** | 🟢 – | 🔴 Verify: Time to confirm with the office (AJ 11/30): Thu 12/3 9:00 AM<br>New patient added in Chi West 11/5: Dr. Ayesh, GRAFIX 16mm every 2 weeks, first visit Thu 11/19. |
-| **C.B.**<br>Grafting<br>🔴&nbsp;No&nbsp;follow-up | GRAFIX&nbsp;1.5x2 · Every&nbsp;2&nbsp;weeks · Dr.&nbsp;Ayesh<br>**Next&nbsp;Thu&nbsp;12/3&nbsp;10:00&nbsp;AM** | 🟢 4 | 🔴 Verify: Dr. Ayesh's clinic Thu 12/3 (AJ 11/30), time from the last visit: Thu 12/3 10:00 AM<br>Next Thu 11/5 10:45 AM per AJ 10/18 (Dr. Ayesh moved to 11/5). A4 Thu 10/15: GRAFIX 2x3 (AJ confirmed 10/11; the calendar entry said 3x4) |
-| **P.J.**<br>Grafting<br>🔴&nbsp;No&nbsp;follow-up | GRAFIX&nbsp;(2)&nbsp;16mm · Weekly · Dr.&nbsp;Luetkehans<br>**Next&nbsp;Thu&nbsp;12/3&nbsp;2:00&nbsp;PM · Pete&nbsp;covering** | 🟢 9 | 🔴 Verify: Assumed from past Thursday visits (AJ 11/29): Thu 12/3 2:00 PM<br>Next assumed Thu 11/5 2:00 PM (same time as the Thu 10/22 visit; on this week's schedule per AJ 11/1) — verify with the office. The assumed Thu 10/29 visit wasn't logged. A4 Thu 10/22: (2) 16mm from the Good Sam shelf (down from 3 a visit); shelf now 3 x 16mm. A3 10/8: (3) 16mm. Weekly. PA required. |
-| **L.D.**<br>Grafting<br>🔴&nbsp;No&nbsp;follow-up | GRAFIX&nbsp;1.5x2 · Weekly · Dr.&nbsp;Luetkehans<br>**Next&nbsp;Thu&nbsp;12/3&nbsp;2:45&nbsp;PM · Pete&nbsp;covering** | 🔴 29 | 🔴 Verify: Assumed from past Thursday visits (AJ 11/29): Thu 12/3 2:45 PM<br>Done 10/8 after A23 (1.5x2): no more grafting recommended. |
+| **C.B.**<br>Grafting | GRAFIX&nbsp;1.5x2 · Every&nbsp;2&nbsp;weeks · Dr.&nbsp;Ayesh<br>**Next&nbsp;Thu&nbsp;12/3&nbsp;9:30&nbsp;AM** | 🟢 4 | Next Thu 11/5 10:45 AM per AJ 10/18 (Dr. Ayesh moved to 11/5). A4 Thu 10/15: GRAFIX 2x3 (AJ confirmed 10/11; the calendar entry said 3x4) |
+| **Z.G.**<br>Grafting | GRAFIX&nbsp;16mm · Every&nbsp;2&nbsp;weeks · Dr.&nbsp;Ayesh<br>**Next&nbsp;Thu&nbsp;12/3&nbsp;9:45&nbsp;AM** | 🟢 – | New patient added in Chi West 11/5: Dr. Ayesh, GRAFIX 16mm every 2 weeks, first visit Thu 11/19. |
+| **L.D.**<br>Grafting | GRAFIX&nbsp;1.5x2 · Weekly · Dr.&nbsp;Luetkehans<br>**Next&nbsp;Thu&nbsp;12/3&nbsp;2:45&nbsp;PM · Pete&nbsp;covering** | 🔴 29 | Done 10/8 after A23 (1.5x2): no more grafting recommended. |
+| **P.J.**<br>Grafting | GRAFIX&nbsp;(2)&nbsp;16mm · Weekly · Dr.&nbsp;Luetkehans<br>**Next&nbsp;Thu&nbsp;12/3&nbsp;3:00&nbsp;PM · Pete&nbsp;covering** | 🟢 9 | Next assumed Thu 11/5 2:00 PM (same time as the Thu 10/22 visit; on this week's schedule per AJ 11/1) — verify with the office. The assumed Thu 10/29 visit wasn't logged. A4 Thu 10/22: (2) 16mm from the Good Sam shelf (down from 3 a visit); shelf now 3 x 16mm. A3 10/8: (3) 16mm. Weekly. PA required. |
 | **Upcoming · Dr. Luetkehans**<br>OR | STRAVIX · Dr.&nbsp;Luetkehans<br>**OR&nbsp;Fri&nbsp;12/4 · OR&nbsp;in&nbsp;2&nbsp;days** |   | Upcoming OR case Fri 12/4 12:00 PM at Good Sam OR (Dr. Luetkehans, STRAVIX), from the OR schedule AJ sent 11/25; the schedule asks for the Smith+Nephew STRAVIX graft. Patient name and size not given. Projected 3x6 upside / 2x4 downside at Good Sam's rates (P12). |
 | **P.P.**<br>Grafting | GRAFIX&nbsp;16mm · Weekly · Dr.&nbsp;Patni<br>**Next&nbsp;Tue&nbsp;12/8&nbsp;10:15&nbsp;AM** | 🟢 3 |   |
 | **Upcoming · Dr. Taha**<br>OR | STRAVIX · Dr.&nbsp;Taha<br>**OR&nbsp;Fri&nbsp;12/11 · OR&nbsp;in&nbsp;9&nbsp;days** |   | Upcoming OR case Fri 12/11 8:00 AM at Good Sam OR (Dr. Taha): right Achilles tendon repair, excision of enthesopathy, Haglund's resection, possible gastroc recession; the OR schedule asks for an amniotic graft (about 2 h 20 min). From the OR scheduler's text, sent by AJ 11/30. Patient initials and size not given; product assumed STRAVIX. Projected 3x6 upside / 2x4 downside (P12). |
@@ -52,6 +51,7 @@ Click initials to show a name. Apps: 🟢 0–9 · 🟡 10–11 · 🔴 12+ (Ale
 | **W.L.**<br>OR | STRAVIX&nbsp;3x6 · Dr.&nbsp;Luetkehans<br>**OR&nbsp;Thu&nbsp;8/20 · 14&nbsp;wks&nbsp;6&nbsp;d&nbsp;post-op** |   |   |
 | **K.B.**<br>Pending | OASIS · Dr.&nbsp;Ayesh |   | Denied for GRAFIX with Aetna at the Wellness Center. Dr. Ayesh is having K.B. come to the WCC to get coverage for OASIS (rerun). Emailed Karen 10/6. |
 | **R.T.**<br>Denied | Dr.&nbsp;Raigaga |   | Mentioned taking this patient to the operating room |
+| **W.K.**<br>On&nbsp;hold | GRAFIX&nbsp;16mm · Every&nbsp;2&nbsp;weeks · Dr.&nbsp;Ayesh<br>**Next&nbsp;Thu&nbsp;12/17&nbsp;8:30&nbsp;AM** | 🟢 7 | Next Thu 11/5 9:45 AM per AJ 10/18 (Dr. Ayesh moved to 11/5). |
 | **K.P.**<br>On&nbsp;hold | GRAFIX&nbsp;5x5&nbsp;+&nbsp;3x4 · Every&nbsp;2&nbsp;weeks · Dr.&nbsp;Ayesh<br>**Was&nbsp;due&nbsp;Thu&nbsp;11/5&nbsp;10:15&nbsp;AM** | 🟢 8 | Next Thu 11/5 9:15 AM per AJ 10/18 (Dr. Ayesh moved to 11/5). |
 | **C.H.**<br>On&nbsp;hold | GRAFIX&nbsp;5x5 · Weekly · Dr.&nbsp;Bach | 🟢 0 | ON HOLD 10/6: not on Dr. Bach's 10/7 schedule and no follow-up booked. 100% approved for GRAFIX (was set to start 5x5 on 10/7). |
 | **D.F.**<br>On&nbsp;hold<br>🔴&nbsp;No&nbsp;follow-up | GRAFIX&nbsp;5x5 · Weekly · Dr.&nbsp;Luetkehans<br>**Was&nbsp;due&nbsp;Thu&nbsp;11/12&nbsp;1:00&nbsp;PM** | 🟢 6 | 🔴 Verify: Assumed weekly (AJ 11/6): Thu 11/12 1:00 PM<br>Back on AJ's calendar Thu 11/5 2:00 PM (A7, GRAFIX 5x5 or 3x4; checked 11/2) — verify with the office. Was on hold 10/29. A4 Thu 10/22: 5x5 from the Good Sam shelf (stayed on 5x5, did not move down to 3x4). A3 10/8: 5x5 (Good Sam ordered it on PO006001505). Stravix on 9/10. |
