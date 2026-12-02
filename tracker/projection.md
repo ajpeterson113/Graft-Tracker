@@ -2,7 +2,7 @@
 
 # P12 projection
 
-**BIOT Chicago West** · P12 · day 2 of 24 · updated Tue 12/1, 9:39 PM CT
+**BIOT Chicago West** · P12 · day 2 of 24 · updated Tue 12/1, 11:05 PM CT
 
 | [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;32](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | <ins>**📈&nbsp;Projection**</ins> | [📦&nbsp;Stock](../tracker/stock.md) | [👥&nbsp;Patients](../Patients.md) | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
@@ -11,19 +11,19 @@
 |  | Upside | Downside |
 | :-- | --: | --: |
 | Sold so far (December tab) | \$34,217 | \$34,217 |
-| \+ Projected Grafix, net of WCC stock | \$36,375 | \$24,096 |
+| \+ Projected Grafix, net of WCC stock | \$36,375 | \$28,596 |
 | \+ Upcoming Stravix | \$10,249 | \$6,496 |
 | \+ Potential new starts | \$11,544 | \$5,737 |
 | \+ OASIS reorders (estimated) | \$17,989 | \$10,151 |
-| **P12 forecast** | **\$110,373** | **\$80,697** |
+| **P12 forecast** | **\$110,373** | **\$85,197** |
 | P12 target | \$118,694 | \$118,694 |
-| % of target | 93% | 68% |
-| Gap to target | \$8,321 | \$37,997 |
-| **Projected commission** | **\$7,726** | **\$5,649** |
+| % of target | 93% | 72% |
+| Gap to target | \$8,321 | \$33,497 |
+| **Projected commission** | **\$7,726** | **\$5,964** |
 
 
 > [!NOTE]
-> Hitting target pays 10% on everything. Closing the \$37,997 downside gap adds about **\$6,221** in commission.
+> Hitting target pays 10% on everything. Closing the \$33,497 downside gap adds about **\$5,906** in commission.
 
 
 <sub>Scheduled visits this week count until they're filed; once a visit is in December sales it isn't projected again. Upside = current plan; a patient never goes back up a size once they move down. Downside: sizes &gt;16mm with more than 4 applications drop one size from next week; 16mm with more than 4 applications have one last application; Dr. Bach patients start next week, every 2 weeks. Projected from 11/30.</sub>
@@ -39,7 +39,7 @@
 | [St. Alexius](#st-alexius) | \$4,938 | \$2,469 | \$1,553 | **\$7,407** | **\$6,491** |
 | [Romano Lombard](#romano-lombard) | \$2,945 | \$4,275 | \$4,275 | **\$7,220** | **\$7,220** |
 | [NW Suburban F&A](#nw-suburban-f-a) | \$190 | \$5,651 | \$2,552 | **\$5,841** | **\$2,742** |
-| [St. Joseph Elgin](#st-joseph-elgin) | \$1,650 | \$3,347 | -\$1,800 | **\$4,997** | **-\$150** |
+| [St. Joseph Elgin](#st-joseph-elgin) | \$1,650 | \$3,347 | \$2,700 | **\$4,997** | **\$4,350** |
 | [Alexian Ambulatory](#x) | \$4,938 | \$0 | \$0 | **\$4,938** | **\$4,938** |
 | [Hoffman Surgery Ctr](#hoffman-surgery-ctr) | — | \$2,469 | \$1,553 | **\$2,469** | **\$1,553** |
 | [Elmhurst](#elmhurst) | \$1,767 | \$0 | \$0 | **\$1,767** | **\$1,767** |
@@ -48,7 +48,7 @@
 | [Suburban F&A](#suburban-f-a) | \$190 | \$0 | \$0 | **\$190** | **\$190** |
 | GlenOaks | — | — | — | — | — |
 | Alexian Main OR | — | — | — | — | — |
-| **Total** | **\$34,217** | **\$76,157** | **\$46,480** | **\$110,373** | **\$80,697** |
+| **Total** | **\$34,217** | **\$76,157** | **\$50,980** | **\$110,373** | **\$85,197** |
 
 
 ## Account by account
@@ -213,7 +213,7 @@ Sold so far: **\$190** · 1 case
 </details>
 
 <a name="st-joseph-elgin"></a>
-<details><summary><b>St. Joseph Elgin</b> · upside &#36;4,997 · downside -&#36;150</summary>
+<details><summary><b>St. Joseph Elgin</b> · upside &#36;4,997 · downside &#36;4,350</summary>
 
 Sold so far: **\$1,650** · 1 case
 
@@ -221,7 +221,7 @@ Sold so far: **\$1,650** · 1 case
 
 | Who | Plan | Upside | Downside | Note |
 | :-- | :-- | --: | --: | :-- |
-| **P.H. · Veronica Pappas** | 3x3 · Weekly · 5 visits → 2x3 | \$5,578 | \$0 | P12 (11/28): next visit and A# from the Chi West Patients app; projected weekly from it through 12/31. |
+| **P.H. · Veronica Pappas** | 3x3 · Weekly · 5 visits → 2x3 | \$5,578 | \$4,500 | P12 (11/28): next visit and A# from the Chi West Patients app; projected weekly from it through 12/31. |
 | **M.B. · Veronica Pappas** | DONE (AJ 12/1, Chi West): not grafted Tue 12/1, wasn't progressing with Grafix, status Done, total applications 4, so nothing projected (units/visit set to 0). | — | — |   |
 
 **Less Good Sam WCC stock already sold**
@@ -321,7 +321,7 @@ Sold so far: **\$190** · 1 case
 
 | Type | Lines | Upside | Downside |
 | :-- | --: | --: | --: |
-| Weekly and biweekly patients | 33 | \$43,924 | \$31,215 |
+| Weekly and biweekly patients | 33 | \$43,924 | \$35,715 |
 | Less Good Sam WCC stock already sold | 8 | -\$7,550 | -\$7,119 |
 | Upcoming Stravix | 6 | \$10,249 | \$6,496 |
 | Potential new starts | 15 | \$11,544 | \$5,737 |
