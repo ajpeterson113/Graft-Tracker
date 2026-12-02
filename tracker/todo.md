@@ -2,14 +2,14 @@
 
 # To do
 
-**BIOT Chicago West** · P12 · day 3 of 24 · updated Wed 12/2, 7:36 AM CT
+**BIOT Chicago West** · P12 · day 3 of 24 · updated Wed 12/2, 8:00 AM CT
 
 | [🏠&nbsp;Home](../README.md) | <ins>**✅&nbsp;To&nbsp;do&nbsp;·&nbsp;33**</ins> | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | [👥&nbsp;Patients](../Patients.md) | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 
 
 <a name="ready"></a>
-## 🟢 Submit to SFDC · 13 · \$8,049
+## 🟢 Submit to SFDC · 14 · \$9,189
 
 Case sheet and PO matched. Submit, then tap **Submitted** in Chi West (or tell Claude).
 
@@ -17,6 +17,7 @@ Case sheet and PO matched. Submit, then tap **Submitted** in Chi West (or tell C
 | :-- | :-- | :-- | :-- | :-- | --: |
 | 11/20 | [M.C.](../case-sheets/mc-1120.md) | Alexian Ambulatory · Lucas | Stravix 3x6 | 660040000288908 | \$2,469 |
 | 11/23 | [C.B.](../case-sheets/cb-1123.md) | Alexian WCC · Goldkind | Grafix 16mm | 660040000288878 | \$360 |
+| 11/24 | [D.S.](../case-sheets/ds-1124.md) | Alexian WCC · Joshi | Grafix 3x4 | 660040000288879 | \$1,140 |
 | 11/24 | [J.L.](../case-sheets/jl-1124.md) | Alexian WCC · Lucas | Grafix 16mm | 660040000288880 | \$360 |
 | 11/24 | [O.O.](../case-sheets/oo-1124.md) | Alexian WCC · Vedantham | Grafix 16mm | 660040000288882 | \$360 |
 | 11/24 | [D.K.](../case-sheets/dk-1124.md) | Alexian WCC · Lucas | Grafix 16mm | 660040000288881 | \$360 |
@@ -99,7 +100,7 @@ Upload an SFDC report in the app and Claude marks what shows up.
 | 12/10 | M.A. | NW Suburban F&A · Goldkind | Grafix 16mm | MA121026 | \$190 |
 
 <a name="look"></a>
-## 🔴 Needs a look · 6
+## 🔴 Needs a look · 5
 
 | Date | Pt | Account | Graft | Why |
 | :-- | :-- | :-- | :-- | :-- |
@@ -107,23 +108,13 @@ Upload an SFDC report in the app and Claude marks what shows up.
 | 10/7 | [M.W.](../case-sheets/mw-1007.md) | Romano Lombard · Rojas | Grafix 16mm | Account not set up in SFDC yet · can't submit PO MW100726 |
 | 11/4 | [S.G.](../case-sheets/sg-1104.md) | Romano Lombard · Rojas | Grafix 3x3 | Account not set up in SFDC yet · can't submit PO SG110426 |
 | 11/17 | [M.L.](../case-sheets/ml-1117.md) | Alexian WCC · Joshi | Grafix 16mm | PO match: Not certain |
-| 11/24 | D.S. | Alexian WCC · Joshi | Grafix 3x4 | Status unclear, open to check |
 | 12/2 | — | St. Alexius | Stravix 2x4 | PO match: Not certain |
-
-<a name="sheets"></a>
-## ⏳ Case sheets to come · 1
-
-Sale orders already billed. Add the case sheet after the visit so the lot/SN gets filed.
-
-| Date | Pt | Account | Graft | PO | Visit |
-| :-- | :-- | :-- | :-- | :-- | :-- |
-| 11/24 | D.S. | Alexian WCC · Joshi | Grafix 3x4 | …288879 | Seen Tue 11/24 |
 
 <a name="stock"></a>
 ## 📦 Stock · 3
 
 > [!CAUTION]
-> - **Grafix 3x4: 2 expire 12/18/26** · 1 patient(s) on it · \$4,560 of consignment · [Alexian WCC](stock.md#alexian)
+> - **Grafix 3x4: 1 expire 12/18/26** · 1 patient(s) on it · \$3,420 of consignment · [Alexian WCC](stock.md#alexian)
 
 > [!WARNING]
 > - **Stravix 3x6: 4 on the shelf (target 8)** · [St. Alexius OR](stock.md#stalexius)
