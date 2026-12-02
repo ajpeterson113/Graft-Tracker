@@ -78,6 +78,8 @@ The Chi West Schedule page (https://claude.ai/artifact/5V9C5K8zikma7b7AUjAoFz, v
 
 AJ 12/1: this file and tools/chiwest_HOWTO.md are the one home for his standing rules. The old "Graft Tracker" Project memory (Graft Tracker + Preferences) was merged into the section below on 12/1, and where it differed from a rule above, the rule above (the newer one) was kept. A new standing rule is saved here in the same turn, never only in a chat or a memory. The "Graft Tracker Rules Sync" task copies this file into the Graft Tracker app's db doc rules/current every morning for the scheduled tasks; never edit that doc by hand.
 
+Rules pull requests (AJ 12/1): when a new standing rule needs to join the rest, Claude merges its pull request itself, without asking, once it is clean (no conflict, no failing check). This covers pull requests that only change this file or tools/chiwest_HOWTO.md. A pull request that touches tracker data, the apps or scripts still follows the usual rules.
+
 Every turn, before anything else, check everything that can be waiting (AJ 12/1) and apply it:
 - Chi West: `actions` and `uploads` with status "new".
 - Graft Tracker app: `actions` (his Submitted / In SFDC taps and notes) and `uploads` with status "new".
@@ -101,7 +103,7 @@ Rules above this section win where they differ. Patient initials only, as everyw
 - Every case has a link to its case sheet image (never images embedded in the Excel). Each case sheet shows the PO(s) it goes with (for a switched / billing-issue case, the PO used in SFDC); once a case has a PO its banner must not still say "No PO".
 - Case sheets Claude makes: the actual sticker photos, never typed copies, unless there is no sticker or the photo is too blurry. Multi-graft sheets follow AJ's binder style: stickers large across the middle of the table, date once, "Each:" and "Total:" in the Unit Price column, no typed lot/SN.
 - The application number on a case sheet comes from the patient list: the newest sheet gets the list's count, earlier sheets count back from it, each new sheet gets the next number. OR cases carry no application number.
-- OASIS orders go in the tracker so the month total is full sales. OASIS is bought by the box and contract prices are per box: Wound Matrix 10 sheets, Burn Matrix and Ultra 5 sheets, XL 1. A shipping-report quantity equal to a box's sheet count is one box; ask when a quantity could be read either way. OASIS has one number per box, so every sheet from a box carries it. An OASIS box ordered on a PO (ship order) posts to SFDC on its own the next day: Submitted (pending SFDC), nothing to submit (AJ 10/29).
+- OASIS orders go in the tracker so the month total is full sales. OASIS is bought by the box and contract prices are per box. Sheets per box (AJ 12/1): every size of OASIS Wound has 10 sheets per box, every size of OASIS Burn has 5, and every size of OASIS Ultra has 5; the size never changes the count. OASIS XL is 1 sheet per box and OASIS MICRO is 1 bottle (chart below). A shipping-report quantity equal to a box's sheet count is one box; ask when a quantity could be read either way. OASIS has one number per box, so every sheet from a box carries it. An OASIS box ordered on a PO (ship order) posts to SFDC on its own the next day: Submitted (pending SFDC), nothing to submit (AJ 10/29).
 - Advocate Good Samaritan wound care orders on its own POs: no case sheets there, only POs. Its Grafix shipments are WCC stock and count as sales when shipped; the Projections "WCC stock" section offsets the visits that stock covers so nothing is counted twice.
 - Ascension Saint Alexius bill & replace orders reach SFDC on their own, and SFDC can show a different (replacement) Stravix serial than the case sheet: keep the case sheet's serial, it is not a billing error.
 - WFNU = "Waiting For Notification of Use": product left at a clinic without a PO. It is billed only if used, so it is not a sale until then.
@@ -115,6 +117,27 @@ Rules above this section win where they differ. Patient initials only, as everyw
 - P12 tissue target: $118,694 (AJ 11/30).
 - Month pace in the apps: shipping day X of Y and % of the month complete (from the company's shipping-day count), with % to target under it; keep the line small.
 - AJ does not want a two-way GitHub sync: he never uploads laptop edits, he tells Claude when something was submitted.
+
+### OASIS ordering chart (AJ 12/1: the S+N product sheet, it never changes)
+
+| Product | Size | Box quantity | Product code |
+|---|---|---|---|
+| OASIS Wound Matrix (1 layer) | 3 x 3.5 cm fenestrated | 10 sheets | 8213-1000-33 |
+| OASIS Wound Matrix (1 layer) | 3 x 7 cm fenestrated | 10 sheets | 8213-1000-37 |
+| OASIS Burn Matrix (2 layers) | 3 x 3.5 cm fenestrated | 5 sheets | 8213-3000-16 |
+| OASIS Burn Matrix (2 layers) | 3 x 7 cm fenestrated | 5 sheets | 8213-3000-18 |
+| OASIS Burn Matrix (2 layers) | 5 x 7 cm meshed | 5 sheets | 8213-3000-13 |
+| OASIS Burn Matrix (2 layers) | 7 x 10 cm meshed | 5 sheets | 8213-3000-09 |
+| OASIS Burn Matrix (2 layers) | 7 x 20 cm meshed | 5 sheets | 8213-3000-11 |
+| OASIS ULTRA Tri-Layer Matrix (3 layers) | 3 x 3.5 cm fenestrated | 5 sheets | 8213-0000-16 |
+| OASIS ULTRA Tri-Layer Matrix (3 layers) | 3 x 7 cm fenestrated | 5 sheets | 8213-0000-18 |
+| OASIS ULTRA Tri-Layer Matrix (3 layers) | 5 x 7 cm meshed | 5 sheets | 8213-0000-13 |
+| OASIS ULTRA Tri-Layer Matrix (3 layers) | 7 x 10 cm meshed | 5 sheets | 8213-0000-09 |
+| OASIS ULTRA Tri-Layer Matrix (3 layers) | 7 x 20 cm meshed | 5 sheets | 8213-0000-11 |
+| OASIS XL Matrix | 20 x 30 cm perforated | 1 sheet | 8213-3000-20 |
+| OASIS MICRO 200mg | covers approx. 35 cm2 | 1 bottle | C-ECM-PWD-200MG |
+| OASIS MICRO 500mg | covers approx. 85 cm2 | 1 bottle | C-ECM-PWD-500MG |
+| OASIS MICRO 1000mg | covers approx. 170 cm2 | 1 bottle | C-ECM-PWD-1000MG |
 
 ### Projections
 - Current sales = the whole current month tab. Wound care / office patients are projected weekly (current size price x weeks left in the period); OR cases count once. Application counts are as of the current week, and projected applications start the following week through period end. This week's scheduled visits count until they are filed; projections should match how the month will really end.
