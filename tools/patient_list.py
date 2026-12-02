@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
-"""Build the patient list Excel (Chi_West_Patient_List.xlsx) from the Chi West Patients app.
+"""Build the patient list Excel (Chi_West_Patient_List.xlsx) from Chi West's patient records.
 
     python3 -I tools/patient_list.py PDB OUT.xlsx [--today YYYY-MM-DD]
                                      [--to-order TO_ORDER.json | --prev OLD.xlsx]
 
-PDB      ArtifactData export of the Patients app (collection `patients`, out_dir=PDB),
+PDB      ArtifactData export of Chi West's `patients` collection (out_dir=PDB),
          so the patients are PDB/patients/*.json.
 OUT      The workbook to write (Chi_West_Patient_List_<date>.xlsx, then copied to the
          repo's fixed path Chi_West_Patient_List.xlsx).

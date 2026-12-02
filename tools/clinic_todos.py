@@ -1,5 +1,8 @@
 #!/usr/bin/env python3
-"""Clinic to-dos for the Chi West Patients app: stock alerts and what to order, per account.
+"""RETIRED 12/2/2026 with the Chi West Patients app (AJ 12/1): Chi West shows stock alerts and what to order from its
+own data/stock doc, so nothing runs this any more. Kept for reference.
+
+Clinic to-dos for the Chi West Patients app: stock alerts and what to order, per account.
 
 The Patients app's schedule (By clinic view) has a "To do" button on each clinic. It lists that
 clinic's pending IVRs and follow-ups to verify (from the app's own patients) plus the stock and
