@@ -2,13 +2,13 @@
 
 # Patient to-do
 
-**BIOT Chicago West** · 136 patients · updated Wed 12/2, 4:35 PM CT
+**BIOT Chicago West** · 136 patients · updated Wed 12/2, 5:11 PM CT
 
 | [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;35](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | <ins>**👥&nbsp;Patients**</ins> | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 
 
-| [👥&nbsp;All&nbsp;patients&nbsp;·&nbsp;136](../Patients.md) | [📅&nbsp;This&nbsp;week](../patients/week.md) | <ins>**✅&nbsp;To&nbsp;do&nbsp;·&nbsp;22**</ins> |
+| [👥&nbsp;All&nbsp;patients&nbsp;·&nbsp;136](../Patients.md) | [📅&nbsp;This&nbsp;week](../patients/week.md) | <ins>**✅&nbsp;To&nbsp;do&nbsp;·&nbsp;23**</ins> |
 |:-:|:-:|:-:|
 
 [Grafting 36](../patients/grafting.md) · [Potential New Start 3](../patients/potential-new-start.md) · [Pending 1](../patients/pending.md) · [Potential IVR 0](../patients/potential-ivr.md) · [On hold 14](../patients/on-hold.md) · [OR 45](../patients/or.md) · [Done 30](../patients/done.md) · [Denied 7](../patients/denied.md)
@@ -35,7 +35,7 @@
 
 <a name="nofu"></a>
 
-## 🔴 No Follow-Up · 10
+## 🔴 No Follow-Up · 11
 
 | Patient | Clinic | Graft | Why |
 | :-- | :-- | :-- | :-- |
@@ -47,6 +47,7 @@
 | **P.M.** | NW Suburban F&A · Adelstein | OASIS Wound 3x3.5 | Verify: Assumed for the following week (AJ 11/30): Mon 12/7 11:45 AM · usually Mon |
 | **J.D.** | NW Suburban F&A · Hussain | GRAFIX 3x4 | Verify: Assumed for the following week (AJ 11/30): Mon 12/7 11:00 AM · usually Mon |
 | **R.E.** | NW Suburban F&A · Hussain | OASIS Ultra 3x3.5 | Verify: Assumed for the following week (AJ 11/30): Mon 12/7 10:30 AM · usually Mon |
+| **J.D.** | St. Joseph Elgin · Bhagat | GRAFIX 2x 5x5 + 3x4 + 2x3 | Verify: Starting next week (AJ 12/2); assumed Thu 12/10 2:30 PM · usually Thu |
 | **P.H.** | St. Joseph Elgin · Veronica Pappas | GRAFIX 3x3 | Verify: Assumed weekly (AJ 11/6): Tue 12/8 9:15 AM · usually Tue |
 | **S.G.** | Romano Lombard · Rojas | GRAFIX 3x3 | Verify: Assumed weekly (AJ 11/6): Wed 12/9 9:30 AM · usually Wed |
 
@@ -58,7 +59,7 @@
 | :-- | :-- | :-- | :-- |
 | **S.M.** | Alexian WCC · Goldkind | GRAFIX 16mm suggested | A1 Mon 12/7 1:30 PM |
 | **C.S.** | Alexian WCC · Lucas | GRAFIX 3x3 suggested | A1 Fri 12/4 12:30 PM |
-| **J.D.** | St. Joseph Elgin · Bhagat | GRAFIX 2x 5x5 + 3x4 + 2x3 suggested | A1 Thu 12/3 2:30 PM |
+| **J.D.** | St. Joseph Elgin · Bhagat | GRAFIX 2x 5x5 + 3x4 + 2x3 suggested | A1 Thu 12/10 2:30 PM |
 
 <a name="pending"></a>
 
