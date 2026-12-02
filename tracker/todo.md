@@ -2,9 +2,9 @@
 
 # To do
 
-**BIOT Chicago West** · P12 · day 3 of 24 · updated Wed 12/2, 6:50 AM CT
+**BIOT Chicago West** · P12 · day 3 of 24 · updated Wed 12/2, 7:35 AM CT
 
-| [🏠&nbsp;Home](../README.md) | <ins>**✅&nbsp;To&nbsp;do&nbsp;·&nbsp;32**</ins> | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | [👥&nbsp;Patients](../Patients.md) | [🎯&nbsp;Targets](../Prospects.md) |
+| [🏠&nbsp;Home](../README.md) | <ins>**✅&nbsp;To&nbsp;do&nbsp;·&nbsp;33**</ins> | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | [👥&nbsp;Patients](../Patients.md) | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 
 
@@ -98,7 +98,7 @@ Upload an SFDC report in the app and Claude marks what shows up.
 | 12/10 | M.A. | NW Suburban F&A · Goldkind | Grafix 16mm | MA121026 | \$190 |
 
 <a name="look"></a>
-## 🔴 Needs a look · 5
+## 🔴 Needs a look · 6
 
 | Date | Pt | Account | Graft | Why |
 | :-- | :-- | :-- | :-- | :-- |
@@ -107,6 +107,7 @@ Upload an SFDC report in the app and Claude marks what shows up.
 | 11/4 | [S.G.](../case-sheets/sg-1104.md) | Romano Lombard · Rojas | Grafix 3x3 | Account not set up in SFDC yet · can't submit PO SG110426 |
 | 11/17 | [M.L.](../case-sheets/ml-1117.md) | Alexian WCC · Joshi | Grafix 16mm | PO match: Not certain |
 | 11/24 | D.S. | Alexian WCC · Joshi | Grafix 3x4 | Status unclear, open to check |
+| 12/2 | — | St. Alexius | Stravix 2x4 | PO match: Not certain |
 
 <a name="sheets"></a>
 ## ⏳ Case sheets to come · 1

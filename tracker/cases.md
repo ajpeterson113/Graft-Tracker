@@ -2,9 +2,9 @@
 
 # Cases
 
-**BIOT Chicago West** · P12 · day 3 of 24 · updated Wed 12/2, 6:50 AM CT
+**BIOT Chicago West** · P12 · day 3 of 24 · updated Wed 12/2, 7:35 AM CT
 
-| [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;32](../tracker/todo.md) | <ins>**📋&nbsp;Cases**</ins> | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | [👥&nbsp;Patients](../Patients.md) | [🎯&nbsp;Targets](../Prospects.md) |
+| [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;33](../tracker/todo.md) | <ins>**📋&nbsp;Cases**</ins> | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | [👥&nbsp;Patients](../Patients.md) | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 
 
@@ -13,10 +13,11 @@
 <a name="2026-12"></a>
 ## P12 · December
 
-**37 entries · \$34,217** · 🟢 13 Ready · 🟡 14 Needs PO · 🔵 5 Submitted · 🔴 5 Check
+**38 entries · \$35,770** · 🟢 13 Ready · 🟡 14 Needs PO · 🔵 5 Submitted · 🔴 6 Check
 
 | Date | Case | Amount | Status |
 | :-- | :-- | --: | :-- |
+| **12/2** | **Stravix 2x4** · St. Alexius<br>PO 660080000216106<details><summary><sub>Notes</sub></summary>PO came before the case sheet. PO 660080000216106 (Ascension St. Alexius Medical Center, dated 12/2/26, ship to the St. Alexius OR; PO screenshot from AJ 12/2): 1 x PS61024 Stravix 2x4, \$1,553.10 (St. Alexius 2x4 rate), 'Consigned Item', Serial 24001, attn Derek Palka, contract SMITH-0131401.DP. The PO gives no lot, patient, surgeon or date of service, and no St. Alexius 2x4 case is logged, so no case is matched yet: the date shown is the PO date, not the case date. Likely unit: LYU-260718\_24001 (exp 3/16/28), the only Stravix 2x4 with serial 24001 on the St. Alexius OR shelf (11/12 count); not confirmed. Type: the PO says consigned, which points to bill only (no replacement); not confirmed (the shelf list has that unit as 'order not on file'). Needs the implant record / case sheet (lot, initials, surgeon, case date) before it can be matched and submitted.</details> | \$1,553.10 | 🔴&nbsp;Check |
 | **12/1** | [**D.S.**](../case-sheets/ds-1201.md) 📄 · Alexian WCC · Joshi<br>Grafix 3x4 · PO 660040000288887 · LYA-250008\_34012<details><summary><sub>Notes</sub></summary>App #7, Tue 12/1 9:15 AM, Dr. Joshi: Grafix 3x4 LYA-250008\_34012 (exp 12/18/26) from the Alexian WCC shelf, \$1,140 (Alexian 3x4 rate; case sheet \$1,140). AJ's Grafted tap and case sheet photo from Chi West 12/1. Bill-only PO in (Alexian ID 0003081837, same as A1-A6). PO 660040000288887 (Ascension bill only, dated 12/1; patient ID 0003081837, DOS 12/1, Dr. Poonam Joshi, PS13034 3x4 \$1,140.00): matched by patient ID and date of service. PO screenshot from AJ 12/1 5:50 PM, ready to submit.</details> | \$1,140 | 🟢&nbsp;Ready |
 |   | [**D.K.**](../case-sheets/dk-1201.md) 📄 · Alexian WCC · Lucas<br>Grafix 16mm · PO 660040000288889 · LYA-260346\_16009<details><summary><sub>Notes</sub></summary>App #6, Tue 12/1 12:05 PM, Dr. Lucas: Grafix 16mm LYA-260346\_16009 (exp 3/20/28) from the Alexian WCC shelf, \$360 (Alexian 16mm rate). AJ's Grafted tap and application log sticker photo from Chi West 12/1. Unit isn't on the Stock tab's shelf list (newer restock). Bill-only PO in (Alexian ID 0003096605, same as A3-A5). PO 660040000288889 (Ascension bill only, dated 12/1; patient ID 0003096605, DOS 12/1, Dr. Paul Lucas, PS13016 16mm \$360.00): matched by patient ID and date of service. PO screenshot from AJ 12/1 5:50 PM, ready to submit.</details> | \$360 | 🟢&nbsp;Ready |
 |   | [**O.O.**](../case-sheets/oo-1201.md) 📄 · Alexian WCC · Vedantham<br>Grafix 16mm · PO 660040000288907 · LYA-260346\_16003<details><summary><sub>Notes</sub></summary>App #7, Tue 12/1 12:50 PM, Dr. Vedantham: Grafix 16mm LYA-260346\_16003 (exp 3/20/28) from the Alexian WCC shelf, \$360 (Alexian 16mm rate; case sheet \$360). AJ's Grafted tap and case sheet photo from Chi West 12/1. Unit isn't on the Stock tab's shelf list (newer restock). Bill-only PO in (Alexian ID 0003052679, same as A4-A6). PO 660040000288907 (Ascension bill only, dated 12/1; patient ID 0003052679, DOS 12/1, Dr. Ananth Vedantham, PS13016 16mm at \$360.00): matched by patient ID and date of service. PO screenshot from AJ 12/1 9:36 PM, ready to submit.</details> | \$360 | 🟢&nbsp;Ready |
