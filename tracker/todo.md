@@ -2,7 +2,7 @@
 
 # To do
 
-**BIOT Chicago West** · P12 · day 3 of 24 · updated Wed 12/2, 7:35 AM CT
+**BIOT Chicago West** · P12 · day 3 of 24 · updated Wed 12/2, 7:36 AM CT
 
 | [🏠&nbsp;Home](../README.md) | <ins>**✅&nbsp;To&nbsp;do&nbsp;·&nbsp;33**</ins> | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | [👥&nbsp;Patients](../Patients.md) | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
@@ -59,7 +59,7 @@ Not in the sales number, quota, commission or projection (AJ 11/24). Listed so t
 | 11/27 | [M.C.](../case-sheets/mc-1127.md) | Alexian Ambulatory · Lucas | Stravix 3x6 | 🟠 5 days |   | \$2,469 |
 
 <a name="submitted"></a>
-## 🔵 Submitted, not in SFDC yet · 31 · \$58,190
+## 🔵 Submitted, not in SFDC yet · 32 · \$59,743
 
 Upload an SFDC report in the app and Claude marks what shows up.
 
@@ -93,6 +93,7 @@ Upload an SFDC report in the app and Claude marks what shows up.
 | 12/1 | — | Sherman | Grafix 16mm | PO006307706 | \$425.50 |
 | 12/1 | — | Alexian WCC | OASIS Wound 3x7 · 10 sheets = 1 box | …288877 | \$2,206.20 |
 | 12/2 | D.R. | NW Suburban F&A · Goldkind | Grafix 3x3 | DR120226 | \$855 |
+| 12/2 | — | St. Alexius | Stravix 2x4 | …216106 | \$1,553.10 |
 | 12/3 | M.A. | NW Suburban F&A · Goldkind | Grafix 16mm | MA120326 | \$190 |
 | 12/9 | D.R. | NW Suburban F&A · Goldkind | Grafix 3x3 | DR120926 | \$855 |
 | 12/10 | M.A. | NW Suburban F&A · Goldkind | Grafix 16mm | MA121026 | \$190 |
