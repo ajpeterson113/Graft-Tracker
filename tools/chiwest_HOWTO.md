@@ -64,6 +64,10 @@ REPO = a fresh clone of this repo on main. Use new, empty folders for CW, DB, OU
 
 When nothing at all changed (no taps, no uploads, no date-driven change), steps 4 to 8 still run on the morning update (dates move pace and projections) but the GitHub push is skipped when no file changed.
 
+### Light run
+
+A scheduled run that finds nothing waiting in steps 1 to 3, and is not the 6:47 AM run, is a light run: steps 1 and 2, the roll-forward part of step 5 when a visit date has passed, then steps 6 and 7. It skips the tracker (step 4), GitHub (step 8) and the Excel (step 9). For step 6 it uses the exported build as it stands: `--gt DB` and `DB/meta/assets.json` in place of OUT, and `--patients REPO/Chi_West_Patient_List.xlsx` when the patient list was not rebuilt. When the rebuild gives exactly what Chi West already shows, write nothing and leave the Schedule page as it is.
+
 ## Email inbox and action items
 
 AJ forwards emails to his +grafts address. The Graft Inbox script in his Gmail (`tools/graft_inbox`) copies each one into this repo as `inbox/email/<date>-<subject>/` (email.md with the sender, date and text, email.html, attachments). On every refresh, and whenever AJ says "check the inbox":
