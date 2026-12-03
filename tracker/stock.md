@@ -2,7 +2,7 @@
 
 # Stock
 
-**BIOT Chicago West** · P12 · day 4 of 24 · updated Thu 12/3, 10:44 AM CT
+**BIOT Chicago West** · P12 · day 4 of 24 · updated Thu 12/3, 10:48 AM CT
 
 | [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;35](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | <ins>**📦&nbsp;Stock**</ins> | [👥&nbsp;Patients](../Patients.md) | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
@@ -240,17 +240,17 @@ OASIS is counted in sheets and bought by the box, so update Sheets left when you
 
 ## Good Sam WCC
 
-**Clinic stock (already sold)** · 14 grafts · 2 OASIS sheets
+**Clinic stock (already sold)** · 10 grafts · 2 OASIS sheets
 
 | Size | On hand | Status | Use and dates |
 | :-- | --: | :-- | :-- |
-| **5x5**<br>Grafix | **0** | — | 2 projected use through 12/31 · PO006025726 (10/9) + PO006063828 (10/16) + PO006102148 (10/23) + PO006130658 (10/29) + PO006180799 (11/6) + PO006220787 (11/16)<br><sub>12/3: K.P. used 1 x 5x5 (LYA-260467\_55003, shipped on PO006220787), so units in stock 1 -&gt; 0. Still needs a current Good Sam shelf count \| SFDC 11/24: PO006220…</sub> |
-| **16mm**<br>Grafix | **7** | — | 10 projected use through 12/31 · PO005986967 + PO006025726 + PO006063828 + PO006102148 + PO006130658 + PO006180799 (11/6) + PO006220787 (11/16) + PO006257655 (11/20) + PO006300784 (12/1)<br><sub>12/1: PO006300784 shipped 3 x 16mm, in December sales (already sold), so units in stock 4 -&gt; 7. Still needs a current Good Sam shelf count \| SFDC 11/24: PO0062…</sub> |
-| **3x4**<br>Grafix | **4** | — | 0 projected use through 12/31 · PO005986967 + earlier + PO006102148 (10/23) + PO006220787 (11/16) + PO006300784 (12/1)<br><sub>12/1: PO006300784 shipped 1 x 3x4, in December sales (already sold), so units in stock 3 -&gt; 4. Still needs a current Good Sam shelf count \| SFDC 11/24: PO00622…</sub> |
-| **2x3**<br>Grafix | **1** | — | 0 projected use through 12/31 · PO006130658 (10/29)<br><sub>11/5 shelf photo before today's grafts: 2 x 5x5, 5 x 3x4, 3 x 16mm (W.K.'s LYA-260268\_16013 wasn't in it), 1 x 2x3, 1 x 1.5x2.</sub> |
-| **1.5x2**<br>Grafix | **2** | — | 7 projected use through 12/31 · PO006130658 (10/29) + PO006180799 (11/6) + PO006220787 (11/16) + PO006300784 (12/1)<br><sub>12/3: C.B. used 1 x 1.5x2 (LYA-260077\_15018), so units in stock 3 -&gt; 2. Still needs a current Good Sam shelf count \| 12/1: PO006300784 shipped 2 x 1.5x2, in De…</sub> |
+| **5x5**<br>Grafix | **1** | — | 2 projected use through 12/31 · PO006025726 (10/9) + PO006063828 (10/16) + PO006102148 (10/23) + PO006130658 (10/29) + PO006180799 (11/6) + PO006220787 (11/16)<br><sub>AJ's Good Sam shelf count Thu 12/3 10:38 AM (3 photos, taken after K.P.'s 5x5 and C.B.'s 1.5x2 came off): 1 x 5x5 on the shelf (LYA-260420\_55003).</sub> |
+| **16mm**<br>Grafix | **3** | — | 10 projected use through 12/31 · PO005986967 + PO006025726 + PO006063828 + PO006102148 + PO006130658 + PO006180799 (11/6) + PO006220787 (11/16) + PO006257655 (11/20) + PO006300784 (12/1)<br><sub>AJ's Good Sam shelf count Thu 12/3 10:38 AM (3 photos, taken after K.P.'s 5x5 and C.B.'s 1.5x2 came off): 3 x 16mm on the shelf (LYA-260259\_16020, \_16022, \_160…</sub> |
+| **3x4**<br>Grafix | **4** | — | 0 projected use through 12/31 · PO005986967 + earlier + PO006102148 (10/23) + PO006220787 (11/16) + PO006300784 (12/1)<br><sub>AJ's Good Sam shelf count Thu 12/3 10:38 AM (3 photos, taken after K.P.'s 5x5 and C.B.'s 1.5x2 came off): 4 x 3x4 on the shelf (LYA-250329\_34022, LYA-250353\_34…</sub> |
+| **2x3**<br>Grafix | **1** | — | 0 projected use through 12/31 · PO006130658 (10/29)<br><sub>AJ's Good Sam shelf count Thu 12/3 10:38 AM (3 photos, taken after K.P.'s 5x5 and C.B.'s 1.5x2 came off): 1 x 2x3 on the shelf (LYA-260077\_23013, the same unit…</sub> |
+| **1.5x2**<br>Grafix | **1** | — | 7 projected use through 12/31 · PO006130658 (10/29) + PO006180799 (11/6) + PO006220787 (11/16) + PO006300784 (12/1)<br><sub>AJ's Good Sam shelf count Thu 12/3 10:38 AM (3 photos, taken after K.P.'s 5x5 and C.B.'s 1.5x2 came off): 1 x 1.5x2 on the shelf (LYA-260159\_15015), after C.B.…</sub> |
 | **3x3.5**<br>OASIS&nbsp;Wound | **1** sheet | — | box of 10<br><sub>P12: no Wound 3x3.5 box projected at Good Sam (L.J. is on Ultra 7x10, nobody on Wound 3x3.5) \| P11: no OASIS Wound 3x3.5 box projected.</sub> |
-| **7x10 meshed**<br>OASIS&nbsp;Ultra | **1** sheet | Order 2 box (upside) | 2/wk · box of 5<br><sub>AJ 12/2: 1 OASIS Ultra 7x10 left on the Good Sam WCC shelf after L.J.'s A5 Wed 12/2, so Good Sam has to reorder for next week.</sub> |
+| **7x10 meshed**<br>OASIS&nbsp;Ultra | **1** sheet | Order 2 box (upside) | 2/wk · box of 5<br><sub>AJ 12/3 10:38 AM shelf count: still 1 OASIS Ultra 7x10 on the Good Sam WCC shelf (lot LB1709169); a box of 5 is on AJ's order email to Good Sam for the week of…</sub> |
 
 <details><summary><b>About this shelf</b></summary>
 
