@@ -2,7 +2,7 @@
 
 # To do
 
-**BIOT Chicago West** · P12 · day 3 of 24 · updated Wed 12/2, 11:09 PM CT
+**BIOT Chicago West** · P12 · day 4 of 24 · updated Thu 12/3, 6:51 AM CT
 
 | [🏠&nbsp;Home](../README.md) | <ins>**✅&nbsp;To&nbsp;do&nbsp;·&nbsp;35**</ins> | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | [👥&nbsp;Patients](../Patients.md) | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
@@ -45,21 +45,21 @@ Not in the sales number, quota, commission or projection (AJ 11/24). Listed so t
 
 | Date | Pt | Account | Graft | Since the case | Alexian ID | Amount |
 | :-- | :-- | :-- | :-- | :-- | :-- | --: |
-| 9/16 | [A.P.](../case-sheets/ap-0916.md) | Alexian WCC · Hussain | Grafix 1.5x2 | 🔴 77 days | 0003068368 | \$600 |
-| 10/9 | [R.C.](../case-sheets/rc-1009-3x4.md) | Central DuPage · Luetkehans | Grafix 3x4 | 🔴 54 days |   | \$1,020 |
-| 10/14 | [M.W.](../case-sheets/mw-1014.md) | Romano Lombard · Rojas | Grafix 16mm | 🔴 49 days |   | \$190 |
-| 11/10 | [T.P.](../case-sheets/tp-1110.md) | Elmhurst · Farhan | Stravix 2x4 | 🔴 22 days |   | \$1,767 |
-| 11/11 | [S.G.](../case-sheets/sg-1111.md) | Romano Lombard · Rojas | Grafix 3x3 | 🔴 21 days |   | \$855 |
-| 11/12 | [M.A.](../case-sheets/ma-1112.md) | NW Suburban F&A · Goldkind | Grafix 16mm | 🔴 20 days |   | \$190 |
-| 11/13 | [G.H.](../case-sheets/gh-1113.md) | Alexian WCC · Lucas | Grafix 16mm | 🔴 19 days | 0003095154 | \$360 |
-| 11/17 | [D.S.](../case-sheets/ds-1117.md) | Alexian WCC · Joshi | Grafix 3x4 | 🔴 15 days | 0003081837 | \$1,140 |
-| 11/17 | [J.L.](../case-sheets/jl-1117.md) | Alexian WCC · Lucas | Grafix 16mm | 🔴 15 days | 0003074927 | \$360 |
-| 11/17 | [D.K.](../case-sheets/dk-1117.md) | Alexian WCC · Lucas | Grafix 16mm | 🔴 15 days | 0003096605 | \$360 |
-| 11/18 | [S.G.](../case-sheets/sg-1118.md) | Romano Lombard · Rojas | Grafix 2x3 | 🟠 14 days |   | \$570 |
-| 11/20 | [J.B.](../case-sheets/jb-1120.md) | St. Joseph Elgin · Bryniczka | Stravix 2x4 | 🟠 12 days |   | \$1,650 |
-| 11/25 | [S.G.](../case-sheets/sg-1125.md) | Romano Lombard · Rojas | Grafix 1.5x2 | 🟠 7 days |   | \$285 |
-| 12/2 | [S.G.](../case-sheets/sg-1202.md) | Romano Lombard · Rojas | Grafix 1.5x2 | — |   | \$285 |
-| 12/2 | J.S. | Alexian WCC · Joshi | Grafix 16mm | — | 0003097500 | \$360 |
+| 9/16 | [A.P.](../case-sheets/ap-0916.md) | Alexian WCC · Hussain | Grafix 1.5x2 | 🔴 78 days | 0003068368 | \$600 |
+| 10/9 | [R.C.](../case-sheets/rc-1009-3x4.md) | Central DuPage · Luetkehans | Grafix 3x4 | 🔴 55 days |   | \$1,020 |
+| 10/14 | [M.W.](../case-sheets/mw-1014.md) | Romano Lombard · Rojas | Grafix 16mm | 🔴 50 days |   | \$190 |
+| 11/10 | [T.P.](../case-sheets/tp-1110.md) | Elmhurst · Farhan | Stravix 2x4 | 🔴 23 days |   | \$1,767 |
+| 11/11 | [S.G.](../case-sheets/sg-1111.md) | Romano Lombard · Rojas | Grafix 3x3 | 🔴 22 days |   | \$855 |
+| 11/12 | [M.A.](../case-sheets/ma-1112.md) | NW Suburban F&A · Goldkind | Grafix 16mm | 🔴 21 days |   | \$190 |
+| 11/13 | [G.H.](../case-sheets/gh-1113.md) | Alexian WCC · Lucas | Grafix 16mm | 🔴 20 days | 0003095154 | \$360 |
+| 11/17 | [D.S.](../case-sheets/ds-1117.md) | Alexian WCC · Joshi | Grafix 3x4 | 🔴 16 days | 0003081837 | \$1,140 |
+| 11/17 | [J.L.](../case-sheets/jl-1117.md) | Alexian WCC · Lucas | Grafix 16mm | 🔴 16 days | 0003074927 | \$360 |
+| 11/17 | [D.K.](../case-sheets/dk-1117.md) | Alexian WCC · Lucas | Grafix 16mm | 🔴 16 days | 0003096605 | \$360 |
+| 11/18 | [S.G.](../case-sheets/sg-1118.md) | Romano Lombard · Rojas | Grafix 2x3 | 🔴 15 days |   | \$570 |
+| 11/20 | [J.B.](../case-sheets/jb-1120.md) | St. Joseph Elgin · Bryniczka | Stravix 2x4 | 🟠 13 days |   | \$1,650 |
+| 11/25 | [S.G.](../case-sheets/sg-1125.md) | Romano Lombard · Rojas | Grafix 1.5x2 | 🟠 8 days |   | \$285 |
+| 12/2 | [S.G.](../case-sheets/sg-1202.md) | Romano Lombard · Rojas | Grafix 1.5x2 | 🟠 1 day |   | \$285 |
+| 12/2 | J.S. | Alexian WCC · Joshi | Grafix 16mm | 🟠 1 day | 0003097500 | \$360 |
 
 <a name="submitted"></a>
 ## 🔵 Submitted, not in SFDC yet · 32 · \$59,743

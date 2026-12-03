@@ -2,7 +2,7 @@
 
 # P12 projection
 
-**BIOT Chicago West** · P12 · day 3 of 24 · updated Wed 12/2, 11:09 PM CT
+**BIOT Chicago West** · P12 · day 4 of 24 · updated Thu 12/3, 6:51 AM CT
 
 | [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;35](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | <ins>**📈&nbsp;Projection**</ins> | [📦&nbsp;Stock](../tracker/stock.md) | [👥&nbsp;Patients](../Patients.md) | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
@@ -62,7 +62,7 @@ Sold so far: **\$12,466** · 21 cases
 
 | Who | Plan | Upside | Downside | Note |
 | :-- | :-- | --: | --: | :-- |
-| **J.B. · Dr. Adelstein** | 2x3 · Weekly · 5 visits · from 12/3 | \$4,627 | \$4,627 | A3 Wed 11/25 (1.5x2, Dr. Hussain) filed 12/1 from AJ's case sheet (December row 45, PO in, ready to submit), so 3 applications done; next visit Thu 12/3 8:30 AM per the Patients app \| P12 (11/28): next visit and A# from… |
+| **J.B. · Dr. Adelstein** | 2x3 · Weekly · 5 visits | \$4,627 | \$4,627 | A3 Wed 11/25 (1.5x2, Dr. Hussain) filed 12/1 from AJ's case sheet (December row 45, PO in, ready to submit), so 3 applications done; next visit Thu 12/3 8:30 AM per the Patients app \| P12 (11/28): next visit and A# from… |
 | **D.G. · Dr. Lucas** | DONE 11/17 (AJ, Chi West: healed, not grafted Tue 11/17); no more visits projected. | — | — |   |
 | **J.L. · Dr. Lucas** | 16mm · Weekly · 5 visits | \$1,800 | \$1,800 | P12 (11/28): next visit and A# from the Chi West Patients app; projected weekly from it through 12/31. |
 | **M.L. · Dr. Joshi** | DONE 11/17 (AJ, Chi West): A8 Tue 11/17 16mm (November row 62), the Alexian cap of 8; no more visits projected. | — | — |   |
@@ -74,7 +74,7 @@ Sold so far: **\$12,466** · 21 cases
 | **D.S. · Dr. Joshi** | 3x4 · Weekly · 1 visit · from 12/8 → 3x3 | \$1,140 | \$1,116 | P12: A7 Tue 12/1 is on the December tab (row 39, waiting on the PO), so it is in current sales; weekly Tuesdays from 12/8 (not confirmed with the office yet) (A# and next visit brought in line with the Patients app) \| P… |
 | **D.K. · Dr. Lucas** | 16mm · Weekly · 2 visits · from 12/8 → 16mm ×1 | \$720 | \$360 | P12: A6 Tue 12/1 is on the December tab (row 40, waiting on the PO), so it is in current sales; weekly Tuesdays from 12/8 (not confirmed with the office yet) \| P12 (11/28): next visit and A# from the Chi West Patients a… |
 | **G.H. · Dr. Lucas** | 16mm · Weekly · 4 visits · from 12/4 | \$1,440 | \$1,440 | A4 Fri 11/27 filed 12/1 from AJ's case sheet (December row 46, PO in, ready to submit), so 4 applications done \| Moved from Potential new starts (AJ 11/30: already grafting, so projected with the regular patients). |
-| **V.T. · Dr. Halihan** | 1.5x2 · Weekly · 5 visits · from 12/3 | \$3,000 | \$3,000 | Moved from Potential new starts (AJ 11/30: already grafting, so projected with the regular patients). |
+| **V.T. · Dr. Halihan** | 1.5x2 · Weekly · 5 visits | \$3,000 | \$3,000 | Moved from Potential new starts (AJ 11/30: already grafting, so projected with the regular patients). |
 | **C.B. · Dr. Goldkind** | 2x3 · Weekly · 4 visits · from 12/7 | \$3,701 | \$3,701 | Moved from Potential new starts (AJ 11/30: already grafting, so projected with the regular patients). |
 | **E.J. · Dr. Lucas** | 16mm · Weekly · 4 visits · from 12/4 | \$1,440 | \$1,440 | Moved from Potential new starts (AJ 11/30: already grafting, so projected with the regular patients). |
 | **J.S. · Dr. Joshi** | 16mm · Weekly · 4 visits · from 12/9 | \$1,440 | \$1,440 | Moved from Potential new starts (AJ 11/30 rule: first graft in, so projected with the regular patients). |
@@ -173,7 +173,7 @@ Sold so far: **\$4,047** · 1 case
 | Who | Plan | Upside | Downside | Note |
 | :-- | :-- | --: | --: | :-- |
 | **R.T. · Dr. Bach** | Not grafted 10/7 (was set to start OASIS Ultra 7x10, 2 sheets per visit). | — | — |   |
-| **Z.G. · Dr. Ayesh** | 16mm · Biweekly · 3 visits · from 12/3 | \$1,277 | \$851 | Next visit Thu 12/3 9:00 AM with Dr. Ayesh's clinic (AJ 11/30, time to confirm) \| Pending (new patient AJ added in Chi West 11/5): GRAFIX 16mm every 2 weeks with Dr. Ayesh, first visit Thu 11/19 (time TBD). |
+| **Z.G. · Dr. Ayesh** | 16mm · Biweekly · 3 visits | \$1,277 | \$851 | Next visit Thu 12/3 9:00 AM with Dr. Ayesh's clinic (AJ 11/30, time to confirm) \| Pending (new patient AJ added in Chi West 11/5): GRAFIX 16mm every 2 weeks with Dr. Ayesh, first visit Thu 11/19 (time TBD). |
 
 **OASIS reorders (estimated)**
 
