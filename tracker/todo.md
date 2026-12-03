@@ -2,7 +2,7 @@
 
 # To do
 
-**BIOT Chicago West** · P12 · day 3 of 24 · updated Wed 12/2, 5:12 PM CT
+**BIOT Chicago West** · P12 · day 3 of 24 · updated Wed 12/2, 6:10 PM CT
 
 | [🏠&nbsp;Home](../README.md) | <ins>**✅&nbsp;To&nbsp;do&nbsp;·&nbsp;35**</ins> | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | [👥&nbsp;Patients](../Patients.md) | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
@@ -125,13 +125,13 @@ Sale orders already billed. Add the case sheet after the visit so the lot/SN get
 ## 📦 Stock · 3
 
 > [!CAUTION]
-> - **Grafix 3x4: 1 expire 12/18/26** · 1 patient(s) on it · \$3,420 of consignment · [Alexian WCC](stock.md#alexian)
+> - **Grafix 3x4: 1 expire 12/18/26** · 1 patient(s) on it · \$6,840 of consignment · [Alexian WCC](stock.md#alexian)
 
 > [!WARNING]
 > - **Stravix 3x6: 4 on the shelf (target 8)** · [St. Alexius OR](stock.md#stalexius)
 > - **Stravix 2x4: 3 on the shelf (target 4)** · Restock not counted in the forecast · [St. Alexius OR](stock.md#stalexius)
 
 <a name="patients"></a>
-## 👥 Patients · 23
+## 👥 Patients · 26
 
-11 to verify · 11 with no follow-up booked · 1 IVR to follow up → [Patient to-do](../patients/todo.md)
+11 to verify · 14 with no follow-up booked · 1 IVR to follow up → [Patient to-do](../patients/todo.md)

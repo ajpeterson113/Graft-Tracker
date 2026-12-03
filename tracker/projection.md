@@ -2,7 +2,7 @@
 
 # P12 projection
 
-**BIOT Chicago West** · P12 · day 3 of 24 · updated Wed 12/2, 5:12 PM CT
+**BIOT Chicago West** · P12 · day 3 of 24 · updated Wed 12/2, 6:10 PM CT
 
 | [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;35](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | <ins>**📈&nbsp;Projection**</ins> | [📦&nbsp;Stock](../tracker/stock.md) | [👥&nbsp;Patients](../Patients.md) | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
@@ -200,7 +200,7 @@ Sold so far: **\$190** · 1 case
 | Who | Plan | Upside | Downside | Note |
 | :-- | :-- | --: | --: | :-- |
 | **Dr. Adelstein / Dr. Hussain** | OASIS Ultra 3x3.5 · 0 up / 0 down boxes · C.C., G.K., R.E. (R.D., S.B. on hold) | — | — |   |
-| **Dr. Adelstein / Dr. Goldkind** | OASIS Wound 3x3.5 · 1 up / 1 down box · P.M., E.P., L.W. (J.M. on hold, booked Wed 11/18; C.T. done) | \$1,127 | \$1,127 | P12 (11/28): about 14 Wound 3x3.5 on hand (12 counted 11/15 + 1 box of 10 shipped 11/25, less 2 weeks of use); P.M., E.P., L.W. weekly + J.M. if he resumes = up to 4 a week, 20 over 5 weeks, so one box (\$1,126.50) is pr… |
+| **Dr. Adelstein / Dr. Goldkind** | OASIS Wound 3x3.5 · 1 up / 1 down box · P.M., E.P., L.W., J.M. (J.M. set back to Grafting by AJ 12/2, not grafted 12/2; C.T. done) | \$1,127 | \$1,127 | AJ 12/2 (Chi West): J.M. back to Grafting (not grafted Wed 12/2), so 4 active patients; the use of up to 4 a week already counted him. |
 | **Dr. Goldkind** | OASIS Ultra 3x7 · 1 up / 0 down box · M.Z. (L) | \$1,389 | \$0 | P12 (11/28): about 4 Ultra 3x7 on hand (6 counted 11/15, M.Z. (L) used one 11/20 and 11/27); weekly Fridays 12/4, 12/11, 12/18 use 3, so a box of 5 (\$1,389.15) is needed before the last visit of the period (upside); dow… |
 
 </details>
