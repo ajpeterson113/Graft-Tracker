@@ -2,16 +2,16 @@
 
 # Patients
 
-**BIOT Chicago West** · 136 patients · updated Wed 12/2, 7:55 PM CT
+**BIOT Chicago West** · 136 patients · updated Wed 12/2, 10:54 PM CT
 
 | [🏠&nbsp;Home](README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;35](tracker/todo.md) | [📋&nbsp;Cases](tracker/cases.md) | [📈&nbsp;Projection](tracker/projection.md) | [📦&nbsp;Stock](tracker/stock.md) | <ins>**👥&nbsp;Patients**</ins> | [🎯&nbsp;Targets](Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 
 
-| <ins>**👥&nbsp;All&nbsp;patients&nbsp;·&nbsp;136**</ins> | [📅&nbsp;This&nbsp;week](patients/week.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;26](patients/todo.md) |
+| <ins>**👥&nbsp;All&nbsp;patients&nbsp;·&nbsp;136**</ins> | [📅&nbsp;This&nbsp;week](patients/week.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;25](patients/todo.md) |
 |:-:|:-:|:-:|
 
-[Grafting 37](patients/grafting.md) · [Potential New Start 3](patients/potential-new-start.md) · [Pending 1](patients/pending.md) · [Potential IVR 0](patients/potential-ivr.md) · [On hold 13](patients/on-hold.md) · [OR 45](patients/or.md) · [Done 30](patients/done.md) · [Denied 7](patients/denied.md)
+[Grafting 36](patients/grafting.md) · [Potential New Start 3](patients/potential-new-start.md) · [Pending 1](patients/pending.md) · [Potential IVR 0](patients/potential-ivr.md) · [On hold 14](patients/on-hold.md) · [OR 45](patients/or.md) · [Done 30](patients/done.md) · [Denied 7](patients/denied.md)
 
 <a href="https://github.com/ajpeterson113/Graft-Tracker/new/main/inbox/new-patients?filename=new-patient.md&value=Initials%3A%0AName%3A%0AAccount%3A%0ASurgeon%3A%0AStatus%3A+Pending%0AProduct%3A%0ASuggested+size%3A%0ANext+appointment+%28date+and+time%29%3A%0ANotes%3A%0A"><img src="view/btn_new.png" width="139" alt="+ New patient"></a> <a href="https://github.com/ajpeterson113/Graft-Tracker/upload/main/inbox/associate-notes"><img src="view/btn_notes.png" width="92" alt="+ Notes"></a>
 
@@ -157,19 +157,19 @@ Click initials to show a name. Apps: 🟢 0–9 · 🟡 10–11 · 🔴 12+ (Ale
 </details>
 
 <a name="st-joseph-elgin"></a>
-<details open><summary><b>St. Joseph Elgin</b> · 3 grafting · 10 total</summary>
+<details open><summary><b>St. Joseph Elgin</b> · 2 grafting · 10 total</summary>
 
 | Patient | Graft · next visit | Apps | Notes |
 | :-- | :-- | :-- | :-- |
-| **J.C.**<br>Grafting | OASIS&nbsp;Wound&nbsp;3x3.5 · Weekly · Dr.&nbsp;Bhagat<br>**Next&nbsp;Thu&nbsp;12/3&nbsp;1:30&nbsp;PM** | 🔴 12 | Confirmed Thu 11/5 1:30 PM (St. Joe's text, AJ 11/4). A11 Thu 10/29 1:30 PM. A9 (10/1) was an eval OASIS Wound 3x3.5 |
+| **J.D.**<br>Potential&nbsp;New&nbsp;Start | GRAFIX&nbsp;2x&nbsp;5x5&nbsp;+&nbsp;3x4&nbsp;+&nbsp;2x3&nbsp;suggested · Weekly · Dr.&nbsp;Bhagat<br>**Next&nbsp;Thu&nbsp;12/3&nbsp;2:30&nbsp;PM** | 🟢 – | PA approved 12/3/26 to 3/2/27 (AJ 12/2). Grafting both wounds, weekly. Starting sizes: two 5x5, one 3x4, one 2x3. Earlier: Confirmed Thu 11/5 2:30 PM (moved from 3:00; St. Joe's text, AJ 11/4): Humana IVR with Dr. Bhagat. Ran on 9/9/26, needs additional clinicals, needs referral |
 | **D.N.**<br>Grafting | OASIS&nbsp;Wound&nbsp;Matrix&nbsp;3x3.5 · Weekly · Veronica&nbsp;Pappas<br>**Next&nbsp;Fri&nbsp;12/4&nbsp;1:00&nbsp;PM · Not&nbsp;covered** | 🟢 6 | Confirmed Fri 11/6 1:00 PM (St. Joe's text, AJ 11/4; calendar had 10:00 AM). A1 10/9 confirmed (AJ 10/12): one OASIS Wound 3x3.5. Covered 100% (Aetna Better Health, IVR #06237039 revised). Clinic only has OASIS Wound 3x3.5. R thigh wound 11.5 x 2.7 x 0.3 cm.<br>[📄 IVR](ivr/sj-dn.md) |
 | **P.H.**<br>Grafting<br>🔴&nbsp;No&nbsp;follow-up | GRAFIX&nbsp;3x3 · Weekly · Veronica&nbsp;Pappas<br>**Next&nbsp;Tue&nbsp;12/8&nbsp;9:15&nbsp;AM · Elgin** | 🟢 8 | 🔴 Verify: Assumed weekly (AJ 11/6): Tue 12/8 9:15 AM<br>Approved 100% (10/8). A1 10/13: one Grafix 3x3 from the clinic's own stock (bought on an earlier PO, no new sale); 1 x 3x3 left on their shelf, which covers 10/20. One Grafix 3x3 a week going forward (AJ 10/14); the clinic orders on PO. IVR ran 10/5. |
-| **J.D.**<br>Potential&nbsp;New&nbsp;Start<br>🔴&nbsp;No&nbsp;follow-up | GRAFIX&nbsp;2x&nbsp;5x5&nbsp;+&nbsp;3x4&nbsp;+&nbsp;2x3&nbsp;suggested · Weekly · Dr.&nbsp;Bhagat<br>**Next&nbsp;Thu&nbsp;12/10&nbsp;2:30&nbsp;PM** | 🟢 – | 🔴 Verify: Starting next week (AJ 12/2); assumed Thu 12/10 2:30 PM<br>PA approved 12/3/26 to 3/2/27 (AJ 12/2). Grafting both wounds, weekly. Starting sizes: two 5x5, one 3x4, one 2x3. Earlier: Confirmed Thu 11/5 2:30 PM (moved from 3:00; St. Joe's text, AJ 11/4): Humana IVR with Dr. Bhagat. Ran on 9/9/26, needs additional clinicals, needs referral |
 | **J.B.**<br>OR | STRAVIX&nbsp;2x4 · Dr.&nbsp;Greg&nbsp;Bryniczka<br>**OR&nbsp;Fri&nbsp;11/20 · 1&nbsp;wk&nbsp;5&nbsp;d&nbsp;post-op** |   | Done Fri 11/20 7:30 AM (J.B.): STRAVIX 2x4 LYU-260239\_24004 (exp 1/12/28), Bill Only Request from AJ 11/20; November row 71, bill-only PO to come. Upcoming OR case Fri 11/20 7:30-8:30 AM at Saint Joseph Hospital - Elgin (Dr. Greg Bryniczka, STRAVIX), confirmed on AJ's Outlook 11/5. Patient and size not given. Projected 3x6 upside / 2x4 downside at the Elgin rate. Same time as Dr. Adam Bryniczka's Sherman case. |
 | **M.C.**<br>OR | STRAVIX · Dr.&nbsp;Greg&nbsp;Bryniczka<br>**OR&nbsp;Fri&nbsp;11/20 · 1&nbsp;wk&nbsp;5&nbsp;d&nbsp;post-op** |   | CANCELED (AJ 11/20): the Fri 11/20 9:00 AM case did not happen. New OR case Fri 11/20 9:00 AM at St. Joseph Hospital Elgin (Dr. Greg Bryniczka): equipment request from Barb, Northwest Podiatry Center-Streamwood (630-830-2155), 11/9. Need: STRAVIX PL, size not given. Procedures (left foot): bunionectomy with osteotomy, excision of retained hardware, tailor's bunionectomy, arthroplasty 2nd digit, excision of neuroma 2nd interspace, steroid injection sinus tarsi. Barb asked for an email confirmation. Not in projections until a size is given. Dr. Greg Bryniczka also has the 7:30 AM hold at Elgin that morning (AJ's Outlook 11/5), and Dr. Adam Bryniczka is at Sherman at 7:30. |
 | **E.D.**<br>OR | STRAVIX&nbsp;2x4 · Dr.&nbsp;Bryniczka<br>**OR&nbsp;Fri&nbsp;11/6 · 3&nbsp;wks&nbsp;5&nbsp;d&nbsp;post-op** |   | Upcoming OR case Fri 11/6 7:30–8:30 AM at St. Joseph Elgin (Dr. Greg Bryniczka), on AJ's calendar (11/1). STRAVIX, size not given yet. Pete and Caroline are on the invite. |
 | **K.C.**<br>OR | STRAVIX&nbsp;2x4 · Dr.&nbsp;Greg&nbsp;Bryniczka<br>**OR&nbsp;Fri&nbsp;11/6 · 3&nbsp;wks&nbsp;5&nbsp;d&nbsp;post-op** |   | Add-on OR case Fri 11/6 at St. Joseph Elgin (Dr. Greg Bryniczka): STRAVIX 2x4, bill-only PO to come. New OR patient (AJ's case sheet upload in Chi West 11/6). |
 | **T.W.**<br>OR | STRAVIX&nbsp;3x6 · Dr.&nbsp;Bryniczka<br>**OR&nbsp;Fri&nbsp;9/25 · 9&nbsp;wks&nbsp;5&nbsp;d&nbsp;post-op** |   | Stravix 3x6 OR case 9/25 (St. Joseph Elgin). Bill Only PO 712062882 received 10/9; submitted 10/9, in SFDC (AJ 10/14) |
+| **J.C.**<br>On&nbsp;hold | OASIS&nbsp;Wound&nbsp;3x3.5 · Weekly · Dr.&nbsp;Bhagat<br>**Next&nbsp;Thu&nbsp;12/3&nbsp;1:30&nbsp;PM** | 🔴 12 | Confirmed Thu 11/5 1:30 PM (St. Joe's text, AJ 11/4). A11 Thu 10/29 1:30 PM. A9 (10/1) was an eval OASIS Wound 3x3.5<br>_12/2:_ Rerunning in the new year. Done for this year, keep on the schedule but status on hold |
 | **M.B.**<br>Done | GRAFIX&nbsp;2x3 · Weekly · Veronica&nbsp;Pappas<br>**Was&nbsp;due&nbsp;Tue&nbsp;12/1&nbsp;8:00&nbsp;AM** | 🟢 4 | Approved (AJ 10/20). A1 Mon 10/20 8:00 AM, one Grafix 3x3; one 3x3 a week (AJ 10/14), next Mon 10/27. IVR submitted 10/13. |
 
 </details>
