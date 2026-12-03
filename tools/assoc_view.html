@@ -125,6 +125,34 @@ button:focus-visible{outline:2px solid var(--or);outline-offset:2px}
 #hist .tk:first-of-type{border-top:0}#hist .tk span:first-child{color:var(--mu)}
 #hist ul{margin:0;padding-left:18px;font-size:.92rem;line-height:1.45}#hist li{margin:5px 0}
 #hist a{color:var(--bl-ink)}
+/* One fixed screen, like Chi West (AJ 12/2): the page itself never scrolls. The title and the Schedule | Patients |
+   Targets switch stay put, the list under them is the only thing that scrolls, and a patient's sheet slides up from
+   the bottom and closes with a downward swipe. --vt / --vb are the parts of the frame that are off screen in the
+   Claude iPhone app (set by the fit script at the end). */
+:root{--vt:0px;--vb:0px}
+html{height:100%;overflow:hidden;overscroll-behavior:none;padding:0!important}
+body{position:fixed;top:var(--vt);left:0;width:100%;height:calc(100% - var(--vt) - var(--vb));margin:0;overflow:hidden;overscroll-behavior:none;padding-block:0}
+body::before{display:none}
+.wrap{height:100%;display:flex;flex-direction:column;min-height:0}
+.top{position:static;flex:none;padding-top:calc(12px + env(safe-area-inset-top,0px))}
+#app{flex:1;min-height:0;overflow-x:hidden;overflow-y:auto;-webkit-overflow-scrolling:touch;overscroll-behavior:contain;padding-bottom:calc(28px + env(safe-area-inset-bottom,0px));scrollbar-width:none}
+#app::-webkit-scrollbar{display:none}
+/* Schedule tab (AJ 12/2): the week, the filters and the day strip stay fixed under the header too; only the day's
+   list scrolls beneath them. Patients and Targets scroll as one list under the header. */
+#app.sched{overflow:hidden;display:flex;flex-direction:column;padding-bottom:calc(14px + env(safe-area-inset-bottom,0px))}
+#app.sched>*{flex:none}
+#app.sched>#list{flex:0 1 auto;min-height:0;overflow-x:hidden;overflow-y:auto;-webkit-overflow-scrolling:touch;overscroll-behavior:contain;scrollbar-width:none}
+#app.sched>#list::-webkit-scrollbar{display:none}
+#hist{position:fixed;inset:var(--vt) 0 var(--vb) 0;animation:hfade .18s ease-out}
+#hist .sh{max-height:calc(100% - 24px);overscroll-behavior:contain;-webkit-overflow-scrolling:touch;animation:hup .22s cubic-bezier(.2,.8,.2,1);will-change:transform}
+#hist .sh::before{content:"";display:block;width:40px;height:5px;border-radius:3px;background:var(--rule);margin:-6px auto 10px}
+#hist.out{animation:hfadeo .18s ease-in forwards}#hist.out .sh{animation:hdown .18s ease-in forwards}
+@keyframes hup{from{transform:translateY(100%)}to{transform:none}}
+@keyframes hdown{to{transform:translateY(100%)}}
+@keyframes hfade{from{background:rgba(0,0,0,0)}to{background:rgba(0,0,0,.45)}}
+@keyframes hfadeo{to{background:rgba(0,0,0,0)}}
+@media (min-width:700px){#hist .sh::before{display:none}}
+@media (prefers-reduced-motion:reduce){#hist,#hist .sh{animation:none}}
 @keyframes swl{from{transform:translateX(30px);opacity:.4}to{transform:none;opacity:1}}
 @keyframes swr{from{transform:translateX(-30px);opacity:.4}to{transform:none;opacity:1}}
 .swl{animation:swl .18s ease-out}.swr{animation:swr .18s ease-out}
@@ -242,6 +270,7 @@ document.addEventListener('input',e=>{if(e.target.id==='tq'){S.tq=e.target.value
 document.addEventListener('change',e=>{if(e.target.id==='th'||e.target.id==='ts'){S[e.target.id]=e.target.value;S.tn=40;const l=$('tlist');if(l)l.innerHTML=tList();}});
 
 function render(dir){$('t-sched').setAttribute('aria-pressed',S.tab==='sched');$('t-pts').setAttribute('aria-pressed',S.tab==='pts');$('t-tg').hidden=!T;$('t-tg').setAttribute('aria-pressed',S.tab==='tg');
+  $('app').className=S.tab==='sched'?'sched':'';
   $('app').innerHTML=S.tab==='tg'&&T?vTargets():S.tab==='sched'?vSched():vPts();
   if(dir){const l=$('list');if(l){l.classList.add(dir>0?'swl':'swr');}}}
 function stepDay(n){let d=addDays(S.day,n);while([0,6].includes(D(d).getDay()))d=addDays(d,n);S.day=d;render(n);}
@@ -264,7 +293,7 @@ document.addEventListener('click',e=>{if(e.target.closest('#hist'))return;const 
   if(b.dataset.t){tSheet(b.dataset.t);return;}
   if(b.dataset.tg){S.tg=b.dataset.tg;S.tn=40;ls.set('tg',S.tg);/* update in place: a full redraw scrolls the chip row back to the start */document.querySelectorAll('[data-tg]').forEach(c=>c.setAttribute('aria-pressed',c.dataset.tg===S.tg));const l=$('tlist');if(l)l.innerHTML=tList();else render();return;}
   if(b.dataset.tmore){S.tn+=40;const l=$('tlist');if(l)l.innerHTML=tList();return;}
-  if(b.dataset.tab){S.tab=b.dataset.tab;ls.set('tab',S.tab);render();window.scrollTo({top:0});return;}
+  if(b.dataset.tab){S.tab=b.dataset.tab;ls.set('tab',S.tab);render();$('app').scrollTop=0;return;}
   if(b.dataset.wk!=null){const n=+b.dataset.wk;if(!n){const t=today(),dow=D(t).getDay();S.day=dow>=1&&dow<=5?t:weekStart(t);}else S.day=addDays(weekStart(S.day),n);render(n);return;}
   if(b.dataset.day){S.day=b.dataset.day;render();return;}
   if(b.dataset.who){S.who=b.dataset.who;ls.set('who',S.who);render();return;}
@@ -272,13 +301,42 @@ document.addEventListener('click',e=>{if(e.target.closest('#hist'))return;const 
   if(b.dataset.pf){S.pf=b.dataset.pf;ls.set('pf',S.pf);render();return;}});
 /* swipe left / right on the schedule for the next / previous day */
 let sx=null;
-document.addEventListener('touchstart',e=>{sx=null;if(S.tab!=='sched'||e.touches.length!==1)return;const t=e.target;if(t.closest('.chips,.seg'))return;const p=e.touches[0];if(p.clientX<18||p.clientX>innerWidth-18)return;sx={x:p.clientX,y:p.clientY,t:Date.now()};},{passive:true});
+document.addEventListener('touchstart',e=>{sx=null;if(S.tab!=='sched'||e.touches.length!==1)return;const t=e.target;if(t.closest('.chips,.seg,#hist'))return;const p=e.touches[0];if(p.clientX<18||p.clientX>innerWidth-18)return;sx={x:p.clientX,y:p.clientY,t:Date.now()};},{passive:true});
 document.addEventListener('touchend',e=>{if(!sx)return;const p=e.changedTouches[0],dx=p.clientX-sx.x,dy=p.clientY-sx.y,v=Math.abs(dx)/Math.max(1,Date.now()-sx.t);sx=null;
   if(Math.abs(dx)>Math.abs(dy)*1.4&&(Math.abs(dx)>70||(v>.5&&Math.abs(dx)>35)))stepDay(dx<0?1:-1);},{passive:true});
 
 {const u=DATA&&DATA.updated?new Date(DATA.updated):null;
  $('upd').textContent='View only'+(u&&!isNaN(u)?' · updated '+DN[u.getDay()]+' '+(u.getMonth()+1)+'/'+u.getDate()+' '+ampm(pad(u.getHours())+':'+pad(u.getMinutes())):'');
 }
+/* One fixed screen (AJ 12/2), part 2. A sheet (#hist) closes by sliding down: its Close button, a tap outside it, or
+   a downward swipe that starts while the sheet is scrolled to its top. Keep this block. */
+{let g=null;const sheet=()=>{const o=document.getElementById('hist');return o&&o.querySelector('.sh');};
+ const shut=o=>{if(o.classList.contains('out'))return;o.classList.add('out');const x=o.querySelector('[data-close]');setTimeout(()=>{if(x)x.click();else o.remove();},170);};
+ document.addEventListener('click',e=>{const o=document.getElementById('hist');if(!o||o.classList.contains('out'))return;
+   if(e.target===o||e.target.closest('[data-close]')){e.stopPropagation();e.preventDefault();shut(o);}},true);
+ document.addEventListener('touchstart',e=>{g=null;const sh=sheet();if(!sh||e.touches.length!==1||!e.target.closest('#hist .sh')||sh.scrollTop>0)return;g={y:e.touches[0].clientY,x:e.touches[0].clientX,on:false,sh};},{passive:true});
+ document.addEventListener('touchmove',e=>{if(!g)return;const p=e.touches[0],dy=p.clientY-g.y,dx=p.clientX-g.x;
+   if(!g.on){if(dy>8&&dy>Math.abs(dx)*1.2){g.on=true;g.sh.style.animation='none';}else if(dy<-6||Math.abs(dx)>12){g=null;return;}else return;}
+   if(e.cancelable)e.preventDefault();g.sh.style.transform='translateY('+Math.max(0,dy)+'px)';},{passive:false});
+ const end=e=>{if(!g)return;const h=g;g=null;if(!h.on)return;const p=(e.changedTouches||[])[0],dy=p?p.clientY-h.y:0;
+   if(dy>90){const o=document.getElementById('hist');h.sh.style.transition='transform .16s ease-in';h.sh.style.transform='translateY(100%)';setTimeout(()=>{const x=o&&o.querySelector('[data-close]');if(o)o.classList.add('out');if(x)x.click();else if(o)o.remove();},150);}
+   else{h.sh.style.transition='transform .16s ease-out';h.sh.style.transform='';setTimeout(()=>{h.sh.style.transition='';},170);}};
+ document.addEventListener('touchend',end,{passive:true});document.addEventListener('touchcancel',end,{passive:true});}
+/* Fit to the visible part of the frame (same measurement as Chi West): in the Claude iPhone app the frame can be
+   taller than what is on screen. An IntersectionObserver reports the part that is visible and --vt / --vb keep the
+   screen inside it, so the last rows and the bottom of a sheet are never cut off. */
+(()=>{const R=document.documentElement;if(!('IntersectionObserver' in window))return;let T=0,B=0;
+ const mk=(top,h)=>{const d=document.createElement('div');d.setAttribute('aria-hidden','true');d.style.cssText='position:fixed;left:0;top:'+top+';width:1px;height:'+h+';opacity:0;pointer-events:none;z-index:-1';R.appendChild(d);return d;};
+ const probe=mk('0','100%'),halves=[mk('0','50%'),mk('50%','50%')],th=[];for(let i=0;i<=200;i++)th.push(i/200);
+ const io=new IntersectionObserver(es=>{let slid=false;for(const e of es){if(e.target!==probe){slid=true;continue;}
+     const b=e.boundingClientRect,r=e.intersectionRect;if(!e.isIntersecting||r.height<240)continue;
+     let t=Math.round(r.top-b.top),v=Math.round(b.bottom-r.bottom);if(t<2)t=0;if(v<2)v=0;
+     if(t!==T||v!==B){T=t;B=v;R.style.setProperty('--vt',t+'px');R.style.setProperty('--vb',v+'px');}}
+   if(slid)again();},{threshold:th});
+ const again=()=>{io.unobserve(probe);io.observe(probe);};io.observe(probe);halves.forEach(h=>io.observe(h));
+ let bt=[];const burst=()=>{bt.forEach(clearTimeout);again();bt=[150,500,1300].map(ms=>setTimeout(again,ms));};
+ ['resize','orientationchange','pageshow','focus'].forEach(k=>addEventListener(k,burst));
+ document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible')burst();});setInterval(again,1500);})();
 /* No zoom (AJ 12/2): AJ does not zoom this page and wants it off, as in Chi West. A two-finger pinch and a double-tap
    do nothing; one-finger scrolling and the day swipe are untouched. Keep this block. */
 {document.head.insertAdjacentHTML('beforeend','<style>html,body,#hist{touch-action:pan-x pan-y}button,a,label,input,select,textarea,[role=button]{touch-action:pan-x pan-y}html{-webkit-text-size-adjust:100%;text-size-adjust:100%}</style>');
