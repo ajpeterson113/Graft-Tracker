@@ -377,18 +377,37 @@ document.addEventListener('touchend',e=>{if(!sx)return;const p=e.changedTouches[
 /* Fit to the visible part of the frame (same measurement as Chi West): in the Claude iPhone app the frame can be
    taller than what is on screen. An IntersectionObserver reports the part that is visible and --vt / --vb keep the
    screen inside it, so the last rows and the bottom of a sheet are never cut off. */
-(()=>{const R=document.documentElement;if(!('IntersectionObserver' in window))return;let T=0,B=0;
+(()=>{const R=document.documentElement;if(!('IntersectionObserver' in window))return;let T=0,B=0,TB=0,LI=[0,0],OFF=48;
+ const put=(t,v)=>{LI=[t,v];v=Math.max(v,TB);if(t!==T||v!==B){T=t;B=v;R.style.setProperty('--vt',t+'px');R.style.setProperty('--vb',v+'px');}};
  const mk=(top,h)=>{const d=document.createElement('div');d.setAttribute('aria-hidden','true');d.style.cssText='position:fixed;left:0;top:'+top+';width:1px;height:'+h+';opacity:0;pointer-events:none;z-index:-1';R.appendChild(d);return d;};
  const probe=mk('0','100%'),halves=[mk('0','50%'),mk('50%','50%')],th=[];for(let i=0;i<=200;i++)th.push(i/200);
  const io=new IntersectionObserver(es=>{let slid=false;for(const e of es){if(e.target!==probe){slid=true;continue;}
      const b=e.boundingClientRect,r=e.intersectionRect;if(!e.isIntersecting||r.height<240)continue;
      let t=Math.round(r.top-b.top),v=Math.round(b.bottom-r.bottom);if(t<2)t=0;if(v<2)v=0;
-     if(t!==T||v!==B){T=t;B=v;R.style.setProperty('--vt',t+'px');R.style.setProperty('--vb',v+'px');}}
+     put(t,v);}
    if(slid)again();},{threshold:th});
  const again=()=>{io.unobserve(probe);io.observe(probe);};io.observe(probe);halves.forEach(h=>io.observe(h));
  let bt=[];const burst=()=>{bt.forEach(clearTimeout);again();bt=[150,500,1300].map(ms=>setTimeout(again,ms));};
  ['resize','orientationchange','pageshow','focus'].forEach(k=>addEventListener(k,burst));
- document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible')burst();});setInterval(again,1500);})();
+ document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible')burst();});setInterval(again,1500);
+ /* Same as Chi West's fit v5 (AJ 12/2: the last rows were cut off at the bottom): opened from an iPhone home screen
+    icon, the Claude page can size the frame one status bar too tall (15 Pro Max), and the observer still calls the
+    whole frame visible. Whenever the frame is that much too tall, the screen ends that far above the frame's bottom. */
+ const phone=()=>/iPhone/.test(navigator.userAgent)&&!!navigator.standalone&&screen.height>screen.width&&innerWidth===screen.width;
+ const inset=()=>({'430x932':59,'393x852':59,'440x956':62,'402x874':62,'390x844':47,'428x926':47,'375x812':47,'414x896':48})[screen.width+'x'+screen.height]||(screen.height>=852?59:47);
+ const tb=()=>{let v=0;if(phone()){const i=inset(),o=Math.round(innerHeight+OFF+i-screen.height);v=o>=12?Math.min(o,i):0;}if(v!==TB){TB=v;put(LI[0],LI[1]);}};
+ addEventListener('touchstart',e=>{if(e.touches.length!==1||!phone())return;const p=e.touches[0],off=Math.round(p.screenY-p.clientY);if(isFinite(off)&&off>=20&&off<=170)OFF=off;},{passive:true,capture:true});
+ addEventListener('touchend',e=>{if(!e.touches.length)setTimeout(tb,60);},{passive:true,capture:true});addEventListener('resize',tb);tb();
+ /* A vertical drag this page can't scroll (nothing scrollable under the finger, or that list is already at its end)
+    is cancelled instead of being handed to the Claude page behind it, so the page never slides away. */
+ let y0=0,x0=0,sc=null,dec=false,blk=false;
+ const canY=el=>{const o=getComputedStyle(el).overflowY;return (o==='auto'||o==='scroll')&&el.scrollHeight>el.clientHeight+1;};
+ const findSc=n=>{for(let el=n&&n.nodeType===1?n:n&&n.parentElement;el&&el!==document.body&&el!==R;el=el.parentElement)if(canY(el))return el;return null;};
+ addEventListener('touchstart',e=>{dec=blk=false;sc=null;if(e.touches.length!==1)return;const p=e.touches[0];y0=p.clientY;x0=p.clientX;sc=findSc(e.target);},{passive:true,capture:true});
+ addEventListener('touchmove',e=>{if(!e.cancelable||e.defaultPrevented||e.touches.length>1)return;const p=e.touches[0],dy=p.clientY-y0,dx=p.clientX-x0;
+   if(!dec){if(Math.abs(dx)<5&&Math.abs(dy)<5)return;dec=true;if(Math.abs(dx)>Math.abs(dy))return;
+     if(!sc)blk=true;else{const tp=sc.scrollTop<=0,bo=sc.scrollTop+sc.clientHeight>=sc.scrollHeight-1;blk=(dy>0&&tp)||(dy<0&&bo);}}
+   if(blk)e.preventDefault();},{passive:false});})();
 /* No zoom (AJ 12/2): AJ does not zoom this page and wants it off, as in Chi West. A two-finger pinch and a double-tap
    do nothing; one-finger scrolling and the day swipe are untouched. Keep this block. */
 {document.head.insertAdjacentHTML('beforeend','<style>html,body,#hist{touch-action:pan-x pan-y}button,a,label,input,select,textarea,[role=button]{touch-action:pan-x pan-y}html{-webkit-text-size-adjust:100%;text-size-adjust:100%}</style>');
