@@ -153,6 +153,51 @@ body::before{display:none}
 @keyframes hfadeo{to{background:rgba(0,0,0,0)}}
 @media (min-width:700px){#hist .sh::before{display:none}}
 @media (prefers-reduced-motion:reduce){#hist,#hist .sh{animation:none}}
+/* Chi West's layout (AJ 12/2): the page looks like Chi West's Patients tab. The top bar is the title; under it the
+   Schedule | Patients | Targets switch is a soft pill; the Schedule tab is one white card with the week, By time /
+   By clinic, the "who" picker and the day strip, and the visit rows under it are Chi West's rows: big time with
+   AM / PM under it, the clinic in small capitals, initials + A# + product, the doctor, the result in words, and a
+   round check on the right. View only: nothing on a row changes anything. */
+.top{background:var(--surface);margin-inline:calc(-1*max(16px,env(safe-area-inset-left,0px)));padding-inline:max(16px,env(safe-area-inset-left,0px));border-bottom:1px solid var(--rule);gap:0;padding-bottom:10px}
+.title{align-items:center;flex-wrap:nowrap}.title h1{font-size:1.45rem;white-space:nowrap}.title small{text-align:right;line-height:1.25}
+.tabs{flex:none;padding:12px 0 10px}
+.seg{gap:2px;padding:3px;border-radius:10px;background:var(--sunk);border:1px solid var(--rule);overflow:visible}
+.seg button{height:32px;padding:0 12px;border-radius:8px;font-size:.9rem}
+.seg button+button{border-left:0}
+.seg button[aria-pressed="true"]{background:var(--surface);color:var(--ink);box-shadow:0 1px 2px rgba(0,0,0,.08)}
+.main{display:inline-flex;width:auto}.main button{height:36px;padding:0 12px;font:600 1rem var(--f-body);letter-spacing:0}
+.ctl{background:var(--surface);border:1px solid var(--rule);border-bottom:0;border-radius:14px 14px 0 0;padding:10px 14px 12px}
+.ctl .wk{display:flex;justify-content:center;gap:10px;margin:0 0 12px}
+.ctl .wk button{flex:none;height:38px;font-size:.95rem;color:var(--mu)}.ctl .wk .lbl{font-size:1.3rem;color:var(--ink);padding:4px 6px;white-space:nowrap}
+.ctl .bar{flex-wrap:nowrap;margin-bottom:10px}
+.wsel{position:relative;display:inline-flex;align-items:center;gap:6px;height:32px;padding:0 12px;border-radius:8px;font-weight:600;font-size:.9rem;white-space:nowrap;background:var(--surface);box-shadow:0 1px 2px rgba(0,0,0,.08);overflow:hidden}
+.wsel.on{color:var(--bl-ink);background:var(--bl-soft)}
+.wsel svg{width:15px;height:15px;color:var(--mu)}.wsel.on svg{color:var(--bl-ink)}
+.wsel select{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;font-size:16px;-webkit-appearance:none;appearance:none}
+.car{display:inline-block;width:0;height:0;border-left:4px solid transparent;border-right:4px solid transparent;border-top:5px solid currentColor;opacity:.55}
+.ctl .days{gap:4px;margin:0}.ctl .days button{border-radius:12px;padding:9px 2px}
+.days em i{font-style:normal;font-weight:700}.days em i.ok{color:var(--good)}
+#app.sched>#list{border-radius:0 0 14px 14px;border-top:0}
+#app.sched>#list.stack{gap:0;background:var(--surface);border:1px solid var(--rule);border-top:0}
+#list.stack>.card{border:0;border-radius:0;overflow:visible}
+.gh{padding:8px 14px 4px;font:700 .76rem var(--f-body);letter-spacing:.6px;border-top:1px solid var(--rule);border-bottom:0}
+.vrow{display:grid;grid-template-columns:62px minmax(0,1fr) auto;gap:10px;align-items:start;padding:12px 12px 12px 14px;border-top:1px solid var(--rule);box-shadow:inset 4px 0 0 var(--ac,transparent);cursor:pointer}
+.gh+.vrow,.card>.vrow:first-child,.card>.gh:first-child{border-top:0}
+.stm{display:flex;flex-direction:column;line-height:1.1;padding-top:1px}
+.stm b{font:700 1.2rem var(--f-disp);font-variant-numeric:tabular-nums}
+.stm small{font:600 .72rem var(--f-disp);letter-spacing:.6px;color:var(--mu);text-transform:uppercase;margin-top:2px}
+.smn{min-width:0;display:flex;flex-direction:column;gap:5px;align-self:center}
+.sac{font:700 clamp(.74rem,3.1vw,.86rem) var(--f-disp);letter-spacing:.8px;text-transform:uppercase;color:var(--mu)}
+.swho{display:flex;align-items:baseline;gap:4px 10px;flex-wrap:wrap}
+.swho .ini{font-size:clamp(1.15rem,5.2vw,1.45rem)}
+.swho .ab{font:600 clamp(.86rem,3.7vw,1rem) var(--f-disp);color:var(--mu)}
+.swho .spr{font:500 clamp(1rem,4.5vw,1.25rem) var(--f-disp)}
+.ssub{color:var(--mu);font-size:clamp(.9rem,4vw,1.08rem);overflow-wrap:anywhere}
+.sres{font-weight:600;font-size:clamp(.9rem,3.9vw,1.05rem)}.sres.ok{color:var(--good)}.sres.no{color:var(--mu)}
+.stc{width:26px;height:26px;border-radius:50%;display:grid;place-items:center;font-weight:800;font-size:.9rem;margin-top:2px}
+.stc.ok{background:var(--good);color:#fff}.stc.no{background:var(--sunk);color:var(--mu);border:1px solid var(--rule)}
+.vrow.ev{background:var(--bl-soft);cursor:default}
+.vrow .rt{align-items:flex-end}
 @keyframes swl{from{transform:translateX(30px);opacity:.4}to{transform:none;opacity:1}}
 @keyframes swr{from{transform:translateX(-30px);opacity:.4}to{transform:none;opacity:1}}
 .swl{animation:swl .18s ease-out}.swr{animation:swr .18s ease-out}
@@ -163,12 +208,13 @@ body::before{display:none}
 <div class="wrap">
   <header class="top">
     <div class="title"><h1>Chi West Schedule</h1><small id="upd"></small></div>
-    <div class="seg main" role="tablist" aria-label="View">
+  </header>
+  <div class="tabs"><div class="seg main" role="tablist" aria-label="View">
       <button id="t-sched" data-tab="sched" aria-pressed="true">Schedule</button>
       <button id="t-pts" data-tab="pts" aria-pressed="false">Patients</button>
       <button id="t-tg" data-tab="tg" aria-pressed="false" hidden>Targets</button>
-    </div>
-  </header>
+    </div></div>
+  
   <main id="app"></main>
 </div>
 
@@ -205,25 +251,31 @@ const dayEvents=d=>S.who==='all'||S.who==='AJ'?E.filter(e=>e.date===d).sort((a,b
 const labOf=v=>v.res?'':((P[v.p].labels||{})[v.date]||'');
 const appNo=v=>{const p=P[v.p];if(labOf(v))return null;if(v.app)return v.app;if(p.status==='or')return null;return v.date===p.next&&p.apps!=null&&!v.res?p.apps+1:null;};
 
-function visitRow(v,showAcct){const p=P[v.p],a=appNo(v),c=coverOf(v);
-  const lb=labOf(v),bits=[lb||[p.product,p.size].filter(Boolean).join(' '),a?'A'+a:'',p.status==='or'&&!lb?'OR case':'',v.loc].filter(Boolean);
-  return `<div class="row" data-p="${v.p}" role="button" tabindex="0" aria-label="${esc(p.ini)} history" style="--ac:var(--a${p.ac})"><div class="tm${v.time?'':' none'}">${v.time?ampm(v.time):'—'}</div>
-    <div><div class="l1"><span class="ini">${esc(p.ini)}</span>${showAcct?`<span class="acct">${esc(p.acct)}</span>`:''}<span class="mu">${esc(p.prov)}</span></div><div class="l2">${esc(bits.join(' · '))}</div></div>
-    <div class="rt">${v.res?`<span class="res ${v.res==='Grafted'?'ok':'no'}">${esc(v.res)}</span>`:whoChip(c)}${!v.res&&v.date===p.next&&p.flag?`<span class="flag">${p.flag}</span>`:''}</div></div>`;}
-function eventRow(e){return `<div class="row ev"><div class="tm${e.time?'':' none'}">${e.time?ampm(e.time):'—'}</div><div><div class="l1"><span class="ini">${esc(e.title)}</span></div><div class="l2">${esc([e.kind!==e.title?e.kind:'',e.place].filter(Boolean).join(' · '))}</div></div><div class="rt"><span class="who aj">AJ</span></div></div>`;}
+const hm12=t=>{const m=/^(\d{1,2}):(\d{2})/.exec(t||'');return m?(((+m[1]+11)%12)+1)+':'+m[2]:'\u2014';};
+function visitRow(v,showAcct){const p=P[v.p],a=appNo(v),c=coverOf(v),lb=labOf(v),t=today();
+  const hh=hm12(v.time),ap=v.time?(v.time<'12:00'?'AM':'PM'):'';
+  const an=lb?'':p.status==='or'?'OR':a?'A'+a:'';const ok=v.res==='Grafted';
+  const res=v.res?`<div class="sres ${ok?'ok':'no'}">${ok?'Grafted'+(v.app?' A'+v.app:''):'Not grafted'}</div>`:v.date<t?'<div class="sres no">Not logged</div>':'';
+  const right=v.res?`<span class="stc ${ok?'ok':'no'}">${ok?'\u2713':'\u2013'}</span>`:`<div class="rt">${v.date>=t?whoChip(c):''}${v.date===p.next&&p.flag?`<span class="flag">${p.flag}</span>`:''}</div>`;
+  return `<div class="vrow" data-p="${v.p}" role="button" tabindex="0" aria-label="${esc(p.ini)} history" style="--ac:var(--a${p.ac})"><span class="stm"><b>${hh}</b><small>${ap}</small></span>
+    <div class="smn">${showAcct?`<div class="sac">${esc([p.acct,v.loc].filter(Boolean).join(' \u00b7 '))}</div>`:''}<div class="swho"><span class="ini">${esc(p.ini)}</span>${an?`<span class="ab">${an}</span>`:''}<span class="spr">${esc(lb||[p.product,p.size].filter(Boolean).join(' '))}</span></div><div class="ssub">${esc([p.prov,showAcct?'':v.loc].filter(Boolean).join(' \u00b7 '))}</div>${res}</div>${right}</div>`;}
+function eventRow(e){const hh=hm12(e.time),ap=e.time?(e.time<'12:00'?'AM':'PM'):'';
+  return `<div class="vrow ev"><span class="stm"><b>${hh}</b><small>${ap}</small></span><div class="smn">${e.kind&&e.kind!==e.title?`<div class="sac">${esc(e.kind)}</div>`:''}<div class="swho"><span class="spr" style="font-weight:700">${esc(e.title)}</span></div>${e.place?`<div class="ssub">${esc(e.place)}</div>`:''}</div><div class="rt"><span class="who aj">AJ</span></div></div>`;}
 
 function vSched(){const t=today(),ws=weekStart(S.day),days=[0,1,2,3,4].map(i=>addDays(ws,i));
-  let h=`<div class="wk"><button data-wk="-7" aria-label="Previous week">‹ Prev</button><button class="lbl tnum" data-wk="0" title="Back to this week">${mon(days[0])} – ${mon(days[4])}</button><button data-wk="7" aria-label="Next week">Next ›</button></div>
-  <div class="bar"><div class="chips" role="group" aria-label="Covered by">${WHO.map(([k,l])=>`<button class="chip" data-who="${esc(k)}" aria-pressed="${S.who===k}">${l}</button>`).join('')}</div>
-  <div class="seg" role="group" aria-label="Group"><button data-by="time" aria-pressed="${S.by==='time'}">By time</button><button data-by="clinic" aria-pressed="${S.by==='clinic'}">By clinic</button></div></div>
-  <div class="days">${days.map(d=>{const n=dayVisits(d).length+dayEvents(d).length;return `<button data-day="${d}" aria-pressed="${d===S.day}" class="${d===t?'today':''}"><small>${DN[D(d).getDay()]}</small><b class="tnum">${D(d).getDate()}</b><em class="tnum">${n||'·'}</em></button>`;}).join('')}</div>`;
+  const cnt=d=>{const vs=dayVisits(d),n=vs.length+dayEvents(d).length;if(!n)return'\u00b7';if(d>t)return String(n);const lg=vs.filter(v=>v.res).length;return `<i class="${lg>=vs.length?'ok':''}">${lg}</i>/${n}`;};
+  let h=`<div class="ctl"><div class="wk"><button data-wk="-7" aria-label="Previous week">\u2039 Prev</button><button class="lbl tnum" data-wk="0" title="Back to this week">${mon(days[0])} \u2013 ${mon(days[4])}</button><button data-wk="7" aria-label="Next week">Next \u203a</button></div>
+  <div class="bar"><div class="seg" role="group" aria-label="Group"><button data-by="time" aria-pressed="${S.by==='time'}">By time</button><button data-by="clinic" aria-pressed="${S.by==='clinic'}">By clinic</button></div>
+  <div class="seg"><label class="wsel${S.who==='all'?'':' on'}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></svg><span>${esc((WHO.find(w=>w[0]===S.who)||WHO[0])[1])}</span><i class="car"></i><select id="whosel" aria-label="Show whose visits">${WHO.map(([k,l])=>`<option value="${esc(k)}"${S.who===k?' selected':''}>${k==='all'?'All visits':l}</option>`).join('')}</select></label></div></div>
+  <div class="days">${days.map(d=>`<button data-day="${d}" aria-pressed="${d===S.day}" class="${d===t?'today':''}"><small>${DN[D(d).getDay()]}</small><b class="tnum">${D(d).getDate()}</b><em class="tnum">${cnt(d)}</em></button>`).join('')}</div></div>`;
   const vs=dayVisits(S.day),es=dayEvents(S.day);
   if(!vs.length&&!es.length)return h+`<div class="card" id="list"><div class="empty">Nothing on ${DN[D(S.day).getDay()]} ${md(S.day)}${S.who!=='all'?' for '+esc(S.who):''}.</div></div>`;
   if(S.by==='clinic'){const g={};vs.forEach(v=>{const a=P[v.p].acct;(g[a]=g[a]||[]).push(v);});
     const keys=Object.keys(g).sort((a,b)=>P[g[a][0].p].ac-P[g[b][0].p].ac);
     return h+`<div class="stack" id="list">${keys.map(a=>`<div class="card"><div class="gh" style="--ac:var(--a${P[g[a][0].p].ac})"><span><i></i>${esc(a)}</span><span class="tnum">${g[a].length}</span></div>${g[a].map(v=>visitRow(v,false)).join('')}</div>`).join('')}${es.length?`<div class="card"><div class="gh"><span>AJ's events</span><span>${es.length}</span></div>${es.map(eventRow).join('')}</div>`:''}</div>`;}
-  const all=[...vs.map(v=>({t:v.time||'99',h:visitRow(v,true)})),...es.map(e=>({t:e.time||'99',h:eventRow(e)}))].sort((a,b)=>a.t.localeCompare(b.t));
-  return h+`<div class="card" id="list">${all.map(x=>x.h).join('')}</div>`;}
+  /* like Chi West: what is still open first, by time, then everything logged under "Logged" */
+  const open=[...vs.filter(v=>!v.res).map(v=>({t:v.time||'99',h:visitRow(v,true)})),...es.map(e=>({t:e.time||'99',h:eventRow(e)}))].sort((a,b)=>a.t.localeCompare(b.t)),dn=vs.filter(v=>v.res);
+  return h+`<div class="card" id="list">${open.map(x=>x.h).join('')}${dn.length?`<div class="gh"><span>Logged</span><span class="tnum">${dn.length}</span></div>${dn.map(v=>visitRow(v,true)).join('')}`:''}</div>`;}
 
 function vPts(){const cur=['active','approved','or','pending','potential','hold'];
   const L=P.map((p,i)=>({p,i})).filter(({p})=>S.pf==='all'||cur.includes(p.status));
@@ -267,7 +319,7 @@ function tSheet(id){const t=T.find(x=>x.id===id);if(!t)return;const row=(k,v)=>v
   const close=()=>{o.remove();document.removeEventListener('keydown',k);};const k=e=>{if(e.key==='Escape')close();};
   o.addEventListener('click',e=>{if(e.target===o||e.target.closest('[data-close]'))close();});document.addEventListener('keydown',k);document.body.appendChild(o);}
 document.addEventListener('input',e=>{if(e.target.id==='tq'){S.tq=e.target.value;S.tn=40;const l=$('tlist');if(l)l.innerHTML=tList();}});
-document.addEventListener('change',e=>{if(e.target.id==='th'||e.target.id==='ts'){S[e.target.id]=e.target.value;S.tn=40;const l=$('tlist');if(l)l.innerHTML=tList();}});
+document.addEventListener('change',e=>{if(e.target.id==='whosel'){S.who=e.target.value;ls.set('who',S.who);render();return;}if(e.target.id==='th'||e.target.id==='ts'){S[e.target.id]=e.target.value;S.tn=40;const l=$('tlist');if(l)l.innerHTML=tList();}});
 
 function render(dir){$('t-sched').setAttribute('aria-pressed',S.tab==='sched');$('t-pts').setAttribute('aria-pressed',S.tab==='pts');$('t-tg').hidden=!T;$('t-tg').setAttribute('aria-pressed',S.tab==='tg');
   $('app').className=S.tab==='sched'?'sched':'';
@@ -301,7 +353,7 @@ document.addEventListener('click',e=>{if(e.target.closest('#hist'))return;const 
   if(b.dataset.pf){S.pf=b.dataset.pf;ls.set('pf',S.pf);render();return;}});
 /* swipe left / right on the schedule for the next / previous day */
 let sx=null;
-document.addEventListener('touchstart',e=>{sx=null;if(S.tab!=='sched'||e.touches.length!==1)return;const t=e.target;if(t.closest('.chips,.seg,#hist'))return;const p=e.touches[0];if(p.clientX<18||p.clientX>innerWidth-18)return;sx={x:p.clientX,y:p.clientY,t:Date.now()};},{passive:true});
+document.addEventListener('touchstart',e=>{sx=null;if(S.tab!=='sched'||e.touches.length!==1)return;const t=e.target;if(t.closest('.chips,.seg,#hist,select'))return;const p=e.touches[0];if(p.clientX<18||p.clientX>innerWidth-18)return;sx={x:p.clientX,y:p.clientY,t:Date.now()};},{passive:true});
 document.addEventListener('touchend',e=>{if(!sx)return;const p=e.changedTouches[0],dx=p.clientX-sx.x,dy=p.clientY-sx.y,v=Math.abs(dx)/Math.max(1,Date.now()-sx.t);sx=null;
   if(Math.abs(dx)>Math.abs(dy)*1.4&&(Math.abs(dx)>70||(v>.5&&Math.abs(dx)>35)))stepDay(dx<0?1:-1);},{passive:true});
 
@@ -325,18 +377,37 @@ document.addEventListener('touchend',e=>{if(!sx)return;const p=e.changedTouches[
 /* Fit to the visible part of the frame (same measurement as Chi West): in the Claude iPhone app the frame can be
    taller than what is on screen. An IntersectionObserver reports the part that is visible and --vt / --vb keep the
    screen inside it, so the last rows and the bottom of a sheet are never cut off. */
-(()=>{const R=document.documentElement;if(!('IntersectionObserver' in window))return;let T=0,B=0;
+(()=>{const R=document.documentElement;if(!('IntersectionObserver' in window))return;let T=0,B=0,TB=0,LI=[0,0],OFF=48;
+ const put=(t,v)=>{LI=[t,v];v=Math.max(v,TB);if(t!==T||v!==B){T=t;B=v;R.style.setProperty('--vt',t+'px');R.style.setProperty('--vb',v+'px');}};
  const mk=(top,h)=>{const d=document.createElement('div');d.setAttribute('aria-hidden','true');d.style.cssText='position:fixed;left:0;top:'+top+';width:1px;height:'+h+';opacity:0;pointer-events:none;z-index:-1';R.appendChild(d);return d;};
  const probe=mk('0','100%'),halves=[mk('0','50%'),mk('50%','50%')],th=[];for(let i=0;i<=200;i++)th.push(i/200);
  const io=new IntersectionObserver(es=>{let slid=false;for(const e of es){if(e.target!==probe){slid=true;continue;}
      const b=e.boundingClientRect,r=e.intersectionRect;if(!e.isIntersecting||r.height<240)continue;
      let t=Math.round(r.top-b.top),v=Math.round(b.bottom-r.bottom);if(t<2)t=0;if(v<2)v=0;
-     if(t!==T||v!==B){T=t;B=v;R.style.setProperty('--vt',t+'px');R.style.setProperty('--vb',v+'px');}}
+     put(t,v);}
    if(slid)again();},{threshold:th});
  const again=()=>{io.unobserve(probe);io.observe(probe);};io.observe(probe);halves.forEach(h=>io.observe(h));
  let bt=[];const burst=()=>{bt.forEach(clearTimeout);again();bt=[150,500,1300].map(ms=>setTimeout(again,ms));};
  ['resize','orientationchange','pageshow','focus'].forEach(k=>addEventListener(k,burst));
- document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible')burst();});setInterval(again,1500);})();
+ document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible')burst();});setInterval(again,1500);
+ /* Same as Chi West's fit v5 (AJ 12/2: the last rows were cut off at the bottom): opened from an iPhone home screen
+    icon, the Claude page can size the frame one status bar too tall (15 Pro Max), and the observer still calls the
+    whole frame visible. Whenever the frame is that much too tall, the screen ends that far above the frame's bottom. */
+ const phone=()=>/iPhone/.test(navigator.userAgent)&&!!navigator.standalone&&screen.height>screen.width&&innerWidth===screen.width;
+ const inset=()=>({'430x932':59,'393x852':59,'440x956':62,'402x874':62,'390x844':47,'428x926':47,'375x812':47,'414x896':48})[screen.width+'x'+screen.height]||(screen.height>=852?59:47);
+ const tb=()=>{let v=0;if(phone()){const i=inset(),o=Math.round(innerHeight+OFF+i-screen.height);v=o>=12?Math.min(o,i):0;}if(v!==TB){TB=v;put(LI[0],LI[1]);}};
+ addEventListener('touchstart',e=>{if(e.touches.length!==1||!phone())return;const p=e.touches[0],off=Math.round(p.screenY-p.clientY);if(isFinite(off)&&off>=20&&off<=170)OFF=off;},{passive:true,capture:true});
+ addEventListener('touchend',e=>{if(!e.touches.length)setTimeout(tb,60);},{passive:true,capture:true});addEventListener('resize',tb);tb();
+ /* A vertical drag this page can't scroll (nothing scrollable under the finger, or that list is already at its end)
+    is cancelled instead of being handed to the Claude page behind it, so the page never slides away. */
+ let y0=0,x0=0,sc=null,dec=false,blk=false;
+ const canY=el=>{const o=getComputedStyle(el).overflowY;return (o==='auto'||o==='scroll')&&el.scrollHeight>el.clientHeight+1;};
+ const findSc=n=>{for(let el=n&&n.nodeType===1?n:n&&n.parentElement;el&&el!==document.body&&el!==R;el=el.parentElement)if(canY(el))return el;return null;};
+ addEventListener('touchstart',e=>{dec=blk=false;sc=null;if(e.touches.length!==1)return;const p=e.touches[0];y0=p.clientY;x0=p.clientX;sc=findSc(e.target);},{passive:true,capture:true});
+ addEventListener('touchmove',e=>{if(!e.cancelable||e.defaultPrevented||e.touches.length>1)return;const p=e.touches[0],dy=p.clientY-y0,dx=p.clientX-x0;
+   if(!dec){if(Math.abs(dx)<5&&Math.abs(dy)<5)return;dec=true;if(Math.abs(dx)>Math.abs(dy))return;
+     if(!sc)blk=true;else{const tp=sc.scrollTop<=0,bo=sc.scrollTop+sc.clientHeight>=sc.scrollHeight-1;blk=(dy>0&&tp)||(dy<0&&bo);}}
+   if(blk)e.preventDefault();},{passive:false});})();
 /* No zoom (AJ 12/2): AJ does not zoom this page and wants it off, as in Chi West. A two-finger pinch and a double-tap
    do nothing; one-finger scrolling and the day swipe are untouched. Keep this block. */
 {document.head.insertAdjacentHTML('beforeend','<style>html,body,#hist{touch-action:pan-x pan-y}button,a,label,input,select,textarea,[role=button]{touch-action:pan-x pan-y}html{-webkit-text-size-adjust:100%;text-size-adjust:100%}</style>');
