@@ -211,7 +211,7 @@ body::before{display:none}
   </header>
   <div class="tabs"><div class="seg main" role="tablist" aria-label="View">
       <button id="t-sched" data-tab="sched" aria-pressed="true">Schedule</button>
-      <button id="t-pts" data-tab="pts" aria-pressed="false">Patients</button>
+      <button id="t-pts" data-tab="pts" aria-pressed="false" hidden>Patients</button>
       <button id="t-tg" data-tab="tg" aria-pressed="false" hidden>Targets</button>
     </div></div>
   
@@ -240,7 +240,8 @@ const ls={get:(k,d)=>{try{const v=localStorage.getItem('cws_'+k);return v==null?
 
 const S={tab:ls.get('tab','sched'),day:'',who:ls.get('who','all'),by:ls.get('by','time'),pf:ls.get('pf','current'),tg:ls.get('tg','all'),th:'',ts:'',tq:'',tn:40};
 const T=(DATA&&DATA.targets)||null;if(!T&&S.tab==='tg')S.tab='sched';
-if(location.hash==='#patients')S.tab='pts';
+/* AJ 12/2: no Patients tab on this page, only Schedule and Targets (a visit row still opens the patient's sheet) */
+if(S.tab==='pts')S.tab='sched';
 {const t=today(),ws=weekStart(t),dow=D(t).getDay();S.day=dow>=1&&dow<=5?t:ws;}
 
 const coverOf=v=>{const p=P[v.p];return v.date===p.next&&!v.res?(p.cover||'AJ'):null;};
