@@ -2,7 +2,7 @@
 
 # Patients
 
-**BIOT Chicago West** · 136 patients · updated Wed 12/2, 10:54 PM CT
+**BIOT Chicago West** · 136 patients · updated Wed 12/2, 11:09 PM CT
 
 | [🏠&nbsp;Home](README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;35](tracker/todo.md) | [📋&nbsp;Cases](tracker/cases.md) | [📈&nbsp;Projection](tracker/projection.md) | [📦&nbsp;Stock](tracker/stock.md) | <ins>**👥&nbsp;Patients**</ins> | [🎯&nbsp;Targets](Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
@@ -161,7 +161,7 @@ Click initials to show a name. Apps: 🟢 0–9 · 🟡 10–11 · 🔴 12+ (Ale
 
 | Patient | Graft · next visit | Apps | Notes |
 | :-- | :-- | :-- | :-- |
-| **J.D.**<br>Potential&nbsp;New&nbsp;Start | GRAFIX&nbsp;2x&nbsp;5x5&nbsp;+&nbsp;3x4&nbsp;+&nbsp;2x3&nbsp;suggested · Weekly · Dr.&nbsp;Bhagat<br>**Next&nbsp;Thu&nbsp;12/3&nbsp;2:30&nbsp;PM** | 🟢 – | PA approved 12/3/26 to 3/2/27 (AJ 12/2). Grafting both wounds, weekly. Starting sizes: two 5x5, one 3x4, one 2x3. Earlier: Confirmed Thu 11/5 2:30 PM (moved from 3:00; St. Joe's text, AJ 11/4): Humana IVR with Dr. Bhagat. Ran on 9/9/26, needs additional clinicals, needs referral |
+| **J.D.**<br>Potential&nbsp;New&nbsp;Start | GRAFIX&nbsp;2x&nbsp;5x5&nbsp;+&nbsp;3x4&nbsp;+&nbsp;2x3&nbsp;suggested · Weekly · Dr.&nbsp;Bhagat<br>**Next&nbsp;Thu&nbsp;12/3&nbsp;2:30&nbsp;PM** | 🟢 – | Seen Thu 12/3 2:30 PM with no graft; GRAFIX starts the week of 12/7 (AJ 12/2). PA approved 12/3/26 to 3/2/27 (AJ 12/2). Grafting both wounds, weekly. Starting sizes: two 5x5, one 3x4, one 2x3. Earlier: Confirmed Thu 11/5 2:30 PM (moved from 3:00; St. Joe's text, AJ 11/4): Humana IVR with Dr. Bhagat. Ran on 9/9/26, needs additional clinicals, needs referral |
 | **D.N.**<br>Grafting | OASIS&nbsp;Wound&nbsp;Matrix&nbsp;3x3.5 · Weekly · Veronica&nbsp;Pappas<br>**Next&nbsp;Fri&nbsp;12/4&nbsp;1:00&nbsp;PM · Not&nbsp;covered** | 🟢 6 | Confirmed Fri 11/6 1:00 PM (St. Joe's text, AJ 11/4; calendar had 10:00 AM). A1 10/9 confirmed (AJ 10/12): one OASIS Wound 3x3.5. Covered 100% (Aetna Better Health, IVR #06237039 revised). Clinic only has OASIS Wound 3x3.5. R thigh wound 11.5 x 2.7 x 0.3 cm.<br>[📄 IVR](ivr/sj-dn.md) |
 | **P.H.**<br>Grafting<br>🔴&nbsp;No&nbsp;follow-up | GRAFIX&nbsp;3x3 · Weekly · Veronica&nbsp;Pappas<br>**Next&nbsp;Tue&nbsp;12/8&nbsp;9:15&nbsp;AM · Elgin** | 🟢 8 | 🔴 Verify: Assumed weekly (AJ 11/6): Tue 12/8 9:15 AM<br>Approved 100% (10/8). A1 10/13: one Grafix 3x3 from the clinic's own stock (bought on an earlier PO, no new sale); 1 x 3x3 left on their shelf, which covers 10/20. One Grafix 3x3 a week going forward (AJ 10/14); the clinic orders on PO. IVR ran 10/5. |
 | **J.B.**<br>OR | STRAVIX&nbsp;2x4 · Dr.&nbsp;Greg&nbsp;Bryniczka<br>**OR&nbsp;Fri&nbsp;11/20 · 1&nbsp;wk&nbsp;5&nbsp;d&nbsp;post-op** |   | Done Fri 11/20 7:30 AM (J.B.): STRAVIX 2x4 LYU-260239\_24004 (exp 1/12/28), Bill Only Request from AJ 11/20; November row 71, bill-only PO to come. Upcoming OR case Fri 11/20 7:30-8:30 AM at Saint Joseph Hospital - Elgin (Dr. Greg Bryniczka, STRAVIX), confirmed on AJ's Outlook 11/5. Patient and size not given. Projected 3x6 upside / 2x4 downside at the Elgin rate. Same time as Dr. Adam Bryniczka's Sherman case. |

@@ -2,7 +2,7 @@
 
 # Potential New Start
 
-**BIOT Chicago West** · 136 patients · updated Wed 12/2, 10:54 PM CT
+**BIOT Chicago West** · 136 patients · updated Wed 12/2, 11:09 PM CT
 
 | [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;35](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | <ins>**👥&nbsp;Patients**</ins> | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
@@ -30,6 +30,6 @@
 
 | Patient | Graft · next visit | Apps | Notes |
 | :-- | :-- | :-- | :-- |
-| **J.D.** | GRAFIX&nbsp;2x&nbsp;5x5&nbsp;+&nbsp;3x4&nbsp;+&nbsp;2x3&nbsp;suggested · Weekly · Dr.&nbsp;Bhagat<br>**Next&nbsp;Thu&nbsp;12/3&nbsp;2:30&nbsp;PM** | 🟢 – | PA approved 12/3/26 to 3/2/27 (AJ 12/2). Grafting both wounds, weekly. Starting sizes: two 5x5, one 3x4, one 2x3. Earlier: Confirmed Thu 11/5 2:30 PM (moved from 3:00; St. Joe's text, AJ 11/4): Humana IVR with Dr. Bhagat. Ran on 9/9/26, needs additional clinicals, needs referral |
+| **J.D.** | GRAFIX&nbsp;2x&nbsp;5x5&nbsp;+&nbsp;3x4&nbsp;+&nbsp;2x3&nbsp;suggested · Weekly · Dr.&nbsp;Bhagat<br>**Next&nbsp;Thu&nbsp;12/3&nbsp;2:30&nbsp;PM** | 🟢 – | Seen Thu 12/3 2:30 PM with no graft; GRAFIX starts the week of 12/7 (AJ 12/2). PA approved 12/3/26 to 3/2/27 (AJ 12/2). Grafting both wounds, weekly. Starting sizes: two 5x5, one 3x4, one 2x3. Earlier: Confirmed Thu 11/5 2:30 PM (moved from 3:00; St. Joe's text, AJ 11/4): Humana IVR with Dr. Bhagat. Ran on 9/9/26, needs additional clinicals, needs referral |
 
 </details>
