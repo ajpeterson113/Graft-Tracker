@@ -2,13 +2,13 @@
 
 # This week
 
-**BIOT Chicago West** · 136 patients · updated Thu 12/3, 3:52 PM CT
+**BIOT Chicago West** · 136 patients · updated Thu 12/3, 4:46 PM CT
 
 | [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;35](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | <ins>**👥&nbsp;Patients**</ins> | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 
 
-| [👥&nbsp;All&nbsp;patients&nbsp;·&nbsp;136](../Patients.md) | <ins>**📅&nbsp;This&nbsp;week**</ins> | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;29](../patients/todo.md) |
+| [👥&nbsp;All&nbsp;patients&nbsp;·&nbsp;136](../Patients.md) | <ins>**📅&nbsp;This&nbsp;week**</ins> | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;31](../patients/todo.md) |
 |:-:|:-:|:-:|
 
 [Grafting 34](../patients/grafting.md) · [Potential New Start 3](../patients/potential-new-start.md) · [Pending 1](../patients/pending.md) · [Potential IVR 0](../patients/potential-ivr.md) · [On hold 14](../patients/on-hold.md) · [OR 45](../patients/or.md) · [Done 32](../patients/done.md) · [Denied 7](../patients/denied.md)
@@ -75,7 +75,7 @@
 <a name="thu"></a>
 ### Thursday, Dec 3 · Today
 
-11 visits · 9 logged · **Grafts:** GRAFIX 16mm ×2 · GRAFIX 1.5x2 · **Covering:** Pete 2
+11 visits · 11 logged
 
 | Time | Patient | Visit | Clinic | Status |
 | :-- | :-- | :-- | :-- | :-- |
@@ -87,9 +87,9 @@
 | **1:30&nbsp;PM** | **H.P.** | OASIS Wound 3x3.5 | Alexian&nbsp;Ambulatory<br>Dr.&nbsp;Ramani | ➖&nbsp;Not&nbsp;grafted |
 | **2:30&nbsp;PM** | **V.T.** | **Done** · GRAFIX 1.5x2 | Alexian&nbsp;WCC<br>Dr.&nbsp;Halihan | ➖&nbsp;Not&nbsp;grafted&nbsp;·&nbsp;Healed |
 | **2:30&nbsp;PM** | **J.D.** | GRAFIX 2x 5x5 + 3x4 + 2x3 | St.&nbsp;Joseph&nbsp;Elgin<br>Dr.&nbsp;Bhagat | ➖&nbsp;Not&nbsp;grafted |
-| **2:45&nbsp;PM** | **L.D.** | **A30** · GRAFIX 1.5x2 | Good&nbsp;Sam<br>Dr.&nbsp;Luetkehans | 👤&nbsp;Pete&nbsp;covering |
+| **2:45&nbsp;PM** | **L.D.** | **A30** · GRAFIX 1.5x2 | Good&nbsp;Sam<br>Dr.&nbsp;Luetkehans | ✅&nbsp;Grafted&nbsp;A30 |
 | **2:45&nbsp;PM** | **L.W.** | **A7** · OASIS Ultra 3x3.5 | NW&nbsp;Suburban&nbsp;F&A · HE<br>Dr.&nbsp;Adelstein | ✅&nbsp;Grafted&nbsp;A7 |
-| **3:00&nbsp;PM** | **P.J.** | **A10** · GRAFIX (2) 16mm | Good&nbsp;Sam<br>Dr.&nbsp;Luetkehans | 👤&nbsp;Pete&nbsp;covering |
+| **3:00&nbsp;PM** | **P.J.** | **A10** · GRAFIX (2) 16mm | Good&nbsp;Sam<br>Dr.&nbsp;Luetkehans | ✅&nbsp;Grafted&nbsp;A10 |
 
 
 🔴 **No follow-up · usually seen Thursdays** · 1
@@ -131,10 +131,10 @@
 | **All clinics** | **8** | **6** | **8** | **11** | **8** | **41** | GRAFIX 16mm ×8 · GRAFIX 1.5x2 ×4 · OASIS Ultra 3x3.5 ×4 · GRAFIX 3x3 ×3 · OASIS Wound 3x7 + 3x3.5 (1 sheet) ×3 · GRAFIX 3x4 ×2 · OASIS Ultra 7x10 ×2 · OASIS Wound 3x3.5 ×2 · GRAFIX ×1 · GRAFIX 5x5 ×1 · OASIS Burn 3x3.5 ×1 · OASIS Ultra 3x7 ×1 · OASIS Wound Matrix 3x3.5 ×1 · STRAVIX ×1 · STRAVIX 3x6 ×1 |
 
 
-**Covering this week:** Not covered 1 · Pete 5
+**Covering this week:** Not covered 1 · Pete 3
 
 
-<details><summary><b>Next week</b> · 28 visits booked so far</summary>
+<details><summary><b>Next week</b> · 30 visits booked so far</summary>
 
 <a name="next-mon"></a>
 ### Monday, Dec 7
@@ -186,14 +186,16 @@
 <a name="next-thu"></a>
 ### Thursday, Dec 10
 
-4 visits · **Grafts:** OASIS Wound 3x3.5 ×2 · GRAFIX 2x 5x5 + 3x4 + 2x3 · OASIS Ultra 3x3.5
+6 visits · **Grafts:** GRAFIX 16mm ×2 · OASIS Wound 3x3.5 ×2 · GRAFIX 1.5x2 · GRAFIX 2x 5x5 + 3x4 + 2x3 · OASIS Ultra 3x3.5
 
 | Time | Patient | Visit | Clinic | Status |
 | :-- | :-- | :-- | :-- | :-- |
 | **1:30&nbsp;PM** | **H.P.** | **A4** · OASIS Wound 3x3.5 | Alexian&nbsp;Ambulatory<br>Dr.&nbsp;Ramani |   |
 | **1:30&nbsp;PM** | **J.C.** | **A13 · On hold** · OASIS Wound 3x3.5 | St.&nbsp;Joseph&nbsp;Elgin<br>Dr.&nbsp;Bhagat |   |
 | **2:30&nbsp;PM** | **J.D.** | **A1 · New start** · GRAFIX 2x 5x5 + 3x4 + 2x3 | St.&nbsp;Joseph&nbsp;Elgin<br>Dr.&nbsp;Bhagat |   |
+| **2:45&nbsp;PM** | **L.D.** | **A31** · GRAFIX 1.5x2 | Good&nbsp;Sam<br>Dr.&nbsp;Luetkehans |   |
 | **2:45&nbsp;PM** | **L.W.** | **A8** · OASIS Ultra 3x3.5 | NW&nbsp;Suburban&nbsp;F&A · HE<br>Dr.&nbsp;Adelstein |   |
+| **3:00&nbsp;PM** | **P.J.** | **A11** · GRAFIX (2) 16mm | Good&nbsp;Sam<br>Dr.&nbsp;Luetkehans |   |
 
 
 🔴 **No follow-up · usually seen Thursdays** · 3
