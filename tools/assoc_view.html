@@ -279,5 +279,13 @@ document.addEventListener('touchend',e=>{if(!sx)return;const p=e.changedTouches[
 {const u=DATA&&DATA.updated?new Date(DATA.updated):null;
  $('upd').textContent='View only'+(u&&!isNaN(u)?' · updated '+DN[u.getDay()]+' '+(u.getMonth()+1)+'/'+u.getDate()+' '+ampm(pad(u.getHours())+':'+pad(u.getMinutes())):'');
 }
+/* No zoom (AJ 12/2): AJ does not zoom this page and wants it off, as in Chi West. A two-finger pinch and a double-tap
+   do nothing; one-finger scrolling and the day swipe are untouched. Keep this block. */
+{document.head.insertAdjacentHTML('beforeend','<style>html,body,#hist{touch-action:pan-x pan-y}button,a,label,input,select,textarea,[role=button]{touch-action:pan-x pan-y}html{-webkit-text-size-adjust:100%;text-size-adjust:100%}</style>');
+ const no=e=>{if(e.cancelable)e.preventDefault();},o={passive:false,capture:true};
+ ['gesturestart','gesturechange','gestureend'].forEach(t=>document.addEventListener(t,no,o));
+ ['touchstart','touchmove'].forEach(t=>document.addEventListener(t,e=>{if(e.touches&&e.touches.length>1)no(e);},o));
+ document.addEventListener('dblclick',no,o);
+ document.addEventListener('wheel',e=>{if(e.ctrlKey)no(e);},o);}
 render();
 </script>
