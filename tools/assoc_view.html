@@ -234,6 +234,8 @@ const addDays=(s,n)=>{const d=D(s);d.setDate(d.getDate()+n);return iso(d);};
 const md=s=>{const d=D(s);return (d.getMonth()+1)+'/'+d.getDate();};
 const mon=s=>{const d=D(s);return MN[d.getMonth()]+' '+d.getDate();};
 const today=()=>iso(new Date());
+/* AJ 11/6, 12/2: a result dated after today is ignored, as in Chi West (the visit shows as a normal open appointment) */
+{const t0=today();V.forEach(v=>{if(v.date>t0&&v.res)v.res='';});}
 const weekStart=s=>{const d=D(s),w=d.getDay();d.setDate(d.getDate()+(w===0?1:w===6?2:1-w));return iso(d);};
 const ampm=t=>{const m=/^(\d{1,2}):(\d{2})/.exec(t||'');if(!m)return '';let h=+m[1];const mi=m[2],pm=h>=12;h=h%12||12;return h+(mi!=='00'?':'+mi:'')+(pm?'pm':'am');};
 const ls={get:(k,d)=>{try{const v=localStorage.getItem('cws_'+k);return v==null?d:JSON.parse(v);}catch(e){return d;}},set:(k,v)=>{try{localStorage.setItem('cws_'+k,JSON.stringify(v));}catch(e){}}};
@@ -247,7 +249,9 @@ if(S.tab==='pts')S.tab='sched';
 const coverOf=v=>{const p=P[v.p];return v.date===p.next&&!v.res?(p.cover||'AJ'):null;};
 const whoOk=v=>{if(S.who==='all')return true;const c=coverOf(v);return S.who==='AJ'?(c===null||c==='AJ'):c===S.who;};
 const whoChip=c=>c==null?'':`<span class="who ${{AJ:'aj',Caroline:'caroline',Pete:'pete','Not covered':'nc'}[c]||'aj'}">${esc(c)}</span>`;
-const dayVisits=d=>V.filter(v=>v.date===d&&whoOk(v)&&!['done','denied'].includes(P[v.p].status)||(v.date===d&&v.res&&whoOk(v))).filter((v,i,a)=>a.indexOf(v)===i).sort((a,b)=>(a.time||'99').localeCompare(b.time||'99'));
+/* AJ 12/2: the day strip and the day's list must count exactly what Chi West counts. Chi West leaves a Done or Denied
+   patient off the schedule altogether (its logged visits too; they stay in the patient's history), so this does too. */
+const dayVisits=d=>V.filter(v=>v.date===d&&whoOk(v)&&!['done','denied'].includes(P[v.p].status)).sort((a,b)=>(a.time||'99').localeCompare(b.time||'99'));
 const dayEvents=d=>S.who==='all'||S.who==='AJ'?E.filter(e=>e.date===d).sort((a,b)=>(a.time||'99').localeCompare(b.time||'99')):[];
 const labOf=v=>v.res?'':((P[v.p].labels||{})[v.date]||'');
 const appNo=v=>{const p=P[v.p];if(labOf(v))return null;if(v.app)return v.app;if(p.status==='or')return null;return v.date===p.next&&p.apps!=null&&!v.res?p.apps+1:null;};
