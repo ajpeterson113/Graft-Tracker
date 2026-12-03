@@ -327,7 +327,10 @@ def proj_rows(ws, hdr_row, accounts, stop_labels=()):
         a = a.strip() if isinstance(a, str) else a
         if a in accounts:
             rows.append((r, {k: ws.cell(r, c).value for k, c in H.items()}))
-        elif a is None and not any(ws.cell(r, c).value not in (None, '') for c in range(1, 18)):
+        elif a is None and not any(isinstance(ws.cell(r, c).value, str) and ws.cell(r, c).value.strip()
+                                   for c in range(2, 18)):
+            # a spacer row: no account and no text. It may still carry formula results (a 0 in Visits / Upside $ /
+            # Downside $), which used to end the table early and drop every row under it (12/2: 16 new starts).
             pass
         else:
             if not stop_labels or any(str(a).startswith(s) for s in stop_labels):
