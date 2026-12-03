@@ -2,7 +2,7 @@
 
 # To do
 
-**BIOT Chicago West** · P12 · day 4 of 24 · updated Thu 12/3, 6:51 AM CT
+**BIOT Chicago West** · P12 · day 4 of 24 · updated Thu 12/3, 8:21 AM CT
 
 | [🏠&nbsp;Home](../README.md) | <ins>**✅&nbsp;To&nbsp;do&nbsp;·&nbsp;35**</ins> | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | [👥&nbsp;Patients](../Patients.md) | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
@@ -62,7 +62,7 @@ Not in the sales number, quota, commission or projection (AJ 11/24). Listed so t
 | 12/2 | J.S. | Alexian WCC · Joshi | Grafix 16mm | 🟠 1 day | 0003097500 | \$360 |
 
 <a name="submitted"></a>
-## 🔵 Submitted, not in SFDC yet · 32 · \$59,743
+## 🔵 Submitted, not in SFDC yet · 28 · \$50,333
 
 Upload an SFDC report in the app and Claude marks what shows up.
 
@@ -86,14 +86,10 @@ Upload an SFDC report in the app and Claude marks what shows up.
 | 11/16 | [C.P.](../case-sheets/cp-1116.md) | Alexian WCC · Joshi | Grafix 1.5x2 | …287797 | \$600 |
 | 11/16 | [C.W.](../case-sheets/cw-1116.md) | Good Sam · Malik | Stravix 2x4 | PO006237839 | \$1,695 |
 | 11/18 | [—](../case-sheets/luetkehans-1118.md) | Good Sam · Luetkehans | Stravix 3x6 | PO006262218 | \$2,655.50 |
-| 11/18 | [G.D.](../case-sheets/gd-1118.md) | St. Alexius · Adam Bryniczka | Stravix 3x6 | …215969 | \$2,469 |
-| 11/18 | [T.A.](../case-sheets/ta-1118.md) | St. Alexius · Greg Bryniczka | Stravix 3x6 | …215969 | \$2,469 |
 | 11/19 | [D.F.](../case-sheets/df-1119.md) | Good Sam · Luetkehans | Stravix 3x6 | PO006262212 | \$2,655.50 |
 | 11/20 | [G.H.](../case-sheets/gh-1120.md) | Alexian WCC · Lucas | Grafix 16mm | …288174 | \$360 |
 | 11/24 | — | NW Suburban F&A | OASIS Ultra 3x3.5 (2 boxes of 5) | Oasis11/27 | \$1,543.50 |
 | 11/24 | — | NW Suburban F&A | OASIS Wound 3x3.5 · 1 box of 10 | Oasis11/27 | \$1,126.50 |
-| 12/1 | — | Good Sam | Grafix 1.5x2 ×2, 16mm ×3, 3x4 ×1 | PO006300784 | \$4,047 |
-| 12/1 | — | Sherman | Grafix 16mm | PO006307706 | \$425.50 |
 | 12/1 | — | Alexian WCC | OASIS Wound 3x7 · 10 sheets = 1 box | …288877 | \$2,206.20 |
 | 12/2 | D.R. | NW Suburban F&A · Goldkind | Grafix 3x3 | DR120226 | \$855 |
 | 12/2 | — | St. Alexius | Stravix 2x4 | …216106 | \$1,553.10 |
