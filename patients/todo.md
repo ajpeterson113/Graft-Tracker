@@ -2,7 +2,7 @@
 
 # Patient to-do
 
-**BIOT Chicago West** · 136 patients · updated Thu 12/3, 10:44 AM CT
+**BIOT Chicago West** · 136 patients · updated Thu 12/3, 10:48 AM CT
 
 | [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;35](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | <ins>**👥&nbsp;Patients**</ins> | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
@@ -17,12 +17,10 @@
 
 <a name="verify"></a>
 
-## 🟠 Verify · 13
+## 🟠 Verify · 11
 
 | Patient | Clinic | Graft | Check |
 | :-- | :-- | :-- | :-- |
-| **C.B.** | Good Sam · Ayesh | GRAFIX 1.5x2 | App #5 tapped 12/3; the clinic's graft log sheet shows today as #6, and AJ's note says a 3x4 was used 11/19 as the 5th |
-| **K.P.** | Good Sam · Ayesh | GRAFIX 5x5 | App #9 tapped 12/3; the clinic's graft log sheet shows today as #10 (its #9 is a 3x4, lateral only, no date) |
 | **C.B.** | Alexian WCC · Goldkind | GRAFIX 2x3 | Not confirmed with the office yet: Mon 12/7 1:45 PM |
 | **D.V.** | Alexian WCC · Hussain | OASIS Wound 3x7 (4 sheets) | Not confirmed with the office yet: Wed 12/9 1:45 PM |
 | **B.P.** | Alexian WCC · Joshi | OASIS Burn Oasis burn 3x7 | Not confirmed with the office yet: Mon 12/7 1:00 PM |
