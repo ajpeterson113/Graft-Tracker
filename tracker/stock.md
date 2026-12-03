@@ -2,7 +2,7 @@
 
 # Stock
 
-**BIOT Chicago West** · P12 · day 4 of 24 · updated Thu 12/3, 10:48 AM CT
+**BIOT Chicago West** · P12 · day 4 of 24 · updated Thu 12/3, 11:23 AM CT
 
 | [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;35](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | <ins>**📦&nbsp;Stock**</ins> | [👥&nbsp;Patients](../Patients.md) | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
@@ -240,7 +240,7 @@ OASIS is counted in sheets and bought by the box, so update Sheets left when you
 
 ## Good Sam WCC
 
-**Clinic stock (already sold)** · 10 grafts · 2 OASIS sheets
+**Clinic stock (already sold)** · 10 grafts · 1 OASIS sheet
 
 | Size | On hand | Status | Use and dates |
 | :-- | --: | :-- | :-- |
@@ -249,7 +249,7 @@ OASIS is counted in sheets and bought by the box, so update Sheets left when you
 | **3x4**<br>Grafix | **4** | — | 0 projected use through 12/31 · PO005986967 + earlier + PO006102148 (10/23) + PO006220787 (11/16) + PO006300784 (12/1)<br><sub>AJ's Good Sam shelf count Thu 12/3 10:38 AM (3 photos, taken after K.P.'s 5x5 and C.B.'s 1.5x2 came off): 4 x 3x4 on the shelf (LYA-250329\_34022, LYA-250353\_34…</sub> |
 | **2x3**<br>Grafix | **1** | — | 0 projected use through 12/31 · PO006130658 (10/29)<br><sub>AJ's Good Sam shelf count Thu 12/3 10:38 AM (3 photos, taken after K.P.'s 5x5 and C.B.'s 1.5x2 came off): 1 x 2x3 on the shelf (LYA-260077\_23013, the same unit…</sub> |
 | **1.5x2**<br>Grafix | **1** | — | 7 projected use through 12/31 · PO006130658 (10/29) + PO006180799 (11/6) + PO006220787 (11/16) + PO006300784 (12/1)<br><sub>AJ's Good Sam shelf count Thu 12/3 10:38 AM (3 photos, taken after K.P.'s 5x5 and C.B.'s 1.5x2 came off): 1 x 1.5x2 on the shelf (LYA-260159\_15015), after C.B.…</sub> |
-| **3x3.5**<br>OASIS&nbsp;Wound | **1** sheet | — | box of 10<br><sub>P12: no Wound 3x3.5 box projected at Good Sam (L.J. is on Ultra 7x10, nobody on Wound 3x3.5) \| P11: no OASIS Wound 3x3.5 box projected.</sub> |
+| **3x3.5**<br>OASIS&nbsp;Wound | **0** sheets | — | box of 10<br><sub>AJ 12/3: the 1 OASIS Wound 3x3.5 is off the Good Sam WCC stock count (not on the shelf in his 10:38 AM photos; AJ said to remove it).</sub> |
 | **7x10 meshed**<br>OASIS&nbsp;Ultra | **1** sheet | Order 2 box (upside) | 2/wk · box of 5<br><sub>AJ 12/3 10:38 AM shelf count: still 1 OASIS Ultra 7x10 on the Good Sam WCC shelf (lot LB1709169); a box of 5 is on AJ's order email to Good Sam for the week of…</sub> |
 
 <details><summary><b>About this shelf</b></summary>
