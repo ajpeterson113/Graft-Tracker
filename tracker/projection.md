@@ -2,7 +2,7 @@
 
 # P12 projection
 
-**BIOT Chicago West** · P12 · day 4 of 23 · updated Fri 12/4, 2:43 PM CT
+**BIOT Chicago West** · P12 · day 4 of 23 · updated Fri 12/4, 2:54 PM CT
 
 | [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;42](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | <ins>**📈&nbsp;Projection**</ins> | [📦&nbsp;Stock](../tracker/stock.md) | [👥&nbsp;Patients](../Patients.md) | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
@@ -149,7 +149,7 @@ Sold so far: **\$12,422** · 4 cases
 | Who | Plan | Upside | Downside | Note |
 | :-- | :-- | --: | --: | :-- |
 | **Dr. Patni** | OASIS Wound 3x3.5 · 0 up / 0 down boxes · L.J. (I.S. healed 10/13) | — | — |   |
-| **Dr. Bach** | OASIS Ultra 7x10 meshed · 1 up / 0 down box · L.J. | \$4,244 | \$0 | AJ 12/4: the box on AJ's order email was ordered 12/4 on PO006331623 (shipping report; \$4,243.75, December sales row 67), on the shelf from 12/5. |
+| **Dr. Bach** | OASIS Ultra 7x10 meshed · 1 up / 0 down box · L.J. | \$4,244 | \$0 | On order: 6 ordered 12/4 on PO006331623 (AJ 12/4: this box is 6 sheets, not the chart's 5; December sales row 67, \$4,243.75); on the shelf from 12/5 (AJ 12/4 rule). |
 
 </details>
 
