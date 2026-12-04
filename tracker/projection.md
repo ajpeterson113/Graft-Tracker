@@ -2,7 +2,7 @@
 
 # P12 projection
 
-**BIOT Chicago West** · P12 · day 4 of 23 · updated Fri 12/4, 12:00 AM CT
+**BIOT Chicago West** · P12 · day 4 of 23 · updated Fri 12/4, 12:21 AM CT
 
 | [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;37](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | <ins>**📈&nbsp;Projection**</ins> | [📦&nbsp;Stock](../tracker/stock.md) | [👥&nbsp;Patients](../Patients.md) | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
@@ -95,7 +95,7 @@ Sold so far: **\$14,352** · 24 cases
 
 | Who | Plan | Upside | Downside | Note |
 | :-- | :-- | --: | --: | :-- |
-| **Dr. Hussain** | OASIS Wound 3x7 · 2 up / 1 down boxes · D.V. (started 10/7) | \$4,412 | \$2,206 | PO 660040000288877 (12/1): 1 box ordered, now in December sales (booked); on hand here now includes what is on order on the Stock tab, so this box is not projected again. |
+| **Dr. Hussain** | OASIS Wound 3x7 · 2 up / 1 down boxes · D.V. (started 10/7) | \$4,412 | \$2,206 | AJ 12/4: the 12/1 box counts as on the shelf from 12/2 (the day after the order); on hand here is the Stock tab count, which now includes it once. |
 | **Dr. Adelstein** | OASIS Burn 3x7 · 0 up / 0 down boxes · Nobody now (B.P. moved to Burn 3x3.5 at A9 11/30; J.B. done for now 11/2) | — | — |   |
 | **Dr. Lucas** | OASIS Wound 3x3.5 · 1 up / 1 down box · E.N. (started 11/4; D.S., M.I. done) | \$1,104 | \$1,104 | Stock tab: 7 on the shelf as of 10/12 (D.S. A8 10/9), 1 a week. |
 | **Dr. Joshi** | OASIS Burn 3x3.5 · 1 up / 1 down box · B.P. (Burn 3x3.5 since A9 11/30; was the Burn 5x7 meshed row, nobody on 5x7) | \$772 | \$772 | B.P. moved down to Burn 3x7 at A3 on 10/19 (AJ 10/12 said he might), so nobody is on 5x7 meshed now: no 5x7 box needed; the 1 sheet left stays on the shelf. |
@@ -118,7 +118,7 @@ Sold so far: **\$3,881** · 3 cases
 
 | Who | Plan | Upside | Downside | Note |
 | :-- | :-- | --: | --: | :-- |
-| **WCC stock** | Grafix 3x3 · 2 on the shelf cover 4 projected · 712063022 (10/16) + 712063227 (10/29) + 712063519 (11/10) + 712063889 (12/3) | -\$2,231 | \$0 | AJ's Elgin shelf photo Thu 12/3: no 3x3 on the shelf (P.H. used the last ones through A8 on 12/1; the turned-around box was already used, AJ: don't count it). |
+| **WCC stock** | Grafix 3x3 · 2 on the shelf cover 4 projected · 712063022 (10/16) + 712063227 (10/29) + 712063519 (11/10) + 712063889 (12/3) | -\$2,231 | \$0 | AJ 12/4 (an order is on the shelf the day after it is placed): the 2 x 3x3 on PO 712063889, ordered 12/3, count as delivered Fri 12/4, after the 12/3 shelf photo (0 on the shelf), so units in stock stay 2 and they are o… |
 | **WCC stock** | Grafix 2x3 · 2 on the shelf cover 0 projected · 712063226 (10/29) + 712063518 (11/10) | \$0 | -\$1,800 | AJ's Elgin shelf photo Thu 12/3: 2 x 2x3 on the shelf (LYA-260133\_23003, LYA-260133\_23002), already sold. |
 | **WCC stock** | Grafix 5x5 · 1 on the shelf cover 0 projected · 712063226 (10/29) | — | — |   |
 

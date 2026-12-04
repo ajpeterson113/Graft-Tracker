@@ -48,6 +48,9 @@ import base64, datetime as dt, json, os, re, shutil, sys
 from zoneinfo import ZoneInfo
 import openpyxl
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import stock_orders  # AJ 12/4: an order is on the shelf the day after it is placed
+
 TZ = ZoneInfo('America/Chicago')
 SUBMITTED = ('No', 'Yes', 'In SFDC')
 FLAG_ORDER = ['billing', 'info', 'pono', 'uncertain', 'transfer', 'nolot']
@@ -528,6 +531,13 @@ def parse_stock(wb_v, items, today):
                    'boxPrice': num(d.get('Price per box')), 'value': num(d.get('Consignment value')), 'pipeline': num(d.get('Pipeline')),
                    'note': txt(d.get('Note')), 'min': num(d.get('Target min')), 'max': num(d.get('Target max')),
                    'after1wk': num(d.get('After 1 wk of use'))}
+            # AJ 12/4: an order is on the shelf the day after it is placed. On order (U) with its order date (V): the tab's
+            # column W moves it into On hand from the next day, so `incoming` is only what is still on the way today and
+            # `assumed` is what was counted in from an order and not confirmed by a shelf count yet.
+            on_order, landed = num(d.get('On order')) or 0, num(d.get('Delivered (assumed)')) or 0
+            row['incoming'] = max(0, int(on_order - landed))
+            row['assumed'] = int(landed)
+            row['ordered'] = iso(d.get('Ordered')) if on_order else None
             sizes.append(row)
             unit = 'sheets' if prod.startswith('OASIS') else 'on hand'
             if re.search(r'reorder|order soon', row['status'], re.I):
@@ -597,9 +607,14 @@ def parse_stock(wb_v, items, today):
         ws = wb_v[sheet]
         units = [{'product': prod_short(d.get('Product')), 'size': size_short(d.get('Size')), 'ref': txt(d.get('REF')),
                   'lot': txt(d.get('Lot')), 'sn': txt(d.get('SN')), 'exp': iso(d.get('Expiry')), 'status': txt(d.get('Status')),
-                  'counted': iso(d.get('Counted'))} for d in table(ws, 4)]
+                  'counted': iso(d.get('Counted')),
+                  'assumed': str(d.get('Source') or d.get('Note') or '').startswith('Assumed delivered')} for d in table(ws, 4)]
         # a unit is on the shelf unless its status says it's coming (Incoming...) or gone (Used..., Billed..., etc.)
-        state = lambda u: ('incoming' if u['status'].lower().startswith('incoming') else
+        # AJ 12/4: an order is on the shelf the day after it is placed. tools/stock_orders.py turns a dated Incoming row
+        # ("Incoming: ordered 11/21, ...") into On shelf on that day; a row it has not reached yet is counted the same way here.
+        landed = lambda u: stock_orders.delivered(u['status'], dt.date.fromisoformat(today))
+        state = lambda u: ('onhand' if u['status'].lower().startswith('incoming') and landed(u) else
+                           'incoming' if u['status'].lower().startswith('incoming') else
                            'used' if re.match(r'(used|billed|transferred|returned|expired|wasted)', u['status'], re.I) else 'onhand')
         groups = {}
         for u in units:
@@ -625,6 +640,7 @@ def parse_stock(wb_v, items, today):
             key2 = f"{'Stravix PL' if p == 'Stravix' else 'Grafix PL Prime'} {s}"
             gg['note'] = notes.get(key2, '') if not re.fullmatch(r'\d+', notes.get(key2, '') or '') else ''
             gg['status'] = ''
+            gg['assumed'] = sum(1 for u in units if (u['product'], u['size']) == (p, s) and state(u) == 'onhand' and (u['assumed'] or u['status'].lower().startswith('incoming')))
             sizes.append(gg)
         alerts = []
         if key == 'stalexius':
