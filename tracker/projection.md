@@ -2,7 +2,7 @@
 
 # P12 projection
 
-**BIOT Chicago West** · P12 · day 4 of 23 · updated Fri 12/4, 2:30 PM CT
+**BIOT Chicago West** · P12 · day 4 of 23 · updated Fri 12/4, 2:33 PM CT
 
 | [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;42](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | <ins>**📈&nbsp;Projection**</ins> | [📦&nbsp;Stock](../tracker/stock.md) | [👥&nbsp;Patients](../Patients.md) | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
@@ -11,19 +11,19 @@
 |  | Upside | Downside |
 | :-- | --: | --: |
 | Sold so far (December tab) | \$62,271 | \$62,271 |
-| \+ Projected Grafix, net of WCC stock | \$30,008 | \$19,767 |
+| \+ Projected Grafix, net of WCC stock | \$31,639 | \$20,618 |
 | \+ Upcoming Stravix | \$4,938 | \$3,106 |
 | \+ Potential new starts | \$19,966 | \$4,715 |
 | \+ OASIS reorders (estimated) | \$13,047 | \$5,208 |
-| **P12 forecast** | **\$130,231** | **\$95,068** |
+| **P12 forecast** | **\$131,862** | **\$95,919** |
 | P12 target | \$118,694 | \$118,694 |
-| % of target | 110% | 80% |
-| Gap to target | ✅ over by \$11,537 | \$23,626 |
-| **Projected commission** | **\$13,023** | **\$6,655** |
+| % of target | 111% | 81% |
+| Gap to target | ✅ over by \$13,168 | \$22,775 |
+| **Projected commission** | **\$13,186** | **\$6,714** |
 
 
 > [!NOTE]
-> Hitting target pays 10% on everything. Closing the \$23,626 downside gap adds about **\$5,215** in commission.
+> Hitting target pays 10% on everything. Closing the \$22,775 downside gap adds about **\$5,155** in commission.
 
 
 <sub>Scheduled visits this week count until they're filed; once a visit is in December sales it isn't projected again. Upside = current plan; a patient never goes back up a size once they move down. Downside: sizes &gt;16mm with more than 4 applications drop one size from next week; 16mm with more than 4 applications have one last application; Dr. Bach patients start next week, every 2 weeks. Projected from 11/30.</sub>
@@ -35,8 +35,8 @@
 | Account | Sold | To come (up) | To come (down) | Upside | Downside |
 | :-- | --: | --: | --: | --: | --: |
 | [Alexian WCC](#alexian-wcc) | \$16,187 | \$23,374 | \$17,904 | **\$39,561** | **\$34,091** |
+| [Good Sam](#good-sam) | \$12,422 | \$17,735 | \$5,106 | **\$30,157** | **\$17,528** |
 | [St. Joseph Elgin](#st-joseph-elgin) | \$12,942 | \$16,752 | \$4,220 | **\$29,694** | **\$17,162** |
-| [Good Sam](#good-sam) | \$12,422 | \$16,104 | \$4,255 | **\$28,526** | **\$16,677** |
 | [St. Alexius](#st-alexius) | \$6,491 | \$2,469 | \$1,553 | **\$8,960** | **\$8,044** |
 | [Alexian Ambulatory](#x) | \$7,407 | \$0 | \$0 | **\$7,407** | **\$7,407** |
 | [NW Suburban F&A](#nw-suburban-f-a) | \$190 | \$5,651 | \$2,552 | **\$5,841** | **\$2,742** |
@@ -49,7 +49,7 @@
 | GlenOaks | — | — | — | — | — |
 | Alexian Main OR | — | — | — | — | — |
 | Advocate Podiatry | — | — | — | — | — |
-| **Total** | **\$62,271** | **\$67,959** | **\$32,796** | **\$130,231** | **\$95,068** |
+| **Total** | **\$62,271** | **\$69,590** | **\$33,647** | **\$131,862** | **\$95,919** |
 
 
 ## Account by account
@@ -102,6 +102,57 @@ Sold so far: **\$16,187** · 27 cases
 
 </details>
 
+<a name="good-sam"></a>
+<details><summary><b>Good Sam</b> · upside &#36;30,157 · downside &#36;17,528</summary>
+
+Sold so far: **\$12,422** · 4 cases
+
+**Weekly and biweekly patients**
+
+| Who | Plan | Upside | Downside | Note |
+| :-- | :-- | --: | --: | :-- |
+| **C.H. · Dr. Bach** | ON HOLD 10/6: not on Dr. Bach's 10/7 schedule and no follow-up booked, so nothing projected (upside or downside) until he's rescheduled. | — | — |   |
+| **W.K. · Dr. Ayesh** | ON HOLD 12/2 (AJ): Thu 12/3 visit rescheduled to Thu 12/17 8:30; nothing projected (upside or downside) until back on the schedule. | — | — |   |
+| **K.P. · Dr. Ayesh** | 5x5 · Biweekly · 2 visits · from 12/17 | \$5,000 | \$2,421 | AJ 12/3: #9 was a 3x4 (lateral only) on Thu 11/19 and today's 5x5 is A10, so 10 applications \| BACK FROM HOLD 12/3 (AJ, Chi West): A9 Thu 12/3 9:15 AM, 5x5 LYA-260467\_55003 from the Good Sam shelf, medial side only (no … |
+| **C.B. · Dr. Ayesh** | 1.5x2 · Biweekly · 2 visits · from 12/17 | \$1,560 | \$851 | AJ 12/3: a 3x4 on Thu 11/19 was A5 and today's 1.5x2 is A6, so 6 applications \| A5 Thu 12/3 10:00 AM (AJ's Chi West tap): 1.5x2 LYA-260077\_15018 from the Good Sam shelf (no PO, no new sale). |
+| **P.J. · Dr. Luetkehans** | 2× 16mm · Weekly · 5 visits | \$4,255 | \$851 | P12 (11/28): next visit and A# from the Chi West Patients app; projected weekly from it through 12/31. |
+| **D.F. · Dr. Luetkehans** | ON HOLD 11/12 (AJ, Chi West): not grafted Thu 11/12 and set On hold, so nothing projected (upside or downside) until she's back on the schedule. | — | — |   |
+| **L.D. · Dr. Luetkehans** | 1.5x2 · Weekly · 5 visits | \$3,900 | \$2,128 | P12 (11/28): next visit and A# from the Chi West Patients app; projected weekly from it through 12/31. |
+| **P.P. · Dr. Patni** | 16mm (assumed) · Weekly · 4 visits · from 12/8 | \$1,702 | \$1,702 | Moved from Potential new starts (AJ 11/30: already grafting, so projected with the regular patients). |
+
+**Less Good Sam WCC stock already sold**
+
+| Who | Plan | Upside | Downside | Note |
+| :-- | :-- | --: | --: | :-- |
+| **WCC stock** | Grafix 5x5 · 1 on the shelf cover 2 projected · PO006025726 (10/9) + PO006063828 (10/16) + PO006102148 (10/23) + PO006130658 (10/29) + PO006180799 (11/6) + PO006220787 (11/16) | -\$2,500 | \$0 | AJ's Good Sam shelf count Thu 12/3 10:38 AM (3 photos, taken after K.P.'s 5x5 and C.B.'s 1.5x2 came off): 1 x 5x5 on the shelf (LYA-260420\_55003). |
+| **WCC stock** | Grafix 16mm · 1 on the shelf cover 10 projected · PO005986967 + PO006025726 + PO006063828 + PO006102148 + PO006130658 + PO006180799 (11/6) + PO006220787 (11/16) + PO006257655 (11/20) + PO006300784 (12/1) + PO006331623 (12/4) | -\$426 | -\$426 | On order: 2 ordered 12/4 on PO006331623 (AJ's shipping report 12/4: 2 x Grafix 16mm, \$425.50 each, in December sales row 66); on the shelf from 12/5 (AJ 12/4 rule). |
+| **WCC stock** | Grafix 3x4 · 4 on the shelf cover 0 projected · PO005986967 + earlier + PO006102148 (10/23) + PO006220787 (11/16) + PO006300784 (12/1) | \$0 | -\$2,421 | AJ's Good Sam shelf count Thu 12/3 10:38 AM (3 photos, taken after K.P.'s 5x5 and C.B.'s 1.5x2 came off): 4 x 3x4 on the shelf (LYA-250329\_34022, LYA-250353\_34004, LYA-250693\_34001, LYA-250699\_34001). |
+| **WCC stock** | Grafix 2x3 · 1 on the shelf cover 0 projected · PO006130658 (10/29) | — | — |   |
+| **WCC stock** | Grafix 1.5x2 · 0 on the shelf cover 7 projected · PO006130658 (10/29) + PO006180799 (11/6) + PO006220787 (11/16) + PO006300784 (12/1) + PO006331623 (12/4) | — | — |   |
+
+**Upcoming Stravix**
+
+| Who | Plan | Upside | Downside | Note |
+| :-- | :-- | --: | --: | :-- |
+| **Dr. Taha** | Stravix 3x6 (assumed) · Fri 12/11 | — | — |   |
+| **Dr. Luetkehans** | Stravix 3x6 (assumed) · Fri 12/4 | — | — |   |
+
+**Potential new starts**
+
+| Who | Plan | Upside | Downside | Note |
+| :-- | :-- | --: | --: | :-- |
+| **R.T. · Dr. Bach** | Not grafted 10/7 (was set to start OASIS Ultra 7x10, 2 sheets per visit). | — | — |   |
+| **Z.G. · Dr. Ayesh** | DONE 12/3 (AJ): not grafted Thu 12/3 (Chi West: getting a procedure instead of a graft; AJ: the wound is too small now), status Done with no applications, so nothing pro… | — | — |   |
+
+**OASIS reorders (estimated)**
+
+| Who | Plan | Upside | Downside | Note |
+| :-- | :-- | --: | --: | :-- |
+| **Dr. Patni** | OASIS Wound 3x3.5 · 0 up / 0 down boxes · L.J. (I.S. healed 10/13) | — | — |   |
+| **Dr. Bach** | OASIS Ultra 7x10 meshed · 1 up / 0 down box · L.J. | \$4,244 | \$0 | AJ 12/4: the box on AJ's order email was ordered 12/4 on PO006331623 (shipping report; \$4,243.75, December sales row 67), on the shelf from 12/5. |
+
+</details>
+
 <a name="st-joseph-elgin"></a>
 <details><summary><b>St. Joseph Elgin</b> · upside &#36;29,694 · downside &#36;17,162</summary>
 
@@ -129,57 +180,6 @@ Sold so far: **\$12,942** · 9 cases
 | :-- | :-- | --: | --: | :-- |
 | **D.N. · Veronica Pappas** | Covered 100% (Aetna Better Health). | — | — |   |
 | **J.D. · Dr. Bhagat** | 2× 5x5 · Weekly · 4 visits · from 12/10 + 3x4 · Weekly · 4 visits · from 12/10 | \$14,521 | \$2,420 | AJ 12/4: units already sold 3 = the 5x5 on the Elgin shelf (PO 712063226) + the 2 x 5x5 on PO 712063910 (12/4, in December sales, ordered for J.D.), so they are not projected again. AJ 12/4: units already sold 2 = the 2 x 3x4 on PO 712063910 (12/4, in December sales, ordered for J.D.), so they are not projected again. |
-
-</details>
-
-<a name="good-sam"></a>
-<details><summary><b>Good Sam</b> · upside &#36;28,526 · downside &#36;16,677</summary>
-
-Sold so far: **\$12,422** · 4 cases
-
-**Weekly and biweekly patients**
-
-| Who | Plan | Upside | Downside | Note |
-| :-- | :-- | --: | --: | :-- |
-| **C.H. · Dr. Bach** | ON HOLD 10/6: not on Dr. Bach's 10/7 schedule and no follow-up booked, so nothing projected (upside or downside) until he's rescheduled. | — | — |   |
-| **W.K. · Dr. Ayesh** | ON HOLD 12/2 (AJ): Thu 12/3 visit rescheduled to Thu 12/17 8:30; nothing projected (upside or downside) until back on the schedule. | — | — |   |
-| **K.P. · Dr. Ayesh** | 5x5 · Biweekly · 2 visits · from 12/17 | \$5,000 | \$2,421 | AJ 12/3: #9 was a 3x4 (lateral only) on Thu 11/19 and today's 5x5 is A10, so 10 applications \| BACK FROM HOLD 12/3 (AJ, Chi West): A9 Thu 12/3 9:15 AM, 5x5 LYA-260467\_55003 from the Good Sam shelf, medial side only (no … |
-| **C.B. · Dr. Ayesh** | 1.5x2 · Biweekly · 2 visits · from 12/17 | \$1,560 | \$851 | AJ 12/3: a 3x4 on Thu 11/19 was A5 and today's 1.5x2 is A6, so 6 applications \| A5 Thu 12/3 10:00 AM (AJ's Chi West tap): 1.5x2 LYA-260077\_15018 from the Good Sam shelf (no PO, no new sale). |
-| **P.J. · Dr. Luetkehans** | 2× 16mm · Weekly · 5 visits | \$4,255 | \$851 | P12 (11/28): next visit and A# from the Chi West Patients app; projected weekly from it through 12/31. |
-| **D.F. · Dr. Luetkehans** | ON HOLD 11/12 (AJ, Chi West): not grafted Thu 11/12 and set On hold, so nothing projected (upside or downside) until she's back on the schedule. | — | — |   |
-| **L.D. · Dr. Luetkehans** | 1.5x2 · Weekly · 5 visits | \$3,900 | \$2,128 | P12 (11/28): next visit and A# from the Chi West Patients app; projected weekly from it through 12/31. |
-| **P.P. · Dr. Patni** | 16mm (assumed) · Weekly · 4 visits · from 12/8 | \$1,702 | \$1,702 | Moved from Potential new starts (AJ 11/30: already grafting, so projected with the regular patients). |
-
-**Less Good Sam WCC stock already sold**
-
-| Who | Plan | Upside | Downside | Note |
-| :-- | :-- | --: | --: | :-- |
-| **WCC stock** | Grafix 5x5 · 1 on the shelf cover 2 projected · PO006025726 (10/9) + PO006063828 (10/16) + PO006102148 (10/23) + PO006130658 (10/29) + PO006180799 (11/6) + PO006220787 (11/16) | -\$2,500 | \$0 | AJ's Good Sam shelf count Thu 12/3 10:38 AM (3 photos, taken after K.P.'s 5x5 and C.B.'s 1.5x2 came off): 1 x 5x5 on the shelf (LYA-260420\_55003). |
-| **WCC stock** | Grafix 16mm · 3 on the shelf cover 10 projected · PO005986967 + PO006025726 + PO006063828 + PO006102148 + PO006130658 + PO006180799 (11/6) + PO006220787 (11/16) + PO006257655 (11/20) + PO006300784 (12/1) + PO006331623 (12/4) | -\$1,277 | -\$1,277 | On order: 2 ordered 12/4 on PO006331623 (AJ's shipping report 12/4: 2 x Grafix 16mm, \$425.50 each, in December sales row 66); on the shelf from 12/5 (AJ 12/4 rule). |
-| **WCC stock** | Grafix 3x4 · 4 on the shelf cover 0 projected · PO005986967 + earlier + PO006102148 (10/23) + PO006220787 (11/16) + PO006300784 (12/1) | \$0 | -\$2,421 | AJ's Good Sam shelf count Thu 12/3 10:38 AM (3 photos, taken after K.P.'s 5x5 and C.B.'s 1.5x2 came off): 4 x 3x4 on the shelf (LYA-250329\_34022, LYA-250353\_34004, LYA-250693\_34001, LYA-250699\_34001). |
-| **WCC stock** | Grafix 2x3 · 1 on the shelf cover 0 projected · PO006130658 (10/29) | — | — |   |
-| **WCC stock** | Grafix 1.5x2 · 1 on the shelf cover 7 projected · PO006130658 (10/29) + PO006180799 (11/6) + PO006220787 (11/16) + PO006300784 (12/1) + PO006331623 (12/4) | -\$780 | \$0 | On order: 1 ordered 12/4 on PO006331623 (AJ's shipping report 12/4: 1 x Grafix 1.5x2, \$780, in December sales row 66); on the shelf from 12/5 (AJ 12/4 rule). |
-
-**Upcoming Stravix**
-
-| Who | Plan | Upside | Downside | Note |
-| :-- | :-- | --: | --: | :-- |
-| **Dr. Taha** | Stravix 3x6 (assumed) · Fri 12/11 | — | — |   |
-| **Dr. Luetkehans** | Stravix 3x6 (assumed) · Fri 12/4 | — | — |   |
-
-**Potential new starts**
-
-| Who | Plan | Upside | Downside | Note |
-| :-- | :-- | --: | --: | :-- |
-| **R.T. · Dr. Bach** | Not grafted 10/7 (was set to start OASIS Ultra 7x10, 2 sheets per visit). | — | — |   |
-| **Z.G. · Dr. Ayesh** | DONE 12/3 (AJ): not grafted Thu 12/3 (Chi West: getting a procedure instead of a graft; AJ: the wound is too small now), status Done with no applications, so nothing pro… | — | — |   |
-
-**OASIS reorders (estimated)**
-
-| Who | Plan | Upside | Downside | Note |
-| :-- | :-- | --: | --: | :-- |
-| **Dr. Patni** | OASIS Wound 3x3.5 · 0 up / 0 down boxes · L.J. (I.S. healed 10/13) | — | — |   |
-| **Dr. Bach** | OASIS Ultra 7x10 meshed · 1 up / 0 down box · L.J. | \$4,244 | \$0 | AJ 12/4: the box on AJ's order email was ordered 12/4 on PO006331623 (shipping report; \$4,243.75, December sales row 67), on the shelf from 12/5. |
 
 </details>
 
@@ -324,7 +324,7 @@ Sold so far: **\$190** · 1 case
 | Type | Lines | Upside | Downside |
 | :-- | --: | --: | --: |
 | Weekly and biweekly patients | 34 | \$36,796 | \$25,265 |
-| Less Good Sam WCC stock already sold | 9 | -\$6,788 | -\$5,498 |
+| Less Good Sam WCC stock already sold | 9 | -\$5,157 | -\$4,647 |
 | Upcoming Stravix | 6 | \$4,938 | \$3,106 |
 | Potential new starts | 17 | \$19,966 | \$4,715 |
 | OASIS reorders (estimated) | 9 | \$13,047 | \$5,208 |
