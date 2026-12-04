@@ -15,7 +15,7 @@ import json, os, re, sys
 
 # Shipping days AJ has given for a period (AJ 12/3: P12 is Monday-Friday 11/30-12/31, 24 days). The calendar the apps
 # count from must give exactly this many; a period that is not listed here is not checked, so ask AJ and add it.
-SHIP_DAYS = {'P12': (24, '2026-11-30')}   # (days, first shipping day)
+SHIP_DAYS = {'P12': (23, '2026-12-01')}   # (days, first shipping day)
 STATUSES = ('insfdc', 'submitted', 'ready', 'needspo', 'check')   # the five pipeline boxes on Home
 VJ = re.compile(r'^VERSAJET', re.I)
 

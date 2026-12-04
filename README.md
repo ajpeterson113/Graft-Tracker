@@ -2,7 +2,7 @@
 
 # Graft Tracker
 
-**BIOT Chicago West** · P12 · day 4 of 24 · updated Thu 12/3, 11:53 PM CT
+**BIOT Chicago West** · P12 · day 3 of 23 · updated Thu 12/3, 11:56 PM CT
 
 | <ins>**🏠&nbsp;Home**</ins> | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;37](tracker/todo.md) | [📋&nbsp;Cases](tracker/cases.md) | [📈&nbsp;Projection](tracker/projection.md) | [📦&nbsp;Stock](tracker/stock.md) | [👥&nbsp;Patients](Patients.md) | [🎯&nbsp;Targets](Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
@@ -12,7 +12,7 @@
   <source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="view/home-narrow-dark.png">
   <source media="(max-width: 700px)" srcset="view/home-narrow.png">
   <source media="(prefers-color-scheme: dark)" srcset="view/home-dark.png">
-  <img alt="P12: &#36;15,401 in SFDC + submitted, 13% of the &#36;118,694 target (&#36;40,531 booked). Forecast &#36;89,092 downside to &#36;127,806 upside. Shipping day 4 of 24." src="view/home.png" width="880">
+  <img alt="P12: &#36;15,401 in SFDC + submitted, 13% of the &#36;118,694 target (&#36;40,531 booked). Forecast &#36;89,092 downside to &#36;127,806 upside. Shipping day 3 of 23." src="view/home.png" width="880">
 </picture>
 
 <details><summary><b>Commission so far: &#36;1,078.06</b> · 7% on &#36;15,401 in SFDC + submitted</summary>
