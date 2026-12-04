@@ -2,7 +2,7 @@
 
 # Stock
 
-**BIOT Chicago West** · P12 · day 4 of 24 · updated Thu 12/3, 9:24 PM CT
+**BIOT Chicago West** · P12 · day 4 of 24 · updated Thu 12/3, 9:37 PM CT
 
 | [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;38](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | <ins>**📦&nbsp;Stock**</ins> | [👥&nbsp;Patients](../Patients.md) | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
@@ -139,7 +139,7 @@
 | **G.H.** | Lucas | Grafix 16mm | Active | 1 | A4 Fri 11/27, 16mm LYA-260344\_16010 from the WCC shelf (case sheet gh-1127, sent 12/1). A3 Fri 11/20 12:40 PM, 16mm LYA-260256\_16012 from the WCC shelf (case sheet gh-1120). A2 Fri 11/13 12:40 PM, 16mm LYA-260294\_16021 from the WCC shelf (case sheet gh-1113). A1 Fri 11/6 12:40 PM, 16mm LYA-260256\_16008 from the WCC shelf (case sheet in Chi West 11/6). Weekly 16mm |
 | **C.B.** | Goldkind | Grafix 2x3 | Active | 1 | A4 Mon 11/30 1:45 PM, 16mm LYA-260344\_16011 (case sheet cb-1130; Caroline covered; patient size still 2x3 in the Patients app). A3 Mon 11/23 2:00 PM, 16mm LYA-260306\_16030 (case sheet cb-1123; patient size still 2x3 in the Patients app). A2 Mon 11/16, 1.5x2 LYA-260108\_15005 (case sheet cb-1116, sent 12/3). A1 Mon 11/9 2:15 PM, 2x3 LYA-250558\_23005 from the WCC shelf (case sheet in Chi West 11/9). Weekly 2x3; next Mon 11/16 (not confirmed with the office yet) |
 | **E.J.** | Lucas | Grafix 16mm | Active | 1 | New start Fri 11/27 (AJ 11/27): A1 Grafix 16mm with Dr. Lucas (December tab, P12), covered by Ron Sangha; next Fri 12/4 1:40 PM. Alexian cap 8. |
-| **J.S.** | Joshi | Grafix 16mm | Active | 1 | A1 Wed 12/2 1:45 PM, 16mm (Grafted tap in Chi West 12/2; unit lot/SN to come, so the shelf list still counts it). Was: Approved new start (AJ 12/1): binder filled out; first visit Wed 12/2 1:45 PM |
+| **J.S.** | Joshi | Grafix 16mm | Active | 1 | A1 Wed 12/2 1:45 PM, 16mm LYA-260373\_16016 (case sheet js-1202, sent 12/3). Was: Approved new start (AJ 12/1): binder filled out; first visit Wed 12/2 1:45 PM |
 | **C.S.** | Lucas | Grafix 3x3 | Starting | 1 | Approved new start (AJ 12/1): binder filled out; first visit Fri 12/4 12:30 PM |
 | **S.M.** | Goldkind | Grafix 16mm | Starting | 1 | Approved new start (AJ 12/1): binder filled out; first visit Mon 12/7 1:30 PM |
 | **** |   | OASIS Boxes |   | — |   |
@@ -155,7 +155,7 @@
 
 </details>
 
-<details><summary><b>Used since the count</b> · 62</summary>
+<details><summary><b>Used since the count</b> · 63</summary>
 
 | Lot / SN | Graft | Status |
 | :-- | :-- | :-- |
@@ -221,6 +221,7 @@
 | LYA-260294\_16019 | Grafix 16mm | Used Dec |
 | LYA-260294\_16020 | Grafix 16mm | Used Dec |
 | LYA-260294\_16021 | Grafix 16mm | Used Dec |
+| LYA-260373\_16016 | Grafix 16mm | Used Dec |
 
 </details>
 

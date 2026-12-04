@@ -2,7 +2,7 @@
 
 # To do
 
-**BIOT Chicago West** · P12 · day 4 of 24 · updated Thu 12/3, 9:24 PM CT
+**BIOT Chicago West** · P12 · day 4 of 24 · updated Thu 12/3, 9:37 PM CT
 
 | [🏠&nbsp;Home](../README.md) | <ins>**✅&nbsp;To&nbsp;do&nbsp;·&nbsp;38**</ins> | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | [👥&nbsp;Patients](../Patients.md) | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
@@ -63,7 +63,7 @@ Not in the sales number, quota, commission or projection (AJ 11/24). Listed so t
 | 11/20 | [J.B.](../case-sheets/jb-1120.md) | St. Joseph Elgin · Bryniczka | Stravix 2x4 | 🟠 13 days |   | \$1,650 |
 | 11/25 | [S.G.](../case-sheets/sg-1125.md) | Romano Lombard · Rojas | Grafix 1.5x2 | 🟠 8 days |   | \$285 |
 | 12/2 | [S.G.](../case-sheets/sg-1202.md) | Romano Lombard · Rojas | Grafix 1.5x2 | 🟠 1 day |   | \$285 |
-| 12/2 | J.S. | Alexian WCC · Joshi | Grafix 16mm | 🟠 1 day | 0003097500 | \$360 |
+| 12/2 | [J.S.](../case-sheets/js-1202.md) | Alexian WCC · Joshi | Grafix 16mm | 🟠 1 day | 0003097500 | \$360 |
 
 <a name="submitted"></a>
 ## 🔵 Submitted, not in SFDC yet · 30 · \$52,564
@@ -112,15 +112,6 @@ Upload an SFDC report in the app and Claude marks what shows up.
 | 10/7 | [M.W.](../case-sheets/mw-1007.md) | Romano Lombard · Rojas | Grafix 16mm | Account not set up in SFDC yet · can't submit PO MW100726 |
 | 11/4 | [S.G.](../case-sheets/sg-1104.md) | Romano Lombard · Rojas | Grafix 3x3 | Account not set up in SFDC yet · can't submit PO SG110426 |
 | 12/2 | — | St. Alexius | Stravix 2x4 | PO match: Not certain |
-
-<a name="sheets"></a>
-## ⏳ Case sheets to come · 1
-
-Sale orders already billed. Add the case sheet after the visit so the lot/SN gets filed.
-
-| Date | Pt | Account | Graft | PO | Visit |
-| :-- | :-- | :-- | :-- | :-- | :-- |
-| 12/2 | J.S. | Alexian WCC · Joshi | Grafix 16mm |   | Seen Wed 12/2 |
 
 <a name="stock"></a>
 ## 📦 Stock · 3
