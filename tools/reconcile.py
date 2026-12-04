@@ -1,0 +1,99 @@
+"""Check that every sales figure Chi West is about to show adds up (AJ 12/3).
+
+AJ: "This dashboard should never show incorrect information ... Every single time the apps get published, the data
+should be 100% accurate with zero exceptions. If there's a discrepancy or error, alert me."
+
+Usage:  python3 -I tools/reconcile.py DIR      DIR holds core.json, cases.json and forecast.json: the `data` folder
+                                               tools/chiwest_sync.py just wrote (OUT_CW/data), or an export of Chi West's
+                                               `data` collection (CW/data) to check what is live right now.
+Prints "RECONCILE OK" and exits 0, or one "RECONCILE FAILED: ..." line per mismatch and exits 2.
+tools/chiwest_sync.py runs the same checks on every build, puts any failure in core.checks (Chi West's Home then shows
+a red "Numbers to recheck" line) and exits 2, so a run can't publish numbers that disagree without saying so.
+The checks compare numbers to the cent; none of them changes anything.
+"""
+import json, os, re, sys
+
+STATUSES = ('insfdc', 'submitted', 'ready', 'needspo', 'check')   # the five pipeline boxes on Home
+VJ = re.compile(r'^VERSAJET', re.I)
+
+
+def usd(v):
+    return f'${v:,.2f}'
+
+
+def checks(core, cases, forecast):
+    """Return a list of plain-language mismatches (empty when everything reconciles)."""
+    bad = []
+    S, F, Y, P = core.get('sales') or {}, core.get('forecast') or {}, core.get('year') or {}, core.get('period') or {}
+    pid = P.get('id')
+    n = lambda v: float(v or 0)
+
+    def same(label, a, b, tol=0.011):
+        if a is None or b is None:
+            return
+        if abs(n(a) - n(b)) > tol:
+            bad.append(f'{label}: {usd(n(a))} against {usd(n(b))} (off by {usd(abs(n(a) - n(b)))})')
+
+    rows = [c for c in (cases.get('cases') or []) if c.get('period') == pid and not VJ.match(c.get('product') or '')]
+    by = {}
+    for c in rows:
+        by.setdefault(c.get('status') or '?', []).append(c)
+    tot = lambda L: round(sum(n(c.get('price')) for c in L), 2)
+    boxes = sum(tot(by.get(k, [])) for k in STATUSES)
+    other = {k: tot(v) for k, v in by.items() if k not in STATUSES and tot(v)}
+    if other:
+        bad.append(f'{pid} rows with a price that sit in no pipeline box: ' + ', '.join(f'{k} {usd(v)}' for k, v in other.items()))
+    same(f'{pid} tab total (Booked) against the sum of its cases', S.get('total'), tot(rows))
+    same('Booked against the five pipeline boxes', S.get('total'), boxes)
+    same('In SFDC on the tab against the In SFDC cases', S.get('inSfdc'), tot(by.get('insfdc', [])))
+    same('Not yet in SFDC (pending) against Booked less In SFDC', S.get('pending'), n(S.get('total')) - n(S.get('inSfdc')))
+    same('Waiting on a PO (outstanding) against the waiting cases', S.get('outstanding'), tot(by.get('needspo', [])))
+    if S.get('rate') is not None:
+        same('Tab commission against total x rate', S.get('commission'), n(S.get('total')) * n(S.get('rate')))
+    if S.get('target'):
+        same('Percent of target on the tab', n(S.get('pct')) * 100, round(n(S.get('total')) / n(S['target']), 2) * 100)
+    same('Target: tab against Projections', S.get('target'), F.get('target'))
+    same('Projections start from the tab total', F.get('current'), S.get('total'))
+    for side in ('up', 'down'):
+        parts = [p for p in (F.get('parts') or []) if not p.get('sub')]
+        if parts and F.get(side) is not None:
+            same(f'Projected {side}side against current + its parts', F.get(side), n(F.get('current')) + sum(n(p.get(side)) for p in parts), 0.02)
+        items = (forecast or {}).get('items') or []
+        if items and parts:
+            same(f'Projection lines ({side}) against the Projections parts', sum(n(i.get(side)) for i in items), sum(n(p.get(side)) for p in parts), 0.05)
+        if F.get('target') and F.get(side) is not None:
+            same(f'Projected {side}side percent of target', n(F.get('pct' + side.title())) * 100, round(n(F[side]) / n(F['target']), 2) * 100)
+    acc = core.get('accounts') or []
+    if acc:
+        same('Accounts sold against Booked', sum(n(a.get('sold')) for a in acc), S.get('total'), 0.02)
+    cur = next((t for t in (core.get('tabs') or []) if t.get('period') == pid), None)
+    if cur:
+        same('Period tab list against Booked', cur.get('sales'), S.get('total'))
+    if Y.get('target'):
+        same('Year to date against In SFDC + not yet in SFDC', Y.get('ytd'), n(Y.get('sfdcYtd')) + n(Y.get('pending')))
+        same('Year percent', n(Y.get('pct')) * 100, round(n(Y.get('ytd')) / n(Y['target']), 2) * 100)
+        same('Left to the year target', Y.get('remaining'), max(0, n(Y['target']) - n(Y.get('ytd'))))
+        for side in ('Up', 'Down'):
+            if Y.get('projYtd' + side) is not None and F.get(side.lower()) is not None:
+                # everything already in the tracker, plus what the current period still projects
+                same(f'Projected year ({side.lower()}) against year to date + what {pid} still projects',
+                     Y['projYtd' + side], n(Y.get('ytd')) + n(F[side.lower()]) - n(S.get('total')), 0.02)
+                same(f'Projected year percent ({side.lower()})', n(Y.get('projPct' + side)) * 100, round(n(Y['projYtd' + side]) / n(Y['target']), 2) * 100)
+    return bad
+
+
+def main():
+    d = sys.argv[1] if len(sys.argv) > 1 else ''
+    if not os.path.isfile(os.path.join(d, 'core.json')):
+        sys.exit(__doc__)
+    ld = lambda k: json.load(open(os.path.join(d, k + '.json'), encoding='utf8')) if os.path.isfile(os.path.join(d, k + '.json')) else {}
+    bad = checks(ld('core'), ld('cases'), ld('forecast'))
+    for b in bad:
+        print('RECONCILE FAILED: ' + b)
+    if bad:
+        sys.exit(2)
+    print('RECONCILE OK: Booked, the pipeline boxes, projections and the year all add up')
+
+
+if __name__ == '__main__':
+    main()

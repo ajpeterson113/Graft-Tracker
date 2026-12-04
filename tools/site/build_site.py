@@ -395,7 +395,7 @@ class Tracker:
             # closes early (AJ 11/24: P11 ends Wed 11/25); the company's day count belongs to the old dates
             cal = [cal[0], P.get('start') or cal[1], P.get('end'), None]
         hol = set(P.get('holidays') or [])
-        total = done = 0
+        total = done = cur = 0
         if okd(cal[1]) and okd(cal[2]):
             d = D(cal[1])
             while d <= D(cal[2]):
@@ -404,11 +404,16 @@ class Tracker:
                     total += 1
                     if s < TODAY:
                         done += 1
+                    if s == TODAY:
+                        cur = total
                 d += timedelta(days=1)
+        # the same day Chi West shows (AJ 12/3: the numbers must agree everywhere): today counts once it is a shipping day
+        left = total - done            # shipping days still to go, today included
+        done = cur or done
         if cal[3]:
             total = int(cal[3])
         done = min(done, total)
-        return {'id': cal[0], 'done': done, 'total': total, 'pct': done / total if total else 0,
+        return {'id': cal[0], 'done': done, 'total': total, 'left': max(0, min(left, total)), 'pct': done / total if total else 0,
                 'ended': bool(cal[2]) and TODAY > str(cal[2]), 'start': cal[1], 'end': cal[2]}
 
     def alerts(self):
@@ -708,12 +713,20 @@ def render_home_image(tr, path, theme, narrow=False):
         dr.rounded_rectangle([X(pb0), X(y - 7), X(pb0 + (pb1 - pb0) * si['pct']), X(y - 2)], radius=X(3), fill=C['mu'] + (255,))
     text(W1 - PAD - wr, y, rt, fr, C['mu'])
     y += 20
-    diff = rnd((sp - si['pct']) * 100)
+    # To go counts what's In SFDC plus every PO in hand (submitted, or ready but not
+    # submitted yet); cases still waiting on a PO and projections don't count (AJ 11/5, same as Chi West)
+    secured = sum(num(c.get('price')) or 0 for c in pcs0
+                  if c.get('status') in ('insfdc', 'submitted') or (c.get('po') and c.get('status') not in ('stock', 'needspo')
+                                                                    # not a PO in hand until the account is set up in SFDC (AJ 11/24)
+                                                                    and 'not set up' not in str(c.get('match') or '').lower()))
+    # month pace on the same base as Chi West (AJ 11/5, 11/24): In SFDC + every PO in hand against how far the month is
+    pp = secured / tgt if tgt else 0
+    diff = rnd((pp - si['pct']) * 100)
     f13, fb = F('SourceSans3-400', 13), F('SourceSans3-700', 13)
-    parts = [(f"{rnd(si['pct'] * 100)}% of the month · submitted {pc(sp)} · ", f13, C['mu']),
+    parts = [(f"{rnd(si['pct'] * 100)}% of the month · POs in hand {pc(pp)} · ", f13, C['mu']),
              (f"{abs(diff)} pts {'ahead' if diff >= 0 else 'behind'}", fb, C['good'] if diff >= 0 else C['bad'])]
-    tail2 = (f" · {m0((tgt - in_sub) / (si['total'] - si['done']))} a day to target"
-             if not si['ended'] and tgt > in_sub and si['total'] > si['done'] else '')
+    tail2 = (f" · {m0((tgt - secured) / si['left'])} a day to target"
+             if not si['ended'] and tgt > secured and si['left'] else '')
     xx = x0
     for s_, f_, c_ in parts:
         xx += text(xx, y, s_, f_, c_)
@@ -726,10 +739,6 @@ def render_home_image(tr, path, theme, narrow=False):
     # minis
     y += 31
     colw = (W1 - 2 * PAD - 16) / 3
-    # To go counts what's In SFDC plus every PO in hand (submitted, or ready but not
-    # submitted yet); cases still waiting on a PO and projections don't count (AJ 11/5, same as Chi West)
-    secured = sum(num(c.get('price')) or 0 for c in pcs0
-                  if c.get('status') in ('insfdc', 'submitted') or (c.get('po') and c.get('status') not in ('stock', 'needspo')))
     # Current commission (AJ 11/24): only what's In SFDC + submitted; a PO in hand that isn't submitted yet
     # doesn't count. 7% below target, 10% on everything once that reaches target. To go keeps the 11/5 base.
     comm_base = sum(num(c.get('price')) or 0 for c in pcs0 if c.get('status') in ('insfdc', 'submitted'))
