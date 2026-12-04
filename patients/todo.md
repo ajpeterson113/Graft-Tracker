@@ -2,13 +2,13 @@
 
 # Patient to-do
 
-**BIOT Chicago West** · 139 patients · updated Thu 12/3, 9:16 PM CT
+**BIOT Chicago West** · 139 patients · updated Thu 12/3, 9:24 PM CT
 
 | [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;38](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | <ins>**👥&nbsp;Patients**</ins> | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 
 
-| [👥&nbsp;All&nbsp;patients&nbsp;·&nbsp;139](../Patients.md) | [📅&nbsp;This&nbsp;week](../patients/week.md) | <ins>**✅&nbsp;To&nbsp;do&nbsp;·&nbsp;32**</ins> |
+| [👥&nbsp;All&nbsp;patients&nbsp;·&nbsp;139](../Patients.md) | [📅&nbsp;This&nbsp;week](../patients/week.md) | <ins>**✅&nbsp;To&nbsp;do&nbsp;·&nbsp;31**</ins> |
 |:-:|:-:|:-:|
 
 [Grafting 34](../patients/grafting.md) · [Potential New Start 3](../patients/potential-new-start.md) · [Pending 4](../patients/pending.md) · [Potential IVR 0](../patients/potential-ivr.md) · [On hold 14](../patients/on-hold.md) · [OR 45](../patients/or.md) · [Done 32](../patients/done.md) · [Denied 7](../patients/denied.md)
@@ -17,11 +17,10 @@
 
 <a name="verify"></a>
 
-## 🟠 Verify · 12
+## 🟠 Verify · 11
 
 | Patient | Clinic | Graft | Check |
 | :-- | :-- | :-- | :-- |
-| **J.B.** | Alexian WCC · Adelstein | GRAFIX 2x3 | App #4: the 11/19 case sheet (sent 12/3) adds a graft, so 11/19 is A3 and 11/25 is A4. Confirm the count. |
 | **C.B.** | Alexian WCC · Goldkind | GRAFIX 2x3 | Not confirmed with the office yet: Mon 12/7 1:45 PM |
 | **D.V.** | Alexian WCC · Hussain | OASIS Wound 3x7 (4 sheets) | Not confirmed with the office yet: Wed 12/9 1:45 PM |
 | **B.P.** | Alexian WCC · Joshi | OASIS Burn Oasis burn 3x7 | Not confirmed with the office yet: Mon 12/7 1:00 PM |
