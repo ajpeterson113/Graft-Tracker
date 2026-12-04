@@ -2,9 +2,9 @@
 
 # To do
 
-**BIOT Chicago West** · P12 · day 4 of 24 · updated Thu 12/3, 9:02 PM CT
+**BIOT Chicago West** · P12 · day 4 of 24 · updated Thu 12/3, 9:08 PM CT
 
-| [🏠&nbsp;Home](../README.md) | <ins>**✅&nbsp;To&nbsp;do&nbsp;·&nbsp;36**</ins> | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | [👥&nbsp;Patients](../Patients.md) | [🎯&nbsp;Targets](../Prospects.md) |
+| [🏠&nbsp;Home](../README.md) | <ins>**✅&nbsp;To&nbsp;do&nbsp;·&nbsp;37**</ins> | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | [👥&nbsp;Patients](../Patients.md) | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 
 
@@ -42,7 +42,7 @@ Not in the sales number, quota, commission or projection (AJ 11/24). Listed so t
 | 11/6 | [M.C.](../case-sheets/mc-1106-versajet.md) | Alexian Ambulatory · Lucas | VERSAJET II Exact handpiece 45° 14 mm | 660040000287570 | \$550 | Ready to submit |
 
 <a name="needspo"></a>
-## 🟡 Waiting on a PO · 16 · \$10,352
+## 🟡 Waiting on a PO · 17 · \$10,952
 
 | Date | Pt | Account | Graft | Since the case | Alexian ID | Amount |
 | :-- | :-- | :-- | :-- | :-- | :-- | --: |
@@ -53,6 +53,7 @@ Not in the sales number, quota, commission or projection (AJ 11/24). Listed so t
 | 11/11 | [S.G.](../case-sheets/sg-1111.md) | Romano Lombard · Rojas | Grafix 3x3 | 🔴 22 days |   | \$855 |
 | 11/12 | [M.A.](../case-sheets/ma-1112.md) | NW Suburban F&A · Goldkind | Grafix 16mm | 🔴 21 days |   | \$190 |
 | 11/13 | [G.H.](../case-sheets/gh-1113.md) | Alexian WCC · Lucas | Grafix 16mm | 🔴 20 days | 0003095154 | \$360 |
+| 11/16 | [C.B.](../case-sheets/cb-1116.md) | Alexian WCC · Goldkind | Grafix 1.5x2 | 🔴 17 days | 0003103740 | \$600 |
 | 11/17 | [D.S.](../case-sheets/ds-1117.md) | Alexian WCC · Joshi | Grafix 3x4 | 🔴 16 days | 0003081837 | \$1,140 |
 | 11/17 | [J.L.](../case-sheets/jl-1117.md) | Alexian WCC · Lucas | Grafix 16mm | 🔴 16 days | 0003074927 | \$360 |
 | 11/17 | [D.K.](../case-sheets/dk-1117.md) | Alexian WCC · Lucas | Grafix 16mm | 🔴 16 days | 0003096605 | \$360 |
