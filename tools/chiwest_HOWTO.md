@@ -135,6 +135,8 @@ AJ 11/4: never change a patient's category (status) unless his own tap says so (
 
 `uploads` docs with status "new" (kinds case_sheet, stickers, po, stock, note, sfdc): read the asset (Artifact read, url = Chi West, path = asset id) and file it in refresh step 4; its status becomes "filed" with the data in step 6.
 
+**Never delete his input (AJ 12/3).** No step of the refresh deletes an `uploads` doc, an `actions` doc or a stored photo, filed and applied ones included; only their `status` changes. The page keeps every write in an outbox on the phone and re-sends it until it is stored, so a tap or an upload can arrive minutes or hours after its `created` / `uploaded` time: file it when it arrives. An upload made with the Grafted button carries `tapId` (that `grafted` action's id) and the tap carries `photos` (how many were attached). On every run, list for AJ any `grafted` tap whose `photos` is more than the number of uploads (any status) with that `tapId`: the photo did not arrive and he needs to add it again.
+
 Chi West reads PO and case sheet photos itself when they are uploaded, so an upload can carry:
 - `read`: what Claude read off it in the app (PO: po, poDate, account, patientId, patientInitials, dos, surgeon, items, total, match, confidence, why; case sheet: date, initials, account, surgeon, product, size, qty, lots, unitPrice, total, po, match, why). Check it against the photo; it is a reading, not a decision.
 - `confirmed` + `caseId`: AJ confirmed that this upload is for that case (from the match card, the case picker, or by attaching it from the case's "Attach PO" button). File it to that case. A `caseId` starting with `q-` is the row from the Chi West `grafted` action with that id (still in the same refresh's actions).
