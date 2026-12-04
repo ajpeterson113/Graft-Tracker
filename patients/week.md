@@ -2,13 +2,13 @@
 
 # This week
 
-**BIOT Chicago West** · 139 patients · updated Fri 12/4, 4:27 PM CT
+**BIOT Chicago West** · 139 patients · updated Fri 12/4, 4:38 PM CT
 
 | [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;42](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | <ins>**👥&nbsp;Patients**</ins> | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 
 
-| [👥&nbsp;All&nbsp;patients&nbsp;·&nbsp;139](../Patients.md) | <ins>**📅&nbsp;This&nbsp;week**</ins> | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;14](../patients/todo.md) |
+| [👥&nbsp;All&nbsp;patients&nbsp;·&nbsp;139](../Patients.md) | <ins>**📅&nbsp;This&nbsp;week**</ins> | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;15](../patients/todo.md) |
 |:-:|:-:|:-:|
 
 [Grafting 34](../patients/grafting.md) · [Potential New Start 3](../patients/potential-new-start.md) · [Pending 4](../patients/pending.md) · [Potential IVR 0](../patients/potential-ivr.md) · [On hold 14](../patients/on-hold.md) · [OR 45](../patients/or.md) · [Done 32](../patients/done.md) · [Denied 7](../patients/denied.md)
@@ -103,7 +103,7 @@
 <a name="fri"></a>
 ### Friday, Dec 4 · Today
 
-8 visits · 7 logged · **Grafts:** OASIS Wound Matrix 3x3.5 · **Covering:** Not covered 1
+8 visits · 8 logged
 
 | Time | Patient | Visit | Clinic | Status |
 | :-- | :-- | :-- | :-- | :-- |
@@ -113,7 +113,7 @@
 | **12:00&nbsp;PM** | **M.D.** | **OR** · GRAFIX 5x5 | Good&nbsp;Sam<br>Dr.&nbsp;Luetkehans | ✅ Grafted · GRAFIX 5x5 LYA-250872\_55010 (Good Sam OR shelf), implanted; medical recall sheet photo with AJ's Grafted tap |
 | **12:30&nbsp;PM** | **C.S.** | **A1** · GRAFIX 3x3 | Alexian&nbsp;WCC<br>Dr.&nbsp;Lucas | ✅ Grafted A1 · GRAFIX 3x3 LYA-250533\_33004. Logged in Chi West 12/4 |
 | **12:40&nbsp;PM** | **G.H.** | **A5** · GRAFIX 16mm | Alexian&nbsp;WCC<br>Dr.&nbsp;Lucas | ✅ Grafted A5 · GRAFIX 16mm LYA-260373\_16015. Logged in Chi West 12/4 |
-| **1:00&nbsp;PM** | **D.N.** | **A7** · OASIS Wound Matrix 3x3.5 | St.&nbsp;Joseph&nbsp;Elgin<br>Veronica&nbsp;Pappas | 👤&nbsp;Not&nbsp;covered |
+| **1:00&nbsp;PM** | **D.N.** | **A7** · OASIS Wound Matrix 3x3.5 | St.&nbsp;Joseph&nbsp;Elgin<br>Veronica&nbsp;Pappas | ✅ Grafted A7 · Logged in Chi West 12/4. AJ: Verify that we applied |
 | **1:40&nbsp;PM** | **E.J.** | **A2** · GRAFIX 16mm | Alexian&nbsp;WCC<br>Dr.&nbsp;Lucas | ✅ Grafted A2 · GRAFIX 16mm LYA-260373\_16014 from the Alexian WCC shelf. Logged in Chi West 12/4 |
 
 <a name="glance"></a>
@@ -131,10 +131,7 @@
 | **All clinics** | **8** | **6** | **8** | **11** | **8** | **41** | GRAFIX 16mm ×9 · GRAFIX 1.5x2 ×4 · OASIS Ultra 3x3.5 ×4 · GRAFIX 3x3 ×3 · OASIS Wound 3x7 + 3x3.5 (1 sheet) ×3 · GRAFIX 3x4 ×2 · GRAFIX 5x5 ×2 · OASIS Ultra 7x10 ×2 · OASIS Wound 3x3.5 ×2 · OASIS Burn 3x3.5 ×1 · OASIS Wound Matrix 3x3.5 ×1 · STRAVIX 3x6 ×1 |
 
 
-**Covering this week:** Not covered 1
-
-
-<details><summary><b>Next week</b> · 37 visits booked so far</summary>
+<details><summary><b>Next week</b> · 38 visits booked so far</summary>
 
 <a name="next-mon"></a>
 ### Monday, Dec 7
@@ -212,7 +209,7 @@
 <a name="next-fri"></a>
 ### Friday, Dec 11
 
-6 visits · 1 logged · **Grafts:** GRAFIX 16mm ×3 · GRAFIX 3x3 · STRAVIX 3x6
+7 visits · 1 logged · **Grafts:** GRAFIX 16mm ×3 · GRAFIX 3x3 · OASIS Wound Matrix 3x3.5 · STRAVIX 3x6
 
 | Time | Patient | Visit | Clinic | Status |
 | :-- | :-- | :-- | :-- | :-- |
@@ -221,6 +218,7 @@
 | **9:45&nbsp;AM** | **M.C.** | **A16** · STRAVIX 3x6 | Alexian&nbsp;Ambulatory<br>Dr.&nbsp;Lucas |   |
 | **12:30&nbsp;PM** | **C.S.** | **A2** · GRAFIX 3x3 | Alexian&nbsp;WCC<br>Dr.&nbsp;Lucas · MA&nbsp;Mallory | 🟠 Verify: Not confirmed with the office yet: Fri 12/11 12:30 PM |
 | **12:50&nbsp;PM** | **G.H.** | **A6** · GRAFIX 16mm | Alexian&nbsp;WCC<br>Dr.&nbsp;Lucas · MA&nbsp;Mallory |   |
+| **1:00&nbsp;PM** | **D.N.** | **A8** · OASIS Wound Matrix 3x3.5 | St.&nbsp;Joseph&nbsp;Elgin<br>Veronica&nbsp;Pappas |   |
 | **1:40&nbsp;PM** | **E.J.** | **A3** · GRAFIX 16mm | Alexian&nbsp;WCC<br>Dr.&nbsp;Lucas · MA&nbsp;Mallory | 🟠 Verify: Not confirmed with the office yet: Fri 12/11 1:40 PM |
 
 </details>

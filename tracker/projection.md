@@ -2,7 +2,7 @@
 
 # P12 projection
 
-**BIOT Chicago West** · P12 · day 4 of 23 · updated Fri 12/4, 4:27 PM CT
+**BIOT Chicago West** · P12 · day 4 of 23 · updated Fri 12/4, 4:38 PM CT
 
 | [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;42](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | <ins>**📈&nbsp;Projection**</ins> | [📦&nbsp;Stock](../tracker/stock.md) | [👥&nbsp;Patients](../Patients.md) | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
@@ -13,17 +13,17 @@
 | Sold so far (December tab) | \$62,271 | \$62,271 |
 | \+ Projected Grafix, net of WCC stock | \$31,639 | \$20,618 |
 | \+ Upcoming Stravix | \$4,938 | \$3,106 |
-| \+ Potential new starts | \$19,966 | \$4,715 |
+| \+ Potential new starts | \$19,966 | \$14,395 |
 | \+ OASIS reorders (estimated) | \$13,047 | \$5,208 |
-| **P12 forecast** | **\$131,862** | **\$95,919** |
+| **P12 forecast** | **\$131,862** | **\$105,599** |
 | P12 target | \$118,694 | \$118,694 |
-| % of target | 111% | 81% |
-| Gap to target | ✅ over by \$13,168 | \$22,775 |
-| **Projected commission** | **\$13,186** | **\$6,714** |
+| % of target | 111% | 89% |
+| Gap to target | ✅ over by \$13,168 | \$13,095 |
+| **Projected commission** | **\$13,186** | **\$7,392** |
 
 
 > [!NOTE]
-> Hitting target pays 10% on everything. Closing the \$22,775 downside gap adds about **\$5,155** in commission.
+> Hitting target pays 10% on everything. Closing the \$13,095 downside gap adds about **\$4,477** in commission.
 
 
 <sub>Scheduled visits this week count until they're filed; once a visit is in December sales it isn't projected again. Upside = current plan; a patient never goes back up a size once they move down. Downside: sizes &gt;16mm with more than 4 applications drop one size from next week; 16mm with more than 4 applications have one last application; Dr. Bach patients start next week, every 2 weeks. Projected from 11/30.</sub>
@@ -36,7 +36,7 @@
 | :-- | --: | --: | --: | --: | --: |
 | [Alexian WCC](#alexian-wcc) | \$16,187 | \$23,374 | \$17,904 | **\$39,561** | **\$34,091** |
 | [Good Sam](#good-sam) | \$12,422 | \$17,735 | \$5,106 | **\$30,157** | **\$17,528** |
-| [St. Joseph Elgin](#st-joseph-elgin) | \$12,942 | \$16,752 | \$4,220 | **\$29,694** | **\$17,162** |
+| [St. Joseph Elgin](#st-joseph-elgin) | \$12,942 | \$16,752 | \$13,900 | **\$29,694** | **\$26,842** |
 | [St. Alexius](#st-alexius) | \$6,491 | \$2,469 | \$1,553 | **\$8,960** | **\$8,044** |
 | [Alexian Ambulatory](#x) | \$7,407 | \$0 | \$0 | **\$7,407** | **\$7,407** |
 | [NW Suburban F&A](#nw-suburban-f-a) | \$190 | \$5,651 | \$2,552 | **\$5,841** | **\$2,742** |
@@ -49,7 +49,7 @@
 | GlenOaks | — | — | — | — | — |
 | Alexian Main OR | — | — | — | — | — |
 | Advocate Podiatry | — | — | — | — | — |
-| **Total** | **\$62,271** | **\$69,590** | **\$33,647** | **\$131,862** | **\$95,919** |
+| **Total** | **\$62,271** | **\$69,590** | **\$43,327** | **\$131,862** | **\$105,599** |
 
 
 ## Account by account
@@ -154,7 +154,7 @@ Sold so far: **\$12,422** · 4 cases
 </details>
 
 <a name="st-joseph-elgin"></a>
-<details><summary><b>St. Joseph Elgin</b> · upside &#36;29,694 · downside &#36;17,162</summary>
+<details><summary><b>St. Joseph Elgin</b> · upside &#36;29,694 · downside &#36;26,842</summary>
 
 Sold so far: **\$12,942** · 9 cases
 
@@ -179,7 +179,7 @@ Sold so far: **\$12,942** · 9 cases
 | Who | Plan | Upside | Downside | Note |
 | :-- | :-- | --: | --: | :-- |
 | **D.N. · Veronica Pappas** | Covered 100% (Aetna Better Health). | — | — |   |
-| **J.D. · Dr. Bhagat** | 2× 5x5 · Weekly · 4 visits · from 12/10 + 3x4 · Weekly · 4 visits · from 12/10 | \$14,521 | \$2,420 | AJ 12/4: units already sold 3 = the 5x5 on the Elgin shelf (PO 712063226) + the 2 x 5x5 on PO 712063910 (12/4, in December sales, ordered for J.D.), so they are not projected again. AJ 12/4: units already sold 2 = the 2 x 3x4 on PO 712063910 (12/4, in December sales, ordered for J.D.), so they are not projected again. |
+| **J.D. · Dr. Bhagat** | 2× 5x5 · Weekly · 4 visits · from 12/10 + 3x4 · Weekly · 4 visits · from 12/10 | \$14,521 | \$12,100 | AJ 12/4 (plan confirmed): every weekly visit uses two 5x5, one 3x4 and one 2x3 on the same date (upside, all four weekly from Thu 12/10). AJ 12/4 (plan confirmed): used every week with the two 5x5 and the 2x3 (upside). |
 
 </details>
 
@@ -326,7 +326,7 @@ Sold so far: **\$190** · 1 case
 | Weekly and biweekly patients | 34 | \$36,796 | \$25,265 |
 | Less Good Sam WCC stock already sold | 9 | -\$5,157 | -\$4,647 |
 | Upcoming Stravix | 6 | \$4,938 | \$3,106 |
-| Potential new starts | 17 | \$19,966 | \$4,715 |
+| Potential new starts | 17 | \$19,966 | \$14,395 |
 | OASIS reorders (estimated) | 9 | \$13,047 | \$5,208 |
 
 
