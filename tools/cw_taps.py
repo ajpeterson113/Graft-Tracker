@@ -17,7 +17,8 @@ What goes across (until 12/2/2026 the Chi West sync copied these into the Graft 
 - uploads: every doc with a file. kind stickers -> case_sheet, note -> other. `read`, `confirmed`, `mismatchOk`,
   `loc`, `orCase` are carried as they are. A caseId starting "q-" is a case AJ logged with a Grafted tap that is
   not on the tracker yet: caseId is left empty and the case details come from that tap. Uploads AJ removed as
-  duplicates (`dup`) are left out. Filed case sheet photos are passed too, so the build keeps showing them on
+  duplicates (`dup`) are left out. `inapp` (AJ 12/4: what Chi West filed by itself from the photo and is showing
+  as "Filed in app, not yet confirmed") is carried too; a caseId starting "u-" is such a row, not on the tracker yet. Filed case sheet photos are passed too, so the build keeps showing them on
   their case until the repo has that case's sheet.
 - an upload of kind note with no file becomes a note action.
 """
@@ -90,6 +91,9 @@ def main():
         cid, note = u.get('caseId') or '', u.get('note') or u.get('text') or ''
         if isinstance(u.get('case'), dict) and u['case'].get('date'):
             case = u['case']  # set when it was filed
+        elif cid.startswith('u-'):
+            case = {k: u.get(k) or '' for k in ('acct', 'ini', 'date')}
+            cid = ''
         elif cid.startswith('q-'):
             g = acts.get(cid[2:]) or {}
             case = {'acct': g.get('acct') or u.get('acct') or '', 'ini': g.get('ini') or u.get('ini') or '', 'date': g.get('date') or u.get('date') or ''}
@@ -99,14 +103,16 @@ def main():
             case = ref(cid, u)
         out = {'kind': kind, 'asset': u['asset'], 'name': u.get('name') or '', 'type': u.get('type') or '', 'size': u.get('size'),
                'uploaded': u.get('uploaded') or '', 'status': u.get('status') or 'new', 'caseId': cid, 'case': case, 'note': note}
-        for k in ('read', 'confirmed', 'mismatchOk', 'loc', 'orCase', 'dupOk', 'filedAt'):
+        for k in ('read', 'confirmed', 'mismatchOk', 'loc', 'orCase', 'dupOk', 'filedAt', 'inapp', 'inappOff'):
             if k in u:
                 out[k] = u[k]
         json.dump(out, open(os.path.join(db, 'uploads', uid + '.json'), 'w'), indent=1)
         if out['status'] == 'new':
             n_up += 1
             print(f"UPLOAD {uid}: {kind} {out['name']} asset {out['asset']}" + (f' on case {cid}' if cid else '') +
-                  (' (AJ confirmed)' if out.get('confirmed') else ''))
+                  (' (AJ confirmed)' if out.get('confirmed') else '') +
+                  (f" · FILED IN APP as {out['inapp'].get('how')} {out['inapp'].get('caseId')}: check it against the photo (tools/inapp_check.py)"
+                   if isinstance(out.get('inapp'), dict) and not out['inapp'].get('off') else ''))
     print(f'{n_act} tracker tap(s) or note(s) and {n_up} upload(s) waiting -> graft_app.py apply / todo')
 
 
