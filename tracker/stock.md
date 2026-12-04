@@ -2,9 +2,9 @@
 
 # Stock
 
-**BIOT Chicago West** · P12 · day 4 of 24 · updated Thu 12/3, 9:12 PM CT
+**BIOT Chicago West** · P12 · day 4 of 24 · updated Thu 12/3, 9:16 PM CT
 
-| [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;37](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | <ins>**📦&nbsp;Stock**</ins> | [👥&nbsp;Patients](../Patients.md) | [🎯&nbsp;Targets](../Prospects.md) |
+| [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;38](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | <ins>**📦&nbsp;Stock**</ins> | [👥&nbsp;Patients](../Patients.md) | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 
 
@@ -128,7 +128,7 @@
 | **D.V.** | Hussain | OASIS Wound 3x7 | Active | 4 | A7 Wed 12/2 1:45 PM: 3 sheets OASIS Wound 3x7 LB1754906 + 1 sheet 3x3.5 LB1741499 (sticker photo, Chi West 12/2). Was: A6 Wed 11/11 1:45 PM: 4 sheets OASIS Wound 3x7 from the WCC shelf (Grafted in Chi West; no PO, box lot not given). A2 10/14: 4 sheets (A1 10/7: 3). 4 a visit, weekly |
 | **J.B.** | Adelstein | OASIS Burn 3x7 | Done | — | Done for now (AJ 11/2). A3 10/8 from the shelf (Burn 3x7); no-show Thu 10/15 (Caroline covered); not grafted 10/22 or 10/29 |
 | **B.P.** | Joshi | OASIS Burn 3x7 | Active | 1 | Back on the schedule (AJ 11/30): A9 Mon 11/30 1:30 PM, OASIS Burn 3x3.5 lot LB1732662 from the shelf box, no PO (past 8 with medical necessity through Holly). Next assumed Mon 12/7 1:00 PM (not confirmed with the office yet). \| Done (AJ, Chi West 11/23): A8 Mon 11/23 OASIS Burn 3x7 from the shelf box, no PO. A6 Mon 11/9 (Grafted in Chi West; Burn 3x7 from the shelf box, no PO). Moved down to Burn 3x7 at A3 10/19 (never back up); A1 10/5 and A2 10/12 were Burn 5x7 meshed from the shelf. The only Burn 3x7 patient now (J.B. done for now 11/2) |
-| **J.B.** | Adelstein | Grafix 2x3 | On hold | — | On hold (AJ, Chi West 12/3): not grafted Thu 12/3, infection \| A3 Wed 11/25, 1.5x2 LYA-260159\_15010 with Dr. Hussain (case sheet jb-1125, sent 12/1). Still listed on 2x3. A2 Thu 11/5 8:00 AM, 2x3 LYA-250516\_23004 (case sheet in Chi West 11/5). Started: A1 Thu 10/29 8:00 AM, 2x3 LYA-250516\_23003 from the WCC shelf (case sheet in the Patients app; PO 660040000286395). Weekly. Not the OASIS Burn J.B. |
+| **J.B.** | Adelstein | Grafix 2x3 | On hold | — | On hold (AJ, Chi West 12/3): not grafted Thu 12/3, infection \| A4 Wed 11/25, 1.5x2 LYA-260159\_15010 with Dr. Hussain (case sheet jb-1125, sent 12/1). A3 Thu 11/19, 2x3 LYA-250625\_23013 (case sheet jb-1119, sent 12/3). Still listed on 2x3. A2 Thu 11/5 8:00 AM, 2x3 LYA-250516\_23004 (case sheet in Chi West 11/5). Started: A1 Thu 10/29 8:00 AM, 2x3 LYA-250516\_23003 from the WCC shelf (case sheet in the Patients app; PO 660040000286395). Weekly. Not the OASIS Burn J.B. |
 | **D.K.** | Lucas | Grafix 16mm | Active | 1 | A6 Tue 12/1 12:05 PM, 16mm LYA-260346\_16009 (case sheet dk-1201). A5 Tue 11/24 11:40 AM, 16mm LYA-260309\_16008 (case sheet dk-1124). A4 Tue 11/17 11:40 AM with Dr. Lucas, 16mm LYA-260294\_16018 (case sheet dk-1117). A3 Thu 11/5, 16mm LYA-260221\_16004. Not grafted Thu 11/12 (holding; switching to Dr. Lucas, AJ 11/12). Next Tue 11/17 11:40 AM. A2 Thu 10/29 1:15 PM, 16mm LYA-260220\_16005 from the WCC shelf (case sheet in the Patients app; PO to come). A1 Thu 10/22 1:15 PM, 16mm LYA-260221\_16012. Weekly |
 | **D.S.** | Joshi | Grafix 3x4 | Active | 1 | A7 Tue 12/1 9:15 AM, 3x4 LYA-250008\_34012 (case sheet ds-1201). A6 Tue 11/24 9:15 AM, 3x4 LYA-250012\_34012 (case sheet ds-1124, in 12/2). A5 Tue 11/17 9:15 AM, 3x4 LYA-250008\_34005 (case sheet ds-1117). A4 Tue 11/10 9:15 AM, 3x4 LYA-250008\_34004 (size changed to 3x4 by AJ in Chi West 11/10). A2 Tue 10/27 LYA-250866\_55013. A1 Tue 10/20 9:15 AM, 5x5 LYA-250866\_55009 |
 | **C.P.** | Joshi | Grafix 1.5x2 | Active | 1 | A5 Mon 11/30 1:15 PM, 1.5x2 LYA-260159\_15020 from the WCC shelf (case sheet cp-1130; Caroline covered). A4 Mon 11/16 1.5x2 per PO 660040000287797 (Caroline covered), LYA-250733\_15011 from the WCC shelf (AJ's case sheet photo 11/24; case sheet cp-1116). A3 Mon 11/9 1:15 PM, 1.5x2 LYA-250668\_15009 from the WCC shelf (AJ's case sheet photo in Chi West 11/9). A2 Mon 11/2 1:15 PM, 1.5x2 LYA-260068\_15005 from the WCC shelf (case sheet in the app 11/2). A1 Mon 10/26 LYA-260068\_15002. Weekly |
@@ -175,7 +175,7 @@
 | LYA-250516\_23003 | Grafix 2x3 | Used Oct |
 | LYA-250516\_23004 | Grafix 2x3 | Used Nov |
 | LYA-250625\_23005 | Grafix 2x3 | Used Dec |
-| LYA-250625\_23013 | Grafix 2x3 | Not in 12/2 count |
+| LYA-250625\_23013 | Grafix 2x3 | Used Dec |
 | LYA-250558\_23005 | Grafix 2x3 | Used Nov |
 | LYA-250742\_33004 | Grafix 3x3 | Used Dec |
 | LYA-250533\_33005 | Grafix 3x3 | Used Dec |
