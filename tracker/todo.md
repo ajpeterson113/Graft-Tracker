@@ -2,9 +2,9 @@
 
 # To do
 
-**BIOT Chicago West** · P12 · day 4 of 24 · updated Thu 12/3, 8:51 PM CT
+**BIOT Chicago West** · P12 · day 4 of 24 · updated Thu 12/3, 9:02 PM CT
 
-| [🏠&nbsp;Home](../README.md) | <ins>**✅&nbsp;To&nbsp;do&nbsp;·&nbsp;35**</ins> | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | [👥&nbsp;Patients](../Patients.md) | [🎯&nbsp;Targets](../Prospects.md) |
+| [🏠&nbsp;Home](../README.md) | <ins>**✅&nbsp;To&nbsp;do&nbsp;·&nbsp;36**</ins> | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | [👥&nbsp;Patients](../Patients.md) | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 
 
@@ -42,7 +42,7 @@ Not in the sales number, quota, commission or projection (AJ 11/24). Listed so t
 | 11/6 | [M.C.](../case-sheets/mc-1106-versajet.md) | Alexian Ambulatory · Lucas | VERSAJET II Exact handpiece 45° 14 mm | 660040000287570 | \$550 | Ready to submit |
 
 <a name="needspo"></a>
-## 🟡 Waiting on a PO · 15 · \$9,992
+## 🟡 Waiting on a PO · 16 · \$10,352
 
 | Date | Pt | Account | Graft | Since the case | Alexian ID | Amount |
 | :-- | :-- | :-- | :-- | :-- | :-- | --: |
@@ -57,6 +57,7 @@ Not in the sales number, quota, commission or projection (AJ 11/24). Listed so t
 | 11/17 | [J.L.](../case-sheets/jl-1117.md) | Alexian WCC · Lucas | Grafix 16mm | 🔴 16 days | 0003074927 | \$360 |
 | 11/17 | [D.K.](../case-sheets/dk-1117.md) | Alexian WCC · Lucas | Grafix 16mm | 🔴 16 days | 0003096605 | \$360 |
 | 11/18 | [S.G.](../case-sheets/sg-1118.md) | Romano Lombard · Rojas | Grafix 2x3 | 🔴 15 days |   | \$570 |
+| 11/19 | [V.T.](../case-sheets/vt-1119.md) | Alexian WCC · Halihan | Grafix 16mm | 🟠 14 days | 0003099658 | \$360 |
 | 11/20 | [J.B.](../case-sheets/jb-1120.md) | St. Joseph Elgin · Bryniczka | Stravix 2x4 | 🟠 13 days |   | \$1,650 |
 | 11/25 | [S.G.](../case-sheets/sg-1125.md) | Romano Lombard · Rojas | Grafix 1.5x2 | 🟠 8 days |   | \$285 |
 | 12/2 | [S.G.](../case-sheets/sg-1202.md) | Romano Lombard · Rojas | Grafix 1.5x2 | 🟠 1 day |   | \$285 |
