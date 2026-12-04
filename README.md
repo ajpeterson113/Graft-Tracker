@@ -2,7 +2,7 @@
 
 # Graft Tracker
 
-**BIOT Chicago West** · P12 · day 4 of 23 · updated Fri 12/4, 2:33 PM CT
+**BIOT Chicago West** · P12 · day 4 of 23 · updated Fri 12/4, 2:42 PM CT
 
 | <ins>**🏠&nbsp;Home**</ins> | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;42](tracker/todo.md) | [📋&nbsp;Cases](tracker/cases.md) | [📈&nbsp;Projection](tracker/projection.md) | [📦&nbsp;Stock](tracker/stock.md) | [👥&nbsp;Patients](Patients.md) | [🎯&nbsp;Targets](Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
@@ -46,7 +46,7 @@
 
 | [Mon 11/30](patients/week.md#mon) | [Tue 12/1](patients/week.md#tue) | [Wed 12/2](patients/week.md#wed) | [Thu 12/3](patients/week.md#thu) | [Fri 12/4 · today](patients/week.md#fri) |
 | :-: | :-: | :-: | :-: | :-: |
-| **8** visits | **6** visits | **8** visits | **11** visits 🔴 | **7** visits |
+| **8** visits | **6** visits | **8** visits | **11** visits 🔴 | **8** visits |
 
 
 Covering: Not covered 1 · 🟠 to verify · 🔴 no follow-up booked · [Open the schedule →](patients/week.md)
