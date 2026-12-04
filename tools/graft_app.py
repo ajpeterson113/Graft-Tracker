@@ -1089,7 +1089,7 @@ def cmd_build(xlsx, cs_dir, out, opts):
         'v': 1, 'updated': updated, 'today': today,
         'file': None,
         'period': {'id': pid, 'tab': cur['tab'] if cur else '', 'ym': cur['ym'] if cur else '', 'start': summary['start'], 'end': summary['end'],
-                   'weeks': summary['weeks'], 'calendar': calendar, 'holidays': ['2026-11-26', '2026-11-27'],   # AJ 12/3: P12 shipping days are Mon-Fri 11/30-12/31, 24 days (12/25 counts)
+                   'weeks': summary['weeks'], 'calendar': calendar, 'holidays': ['2026-11-26', '2026-11-27', '2026-11-30'],   # AJ 12/3 (final): P12 has 23 shipping days, Tue 12/1 is day 1 and Thu 12/3 is day 3 (11/30 is not one, 12/25 counts)
                    'rateMiss': 0.07, 'rateHit': 0.10},
         'sales': sales,
         'forecast': {k: summary[k] for k in ('up', 'down', 'target', 'pctUp', 'pctDown', 'gapUp', 'gapDown', 'commUp', 'commDown',
