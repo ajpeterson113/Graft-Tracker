@@ -2,7 +2,7 @@
 
 # To do
 
-**BIOT Chicago West** · P12 · day 4 of 23 · updated Fri 12/4, 2:42 PM CT
+**BIOT Chicago West** · P12 · day 4 of 23 · updated Fri 12/4, 2:43 PM CT
 
 | [🏠&nbsp;Home](../README.md) | <ins>**✅&nbsp;To&nbsp;do&nbsp;·&nbsp;42**</ins> | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | [👥&nbsp;Patients](../Patients.md) | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
@@ -102,9 +102,9 @@ Upload an SFDC report in the app and Claude marks what shows up.
 | 12/1 | — | Alexian WCC | OASIS Wound 3x7 · 10 sheets = 1 box | …288877 | \$2,206.20 |
 | 12/2 | D.R. | NW Suburban F&A · Goldkind | Grafix 3x3 | DR120226 | \$855 |
 | 12/2 | — | St. Alexius | Stravix 2x4 | …216106 | \$1,553.10 |
-| 12/3 | M.A. | NW Suburban F&A · Goldkind | Grafix 16mm | MA120326 | \$190 |
 | 12/3 | — | St. Joseph Elgin · Veronica Pappas | Grafix 3x3 | 712063889 | \$1,115.50 |
 | 12/3 | — | St. Joseph Elgin · Veronica Pappas | Grafix 3x3 | 712063889 | \$1,115.50 |
+| 12/4 | M.A. | NW Suburban F&A · Goldkind | Grafix 16mm | MA120326 | \$190 |
 | 12/4 | — | St. Joseph Elgin · Veronica Pappas | Grafix 2x3 | 712063913 | \$900 |
 | 12/4 | — | St. Joseph Elgin · Veronica Pappas | Grafix 2x3 | 712063913 | \$900 |
 | 12/4 | — | St. Joseph Elgin · Veronica Pappas | Grafix 5x5 | 712063910 | \$2,420 |
