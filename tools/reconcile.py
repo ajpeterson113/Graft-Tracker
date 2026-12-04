@@ -13,6 +13,9 @@ The checks compare numbers to the cent; none of them changes anything.
 """
 import json, os, re, sys
 
+# Shipping days AJ has given for a period (AJ 12/3: P12 is Monday-Friday 11/30-12/31, 24 days). The calendar the apps
+# count from must give exactly this many; a period that is not listed here is not checked, so ask AJ and add it.
+SHIP_DAYS = {'P12': (24, '2026-11-30')}   # (days, first shipping day)
 STATUSES = ('insfdc', 'submitted', 'ready', 'needspo', 'check')   # the five pipeline boxes on Home
 VJ = re.compile(r'^VERSAJET', re.I)
 
@@ -79,6 +82,17 @@ def checks(core, cases, forecast):
                 same(f'Projected year ({side.lower()}) against year to date + what {pid} still projects',
                      Y['projYtd' + side], n(Y.get('ytd')) + n(F[side.lower()]) - n(S.get('total')), 0.02)
                 same(f'Projected year percent ({side.lower()})', n(Y.get('projPct' + side)) * 100, round(n(Y['projYtd' + side]) / n(Y['target']), 2) * 100)
+    if pid in SHIP_DAYS and P.get('start') and P.get('end'):
+        import datetime as dt
+        d, end, hol, days, first = dt.date.fromisoformat(P['start']), dt.date.fromisoformat(P['end']), set(P.get('holidays') or []), 0, ''
+        while d <= end:
+            if d.weekday() < 5 and d.isoformat() not in hol:
+                days += 1
+                first = first or d.isoformat()
+            d += dt.timedelta(days=1)
+        want, want_first = SHIP_DAYS[pid]
+        if days != want or first != want_first:
+            bad.append(f'{pid} shipping days: the calendar counts {days} from {first}, AJ gave {want} from {want_first}')
     return bad
 
 
