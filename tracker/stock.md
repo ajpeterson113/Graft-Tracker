@@ -2,7 +2,7 @@
 
 # Stock
 
-**BIOT Chicago West** · P12 · day 4 of 23 · updated Fri 12/4, 12:00 AM CT
+**BIOT Chicago West** · P12 · day 4 of 23 · updated Fri 12/4, 12:21 AM CT
 
 | [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;37](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | <ins>**📦&nbsp;Stock**</ins> | [👥&nbsp;Patients](../Patients.md) | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
@@ -16,7 +16,7 @@
 
 ## Alexian WCC
 
-**Consignment shelf** · counted 12/2/26 · 49 grafts · 8 OASIS sheets
+**Consignment shelf** · counted 12/2/26 · 49 grafts · 18 OASIS sheets
 
 49 Grafix units on hand (\$53,107 consignment). 0 size(s) to reorder now. \$1,140 expiring before it can be used.
 
@@ -32,7 +32,7 @@
 | **3x4**<br>Grafix | **6**<br>target&nbsp;5⁠–⁠10 | 🔴 1 expire before use | 1/wk · 6.0 wks left · out week of 1/11 · next exp 12/18/26<br><sub>12/2 shelf count (AJ's photos): 6 on the shelf; 3 came in with the 12/1 restock (LYA-250726, exp 8/12/27).</sub> |
 | **5x5**<br>Grafix | **9**<br>target&nbsp;5⁠–⁠10 | No patients on it | next exp 11/3/27 |
 | **3x3.5**<br>OASIS&nbsp;Wound | **3** sheets | 🟢 OK | 1/wk · 3.0 wks left · box of 10 · out week of 12/21 · next exp 1/31/28<br><sub>Box price from the 8/31 Alexian Ambulatory order</sub> |
-| **3x7**<br>OASIS&nbsp;Wound | **0** sheets | On order | 4/wk · 2.5 wks left · box of 10 · out week of 12/14<br><sub>On order: 10 sheets (1 box) shipped 12/1 on PO 660040000288877 (FedEx Priority 10:30), arriving Wed 12/2.</sub> |
+| **3x7**<br>OASIS&nbsp;Wound | **10** sheets | 🟢 OK | 4/wk · 2.5 wks left · box of 10 · out week of 12/14<br><sub>Delivered 12/2 (assumed; AJ 12/4: an order is on the shelf the day after it is placed): 10 sheets (1 box) ordered 12/1 on PO 660040000288877, counted in On han…</sub> |
 | **3x3.5**<br>OASIS&nbsp;Burn | **2** sheets | 🟢 OK | 1/wk · 2.0 wks left · box of 5 · out week of 12/14 · next exp 4/3/28 |
 | **3x7**<br>OASIS&nbsp;Burn | **2** sheets | No patients on it | box of 5 · next exp 8/18/27<br><sub>Box price from the 9/17 Alexian Ambulatory order</sub> |
 | **5x7 meshed**<br>OASIS&nbsp;Burn | **1** sheet | No patients on it | box of 5 · next exp 7/11/27 |
@@ -229,7 +229,7 @@
 
 Alexian Brothers Wound Center shelf. Grafix on hand updates itself as Alexian cases are filed (lot + SN); use per week comes from the patient list below. 10/5: 10 x 16mm restock shipped. 10/14: 10 more 16mm received (LYA-260221 x9, LYA-260220 x1, exp 3/3/28). 16mm recounted 10/14 1:45 PM: 14 on the shelf. 10/26: 3x3 LYA-250533\_33002 transferred out to Dr. George (another rep's territory). 11/9: the restock shipped 11/6 landed (AJ's photos): 5 x 16mm LYA-260294 (SN 16017-16021, exp 3/20/28) and 5 x 3x3 (LYA-260073 SN 33009, 33010; LYA-260074 SN 33003-33005; exp 11/25/27), all on the shelf list; the OASIS Wound 3x7 box ordered 11/4 came in too (lot LB1754906, exp 9/24/28). 12/2: AJ's shelf photos (3x4, 2x3, 1.5x2, 16mm) show the restock delivered 12/1: 23 new units added to the box list by lot/SN (8 x 16mm, 7 x 1.5x2, 5 x 2x3, 3 x 3x4); 4 listed units were not in the photos and are flagged in the box list. Every Alexian Grafix unit filed since 12/2 is accounted for in the box list.
 
-Grafix: Reorder now = on hand is below your target min (16mm 5-15 (AJ 11/6), other sizes 5-10). The order fills back up to the max; a few over the max is fine. OASIS: Reorder now = under 2 weeks of stock at the current use; the order fills back to 4 weeks. On order (column U) is a restock already shipped: a size with stock on order shows On order instead of a reorder (AJ 11/6) and counts toward the weeks left until it lands, then it moves to the shelf list and U is cleared.
+Grafix: Reorder now = on hand is below your target min (16mm 5-15 (AJ 11/6), other sizes 5-10). The order fills back up to the max; a few over the max is fine. OASIS: Reorder now = under 2 weeks of stock at the current use; the order fills back to 4 weeks. On order (column U) with its order date (column V): AJ 12/4, an order is on the shelf the day after it is placed, so from that day column W moves it into On hand (status, weeks left and reorder all count it). On the order day itself the size shows On order instead of a reorder (AJ 11/6). When a shelf count comes in after the delivery day the count wins: list the units by lot/SN and clear U and V.
 
 Expire before use = at the current use the unit expires before its turn comes up (sizes nobody is on: expiring within the flag window). Use counts Active and Starting (potential new start with a first visit booked); Pipeline = Approved or On hold, not counted.
 
@@ -263,19 +263,18 @@ Wound care center shelf. Bought on Good Sam POs, so it counts as a sale when it 
 
 ## St. Alexius OR
 
-**Bill & replace** · counted 11/12/26 · 19 grafts
+**Bill & replace** · counted 11/12/26 · 24 grafts
 
 > [!WARNING]
-> - **Stravix 3x6: 4 on the shelf (target 8)**
 > - **Stravix 2x4: 3 on the shelf (target 4)** · Restock not counted in the forecast
 
 | Size | On hand | Status | Use and dates |
 | :-- | --: | :-- | :-- |
 | **5x5**<br>Grafix | **12**<br>target&nbsp;8 | — | next exp 6/18/27<br><sub>12 on the shelf (photo 11/12): 8 bill & replace (LYA-260412\_55005-55012, exp 5/20/28, the M.P. 10/29 replacements on PO 660080000213959) + 4 pulls, still count…</sub> |
-| **3x6**<br>Stravix | 🟠 **4**<br>target&nbsp;8 | — | +5 incoming · next exp 6/16/27<br><sub>4 on the shelf after the 11/18 cases: 2 bill & replace (LYU-260766\_36002, LYU-260755\_36002, exp 3/16/28) + 2 pulls, still counted until AJ pulls them (LYU-2514…</sub> |
+| **3x6**<br>Stravix | **9**<br>target&nbsp;8 | — | next exp 6/16/27<br><sub>9 on the shelf (AJ 12/4: an order is on the shelf the day after it is placed): the 4 from the 11/12 photo less the 11/18 cases (2 bill & replace LYU-260766\_360…</sub> |
 | **2x4**<br>Stravix | 🟠 **3**<br>target&nbsp;4 | — | next exp 3/16/28<br><sub>3 on the shelf (photo 11/12): LYU-260718\_24001, LYU-260719\_24002 (exp 3/16/28) + LYU-260924\_24005 (exp 4/10/28, the M.P. 10/29 replacement on PO 66008000021395…</sub> |
 
-<details><summary><b>Units on the shelf</b> · 19</summary>
+<details><summary><b>Units on the shelf</b> · 24</summary>
 
 | Product | Size | Lot / SN | Expiry | Est. use | Status | Flag |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
@@ -294,22 +293,15 @@ Wound care center shelf. Bought on Good Sam POs, so it counts as a sale when it 
 | Stravix | 2x4 | LYU-260718\_24001 | 3/16/28 |   | On shelf |   |
 | Stravix | 2x4 | LYU-260719\_24002 | 3/16/28 |   | On shelf |   |
 | Stravix | 2x4 | LYU-260924\_24005 | 4/10/28 |   | On shelf |   |
+| Stravix | 3x6 | TBD | — |   | On shelf |   |
+| Stravix | 3x6 | TBD | — |   | On shelf |   |
+| Stravix | 3x6 | TBD | — |   | On shelf |   |
+| Stravix | 3x6 | TBD | — |   | On shelf |   |
+| Stravix | 3x6 | TBD | — |   | On shelf |   |
 | Stravix | 3x6 | LYU-251323\_36002 | 6/16/27 |   | On shelf |   |
 | Stravix | 3x6 | LYU-251434\_36003 | 7/7/27 |   | On shelf |   |
 | Stravix | 3x6 | LYU-260766\_36002 | 3/16/28 |   | On shelf |   |
 | Stravix | 3x6 | LYU-260755\_36002 | 3/16/28 |   | On shelf |   |
-
-</details>
-
-<details><summary><b>Incoming</b> · 5</summary>
-
-| Product | Size |  |
-| :-- | :-- | :-- |
-| Stravix | 3x6 | lot/SN when it arrives |
-| Stravix | 3x6 | lot/SN when it arrives |
-| Stravix | 3x6 | lot/SN when it arrives |
-| Stravix | 3x6 | lot/SN when it arrives |
-| Stravix | 3x6 | lot/SN when it arrives |
 
 </details>
 
@@ -347,33 +339,26 @@ Bill & replace stock on the OR shelf at Ascension Saint Alexius. Each unit used 
 
 ## Good Sam OR
 
-**Consigned** · counted 10/8/26 · 4 grafts
+**Consigned** · counted 10/8/26 · 8 grafts
 
 | Size | On hand | Status | Use and dates |
 | :-- | --: | :-- | :-- |
-| **5x5**<br>Grafix | **3** | — | +2 incoming · next exp 11/3/27 |
-| **2x4**<br>Stravix | **1** | — | +1 incoming · next exp 2/16/28 |
-| **3x6**<br>Stravix | **0** | — | +1 incoming |
+| **5x5**<br>Grafix | **5** | — | next exp 11/3/27 |
+| **2x4**<br>Stravix | **2** | — | next exp 2/16/28 |
+| **3x6**<br>Stravix | **1** | — |   |
 
-<details><summary><b>Units on the shelf</b> · 4</summary>
+<details><summary><b>Units on the shelf</b> · 8</summary>
 
 | Product | Size | Lot / SN | Expiry | Est. use | Status | Flag |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| Grafix | 5x5 | TBD | — |   | On shelf |   |
+| Grafix | 5x5 | TBD | — |   | On shelf |   |
 | Grafix | 5x5 | LYA-250872\_55013 | 11/3/27 |   | On shelf |   |
 | Grafix | 5x5 | LYA-250872\_55010 | 11/3/27 |   | On shelf |   |
 | Grafix | 5x5 | LYA-260275\_55008 | 3/20/28 |   | On shelf |   |
+| Stravix | 2x4 | TBD | — |   | On shelf |   |
 | Stravix | 2x4 | LYU-260474\_24002 | 2/16/28 |   | On shelf |   |
-
-</details>
-
-<details><summary><b>Incoming</b> · 4</summary>
-
-| Product | Size |  |
-| :-- | :-- | :-- |
-| Grafix | 5x5 | lot/SN when it arrives |
-| Grafix | 5x5 | lot/SN when it arrives |
-| Stravix | 2x4 | lot/SN when it arrives |
-| Stravix | 3x6 | lot/SN when it arrives |
+| Stravix | 3x6 | TBD | — |   | On shelf |   |
 
 </details>
 
@@ -460,27 +445,20 @@ Consigned on the OR shelf at UChicago Medicine AdventHealth GlenOaks. Each unit 
 
 ## Elmhurst OR
 
-**Consigned + bought on PO** · counted 10/11/26 · 2 grafts
+**Consigned + bought on PO** · counted 10/11/26 · 3 grafts
 
 | Size | On hand | Status | Use and dates |
 | :-- | --: | :-- | :-- |
-| **3x6**<br>Stravix | **2** | — | +1 incoming · next exp 4/15/27 |
+| **3x6**<br>Stravix | **3** | — | next exp 4/15/27 |
 | **2x4**<br>Stravix | **0** | — |   |
 
-<details><summary><b>Units on the shelf</b> · 2</summary>
+<details><summary><b>Units on the shelf</b> · 3</summary>
 
 | Product | Size | Lot / SN | Expiry | Est. use | Status | Flag |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| Stravix | 3x6 | TBD | — |   | On shelf |   |
 | Stravix | 3x6 | LYU-250920\_36004 | 4/15/27 |   | On shelf |   |
 | Stravix | 3x6 | LYU-250920\_36006 | 4/15/27 |   | On shelf |   |
-
-</details>
-
-<details><summary><b>Incoming</b> · 1</summary>
-
-| Product | Size |  |
-| :-- | :-- | :-- |
-| Stravix | 3x6 | lot/SN when it arrives |
 
 </details>
 

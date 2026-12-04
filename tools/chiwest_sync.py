@@ -109,8 +109,11 @@ def rows(ws, start=2):
 # ---------------------------------------------------------------- sources
 def incoming_of(s):
     """Grafts on the way to a shelf: an OR shelf's Incoming units, or a restock already shipped to the Alexian WCC
-    shelf (the Stock tab's On order column, carried in the size note as "On order: N ..."). AJ 11/6."""
-    if s.get('incoming'):
+    shelf (the Stock tab's On order column, carried in the size note as "On order: N ..."). AJ 11/6.
+    AJ 12/4: an order is on the shelf the day after it is placed, so this is only what is still on the way today; the
+    build says so itself for the Alexian WCC shelf (`incoming`, 0 once the order has landed), and the note is read only
+    for a shelf whose build gives no number."""
+    if s.get('incoming') is not None:
         return int(s['incoming'])
     m = re.match(r'\s*On order:\s*(\d+)', str(s.get('note') or ''))
     return int(m.group(1)) if m else 0
@@ -245,7 +248,7 @@ def build_tracker(gt, todos_dir=None):
                      'summary': l.get('summary'), 'about': cut(l.get('about'), 300), 'alerts': alerts_with_incoming(l),
                      'rules': cut(l.get('rules'), 300) if isinstance(l.get('rules'), str) else l.get('rules'),
                      'sizes': [{k: s.get(k) for k in ('product', 'size', 'onHand', 'min', 'max', 'usePerWeek', 'patients', 'runsOut',
-                                                       'weeksLeft', 'order', 'status', 'pipeline', 'value', 'nextExp')} | {'note': cut(s.get('note'), 160), 'incoming': incoming_of(s), 'arriving': arriving_of(s)}
+                                                       'weeksLeft', 'order', 'status', 'pipeline', 'value', 'nextExp')} | ({'assumed': s['assumed']} if s.get('assumed') else {}) | {'note': cut(s.get('note'), 160), 'incoming': incoming_of(s), 'arriving': arriving_of(s)}
                                for s in l.get('sizes', [])],
                      'boxes': [{k: b.get(k) for k in ('product', 'size', 'lot', 'left', 'perBox', 'exp', 'flag')} for b in l.get('boxes', [])],
                      'incoming': l.get('incoming')})
