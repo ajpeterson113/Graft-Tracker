@@ -2,16 +2,16 @@
 
 # Grafting
 
-**BIOT Chicago West** · 139 patients · updated Fri 12/4, 6:50 AM CT
+**BIOT Chicago West** · 139 patients · updated Fri 12/4, 10:52 AM CT
 
-| [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;37](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | <ins>**👥&nbsp;Patients**</ins> | [🎯&nbsp;Targets](../Prospects.md) |
+| [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;38](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | <ins>**👥&nbsp;Patients**</ins> | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 
 
-| [👥&nbsp;All&nbsp;patients&nbsp;·&nbsp;139](../Patients.md) | [📅&nbsp;This&nbsp;week](../patients/week.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;31](../patients/todo.md) |
+| [👥&nbsp;All&nbsp;patients&nbsp;·&nbsp;139](../Patients.md) | [📅&nbsp;This&nbsp;week](../patients/week.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;32](../patients/todo.md) |
 |:-:|:-:|:-:|
 
-**Grafting 34** · [Potential New Start 3](../patients/potential-new-start.md) · [Pending 4](../patients/pending.md) · [Potential IVR 0](../patients/potential-ivr.md) · [On hold 14](../patients/on-hold.md) · [OR 45](../patients/or.md) · [Done 32](../patients/done.md) · [Denied 7](../patients/denied.md)
+**Grafting 33** · [Potential New Start 3](../patients/potential-new-start.md) · [Pending 4](../patients/pending.md) · [Potential IVR 0](../patients/potential-ivr.md) · [On hold 14](../patients/on-hold.md) · [OR 45](../patients/or.md) · [Done 33](../patients/done.md) · [Denied 7](../patients/denied.md)
 
 <a href="https://github.com/ajpeterson113/Graft-Tracker/new/main/inbox/new-patients?filename=new-patient.md&value=Initials%3A%0AName%3A%0AAccount%3A%0ASurgeon%3A%0AStatus%3A+Pending%0AProduct%3A%0ASuggested+size%3A%0ANext+appointment+%28date+and+time%29%3A%0ANotes%3A%0A"><img src="../view/btn_new.png" width="139" alt="+ New patient"></a> <a href="https://github.com/ajpeterson113/Graft-Tracker/upload/main/inbox/associate-notes"><img src="../view/btn_notes.png" width="92" alt="+ Notes"></a>
 
@@ -54,17 +54,16 @@
 
 | Patient | Graft · next visit | Apps | Notes |
 | :-- | :-- | :-- | :-- |
-| **M.C.** | STRAVIX&nbsp;3x6 · Weekly · Dr.&nbsp;Lucas<br>**Next&nbsp;Fri&nbsp;12/4&nbsp;9:45&nbsp;AM** | 🔴 14 | Weekly OASIS Wound patient (A11 Fri 10/30: two OASIS Wound 3x3.5, the 3x7 wasn't delivered in time). OR case Fri 11/6 9:45 AM at Alexian Ambulatory with Dr. Lucas in place of his OASIS visit: Stravix PL 2x4 LYU-251827\_24004 + Stravix PL 3x6 LYU-251697\_36005 from the Alexian Ambulatory shelf + VERSAJET Exact assembly 45°, 14 mm; filed to the tracker 11/6 (November row 30), bill-only PO to come (FIN 3004469). One record for both (AJ 11/6). Next: Stravix follow up Fri 11/13 9:45 AM at Alexian Ambulatory (AJ 11/6). |
 | **H.P.**<br>🔴&nbsp;No&nbsp;follow-up | OASIS&nbsp;Wound&nbsp;3x3.5 · Weekly · Dr.&nbsp;Ramani<br>**Next&nbsp;Thu&nbsp;12/10&nbsp;1:30&nbsp;PM** | 🟢 3 | 🔴 Verify: Assumed weekly (AJ 11/6): Thu 12/10 1:30 PM<br>A1 Thu 10/22 1:30 PM: OASIS Wound 3x3.5, lot LB1751182 (case sheet filed to the tracker 10/22, October row 76). Billed as the whole box of 10; PO to come. 9 sheets left in the box for this patient. Weekly; next Thu 10/29 1:30 PM. |
+| **M.C.**<br>🔴&nbsp;No&nbsp;follow-up | STRAVIX&nbsp;3x6 · Weekly · Dr.&nbsp;Lucas<br>**Next&nbsp;Fri&nbsp;12/11&nbsp;9:45&nbsp;AM** | 🔴 15 | 🔴 Verify: Assumed weekly (AJ 11/6): Fri 12/11 9:45 AM<br>Weekly OASIS Wound patient (A11 Fri 10/30: two OASIS Wound 3x3.5, the 3x7 wasn't delivered in time). OR case Fri 11/6 9:45 AM at Alexian Ambulatory with Dr. Lucas in place of his OASIS visit: Stravix PL 2x4 LYU-251827\_24004 + Stravix PL 3x6 LYU-251697\_36005 from the Alexian Ambulatory shelf + VERSAJET Exact assembly 45°, 14 mm; filed to the tracker 11/6 (November row 30), bill-only PO to come (FIN 3004469). One record for both (AJ 11/6). Next: Stravix follow up Fri 11/13 9:45 AM at Alexian Ambulatory (AJ 11/6). |
 
 </details>
 
 <a name="nw-suburban-f-a"></a>
-<details open><summary><b>NW Suburban F&amp;A</b> · 11</summary>
+<details open><summary><b>NW Suburban F&amp;A</b> · 10</summary>
 
 | Patient | Graft · next visit | Apps | Notes |
 | :-- | :-- | :-- | :-- |
-| **MZ (L)** | OASIS&nbsp;Ultra&nbsp;3x7 · Dr.&nbsp;Goldkind<br>**Next&nbsp;Fri&nbsp;12/4&nbsp;8:45&nbsp;AM · Hoffman&nbsp;Estates · Pete&nbsp;covering** | 🟢 9 | NWSFA schedule wk of 11/30 (AJ 11/29): Fri 12/4 8:45 AM Dr. G (HE). Office asks AJ to check how many grafts are left for the left foot. NWSFA schedule wk of 11/23 (AJ 11/22): Fri 11/27 8:45 AM Dr. H (HE). NWSFA schedule wk of 11/16 (AJ 11/15): Fri 11/20 8:45 AM Dr. Goldkind (HE). NWSFA schedule wk of 11/2: Wed 11/4 10:45 AM Dr. Goldkind (HE). NWSFA schedule wk of 10/26: Thu 10/29 8:00 AM Dr. Goldkind (HE). A6 Fri 10/16: moved down to OASIS Ultra 3x7 (AJ confirmed 10/18). A5 10/9. Left ankle approved for grafting. Only grafting left foot. OASIS Ultra 5x7 (1 box) ordered 10/12 on PO MZ101626 for the Fri 10/16 visit, delivery 10/13 to HE. |
 | **M.A.** | GRAFIX&nbsp;16mm · Weekly · Dr.&nbsp;Goldkind<br>**Next&nbsp;Fri&nbsp;12/4&nbsp;11:15&nbsp;AM · Hoffman&nbsp;Estates · Pete&nbsp;covering** | 🟢 5 | NWSFA schedule wk of 11/30 (AJ 11/29): Fri 12/4 11:15 AM Dr. G (HE). NWSFA schedule wk of 11/23 (AJ 11/22): Fri 11/27 9:45 AM Dr. G (HE). NWSFA schedule wk of 11/16 (AJ 11/15): Thu 11/19 9:30 AM Dr. Goldkind (EG). NWSFA schedule wk of 11/2: Thu 11/5 1:30 PM Dr. Goldkind (EG) — A2; 16mm to order on PO MA110526, ship to Elk Grove. A1 Fri 10/30 8:45 AM grafted (logged by AJ). New start Fri 10/30 8:45 AM with Dr. Goldkind (AJ 10/27): GRAFIX 16mm ordered 10/27 on PO MA103026. Office (HE/EG) not given yet. Same patient as the separate 10/30 new-start entry, consolidated into this record 10/27. Earlier: NWSFA list wk of 10/26 waiting on PA; wk of 10/19 waiting on ABIs; wk of 10/12 pending auth. IVR #06346857 (Humana): needed ABIs, albumin/pre-albumin, smoking status before submission. R foot DFU. (Listed as M.P. until 10/4.)<br>[📄 IVR](../ivr/nw-mp.md) |
 | **R.E.**<br>🔴&nbsp;No&nbsp;follow-up | OASIS&nbsp;Ultra&nbsp;3x3.5 · Dr.&nbsp;Hussain<br>**Next&nbsp;Mon&nbsp;12/7&nbsp;10:30&nbsp;AM · Hoffman&nbsp;Estates** | 🟢 4 | 🔴 Verify: Assumed for the following week (AJ 11/30): Mon 12/7 10:30 AM<br>NWSFA schedule wk of 11/30 (AJ 11/29): Mon 11/30 10:30 AM Dr. H (HE). NWSFA schedule wk of 11/16 (AJ 11/15): Mon 11/16 10:30 AM Dr. Hussain (HE). IVRs received 11/2 (Chatter): GRAFIX PRIME/PL case 06579363 and OASIS Wound Matrix case 06579505, Dr. Hussain at NWSFAC, DFU right foot (E11.621 / L97.511), Wellpoint Federal primary, BCBS Illinois secondary — waiting on the determinations. New 10/30 (NWSFA office note from Chris): IVR sent 10/30. Appointment Mon 11/2 10:30 AM at Hoffman Estates with Dr. Hussain. Nothing ordered until the IVR comes back. |
 | **G.K.**<br>🔴&nbsp;No&nbsp;follow-up | OASIS&nbsp;Ultra&nbsp;3x3.5 · Weekly · Dr.&nbsp;Adelstein<br>**Next&nbsp;Mon&nbsp;12/7&nbsp;11:00&nbsp;AM · Hoffman&nbsp;Estates** | 🟢 9 | 🔴 Verify: Assumed weekly (AJ 11/6): Mon 12/7 11:00 AM<br>NWSFA schedule wk of 11/30 (AJ 11/29): Mon 11/30 11:00 AM Dr. A (HE). NWSFA schedule wk of 11/23 (AJ 11/22): Mon 11/23 9:30 AM Dr. H (HE). NWSFA schedule wk of 11/16 (AJ 11/15): Mon 11/16 10:45 AM Dr. Adelstein (HE). NWSFA schedule wk of 11/2: Mon 11/2 10:45 AM Dr. Adelstein (HE). NWSFA schedule wk of 10/26: Mon 10/26 11:15 AM Dr. Adelstein (HE). NWSFA schedule wk of 10/19: Mon 10/19 9:30 AM Dr. Adelstein (HE). A1 10/5 1:30 PM: OASIS Ultra 3x3.5, lot LB1709196 (case sheet in the app). A2 10/12 (HE). Next Mon 10/19 11:45 AM. |
