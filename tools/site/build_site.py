@@ -1483,10 +1483,7 @@ def item_desc(i):
             ((f"{int(units)}× " if units and units > 1 and not re.search(r'[+×]', i.get('size') or '') else '') + (i.get('size') or 'size TBD')),
             i.get('freq'), (f"{int(vis)} visit{'' if vis == 1 else 's'}" if vis is not None else ''),
             ('from ' + md(i['start'])) if okd(i.get('start')) and i['start'] > TODAY else ''] if x)
-        dv = num(i.get('downVisits'))
-        if (i.get('downSize') and i.get('downSize') != i.get('size') and i.get('downSize') != '0') or (dv is not None and dv != vis):
-            s += f" → {i.get('downSize') if i.get('downSize') not in (None, '', '0') else i.get('size')}" + \
-                 (f" ×{int(dv)}" if dv is not None and dv != vis else '')
+        # AJ 12/3: no words about the downside on a patient line; the Downside column carries the number
         return s
     if g == 'wcc':
         return f"{pr} · {int(num(i.get('inStock')) or 0)} on the shelf cover {int(num(i.get('unitsUp')) or 0)} projected" + \
@@ -1499,6 +1496,29 @@ def item_desc(i):
         return f"{pr} · {bu} up / {int(num(i.get('boxesDown')) or 0)} down box{'' if bu == 1 else 'es'}" + \
                (f" · {i['patients']}" if i.get('patients') else '')
     return pr
+
+
+def merge_patient_rows(gi):
+    """AJ 12/3: a patient on several grafts is one line. Rows of one group (already one account) that share the
+    initials become [first item, plan text, upside, downside, note]: plans joined with " + ", dollars added."""
+    out, by = [], {}
+    for i in gi:
+        zero = not num(i.get('up')) and not num(i.get('down'))
+        row = {'i': i, 'desc': [item_desc(i)], 'up': num(i.get('up')) or 0, 'down': num(i.get('down')) or 0,
+               'note': [first_sent(i.get('note'), 220)] if not zero and first_sent(i.get('note'), 220) else []}
+        ini = re.sub(r'[^A-Za-z]', '', str(i.get('ini') or '')).upper()
+        k = (i.get('g'), ini) if i.get('g') in ('patients', 'newstart') and ini else None
+        if k and k in by:
+            m = by[k]
+            if row['up'] or row['down'] or not (m['up'] or m['down']):
+                m['desc'] += row['desc']
+            m['up'] += row['up']; m['down'] += row['down']
+            m['note'] += [n for n in row['note'] if n not in m['note']]
+            continue
+        if k:
+            by[k] = row
+        out.append(row)
+    return out
 
 
 def item_who(i):
@@ -1567,11 +1587,10 @@ def page_projection(tr, counts, sub):
             if not gi:
                 continue
             rows = []
-            for i in gi:
-                zero = not num(i.get('up')) and not num(i.get('down'))
-                note = first_sent(i.get('note'), 220) if not zero else ''
-                rows.append([f"**{T(item_who(i))}**", T(item_desc(i)), '—' if zero else T(m0(i.get('up'))),
-                             '—' if zero else T(m0(i.get('down'))), T(note)])
+            for r in merge_patient_rows(gi):
+                zero = not r['up'] and not r['down']
+                rows.append([f"**{T(item_who(r['i']))}**", T(' + '.join(d for d in r['desc'] if d)), '—' if zero else T(m0(r['up'])),
+                             '—' if zero else T(m0(r['down'])), T(' '.join(r['note']))])
             body.append(f"**{T(GROUP_LAB[g])}**\n\n" + table(['Who', 'Plan', 'Upside', 'Downside', 'Note'], rows, ['l', 'l', 'r', 'r', 'l']))
         out.append(anchor(ANCHOR.get(a.get('acct'), 'x')) +
                    details(f"<b>{H(a.get('short'))}</b> · upside {H(m0(a.get('up')))} · downside {H(m0(a.get('down')))}", '\n'.join(body)))
