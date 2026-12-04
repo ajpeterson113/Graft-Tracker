@@ -2,7 +2,7 @@
 
 # P12 projection
 
-**BIOT Chicago West** · P12 · day 4 of 23 · updated Fri 12/4, 4:38 PM CT
+**BIOT Chicago West** · P12 · day 4 of 23 · updated Fri 12/4, 4:40 PM CT
 
 | [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;42](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | <ins>**📈&nbsp;Projection**</ins> | [📦&nbsp;Stock](../tracker/stock.md) | [👥&nbsp;Patients](../Patients.md) | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
@@ -13,17 +13,17 @@
 | Sold so far (December tab) | \$62,271 | \$62,271 |
 | \+ Projected Grafix, net of WCC stock | \$31,639 | \$20,618 |
 | \+ Upcoming Stravix | \$4,938 | \$3,106 |
-| \+ Potential new starts | \$19,966 | \$14,395 |
+| \+ Potential new starts | \$20,536 | \$14,585 |
 | \+ OASIS reorders (estimated) | \$13,047 | \$5,208 |
-| **P12 forecast** | **\$131,862** | **\$105,599** |
+| **P12 forecast** | **\$132,432** | **\$105,789** |
 | P12 target | \$118,694 | \$118,694 |
-| % of target | 111% | 89% |
-| Gap to target | ✅ over by \$13,168 | \$13,095 |
-| **Projected commission** | **\$13,186** | **\$7,392** |
+| % of target | 112% | 89% |
+| Gap to target | ✅ over by \$13,738 | \$12,905 |
+| **Projected commission** | **\$13,243** | **\$7,405** |
 
 
 > [!NOTE]
-> Hitting target pays 10% on everything. Closing the \$13,095 downside gap adds about **\$4,477** in commission.
+> Hitting target pays 10% on everything. Closing the \$12,905 downside gap adds about **\$4,464** in commission.
 
 
 <sub>Scheduled visits this week count until they're filed; once a visit is in December sales it isn't projected again. Upside = current plan; a patient never goes back up a size once they move down. Downside: sizes &gt;16mm with more than 4 applications drop one size from next week; 16mm with more than 4 applications have one last application; Dr. Bach patients start next week, every 2 weeks. Projected from 11/30.</sub>
@@ -44,12 +44,12 @@
 | [Hoffman Surgery Ctr](#hoffman-surgery-ctr) | — | \$2,469 | \$1,553 | **\$2,469** | **\$1,553** |
 | [Elmhurst](#elmhurst) | \$1,767 | \$0 | \$0 | **\$1,767** | **\$1,767** |
 | [Central DuPage](#central-dupage) | \$1,020 | \$0 | \$0 | **\$1,020** | **\$1,020** |
+| [Suburban F&A](#suburban-f-a) | \$190 | \$570 | \$190 | **\$760** | **\$380** |
 | [Sherman](#sherman) | \$426 | \$0 | \$0 | **\$426** | **\$426** |
-| [Suburban F&A](#suburban-f-a) | \$190 | \$0 | \$0 | **\$190** | **\$190** |
 | GlenOaks | — | — | — | — | — |
 | Alexian Main OR | — | — | — | — | — |
 | Advocate Podiatry | — | — | — | — | — |
-| **Total** | **\$62,271** | **\$69,590** | **\$43,327** | **\$131,862** | **\$105,599** |
+| **Total** | **\$62,271** | **\$70,160** | **\$43,517** | **\$132,432** | **\$105,789** |
 
 
 ## Account by account
@@ -287,15 +287,8 @@ Sold so far: **\$1,020** · 1 case
 
 </details>
 
-<a name="sherman"></a>
-<details><summary><b>Sherman</b> · upside &#36;426 · downside &#36;426</summary>
-
-Sold so far: **\$426** · 1 case
-
-</details>
-
 <a name="suburban-f-a"></a>
-<details><summary><b>Suburban F&amp;A</b> · upside &#36;190 · downside &#36;190</summary>
+<details><summary><b>Suburban F&amp;A</b> · upside &#36;760 · downside &#36;380</summary>
 
 Sold so far: **\$190** · 1 case
 
@@ -304,6 +297,19 @@ Sold so far: **\$190** · 1 case
 | Who | Plan | Upside | Downside | Note |
 | :-- | :-- | --: | --: | :-- |
 | **Y.L. · Dr. Grinberg** | A1 9/29 (PO YL092926). | — | — |   |
+
+**Potential new starts**
+
+| Who | Plan | Upside | Downside | Note |
+| :-- | :-- | --: | --: | :-- |
+| **M.L. · Dr. Shah** | 16mm · Weekly · 3 visits · from 12/17 | \$570 | \$190 | New patient from Chi West 12/4 (pending) |
+
+</details>
+
+<a name="sherman"></a>
+<details><summary><b>Sherman</b> · upside &#36;426 · downside &#36;426</summary>
+
+Sold so far: **\$426** · 1 case
 
 </details>
 
@@ -326,7 +332,7 @@ Sold so far: **\$190** · 1 case
 | Weekly and biweekly patients | 34 | \$36,796 | \$25,265 |
 | Less Good Sam WCC stock already sold | 9 | -\$5,157 | -\$4,647 |
 | Upcoming Stravix | 6 | \$4,938 | \$3,106 |
-| Potential new starts | 17 | \$19,966 | \$14,395 |
+| Potential new starts | 18 | \$20,536 | \$14,585 |
 | OASIS reorders (estimated) | 9 | \$13,047 | \$5,208 |
 
 
