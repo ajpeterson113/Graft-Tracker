@@ -2,7 +2,7 @@
 
 # Stock
 
-**BIOT Chicago West** · P12 · day 4 of 23 · updated Fri 12/4, 4:40 PM CT
+**BIOT Chicago West** · P12 · day 4 of 23 · updated Fri 12/4, 4:49 PM CT
 
 | [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;42](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | <ins>**📦&nbsp;Stock**</ins> | [👥&nbsp;Patients](../Patients.md) | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
@@ -268,7 +268,7 @@ Wound care center shelf. Bought on Good Sam POs, so it counts as a sale when it 
 | Size | On hand | Status | Use and dates |
 | :-- | --: | :-- | :-- |
 | **3x3**<br>Grafix | **2** | — | 4 projected use through 12/31 · 712063022 (10/16) + 712063227 (10/29) + 712063519 (11/10) + 712063889 (12/3)<br><sub>AJ 12/4 (an order is on the shelf the day after it is placed): the 2 x 3x3 on PO 712063889, ordered 12/3, count as delivered Fri 12/4, after the 12/3 shelf pho…</sub> |
-| **2x3**<br>Grafix | **2** | — | 0 projected use through 12/31 · 712063226 (10/29) + 712063518 (11/10) + 712063913 (12/4)<br><sub>On order: 2 ordered 12/4 on PO 712063913 (2 x Grafix 2x3 sale order, \$900 each, in December sales); on the shelf from 12/5 (AJ 12/4 rule).</sub> |
+| **2x3**<br>Grafix | **2** | — | 0 projected use through 12/31 · 712063226 (10/29) + 712063518 (11/10) + 712063913 (12/4)<br><sub>AJ 12/4 (projections must show the true month): the Elgin 2x3 already sold are one pool of 4 (2 on the shelf + 2 on PO 712063913), counted once.</sub> |
 | **5x5**<br>Grafix | **1** | — | 0 projected use through 12/31 · 712063226 (10/29) + 712063910 (12/4)<br><sub>On order: 2 ordered 12/4 on PO 712063910 (AJ's shipping report 12/4: 2 x Grafix 5x5 sale order, \$2,420 each, in December sales rows 62-63); on the shelf from 1…</sub> |
 | **3x4**<br>Grafix | **0** | — | 0 projected use through 12/31 · 712063910 (12/4)<br><sub>On order: 2 ordered 12/4 on PO 712063910 (AJ's shipping report 12/4: 2 x Grafix 3x4 sale order, \$1,210.50 each, in December sales rows 64-65); on the shelf fro…</sub> |
 

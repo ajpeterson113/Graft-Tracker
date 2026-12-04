@@ -316,6 +316,11 @@ NEW_FIELDS = {'acct': 'account', 'prov': 'provider', 'freq': 'freq', 'notes': 'n
               'last': 'last', 'caseDate': 'caseDate', 'pa': 'pa'}
 
 
+# data/patients sits at the 256 KiB document limit (12/4: 262,427 bytes, refused). Log notes are Claude's filing notes,
+# shown behind a tap at most (AJ 12/2), so the page gets the first 120 characters; the records keep the full text.
+LOG_NOTE = 120
+
+
 def dnotes_of(d):
     """Notes AJ added on a patient in the Patients app (dnotes), text only (photo notes keep their caption)."""
     out = []
@@ -443,10 +448,10 @@ def build_patients(xlsx, today, extra=None, events=None):
         if t0 <= d <= today and key not in dbl:
             seen.add(key)
             log.append({'date': d, 'acct': r.get('Account') or '', 'ini': r.get('Initials') or '', 'result': r.get('Result') or '',
-                        'size': str(r.get('Size') or ''), 'app': r.get('App #'), 'cover': r.get('Covered by') or '', 'note': cut(r.get('Note'), 200)})
+                        'size': str(r.get('Size') or ''), 'app': r.get('App #'), 'cover': r.get('Covered by') or '', 'note': cut(r.get('Note'), LOG_NOTE)})
     for (acct, _ini, d), (pid, e) in dbl.items():  # entries the Excel doesn't have yet (or has older)
         log.append({'date': d, 'acct': acct, 'ini': ini_of[pid], 'result': 'Grafted' if e.get('grafted') else 'Not grafted', 'size': str(e.get('size') or ''),
-                    'app': e.get('app'), 'cover': e.get('cover') or '', 'note': cut(e.get('note'), 200), 'time': e.get('time') or '', 'loc': e.get('loc') or ''})
+                    'app': e.get('app'), 'cover': e.get('cover') or '', 'note': cut(e.get('note'), LOG_NOTE), 'time': e.get('time') or '', 'loc': e.get('loc') or ''})
         st = ('Grafted' if e.get('grafted') else 'Not grafted') + (': ' + e['note'] if e.get('note') and not e.get('grafted') else '')
         hit = [v for v in visits if v['acct'] == acct and (re.sub(r'[^A-Za-z]', '', v['ini']).upper() == _ini or v['ini'] in ('', '??')) and v['date'] == d and (v['time'] == (e.get('time') or '') or not v['time'])]
         if hit:

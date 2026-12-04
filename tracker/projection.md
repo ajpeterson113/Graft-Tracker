@@ -2,7 +2,7 @@
 
 # P12 projection
 
-**BIOT Chicago West** · P12 · day 4 of 23 · updated Fri 12/4, 4:40 PM CT
+**BIOT Chicago West** · P12 · day 4 of 23 · updated Fri 12/4, 4:49 PM CT
 
 | [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;42](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | <ins>**📈&nbsp;Projection**</ins> | [📦&nbsp;Stock](../tracker/stock.md) | [👥&nbsp;Patients](../Patients.md) | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
@@ -11,19 +11,19 @@
 |  | Upside | Downside |
 | :-- | --: | --: |
 | Sold so far (December tab) | \$62,271 | \$62,271 |
-| \+ Projected Grafix, net of WCC stock | \$31,639 | \$20,618 |
+| \+ Projected Grafix, net of WCC stock | \$31,639 | \$19,718 |
 | \+ Upcoming Stravix | \$4,938 | \$3,106 |
 | \+ Potential new starts | \$20,536 | \$14,585 |
 | \+ OASIS reorders (estimated) | \$13,047 | \$5,208 |
-| **P12 forecast** | **\$132,432** | **\$105,789** |
+| **P12 forecast** | **\$132,432** | **\$104,889** |
 | P12 target | \$118,694 | \$118,694 |
-| % of target | 112% | 89% |
-| Gap to target | ✅ over by \$13,738 | \$12,905 |
-| **Projected commission** | **\$13,243** | **\$7,405** |
+| % of target | 112% | 88% |
+| Gap to target | ✅ over by \$13,738 | \$13,805 |
+| **Projected commission** | **\$13,243** | **\$7,342** |
 
 
 > [!NOTE]
-> Hitting target pays 10% on everything. Closing the \$12,905 downside gap adds about **\$4,464** in commission.
+> Hitting target pays 10% on everything. Closing the \$13,805 downside gap adds about **\$4,527** in commission.
 
 
 <sub>Scheduled visits this week count until they're filed; once a visit is in December sales it isn't projected again. Upside = current plan; a patient never goes back up a size once they move down. Downside: sizes &gt;16mm with more than 4 applications drop one size from next week; 16mm with more than 4 applications have one last application; Dr. Bach patients start next week, every 2 weeks. Projected from 11/30.</sub>
@@ -36,7 +36,7 @@
 | :-- | --: | --: | --: | --: | --: |
 | [Alexian WCC](#alexian-wcc) | \$16,187 | \$23,374 | \$17,904 | **\$39,561** | **\$34,091** |
 | [Good Sam](#good-sam) | \$12,422 | \$17,735 | \$5,106 | **\$30,157** | **\$17,528** |
-| [St. Joseph Elgin](#st-joseph-elgin) | \$12,942 | \$16,752 | \$13,900 | **\$29,694** | **\$26,842** |
+| [St. Joseph Elgin](#st-joseph-elgin) | \$12,942 | \$16,752 | \$13,000 | **\$29,694** | **\$25,942** |
 | [St. Alexius](#st-alexius) | \$6,491 | \$2,469 | \$1,553 | **\$8,960** | **\$8,044** |
 | [Alexian Ambulatory](#x) | \$7,407 | \$0 | \$0 | **\$7,407** | **\$7,407** |
 | [NW Suburban F&A](#nw-suburban-f-a) | \$190 | \$5,651 | \$2,552 | **\$5,841** | **\$2,742** |
@@ -49,7 +49,7 @@
 | GlenOaks | — | — | — | — | — |
 | Alexian Main OR | — | — | — | — | — |
 | Advocate Podiatry | — | — | — | — | — |
-| **Total** | **\$62,271** | **\$70,160** | **\$43,517** | **\$132,432** | **\$105,789** |
+| **Total** | **\$62,271** | **\$70,160** | **\$42,617** | **\$132,432** | **\$104,889** |
 
 
 ## Account by account
@@ -154,7 +154,7 @@ Sold so far: **\$12,422** · 4 cases
 </details>
 
 <a name="st-joseph-elgin"></a>
-<details><summary><b>St. Joseph Elgin</b> · upside &#36;29,694 · downside &#36;26,842</summary>
+<details><summary><b>St. Joseph Elgin</b> · upside &#36;29,694 · downside &#36;25,942</summary>
 
 Sold so far: **\$12,942** · 9 cases
 
@@ -170,7 +170,7 @@ Sold so far: **\$12,942** · 9 cases
 | Who | Plan | Upside | Downside | Note |
 | :-- | :-- | --: | --: | :-- |
 | **WCC stock** | Grafix 3x3 · 2 on the shelf cover 4 projected · 712063022 (10/16) + 712063227 (10/29) + 712063519 (11/10) + 712063889 (12/3) | -\$2,231 | \$0 | AJ 12/4 (an order is on the shelf the day after it is placed): the 2 x 3x3 on PO 712063889, ordered 12/3, count as delivered Fri 12/4, after the 12/3 shelf photo (0 on the shelf), so units in stock stay 2 and they are o… |
-| **WCC stock** | Grafix 2x3 · 2 on the shelf cover 0 projected · 712063226 (10/29) + 712063518 (11/10) + 712063913 (12/4) | \$0 | -\$1,800 | On order: 2 ordered 12/4 on PO 712063913 (2 x Grafix 2x3 sale order, \$900 each, in December sales); on the shelf from 12/5 (AJ 12/4 rule). |
+| **WCC stock** | Grafix 2x3 · 2 on the shelf cover 0 projected · 712063226 (10/29) + 712063518 (11/10) + 712063913 (12/4) | \$0 | -\$2,700 | AJ 12/4 (projections must show the true month): the Elgin 2x3 already sold are one pool of 4 (2 on the shelf + 2 on PO 712063913), counted once. |
 | **WCC stock** | Grafix 5x5 · 1 on the shelf cover 0 projected · 712063226 (10/29) + 712063910 (12/4) | — | — |   |
 | **WCC stock** | Grafix 3x4 · 0 on the shelf cover 0 projected · 712063910 (12/4) | — | — |   |
 
@@ -330,7 +330,7 @@ Sold so far: **\$426** · 1 case
 | Type | Lines | Upside | Downside |
 | :-- | --: | --: | --: |
 | Weekly and biweekly patients | 34 | \$36,796 | \$25,265 |
-| Less Good Sam WCC stock already sold | 9 | -\$5,157 | -\$4,647 |
+| Less Good Sam WCC stock already sold | 9 | -\$5,157 | -\$5,547 |
 | Upcoming Stravix | 6 | \$4,938 | \$3,106 |
 | Potential new starts | 18 | \$20,536 | \$14,585 |
 | OASIS reorders (estimated) | 9 | \$13,047 | \$5,208 |
