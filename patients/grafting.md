@@ -2,13 +2,13 @@
 
 # Grafting
 
-**BIOT Chicago West** · 139 patients · updated Fri 12/4, 1:47 PM CT
+**BIOT Chicago West** · 139 patients · updated Fri 12/4, 2:30 PM CT
 
-| [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;40](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | <ins>**👥&nbsp;Patients**</ins> | [🎯&nbsp;Targets](../Prospects.md) |
+| [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;42](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | <ins>**👥&nbsp;Patients**</ins> | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 
 
-| [👥&nbsp;All&nbsp;patients&nbsp;·&nbsp;139](../Patients.md) | [📅&nbsp;This&nbsp;week](../patients/week.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;13](../patients/todo.md) |
+| [👥&nbsp;All&nbsp;patients&nbsp;·&nbsp;139](../Patients.md) | [📅&nbsp;This&nbsp;week](../patients/week.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;14](../patients/todo.md) |
 |:-:|:-:|:-:|
 
 **Grafting 34** · [Potential New Start 3](../patients/potential-new-start.md) · [Pending 4](../patients/pending.md) · [Potential IVR 0](../patients/potential-ivr.md) · [On hold 14](../patients/on-hold.md) · [OR 45](../patients/or.md) · [Done 32](../patients/done.md) · [Denied 7](../patients/denied.md)
@@ -34,7 +34,6 @@
 
 | Patient | Graft · next visit | Apps | Notes |
 | :-- | :-- | :-- | :-- |
-| **E.J.** | GRAFIX&nbsp;16mm · Weekly · Dr.&nbsp;Lucas<br>**Next&nbsp;Fri&nbsp;12/4&nbsp;1:40&nbsp;PM** | 🟢 1 of 8 | New start Fri 11/27 (AJ 11/27): A1 Grafix 16mm with Dr. Lucas, covered by Ron Sangha. Next Fri 12/4 1:40 PM (Ron's text 11/27). First name as Ron texted it; AJ's message spelled it differently (confirm).<br>_11/27:_ New start (AJ 11/27): A1 Grafix 16mm, Dr. Lucas. Next Fri 12/4 1:40 PM per Ron Sangha. |
 | **B.P.** | OASIS&nbsp;Burn&nbsp;3x3.5 · Weekly · Dr.&nbsp;Joshi<br>**Next&nbsp;Mon&nbsp;12/7&nbsp;1:00&nbsp;PM** | 🔴 9 of 8 | Next assumed Mon 10/26 1:20 PM (same time as the Mon 10/19 visit; AJ 10/25) — verify with the office. A1 10/5: OASIS Burn 5x7 meshed from the WCC shelf.<br>_11/30:_ Back on the schedule (AJ 11/30): grafted A9 today. Alexian patients can go past 8 applications when the clinic asks Holly for medical necessity |
 | **C.P.** | GRAFIX&nbsp;1.5x2 · Weekly · Dr.&nbsp;Joshi<br>**Next&nbsp;Mon&nbsp;12/7&nbsp;1:30&nbsp;PM** | 🟢 5 of 8 | A4 Mon 11/16, Dr. Joshi (Caroline covered): GRAFIX 1.5x2, LYA-250733\_15011 from the WCC shelf (case sheet from AJ 11/24; PO 660040000287797; November row 64). A3 Mon 11/9 1:15 PM, Dr. Joshi: GRAFIX 1.5x2 LYA-250668\_15009 from the WCC shelf (AJ's case sheet photo in Chi West 11/9; November row 37; bill-only PO to come). A2 Mon 11/2 1:15 PM, Dr. Joshi: GRAFIX 1.5x2 LYA-260068\_15005 from the WCC shelf (case sheet uploaded 11/2; filed in the tracker 11/2, November row 17; bill-only PO to come). A1 Mon 10/26: 1.5x2 LYA-260068\_15002 (PO 660040000286148, in SFDC). Weekly; next Mon 11/9 1:15 PM. Alexian WCC stops at 8. |
 | **C.B.** | GRAFIX&nbsp;16mm · Weekly · Dr.&nbsp;Goldkind<br>**Next&nbsp;Mon&nbsp;12/7&nbsp;2:00&nbsp;PM** | 🟢 4 of 8 | A1 Mon 11/9 2:15 PM, Dr. Goldkind: GRAFIX 2x3 LYA-250558\_23005 from the WCC shelf (AJ's case sheet photo in Chi West 11/9; November row 40; bill-only PO to come, Alexian ID 0003103740). New patient added in Chi West 11/5 (approved): Dr. Goldkind, GRAFIX weekly, first visit Mon 11/9. Will start with either a 2x3 or 3x3 size (entered as 2x3). |
@@ -47,6 +46,7 @@
 | **J.S.** | GRAFIX&nbsp;16mm · Weekly · Dr.&nbsp;Joshi<br>**Next&nbsp;Wed&nbsp;12/9&nbsp;1:15&nbsp;PM** | 🟢 1 of 8 | Potential new start (AJ 12/1): approved, binder filled out. First visit Wed 12/2 1:45 PM with Dr. Joshi, Grafix 16mm.<br>_12/1:_ Approved new start (AJ's list 12/1): binder filled out; first visit Wed 12/2 1:45 PM, Grafix 16mm. |
 | **C.S.**<br>🟠&nbsp;Verify | GRAFIX&nbsp;3x3 · Weekly · Dr.&nbsp;Lucas<br>**Next&nbsp;Fri&nbsp;12/11&nbsp;12:30&nbsp;PM** | 🟢 1 of 8 | 🟠 **Verify:** Not confirmed with the office yet: Fri 12/11 12:30 PM<br>Potential new start (AJ 12/1): approved, binder filled out. First visit Fri 12/4 12:30 PM with Dr. Lucas, Grafix 3x3.<br>_12/1:_ Approved new start (AJ's list 12/1): binder filled out; first visit Fri 12/4 12:30 PM, Grafix 3x3. |
 | **G.H.** | GRAFIX&nbsp;16mm · Dr.&nbsp;Lucas<br>**Next&nbsp;Fri&nbsp;12/11&nbsp;12:50&nbsp;PM** | 🟢 5 of 8 |   |
+| **E.J.**<br>🟠&nbsp;Verify | GRAFIX&nbsp;16mm · Weekly · Dr.&nbsp;Lucas<br>**Next&nbsp;Fri&nbsp;12/11&nbsp;1:40&nbsp;PM** | 🟢 2 of 8 | 🟠 **Verify:** Not confirmed with the office yet: Fri 12/11 1:40 PM<br>New start Fri 11/27 (AJ 11/27): A1 Grafix 16mm with Dr. Lucas, covered by Ron Sangha. Next Fri 12/4 1:40 PM (Ron's text 11/27).<br>_12/4:_ A2 Fri 12/4 1:40 PM Grafix 16mm (Grafted tap). Patient sticker photo 12/4 confirms the Alexian ID and the first name as Ron texted it. |
 
 </details>
 

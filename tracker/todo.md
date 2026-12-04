@@ -2,9 +2,9 @@
 
 # To do
 
-**BIOT Chicago West** · P12 · day 4 of 23 · updated Fri 12/4, 1:47 PM CT
+**BIOT Chicago West** · P12 · day 4 of 23 · updated Fri 12/4, 2:30 PM CT
 
-| [🏠&nbsp;Home](../README.md) | <ins>**✅&nbsp;To&nbsp;do&nbsp;·&nbsp;40**</ins> | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | [👥&nbsp;Patients](../Patients.md) | [🎯&nbsp;Targets](../Prospects.md) |
+| [🏠&nbsp;Home](../README.md) | <ins>**✅&nbsp;To&nbsp;do&nbsp;·&nbsp;42**</ins> | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | [👥&nbsp;Patients](../Patients.md) | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 
 
@@ -42,7 +42,7 @@ Not in the sales number, quota, commission or projection (AJ 11/24). Listed so t
 | 11/6 | [M.C.](../case-sheets/mc-1106-versajet.md) | Alexian Ambulatory · Lucas | VERSAJET II Exact handpiece 45° 14 mm | 660040000287570 | \$550 | Ready to submit |
 
 <a name="needspo"></a>
-## 🟡 Waiting on a PO · 21 · \$15,822
+## 🟡 Waiting on a PO · 23 · \$18,682
 
 | Date | Pt | Account | Graft | Since the case | Alexian ID | Amount |
 | :-- | :-- | :-- | :-- | :-- | :-- | --: |
@@ -66,10 +66,12 @@ Not in the sales number, quota, commission or projection (AJ 11/24). Listed so t
 | 12/2 | [J.S.](../case-sheets/js-1202.md) | Alexian WCC · Joshi | Grafix 16mm | 🟠 2 days | 0003097500 | \$360 |
 | 12/4 | [M.C.](../case-sheets/mc-1204.md) | Alexian Ambulatory · Lucas | Stravix 3x6 | — |   | \$2,469 |
 | 12/4 | [G.H.](../case-sheets/gh-1204.md) | Alexian WCC · Lucas | Grafix 16mm | — | 0003095154 | \$360 |
-| 12/4 | [C.S.](../case-sheets/cs-1204.md) | Alexian WCC · Lucas | Grafix 3x3 | — |   | \$1,115.50 |
+| 12/4 | [C.S.](../case-sheets/cs-1204.md) | Alexian WCC · Lucas | Grafix 3x3 | — | 0003065321 | \$1,115.50 |
+| 12/4 | [E.J.](../case-sheets/ej-1204.md) | Alexian WCC · Lucas | Grafix 16mm | — | 0003013245 | \$360 |
+| 12/4 | [M.D.](../case-sheets/md-1204.md) | Good Sam · Luetkehans | Grafix 5x5 | — |   | \$2,500 |
 
 <a name="submitted"></a>
-## 🔵 Submitted, not in SFDC yet · 32 · \$54,364
+## 🔵 Submitted, not in SFDC yet · 38 · \$67,500
 
 Upload an SFDC report in the app and Claude marks what shows up.
 
@@ -105,6 +107,12 @@ Upload an SFDC report in the app and Claude marks what shows up.
 | 12/3 | — | St. Joseph Elgin · Veronica Pappas | Grafix 3x3 | 712063889 | \$1,115.50 |
 | 12/4 | — | St. Joseph Elgin · Veronica Pappas | Grafix 2x3 | 712063913 | \$900 |
 | 12/4 | — | St. Joseph Elgin · Veronica Pappas | Grafix 2x3 | 712063913 | \$900 |
+| 12/4 | — | St. Joseph Elgin · Veronica Pappas | Grafix 5x5 | 712063910 | \$2,420 |
+| 12/4 | — | St. Joseph Elgin · Veronica Pappas | Grafix 5x5 | 712063910 | \$2,420 |
+| 12/4 | — | St. Joseph Elgin · Veronica Pappas | Grafix 3x4 | 712063910 | \$1,210.50 |
+| 12/4 | — | St. Joseph Elgin · Veronica Pappas | Grafix 3x4 | 712063910 | \$1,210.50 |
+| 12/4 | — | Good Sam | Grafix 1.5x2 ×1, 16mm ×2 | PO006331623 | \$1,631 |
+| 12/4 | — | Good Sam | OASIS Ultra 7x10 meshed · 1 box of 5 | PO006331623 | \$4,243.75 |
 | 12/9 | D.R. | NW Suburban F&A · Goldkind | Grafix 3x3 | DR120926 | \$855 |
 | 12/10 | M.A. | NW Suburban F&A · Goldkind | Grafix 16mm | MA121026 | \$190 |
 
@@ -127,6 +135,6 @@ Upload an SFDC report in the app and Claude marks what shows up.
 > - **Stravix 2x4: 3 on the shelf (target 4)** · Restock not counted in the forecast · [St. Alexius OR](stock.md#stalexius)
 
 <a name="patients"></a>
-## 👥 Patients · 13
+## 👥 Patients · 14
 
-2 to verify · 10 with no follow-up booked · 1 IVR to follow up → [Patient to-do](../patients/todo.md)
+3 to verify · 10 with no follow-up booked · 1 IVR to follow up → [Patient to-do](../patients/todo.md)

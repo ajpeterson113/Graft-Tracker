@@ -2,13 +2,13 @@
 
 # OR
 
-**BIOT Chicago West** · 139 patients · updated Fri 12/4, 1:47 PM CT
+**BIOT Chicago West** · 139 patients · updated Fri 12/4, 2:30 PM CT
 
-| [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;40](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | <ins>**👥&nbsp;Patients**</ins> | [🎯&nbsp;Targets](../Prospects.md) |
+| [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;42](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | <ins>**👥&nbsp;Patients**</ins> | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 
 
-| [👥&nbsp;All&nbsp;patients&nbsp;·&nbsp;139](../Patients.md) | [📅&nbsp;This&nbsp;week](../patients/week.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;13](../patients/todo.md) |
+| [👥&nbsp;All&nbsp;patients&nbsp;·&nbsp;139](../Patients.md) | [📅&nbsp;This&nbsp;week](../patients/week.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;14](../patients/todo.md) |
 |:-:|:-:|:-:|
 
 [Grafting 34](../patients/grafting.md) · [Potential New Start 3](../patients/potential-new-start.md) · [Pending 4](../patients/pending.md) · [Potential IVR 0](../patients/potential-ivr.md) · [On hold 14](../patients/on-hold.md) · **OR 45** · [Done 32](../patients/done.md) · [Denied 7](../patients/denied.md)
@@ -20,7 +20,7 @@
 
 | Patient | Graft · next visit | Apps | Notes |
 | :-- | :-- | :-- | :-- |
-| **Upcoming · Dr. Luetkehans** | STRAVIX · Dr.&nbsp;Luetkehans<br>**OR&nbsp;Fri&nbsp;12/4 · OR&nbsp;today** |   | Upcoming OR case Fri 12/4 12:00 PM at Good Sam OR (Dr. Luetkehans, STRAVIX), from the OR schedule AJ sent 11/25; the schedule asks for the Smith+Nephew STRAVIX graft. Patient name and size not given. Projected 3x6 upside / 2x4 downside at Good Sam's rates (P12). |
+| **M.D.** | GRAFIX&nbsp;5x5 · Dr.&nbsp;Luetkehans<br>**OR&nbsp;Fri&nbsp;12/4 · OR&nbsp;today** |   | OR case Fri 12/4 12:00 PM at Good Sam OR (Dr. Luetkehans): GRAFIX 5x5 LYA-250872\_55010 (exp 11/3/27) from the OR consignment shelf (AJ's Edit 12/4: GRAFIX 5x5, not the STRAVIX on the OR schedule). December row 61; PO to come. Case sheet md-1204.<br>_12/4:_ AJ 12/4 (Chi West Edit + Grafted tap): the case was GRAFIX 5x5, not STRAVIX. Medical recall sheet photo: Grafix 5x5 LYA-250872\_55010 implanted, initials M.D. Filed to the tracker (December row 61); bill-only PO to come. |
 | **D.F.** | STRAVIX&nbsp;3x6 · Dr.&nbsp;Luetkehans<br>**OR&nbsp;Thu&nbsp;11/19 · 2&nbsp;wks&nbsp;1&nbsp;d&nbsp;post-op** |   | OR case Thu 11/19 at Good Sam (Dr. Luetkehans): STRAVIX 3x6 LYU-260834\_36003 (exp 4/10/28) from the OR shelf. November row 72; Owens & Minor PO to come. Same patient as the wound center record (D.F., on hold for Grafix). |
 | **Upcoming · Dr. Luetkehans** | STRAVIX&nbsp;3x6 · Dr.&nbsp;Luetkehans<br>**OR&nbsp;Wed&nbsp;11/18 · 2&nbsp;wks&nbsp;2&nbsp;d&nbsp;post-op** |   | OR case Wed 11/18 at Good Sam (Dr. Luetkehans), right foot: STRAVIX 3x6 LYU-260692\_36005 (exp 3/16/28) from the OR shelf. November row 73; Owens & Minor PO to come. No patient initials for this case (AJ 11/20). |
 | **C.W.** | STRAVIX&nbsp;2x4 · Dr.&nbsp;Malik<br>**OR&nbsp;Mon&nbsp;11/16 · 2&nbsp;wks&nbsp;4&nbsp;d&nbsp;post-op** |   | OR case Mon 11/16 at Good Sam (Dr. Malik): STRAVIX 2x4 LYU-260474\_24001 (exp 2/16/28) from the OR shelf. PO006237839 in 11/17. Sticker photo from AJ 11/24; typed case sheet made 11/24 (cw-1116). Ready to submit. |
