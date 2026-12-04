@@ -2,24 +2,43 @@
 
 # Pending
 
-**BIOT Chicago West** · 136 patients · updated Thu 12/3, 4:54 PM CT
+**BIOT Chicago West** · 139 patients · updated Thu 12/3, 7:22 PM CT
 
 | [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;35](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | <ins>**👥&nbsp;Patients**</ins> | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 
 
-| [👥&nbsp;All&nbsp;patients&nbsp;·&nbsp;136](../Patients.md) | [📅&nbsp;This&nbsp;week](../patients/week.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;31](../patients/todo.md) |
+| [👥&nbsp;All&nbsp;patients&nbsp;·&nbsp;139](../Patients.md) | [📅&nbsp;This&nbsp;week](../patients/week.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;31](../patients/todo.md) |
 |:-:|:-:|:-:|
 
-[Grafting 34](../patients/grafting.md) · [Potential New Start 3](../patients/potential-new-start.md) · **Pending 1** · [Potential IVR 0](../patients/potential-ivr.md) · [On hold 14](../patients/on-hold.md) · [OR 45](../patients/or.md) · [Done 32](../patients/done.md) · [Denied 7](../patients/denied.md)
+[Grafting 34](../patients/grafting.md) · [Potential New Start 3](../patients/potential-new-start.md) · **Pending 4** · [Potential IVR 0](../patients/potential-ivr.md) · [On hold 14](../patients/on-hold.md) · [OR 45](../patients/or.md) · [Done 32](../patients/done.md) · [Denied 7](../patients/denied.md)
 
 <a href="https://github.com/ajpeterson113/Graft-Tracker/new/main/inbox/new-patients?filename=new-patient.md&value=Initials%3A%0AName%3A%0AAccount%3A%0ASurgeon%3A%0AStatus%3A+Pending%0AProduct%3A%0ASuggested+size%3A%0ANext+appointment+%28date+and+time%29%3A%0ANotes%3A%0A"><img src="../view/btn_new.png" width="139" alt="+ New patient"></a> <a href="https://github.com/ajpeterson113/Graft-Tracker/upload/main/inbox/associate-notes"><img src="../view/btn_notes.png" width="92" alt="+ Notes"></a>
 
 <a name="good-sam"></a>
-<details open><summary><b>Good Sam</b> · 1</summary>
+<details open><summary><b>Good Sam</b> · 2</summary>
 
 | Patient | Graft · next visit | Apps | Notes |
 | :-- | :-- | :-- | :-- |
 | **K.B.** | OASIS · Dr.&nbsp;Ayesh |   | Denied for GRAFIX with Aetna at the Wellness Center. Dr. Ayesh is having K.B. come to the WCC to get coverage for OASIS (rerun). Emailed Karen 10/6. |
+| **C.W.** | GRAFIX · Dr.&nbsp;Ayesh |   | Pending (AJ 12/3): GRAFIX with Dr. Ayesh at Advocate Podiatry, his other Advocate office (also called the Good Sam Wellness Center), BCBS Illinois. Prior auth pending; S+N followed up with the payer 12/3 (case 06847813). No size or visit yet. A different patient from the other C.W. at Good Sam (AJ 12/3).<br>_12/3:_ Logged as pending from the S+N Chatter notice AJ sent 12/3. |
+
+</details>
+
+<a name="nw-suburban-f-a"></a>
+<details open><summary><b>NW Suburban F&amp;A</b> · 1</summary>
+
+| Patient | Graft · next visit | Apps | Notes |
+| :-- | :-- | :-- | :-- |
+| **M.S.** | GRAFIX · Dr.&nbsp;Goldkind |   | Pending (AJ 12/3): new IVR received 12/3 for GRAFIX with Dr. Goldkind at NWSFA, Cigna (S+N case 06860804, clinicals received). No size or visit yet. Not the M.S. at Advocate Sherman.<br>_12/3:_ Logged as pending from the S+N Chatter notice AJ sent 12/3. |
+
+</details>
+
+<a name="sherman"></a>
+<details open><summary><b>Sherman</b> · 1</summary>
+
+| Patient | Graft · next visit | Apps | Notes |
+| :-- | :-- | :-- | :-- |
+| **M.S.** | GRAFIX · Dr.&nbsp;Francis |   | Pending (AJ 12/3): GRAFIX with Dr. Elizabeth Francis at the Advocate Sherman Wound Care Center, Blue Cross Community Health Plan. Prior auth pending; S+N followed up with the payer 12/3 (case 06848214). No size or visit yet. Not the M.S. at NWSFA.<br>_12/3:_ Logged as pending from the S+N Chatter notice AJ sent 12/3. |
 
 </details>

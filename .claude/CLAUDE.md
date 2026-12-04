@@ -229,6 +229,7 @@ Rules above this section win where they differ. Patient initials only, as everyw
 - The coverage email is "Chi West Coverage <dates>", cases by day as "time Account - Dr. X, initials, product size".
 
 ### Accounts and people
+- Advocate Podiatry (AJ 12/3): "Advocate Podiatry" on an S+N IVR / prior auth notice is Dr. Ayesh's other office at Advocate, also called the Good Sam Wellness Center. It is not a new account: file its patients under Advocate Good Samaritan Hospital with Dr. Ayesh, with the location (`nextLoc`) "Advocate Podiatry" so they are told apart from his wound care center (WCC) patients. Two patients with the same initials at one account stay two records unless AJ says they are the same person (C.W. at Advocate Podiatry is not Dr. Malik's C.W. OR case).
 - Central DuPage Foot & Ankle (CDFA, Dr. Luetkehans, spelled that way): case sheets use the Downers Grove office, not Winfield.
 - NWSFA has two offices: "HE" = Hoffman Estates, "EG" = Elk Grove.
 - Dr. McGann (Elmhurst Stravix OR cases) follows up at Romano Orthopaedics' Lombard office. Romano Lombard: Dr. Rojas, weekly Grafix.
