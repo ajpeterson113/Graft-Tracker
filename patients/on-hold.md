@@ -2,9 +2,9 @@
 
 # On hold
 
-**BIOT Chicago West** · 139 patients · updated Thu 12/3, 9:37 PM CT
+**BIOT Chicago West** · 139 patients · updated Thu 12/3, 10:23 PM CT
 
-| [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;38](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | <ins>**👥&nbsp;Patients**</ins> | [🎯&nbsp;Targets](../Prospects.md) |
+| [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;37](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | <ins>**👥&nbsp;Patients**</ins> | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 
 
@@ -22,7 +22,7 @@
 | :-- | :-- | :-- | :-- |
 | **W.K.** | GRAFIX&nbsp;16mm · Every&nbsp;2&nbsp;weeks · Dr.&nbsp;Ayesh<br>**Next&nbsp;Thu&nbsp;12/17&nbsp;8:30&nbsp;AM** | 🟢 7 | Next Thu 11/5 9:45 AM per AJ 10/18 (Dr. Ayesh moved to 11/5). |
 | **C.H.** | GRAFIX&nbsp;5x5 · Weekly · Dr.&nbsp;Bach | 🟢 0 | ON HOLD 10/6: not on Dr. Bach's 10/7 schedule and no follow-up booked. 100% approved for GRAFIX (was set to start 5x5 on 10/7). |
-| **D.F.**<br>🔴&nbsp;No&nbsp;follow-up | GRAFIX&nbsp;5x5 · Weekly · Dr.&nbsp;Luetkehans<br>**Was&nbsp;due&nbsp;Thu&nbsp;11/12&nbsp;1:00&nbsp;PM** | 🟢 6 | 🔴 Verify: Assumed weekly (AJ 11/6): Thu 11/12 1:00 PM<br>Back on AJ's calendar Thu 11/5 2:00 PM (A7, GRAFIX 5x5 or 3x4; checked 11/2) — verify with the office. Was on hold 10/29. A4 Thu 10/22: 5x5 from the Good Sam shelf (stayed on 5x5, did not move down to 3x4). A3 10/8: 5x5 (Good Sam ordered it on PO006001505). Stravix on 9/10. |
+| **D.F.**<br>🔴&nbsp;No&nbsp;follow-up | GRAFIX&nbsp;5x5 · Weekly · Dr.&nbsp;Luetkehans<br>**Was&nbsp;due&nbsp;Thu&nbsp;11/12&nbsp;1:00&nbsp;PM** | 🟢 6 | 🔴 Verify: Assumed weekly (AJ 11/6): Thu 11/12 1:00 PM<br>AJ 12/3: the log goes from A4 (10/22) to A6 (11/5) and nothing on file shows an A5: no visit is logged for 10/15 or 10/29 (on hold that week), and the number was set to 6 in the app on 11/5 before the Grafted tap (the calendar line said A7). Count left at 6; AJ said to note it and close it. Back on AJ's calendar Thu 11/5 2:00 PM (A7, GRAFIX 5x5 or 3x4; checked 11/2) — verify with the office. Was on hold 10/29. A4 Thu 10/22: 5x5 from the Good Sam shelf (stayed on 5x5, did not move down to 3x4). A3 10/8: 5x5 (Good Sam ordered it on PO006001505). Stravix on 9/10. |
 
 </details>
 

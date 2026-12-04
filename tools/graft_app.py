@@ -69,6 +69,7 @@ ACCT_SHORT = {
     'Suburban Foot and Ankle Center': 'Suburban F&A',
     'Romano Orthopaedics - Lombard': 'Romano Lombard',
     'Hoffman Estates Surgery Center': 'Hoffman Surgery Ctr',   # S+N acct 202505, bill only (AJ 11/30)
+    'Advocate Podiatry': 'Advocate Podiatry',   # Dr. Ayesh's office, its own account, not Good Sam (AJ 12/3)
 }
 ACCT_CANON = {'Alexian Ambulatory': 'Alexian Brothers - Ambulatory'}
 MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August',

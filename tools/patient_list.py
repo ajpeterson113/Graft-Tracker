@@ -44,7 +44,7 @@ ACCOUNTS = [  # Summary / All Patients order
     'Northwest Suburban Foot and Ankle Clinic', 'Saint Joseph Hospital - Elgin', 'Sherman',
     'Ascension Saint Alexius', 'Central DuPage Foot and Ankle', 'Elmhurst Hospital',
     'Suburban Foot and Ankle Center', 'UChicago Medicine AdventHealth GlenOaks',
-    'Romano Orthopaedics - Lombard', 'Hoffman Estates Surgery Center',
+    'Romano Orthopaedics - Lombard', 'Hoffman Estates Surgery Center', 'Advocate Podiatry',
 ]
 TABS = [  # (tab name, title, accounts on the tab) in tab order
     ('Good Samaritan', 'Good Samaritan', ['Advocate Good Samaritan Hospital']),
@@ -59,6 +59,7 @@ TABS = [  # (tab name, title, accounts on the tab) in tab order
     ('Romano Orthopaedics - Lombard', 'Romano Orthopaedics - Lombard', ['Romano Orthopaedics - Lombard']),
     ('UChicago GlenOaks', 'UChicago Medicine AdventHealth GlenOaks', ['UChicago Medicine AdventHealth GlenOaks']),
     ('Hoffman Estates Surgery Center', 'Hoffman Estates Surgery Center', ['Hoffman Estates Surgery Center']),
+    ('Advocate Podiatry', 'Advocate Podiatry', ['Advocate Podiatry']),
 ]
 SECTIONS = [  # (app status, label, always shown)
     ('active', 'Current Patients', True),

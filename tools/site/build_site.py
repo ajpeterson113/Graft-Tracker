@@ -51,7 +51,7 @@ ACCTS = ['Advocate Good Samaritan Hospital', 'Alexian Brothers Wound Center', 'A
          'Northwest Suburban Foot and Ankle Clinic', 'Saint Joseph Hospital - Elgin', 'Sherman',
          'Ascension Saint Alexius', 'Central DuPage Foot and Ankle', 'Elmhurst Hospital',
          'UChicago Medicine AdventHealth GlenOaks', 'Suburban Foot and Ankle Center', 'Romano Orthopaedics - Lombard',
-         'Hoffman Estates Surgery Center']
+         'Hoffman Estates Surgery Center', 'Advocate Podiatry']
 SHORT = {'Advocate Good Samaritan Hospital': 'Good Sam', 'Alexian Brothers Wound Center': 'Alexian WCC',
          'Alexian Ambulatory': 'Alexian Ambulatory', 'Alexian Brothers - Ambulatory': 'Alexian Ambulatory',
          'Alexian Brothers Medical Center': 'Alexian Main OR',
@@ -59,13 +59,14 @@ SHORT = {'Advocate Good Samaritan Hospital': 'Good Sam', 'Alexian Brothers Wound
          'Sherman': 'Sherman', 'Ascension Saint Alexius': 'St. Alexius', 'Central DuPage Foot and Ankle': 'Central DuPage',
          'Elmhurst Hospital': 'Elmhurst', 'UChicago Medicine AdventHealth GlenOaks': 'GlenOaks',
          'Suburban Foot and Ankle Center': 'Suburban F&A', 'Romano Orthopaedics - Lombard': 'Romano Lombard',
-         'Hoffman Estates Surgery Center': 'Hoffman Surgery Ctr'}
+         'Hoffman Estates Surgery Center': 'Hoffman Surgery Ctr', 'Advocate Podiatry': 'Advocate Podiatry'}
 ANCHOR = {'Advocate Good Samaritan Hospital': 'good-sam', 'Alexian Brothers Wound Center': 'alexian-wcc',
           'Alexian Ambulatory': 'alexian-ambulatory', 'Alexian Brothers Medical Center': 'alexian-main-or', 'Northwest Suburban Foot and Ankle Clinic': 'nw-suburban-f-a',
           'Saint Joseph Hospital - Elgin': 'st-joseph-elgin', 'Sherman': 'sherman', 'Ascension Saint Alexius': 'st-alexius',
           'Central DuPage Foot and Ankle': 'central-dupage', 'Elmhurst Hospital': 'elmhurst',
           'UChicago Medicine AdventHealth GlenOaks': 'glenoaks', 'Suburban Foot and Ankle Center': 'suburban-f-a',
-          'Romano Orthopaedics - Lombard': 'romano-lombard', 'Hoffman Estates Surgery Center': 'hoffman-surgery-ctr'}
+          'Romano Orthopaedics - Lombard': 'romano-lombard', 'Hoffman Estates Surgery Center': 'hoffman-surgery-ctr',
+          'Advocate Podiatry': 'advocate-podiatry'}
 ALX = 'Alexian Brothers Wound Center'
 STATUS = [('active', 'Grafting'), ('pending', 'Pending'), ('approved', 'Potential New Start'), ('hold', 'On hold'),
           ('potential', 'Potential IVR'), ('or', 'OR'), ('done', 'Done'), ('denied', 'Denied')]
