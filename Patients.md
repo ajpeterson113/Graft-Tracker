@@ -2,26 +2,26 @@
 
 # Patients
 
-**BIOT Chicago West** · 136 patients · updated Thu 12/3, 4:54 PM CT
+**BIOT Chicago West** · 139 patients · updated Thu 12/3, 7:22 PM CT
 
 | [🏠&nbsp;Home](README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;35](tracker/todo.md) | [📋&nbsp;Cases](tracker/cases.md) | [📈&nbsp;Projection](tracker/projection.md) | [📦&nbsp;Stock](tracker/stock.md) | <ins>**👥&nbsp;Patients**</ins> | [🎯&nbsp;Targets](Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 
 
-| <ins>**👥&nbsp;All&nbsp;patients&nbsp;·&nbsp;136**</ins> | [📅&nbsp;This&nbsp;week](patients/week.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;31](patients/todo.md) |
+| <ins>**👥&nbsp;All&nbsp;patients&nbsp;·&nbsp;139**</ins> | [📅&nbsp;This&nbsp;week](patients/week.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;31](patients/todo.md) |
 |:-:|:-:|:-:|
 
-[Grafting 34](patients/grafting.md) · [Potential New Start 3](patients/potential-new-start.md) · [Pending 1](patients/pending.md) · [Potential IVR 0](patients/potential-ivr.md) · [On hold 14](patients/on-hold.md) · [OR 45](patients/or.md) · [Done 32](patients/done.md) · [Denied 7](patients/denied.md)
+[Grafting 34](patients/grafting.md) · [Potential New Start 3](patients/potential-new-start.md) · [Pending 4](patients/pending.md) · [Potential IVR 0](patients/potential-ivr.md) · [On hold 14](patients/on-hold.md) · [OR 45](patients/or.md) · [Done 32](patients/done.md) · [Denied 7](patients/denied.md)
 
 <a href="https://github.com/ajpeterson113/Graft-Tracker/new/main/inbox/new-patients?filename=new-patient.md&value=Initials%3A%0AName%3A%0AAccount%3A%0ASurgeon%3A%0AStatus%3A+Pending%0AProduct%3A%0ASuggested+size%3A%0ANext+appointment+%28date+and+time%29%3A%0ANotes%3A%0A"><img src="view/btn_new.png" width="139" alt="+ New patient"></a> <a href="https://github.com/ajpeterson113/Graft-Tracker/upload/main/inbox/associate-notes"><img src="view/btn_notes.png" width="92" alt="+ Notes"></a>
 
 
-**Accounts:** [Good Sam 35](#good-sam) · [Alexian WCC 36](#alexian-wcc) · [Alexian Ambulatory 3](#alexian-ambulatory) · [Alexian Main OR 1](#alexian-main-or) · [NW Suburban F&A 21](#nw-suburban-f-a) · [St. Joseph Elgin 10](#st-joseph-elgin) · [Sherman 4](#sherman) · [St. Alexius 10](#st-alexius) · [Central DuPage 2](#central-dupage) · [Elmhurst 2](#elmhurst) · [GlenOaks 5](#glenoaks) · [Suburban F&A 2](#suburban-f-a) · [Romano Lombard 3](#romano-lombard) · [Hoffman Surgery Ctr 1](#hoffman-surgery-ctr)
+**Accounts:** [Good Sam 36](#good-sam) · [Alexian WCC 36](#alexian-wcc) · [Alexian Ambulatory 3](#alexian-ambulatory) · [Alexian Main OR 1](#alexian-main-or) · [NW Suburban F&A 22](#nw-suburban-f-a) · [St. Joseph Elgin 10](#st-joseph-elgin) · [Sherman 5](#sherman) · [St. Alexius 10](#st-alexius) · [Central DuPage 2](#central-dupage) · [Elmhurst 2](#elmhurst) · [GlenOaks 5](#glenoaks) · [Suburban F&A 2](#suburban-f-a) · [Romano Lombard 3](#romano-lombard) · [Hoffman Surgery Ctr 1](#hoffman-surgery-ctr)
 
 Click initials to show a name. Apps: 🟢 0–9 · 🟡 10–11 · 🔴 12+ (Alexian WCC stops at 8: 🟡 7 · 🔴 8). Each clinic lists upcoming visits first, then pending, denied, on hold and done.
 
 <a name="good-sam"></a>
-<details open><summary><b>Good Sam</b> · 6 grafting · 35 total</summary>
+<details open><summary><b>Good Sam</b> · 6 grafting · 36 total</summary>
 
 | Patient | Graft · next visit | Apps | Notes |
 | :-- | :-- | :-- | :-- |
@@ -49,6 +49,7 @@ Click initials to show a name. Apps: 🟢 0–9 · 🟡 10–11 · 🔴 12+ (Ale
 | **L.B.**<br>OR | STRAVIX · Dr.&nbsp;Luetkehans<br>**OR&nbsp;Fri&nbsp;8/21 · 14&nbsp;wks&nbsp;6&nbsp;d&nbsp;post-op** |   |   |
 | **W.L.**<br>OR | STRAVIX&nbsp;3x6 · Dr.&nbsp;Luetkehans<br>**OR&nbsp;Thu&nbsp;8/20 · 15&nbsp;wks&nbsp;post-op** |   |   |
 | **K.B.**<br>Pending | OASIS · Dr.&nbsp;Ayesh |   | Denied for GRAFIX with Aetna at the Wellness Center. Dr. Ayesh is having K.B. come to the WCC to get coverage for OASIS (rerun). Emailed Karen 10/6. |
+| **C.W.**<br>Pending | GRAFIX · Dr.&nbsp;Ayesh |   | Pending (AJ 12/3): GRAFIX with Dr. Ayesh at Advocate Podiatry, his other Advocate office (also called the Good Sam Wellness Center), BCBS Illinois. Prior auth pending; S+N followed up with the payer 12/3 (case 06847813). No size or visit yet. A different patient from the other C.W. at Good Sam (AJ 12/3).<br>_12/3:_ Logged as pending from the S+N Chatter notice AJ sent 12/3. |
 | **R.T.**<br>Denied | Dr.&nbsp;Raigaga |   | Mentioned taking this patient to the operating room |
 | **W.K.**<br>On&nbsp;hold | GRAFIX&nbsp;16mm · Every&nbsp;2&nbsp;weeks · Dr.&nbsp;Ayesh<br>**Next&nbsp;Thu&nbsp;12/17&nbsp;8:30&nbsp;AM** | 🟢 7 | Next Thu 11/5 9:45 AM per AJ 10/18 (Dr. Ayesh moved to 11/5). |
 | **C.H.**<br>On&nbsp;hold | GRAFIX&nbsp;5x5 · Weekly · Dr.&nbsp;Bach | 🟢 0 | ON HOLD 10/6: not on Dr. Bach's 10/7 schedule and no follow-up booked. 100% approved for GRAFIX (was set to start 5x5 on 10/7). |
@@ -128,7 +129,7 @@ Click initials to show a name. Apps: 🟢 0–9 · 🟡 10–11 · 🔴 12+ (Ale
 </details>
 
 <a name="nw-suburban-f-a"></a>
-<details open><summary><b>NW Suburban F&amp;A</b> · 11 grafting · 21 total</summary>
+<details open><summary><b>NW Suburban F&amp;A</b> · 11 grafting · 22 total</summary>
 
 | Patient | Graft · next visit | Apps | Notes |
 | :-- | :-- | :-- | :-- |
@@ -143,6 +144,7 @@ Click initials to show a name. Apps: 🟢 0–9 · 🟡 10–11 · 🔴 12+ (Ale
 | **E.P.**<br>Grafting<br>🔴&nbsp;No&nbsp;follow-up | OASIS&nbsp;Wound&nbsp;3x3.5 · Dr.&nbsp;Goldkind<br>**Next&nbsp;Wed&nbsp;12/9&nbsp;3:45&nbsp;PM · Hoffman&nbsp;Estates** | 🟡 10 | 🔴 Verify: Assumed for the following week (AJ 11/30): Wed 12/9 3:45 PM<br>NWSFA schedule wk of 11/30 (AJ 11/29): Wed 12/2 3:45 PM Dr. G (HE). NWSFA schedule wk of 11/23 (AJ 11/22): Wed 11/25 3:45 PM Dr. G (HE) (list says 3:45 am; read as PM). NWSFA schedule wk of 11/16 (AJ 11/15): Wed 11/18 2:45 PM Dr. Goldkind (HE). NWSFA schedule wk of 11/2: Wed 11/4 3:45 PM Dr. Goldkind (HE). NWSFA schedule wk of 10/26: Wed 10/28 3:45 PM Dr. Goldkind (HE). NWSFA schedule wk of 10/19: Wed 10/21 3:45 PM Dr. Goldkind (HE). A2 10/7 (1st 9/30, OASIS Wound 3x3.5). Applied to left foot amp site. IVR submitted 9/10; was in global from 7/1 surgery, clinicals requested 9/14. |
 | **D.R.**<br>Grafting<br>🔴&nbsp;No&nbsp;follow-up | GRAFIX&nbsp;3x3 · Weekly · Dr.&nbsp;Goldkind<br>**Next&nbsp;Wed&nbsp;12/9&nbsp;4:45&nbsp;PM · Hoffman&nbsp;Estates** | 🟢 3 | 🔴 Verify: Assumed for the following week (AJ 11/30): Wed 12/9 4:45 PM<br>NWSFA schedule wk of 11/30 (AJ 11/29): Wed 12/2 4:45 PM Dr. G (HE). NWSFA schedule wk of 11/23 (AJ 11/22): Wed 11/25 2:45 PM Dr. G (HE). NWSFA schedule wk of 11/16 (AJ 11/15): Wed 11/18 5:15 PM Dr. Goldkind (HE). PA APPROVED 11/3/26-2/15/27 (BCBS Illinois, PreD #U26306AULB, Q4133 x144 units). First graft Wed 11/11 5:00 PM at Hoffman Estates with Dr. Goldkind. DFU right heel/midfoot, wound 3.3 x 2.7 x 0.2 cm. New 10/30 (NWSFA office note from Chris): IVR sent 10/30, diabetic foot ulcer, BCBS. |
 | **L.W.**<br>Grafting<br>🔴&nbsp;No&nbsp;follow-up | OASIS&nbsp;Ultra&nbsp;3x3.5 · Weekly · Dr.&nbsp;Adelstein<br>**Next&nbsp;Thu&nbsp;12/10&nbsp;2:45&nbsp;PM · Hoffman&nbsp;Estates** | 🟢 7 | 🔴 Verify: Assumed weekly (AJ 11/6): Thu 12/10 2:45 PM<br>NWSFA schedule wk of 11/30 (AJ 11/29): Thu 12/3 2:45 PM Dr. A (HE). NWSFA schedule wk of 11/23 (AJ 11/22): Fri 11/27 11:00 AM Dr. G (HE). NWSFA schedule wk of 11/16 (AJ 11/15): Thu 11/19 2:15 PM Dr. Adelstein (HE). NWSFA schedule wk of 11/2: Thu 11/5 1:45 PM Dr. Adelstein (HE). NWSFA schedule wk of 10/26: Thu 10/29 3:15 PM Dr. Adelstein (HE). A2 Thu 10/15 (3x3.5; AJ confirmed 10/18). A1 10/8: OASIS Wound 3x7 (AJ's 10/12 note; AJ confirmed 10/11, it had been logged as held). A2 Thu 10/15 2:45 PM (HE) goes back to 3x3.5. IVR #06347152, Medicare (NGS) + BCBS IL. L foot ulcer 7.6 x 1.3 x 0.1 cm.<br>[📄 IVR](ivr/nw-lw.md) |
+| **M.S.**<br>Pending | GRAFIX · Dr.&nbsp;Goldkind |   | Pending (AJ 12/3): new IVR received 12/3 for GRAFIX with Dr. Goldkind at NWSFA, Cigna (S+N case 06860804, clinicals received). No size or visit yet. Not the M.S. at Advocate Sherman.<br>_12/3:_ Logged as pending from the S+N Chatter notice AJ sent 12/3. |
 | **F.A.**<br>On&nbsp;hold | OASIS&nbsp;Ultra&nbsp;3x7 · Dr.&nbsp;Adelstein<br>**Last&nbsp;graft&nbsp;10/13** | 🔴 12 | On hold per the NWSFA schedule wk of 11/2 (10/30 note) — verify status with Chris; office was running a new IVR 10/16. NWSFA schedule wk of 10/26: Tue 10/27 11:30 AM Dr. Adelstein (HE). NWSFA schedule wk of 10/19: Tue 10/20 11:30 AM Dr. Adelstein (HE) — office running IVR 10/16. A11 10/6 (A10 the week of 9/28, exact date not recorded) |
 | **J.R.**<br>On&nbsp;hold | GRAFIX&nbsp;16mm · Dr.&nbsp;Goldkind | 🟢 6 | Verify status with Chris (not on NWSFA schedule wk of 10/5, 10/12 or 10/19) |
 | **R.D.**<br>On&nbsp;hold | OASIS&nbsp;Ultra&nbsp;3x3.5 · Dr.&nbsp;Hussain | 🟡 10 | Verify status with Chris (not on NWSFA schedule wk of 10/5, 10/12 or 10/19) |
@@ -175,11 +177,12 @@ Click initials to show a name. Apps: 🟢 0–9 · 🟡 10–11 · 🔴 12+ (Ale
 </details>
 
 <a name="sherman"></a>
-<details open><summary><b>Sherman</b> · 0 grafting · 4 total</summary>
+<details open><summary><b>Sherman</b> · 0 grafting · 5 total</summary>
 
 | Patient | Graft · next visit | Apps | Notes |
 | :-- | :-- | :-- | :-- |
 | **O.B.**<br>OR | STRAVIX · Dr.&nbsp;Adam&nbsp;Bryniczka<br>**OR&nbsp;Tue&nbsp;12/15 · OR&nbsp;in&nbsp;12&nbsp;days** |   | RESCHEDULED (AJ 11/29, Barb's email 11/19): the canceled Fri 11/20 case is now Tue 12/15 7:30 AM at Advocate Sherman Hospital, Dr. Adam Bryniczka. Secondary repair of Achilles tendon and repair of fascial defect, left ankle. Needs STRAVIX PL; size not given. Scheduler: Barb, Northwest Podiatry Center-Streamwood, 630-830-2155. CANCELED (AJ 11/20): the Fri 11/20 7:30 AM case did not happen. Upcoming OR case Fri 11/20 7:30-8:30 AM at Advocate Sherman Hospital (Dr. Adam Bryniczka, STRAVIX), confirmed on AJ's Outlook 11/5. Patient and size not given. Sherman contract prices confirmed 11/2 - projected 3x6 upside / 2x4 downside. Still to confirm: how Sherman orders (PO vs bill & replace). Same time as Dr. Greg Bryniczka's St. Joseph Elgin case. |
+| **M.S.**<br>Pending | GRAFIX · Dr.&nbsp;Francis |   | Pending (AJ 12/3): GRAFIX with Dr. Elizabeth Francis at the Advocate Sherman Wound Care Center, Blue Cross Community Health Plan. Prior auth pending; S+N followed up with the payer 12/3 (case 06848214). No size or visit yet. Not the M.S. at NWSFA.<br>_12/3:_ Logged as pending from the S+N Chatter notice AJ sent 12/3. |
 | **R.F.**<br>Denied | Dr.&nbsp;Perez |   |   |
 | **R.B.**<br>Denied | Dr.&nbsp;Perez |   |   |
 | **D.M.**<br>Denied | OASIS&nbsp;Wound · Elizabeth&nbsp;Francis |   |   |
