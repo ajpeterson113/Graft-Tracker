@@ -631,6 +631,13 @@ def main():
     docs = {'core': core, 'cases': cases, 'forecast': fc, 'stock': stock,
             'patients': build_patients(a.patients, today, *load_extra(a.pdb, a.overlay)), 'targets': build_targets(a.targets, a.outreach, a.plans)}
     docs['stock'] = stock_users(docs['stock'], docs['patients'], today)
+    # AJ 12/3: every sales figure must add up before anything is published. A mismatch goes into core.checks (Chi West's
+    # Home shows a red "Numbers to recheck" line) and this run exits 2 after writing its files, so it can't pass unnoticed.
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    import reconcile
+    bad = reconcile.checks(core, cases, fc)
+    if bad:
+        core['checks'] = bad
     intel = a.intel or (os.path.join(os.path.dirname(os.path.abspath(a.outreach)), 'intel', 'latest.json') if a.outreach else '')
     prev_ev = load(os.path.join(a.cw, 'data', 'events.json')) if a.cw and os.path.isfile(os.path.join(a.cw, 'data', 'events.json')) else None
     docs['events'] = build_events(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'territory_events.json'), intel, prev_ev,
@@ -667,6 +674,12 @@ def main():
         batch.append(w); tot += s
     json.dump([b for b in batches if b], open(os.path.join(a.out, 'batches.json'), 'w'), indent=1)
     print(f'{len(writes)} doc(s) to write in {len([b for b in batches if b])} batch(es): {os.path.join(a.out, "batches.json")}')
+    for b in bad:
+        print('RECONCILE FAILED: ' + b)
+    if bad:
+        print('STOP: the sales figures do not reconcile. Fix the cause and rebuild; if it cannot be fixed in this run, tell AJ at the top of the reply.')
+        sys.exit(2)
+    print('RECONCILE OK: Booked, the pipeline boxes, projections and the year all add up')
 
 
 if __name__ == '__main__':
