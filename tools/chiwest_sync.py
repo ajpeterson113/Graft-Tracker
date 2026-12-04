@@ -282,10 +282,11 @@ def labels_of(d):
 
 def load_extra(pdb, overlay):
     """Names, coverage, next-visit location, verify flags and events, by patient id."""
-    ex, events = {}, []
+    ex, events, raw = {}, [], {}
     if pdb and os.path.isdir(os.path.join(pdb, 'patients')):
         for pid, d in loadall(os.path.join(pdb, 'patients')).items():
             d = d.get('data', d)
+            raw[pid] = d
             ex[pid] = {'name': safe_name(d.get('name')), 'cover': d.get('cover') or '', 'status': d.get('status') or '',
                        'apps': d.get('apps'), 'next': d.get('next') or '', 'nextTime': d.get('nextTime') or '', 'nextLoc': d.get('nextLoc') or '',
                        'verify': cut(d.get('verify'), 120), 'fuVerify': cut(d.get('fuVerify'), 120), 'ini': d.get('initials') or '',
@@ -302,6 +303,7 @@ def load_extra(pdb, overlay):
     elif overlay and os.path.exists(overlay):
         o = json.load(open(overlay))
         for d in o.get('patients', []):
+            raw[d['id']] = d
             ex[d['id']] = {k: (safe_name(d.get(k)) if k == 'name' else d.get(k, '')) for k in ('name', 'cover', 'status', 'apps', 'next', 'nextTime', 'nextLoc', 'verify', 'fuVerify', 'ini', 'size', 'product', 'ivrDate', 'paExp')}
             ex[d['id']]['ini'] = ex[d['id']]['ini'] or d.get('initials') or ''
             ex[d['id']]['log'] = d.get('log') or []
@@ -311,6 +313,15 @@ def load_extra(pdb, overlay):
             ex[d['id']]['alx'] = str(d.get('alexianId') or d.get('alx') or '')
         events = [{'id': e.get('id'), 'title': e.get('title') or 'Event', 'kind': e.get('kind') or 'Other', 'place': e.get('place') or '', 'date': e.get('date') or '',
                    'time': e.get('time') or '', 'end': e.get('end') or '', 'note': cut(e.get('note'), 200)} for e in o.get('events', [])]
+    # AJ 12/3: the size logged on a graft is the patient's size from then on. The run writes it to the record
+    # (tools/size_carry.py); this is the safety net, so the page never shows a size that is behind the last graft.
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    import size_carry
+    for pid, d in raw.items():
+        c = size_carry.carry(d)
+        if c and c[0] != '?' and pid in ex:
+            print(f"SIZE CARRY: {pid}: {ex[pid].get('size') or '(none)'} -> {c[0]} (grafted {c[1]}); write size + sizeAt to the patients record")
+            ex[pid]['size'] = c[0]
     return ex, events
 
 

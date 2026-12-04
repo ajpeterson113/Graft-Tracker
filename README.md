@@ -2,7 +2,7 @@
 
 # Graft Tracker
 
-**BIOT Chicago West** · P12 · day 3 of 23 · updated Thu 12/3, 11:56 PM CT
+**BIOT Chicago West** · P12 · day 4 of 23 · updated Fri 12/4, 12:00 AM CT
 
 | <ins>**🏠&nbsp;Home**</ins> | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;37](tracker/todo.md) | [📋&nbsp;Cases](tracker/cases.md) | [📈&nbsp;Projection](tracker/projection.md) | [📦&nbsp;Stock](tracker/stock.md) | [👥&nbsp;Patients](Patients.md) | [🎯&nbsp;Targets](Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
@@ -12,7 +12,7 @@
   <source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="view/home-narrow-dark.png">
   <source media="(max-width: 700px)" srcset="view/home-narrow.png">
   <source media="(prefers-color-scheme: dark)" srcset="view/home-dark.png">
-  <img alt="P12: &#36;15,401 in SFDC + submitted, 13% of the &#36;118,694 target (&#36;40,531 booked). Forecast &#36;89,092 downside to &#36;127,806 upside. Shipping day 3 of 23." src="view/home.png" width="880">
+  <img alt="P12: &#36;15,401 in SFDC + submitted, 13% of the &#36;118,694 target (&#36;40,531 booked). Forecast &#36;86,132 downside to &#36;124,846 upside. Shipping day 4 of 23." src="view/home.png" width="880">
 </picture>
 
 <details><summary><b>Commission so far: &#36;1,078.06</b> · 7% on &#36;15,401 in SFDC + submitted</summary>
@@ -44,7 +44,7 @@
 
 ### This week · Nov 30–Dec 4
 
-| [Mon 11/30](patients/week.md#mon) | [Tue 12/1](patients/week.md#tue) | [Wed 12/2](patients/week.md#wed) | [Thu 12/3 · today](patients/week.md#thu) | [Fri 12/4](patients/week.md#fri) |
+| [Mon 11/30](patients/week.md#mon) | [Tue 12/1](patients/week.md#tue) | [Wed 12/2](patients/week.md#wed) | [Thu 12/3](patients/week.md#thu) | [Fri 12/4 · today](patients/week.md#fri) |
 | :-: | :-: | :-: | :-: | :-: |
 | **8** visits | **6** visits | **8** visits | **11** visits 🔴 | **8** visits |
 
@@ -56,7 +56,7 @@ Covering: Not covered 1 · Pete 3 · 🟠 to verify · 🔴 no follow-up booked 
 
 | Account | Sold | Upside | Downside |
 | :-- | --: | --: | --: |
-| Alexian WCC | \$14,352 | **\$41,081** | \$34,820 |
+| Alexian WCC | \$14,352 | **\$38,121** | \$31,860 |
 | St. Joseph Elgin | \$3,881 | **\$29,694** | \$15,362 |
 | Good Sam | \$4,047 | **\$27,051** | \$14,241 |
 | St. Alexius | \$6,491 | **\$8,960** | \$8,044 |
@@ -71,7 +71,7 @@ Covering: Not covered 1 · Pete 3 · 🟠 to verify · 🔴 no follow-up booked 
 | GlenOaks | — | — | — |
 | Alexian Main OR | — | — | — |
 | Advocate Podiatry | — | — | — |
-| **Total** | **\$40,531** | **\$127,806** | **\$89,092** |
+| **Total** | **\$40,531** | **\$124,846** | **\$86,132** |
 
 
 Scheduled visits this week count until they're filed; once a visit is in December sales it isn't projected again. [Full projection →](tracker/projection.md)
@@ -79,7 +79,7 @@ Scheduled visits this week count until they're filed; once a visit is in Decembe
 
 ### 2026 full year
 
-**86%** of \$1,237,893 · \$178,702 to go — \$981,497 in SFDC (12/3) + \$77,694 in this tracker, not in SFDC yet. Through P12: \$1.15M upside / \$1.11M downside (93% / 89%).
+**86%** of \$1,237,893 · \$178,702 to go — \$981,497 in SFDC (12/3) + \$77,694 in this tracker, not in SFDC yet. Through P12: \$1.14M upside / \$1.10M downside (92% / 89%).
 
 
 <details><summary><b>By month (SFDC)</b></summary>
@@ -117,7 +117,7 @@ Scheduled visits this week count until they're filed; once a visit is in Decembe
 
 |  | File | Updated |
 | :-: | :-- | :-- |
-| ⬇ | [Graft tracker (Excel)](https://github.com/ajpeterson113/Graft-Tracker/raw/main/Graft_Tracker_BIOT_Chicago_West.xlsx) | Graft\_Tracker\_BIOT\_Chicago\_West\_2026-12-04.xlsx · Thu 12/3, 11:52 PM CT |
+| ⬇ | [Graft tracker (Excel)](https://github.com/ajpeterson113/Graft-Tracker/raw/main/Graft_Tracker_BIOT_Chicago_West.xlsx) | Graft\_Tracker\_BIOT\_Chicago\_West\_2026-12-03.xlsx · Thu 12/3, 11:58 PM CT |
 | ⬇ | [Patient list (Excel)](https://github.com/ajpeterson113/Graft-Tracker/raw/main/Chi_West_Patient_List.xlsx) | from Chi West |
 | ⬇ | [Target workbook (Excel)](https://github.com/ajpeterson113/Graft-Tracker/raw/main/Chi_West_Surgeon_Targets.xlsx) | surgeon targets |
 
