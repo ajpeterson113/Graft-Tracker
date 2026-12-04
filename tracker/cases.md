@@ -2,7 +2,7 @@
 
 # Cases
 
-**BIOT Chicago West** · P12 · day 4 of 24 · updated Thu 12/3, 9:08 PM CT
+**BIOT Chicago West** · P12 · day 4 of 24 · updated Thu 12/3, 9:12 PM CT
 
 | [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;37](../tracker/todo.md) | <ins>**📋&nbsp;Cases**</ins> | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | [👥&nbsp;Patients](../Patients.md) | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
@@ -296,6 +296,7 @@ Grafts used at one account while consigned to another. Each has a typed transpor
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
 | 12/2 | S.G. | Grafix PL Prime 1.5x2 | LYA-260222\_15011 | Alexian Brothers Wound Center (WCC shelf) (253985) | Romano Orthopaedics - Lombard | Dr. Rojas | [log](../case-sheets/sg-1202-transport-log.jpg) · [case sheet](../case-sheets/sg-1202.md) |
 | 11/25 | S.G. | Grafix PL Prime 1.5x2 | LYA-260159\_15003 | Alexian Brothers Wound Center (WCC shelf) (253985) | Romano Orthopaedics - Lombard | Dr. Rojas | [log](../case-sheets/sg-1125-transport-log.jpg) · [case sheet](../case-sheets/sg-1125.md) |
+| 11/19 |   | Grafix PL Prime 1.5x2 | LYA-260108\_15006 | Alexian Brothers Wound Center (WCC shelf) (253985) | Libby's account (another rep; AJ dropped it off 11/19 at 720 Brom Dr, Naperville) |   | transfer out · waiting on the other rep's log |
 | 11/18 | S.G. | Grafix PL Prime 2x3 | LYA-250625\_23005 | Alexian Brothers Wound Center (WCC shelf) (253985) | Romano Orthopaedics - Lombard | Dr. Rojas | [log](../case-sheets/sg-1118-transport-log.jpg) · [case sheet](../case-sheets/sg-1118.md) |
 | 11/11 | S.G. | Grafix PL Prime 3x3 | LYA-250533\_33005 | Alexian Brothers Wound Center (WCC shelf) (253985) | Romano Orthopaedics - Lombard | Dr. Rojas | [log](../case-sheets/sg-1111-transport-log.jpg) · [case sheet](../case-sheets/sg-1111.md) |
 | 11/6 | M.C. | Stravix PL 2x4 | LYU-251827\_24004 | Advocate Sherman Hospital (210494) | Alexian Brothers - Ambulatory (186035) | Dr. Lucas | [log](../case-sheets/mc-1106-transport-log.jpg) · [case sheet](../case-sheets/mc-1106.md) |

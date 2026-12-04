@@ -2,7 +2,7 @@
 
 # Stock
 
-**BIOT Chicago West** · P12 · day 4 of 24 · updated Thu 12/3, 9:08 PM CT
+**BIOT Chicago West** · P12 · day 4 of 24 · updated Thu 12/3, 9:12 PM CT
 
 | [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;37](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | <ins>**📦&nbsp;Stock**</ins> | [👥&nbsp;Patients](../Patients.md) | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
@@ -171,7 +171,7 @@
 | LYA-250668\_15009 | Grafix 1.5x2 | Used Nov |
 | LYA-260108\_15004 | Grafix 1.5x2 | Used Nov |
 | LYA-260108\_15005 | Grafix 1.5x2 | Used Dec |
-| LYA-260108\_15006 | Grafix 1.5x2 | Not in 12/2 count |
+| LYA-260108\_15006 | Grafix 1.5x2 | Transferred out |
 | LYA-250516\_23003 | Grafix 2x3 | Used Oct |
 | LYA-250516\_23004 | Grafix 2x3 | Used Nov |
 | LYA-250625\_23005 | Grafix 2x3 | Used Dec |
