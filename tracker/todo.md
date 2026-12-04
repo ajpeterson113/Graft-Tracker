@@ -2,9 +2,9 @@
 
 # To do
 
-**BIOT Chicago West** · P12 · day 4 of 23 · updated Fri 12/4, 12:49 PM CT
+**BIOT Chicago West** · P12 · day 4 of 23 · updated Fri 12/4, 1:45 PM CT
 
-| [🏠&nbsp;Home](../README.md) | <ins>**✅&nbsp;To&nbsp;do&nbsp;·&nbsp;38**</ins> | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | [👥&nbsp;Patients](../Patients.md) | [🎯&nbsp;Targets](../Prospects.md) |
+| [🏠&nbsp;Home](../README.md) | <ins>**✅&nbsp;To&nbsp;do&nbsp;·&nbsp;40**</ins> | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | [👥&nbsp;Patients](../Patients.md) | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 
 
@@ -42,7 +42,7 @@ Not in the sales number, quota, commission or projection (AJ 11/24). Listed so t
 | 11/6 | [M.C.](../case-sheets/mc-1106-versajet.md) | Alexian Ambulatory · Lucas | VERSAJET II Exact handpiece 45° 14 mm | 660040000287570 | \$550 | Ready to submit |
 
 <a name="needspo"></a>
-## 🟡 Waiting on a PO · 19 · \$14,346
+## 🟡 Waiting on a PO · 21 · \$15,822
 
 | Date | Pt | Account | Graft | Since the case | Alexian ID | Amount |
 | :-- | :-- | :-- | :-- | :-- | :-- | --: |
@@ -65,6 +65,8 @@ Not in the sales number, quota, commission or projection (AJ 11/24). Listed so t
 | 12/2 | [S.G.](../case-sheets/sg-1202.md) | Romano Lombard · Rojas | Grafix 1.5x2 | 🟠 2 days |   | \$285 |
 | 12/2 | [J.S.](../case-sheets/js-1202.md) | Alexian WCC · Joshi | Grafix 16mm | 🟠 2 days | 0003097500 | \$360 |
 | 12/4 | [M.C.](../case-sheets/mc-1204.md) | Alexian Ambulatory · Lucas | Stravix 3x6 | — |   | \$2,469 |
+| 12/4 | [G.H.](../case-sheets/gh-1204.md) | Alexian WCC · Lucas | Grafix 16mm | — | 0003095154 | \$360 |
+| 12/4 | [C.S.](../case-sheets/cs-1204.md) | Alexian WCC · Lucas | Grafix 3x3 | — |   | \$1,115.50 |
 
 <a name="submitted"></a>
 ## 🔵 Submitted, not in SFDC yet · 32 · \$54,364
@@ -125,6 +127,6 @@ Upload an SFDC report in the app and Claude marks what shows up.
 > - **Stravix 2x4: 3 on the shelf (target 4)** · Restock not counted in the forecast · [St. Alexius OR](stock.md#stalexius)
 
 <a name="patients"></a>
-## 👥 Patients · 31
+## 👥 Patients · 22
 
-11 to verify · 19 with no follow-up booked · 1 IVR to follow up → [Patient to-do](../patients/todo.md)
+2 to verify · 19 with no follow-up booked · 1 IVR to follow up → [Patient to-do](../patients/todo.md)

@@ -2,16 +2,16 @@
 
 # Potential New Start
 
-**BIOT Chicago West** · 139 patients · updated Fri 12/4, 12:49 PM CT
+**BIOT Chicago West** · 139 patients · updated Fri 12/4, 1:45 PM CT
 
-| [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;38](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | <ins>**👥&nbsp;Patients**</ins> | [🎯&nbsp;Targets](../Prospects.md) |
+| [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;40](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | <ins>**👥&nbsp;Patients**</ins> | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 
 
-| [👥&nbsp;All&nbsp;patients&nbsp;·&nbsp;139](../Patients.md) | [📅&nbsp;This&nbsp;week](../patients/week.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;31](../patients/todo.md) |
+| [👥&nbsp;All&nbsp;patients&nbsp;·&nbsp;139](../Patients.md) | [📅&nbsp;This&nbsp;week](../patients/week.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;22](../patients/todo.md) |
 |:-:|:-:|:-:|
 
-[Grafting 33](../patients/grafting.md) · **Potential New Start 3** · [Pending 4](../patients/pending.md) · [Potential IVR 0](../patients/potential-ivr.md) · [On hold 14](../patients/on-hold.md) · [OR 45](../patients/or.md) · [Done 33](../patients/done.md) · [Denied 7](../patients/denied.md)
+[Grafting 34](../patients/grafting.md) · **Potential New Start 3** · [Pending 4](../patients/pending.md) · [Potential IVR 0](../patients/potential-ivr.md) · [On hold 14](../patients/on-hold.md) · [OR 45](../patients/or.md) · [Done 32](../patients/done.md) · [Denied 7](../patients/denied.md)
 
 <a href="https://github.com/ajpeterson113/Graft-Tracker/new/main/inbox/new-patients?filename=new-patient.md&value=Initials%3A%0AName%3A%0AAccount%3A%0ASurgeon%3A%0AStatus%3A+Pending%0AProduct%3A%0ASuggested+size%3A%0ANext+appointment+%28date+and+time%29%3A%0ANotes%3A%0A"><img src="../view/btn_new.png" width="139" alt="+ New patient"></a> <a href="https://github.com/ajpeterson113/Graft-Tracker/upload/main/inbox/associate-notes"><img src="../view/btn_notes.png" width="92" alt="+ Notes"></a>
 
@@ -20,8 +20,8 @@
 
 | Patient | Graft · next visit | Apps | Notes |
 | :-- | :-- | :-- | :-- |
-| **C.S.** | GRAFIX&nbsp;3x3&nbsp;suggested · Weekly · Dr.&nbsp;Lucas<br>**Next&nbsp;Fri&nbsp;12/4&nbsp;12:30&nbsp;PM** | 🟢 0 of 8 | Potential new start (AJ 12/1): approved, binder filled out. First visit Fri 12/4 12:30 PM with Dr. Lucas, Grafix 3x3.<br>_12/1:_ Approved new start (AJ's list 12/1): binder filled out; first visit Fri 12/4 12:30 PM, Grafix 3x3. |
 | **S.M.** | GRAFIX&nbsp;16mm&nbsp;suggested · Weekly · Dr.&nbsp;Goldkind<br>**Next&nbsp;Mon&nbsp;12/7&nbsp;1:30&nbsp;PM** | 🟢 0 of 8 | Potential new start (AJ 12/1): approved, binder filled out. First visit Mon 12/7 1:30 PM with Dr. Goldkind, Grafix 16mm.<br>_12/1:_ Approved new start (AJ's list 12/1): binder filled out; first visit Mon 12/7 1:30 PM, Grafix 16mm. |
+| **V.T.** | GRAFIX&nbsp;16mm&nbsp;suggested · Dr.&nbsp;Halihan<br>**Next&nbsp;Thu&nbsp;12/10&nbsp;1:30&nbsp;PM** | 🟢 2 of 8 | _12/4:_ AJ 12/4: insurance rerun, potential new start (approved). |
 
 </details>
 

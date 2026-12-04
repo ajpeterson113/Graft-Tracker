@@ -2,9 +2,9 @@
 
 # Cases
 
-**BIOT Chicago West** · P12 · day 4 of 23 · updated Fri 12/4, 12:49 PM CT
+**BIOT Chicago West** · P12 · day 4 of 23 · updated Fri 12/4, 1:45 PM CT
 
-| [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;38](../tracker/todo.md) | <ins>**📋&nbsp;Cases**</ins> | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | [👥&nbsp;Patients](../Patients.md) | [🎯&nbsp;Targets](../Prospects.md) |
+| [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;40](../tracker/todo.md) | <ins>**📋&nbsp;Cases**</ins> | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | [👥&nbsp;Patients](../Patients.md) | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 
 
@@ -13,11 +13,13 @@
 <a name="2026-12"></a>
 ## P12 · December
 
-**48 entries · \$44,800** · 🟢 16 Ready · 🟡 19 Needs PO · 🔵 6 Submitted · 🔴 3 Check · ⚪ 4 In SFDC
+**50 entries · \$46,276** · 🟢 16 Ready · 🟡 21 Needs PO · 🔵 6 Submitted · 🔴 3 Check · ⚪ 4 In SFDC
 
 | Date | Case | Amount | Status |
 | :-- | :-- | --: | :-- |
 | **12/4** | [**M.C.**](../case-sheets/mc-1204.md) 📄 · Alexian Ambulatory · Lucas<br>Stravix 3x6 · no PO yet · LYU-260984\_36001<details><summary><sub>Notes</sub></summary>Stravix follow up Fri 12/4 9:45 AM at Alexian Ambulatory (Dr. Lucas), M.C. A15: Stravix PL 3x6 LYU-260984\_36001 (exp 4/10/28), \$2,469.00 (Ascension rate, on the case sheet). AJ's Grafted tap in Chi West 12/4 with his case sheet photo (patient label covered on the copy). This unit is not on the Alexian Ambulatory shelf list (its 3x6 count was 0 after 11/27), so which shelf / consignment it came from is to confirm with AJ (transfer log if it is on another account's consignment). P12. Bill-only PO to come. Case sheet page: case-sheets/mc-1204.</details> | \$2,469 | 🟡&nbsp;Needs&nbsp;PO |
+|   | [**G.H.**](../case-sheets/gh-1204.md) 📄 · Alexian WCC · Lucas<br>Grafix 16mm · no PO yet · LYA-260373\_16015<details><summary><sub>Notes</sub></summary>App #5, Fri 12/4 12:40 PM, Dr. Lucas (Grafted tap in Chi West 12/4): Grafix 16mm LYA-260373\_16015 (exp 4/22/28) from the Alexian WCC shelf (12/1 restock), \$360 (Alexian 16mm rate; case sheet \$360). AJ's case sheet photo with the tap 12/4. Bill-only PO by patient ID to come. Case sheet page: case-sheets/gh-1204.</details> | \$360 | 🟡&nbsp;Needs&nbsp;PO |
+|   | [**C.S.**](../case-sheets/cs-1204.md) 📄 · Alexian WCC · Lucas<br>Grafix 3x3 · no PO yet · LYA-250533\_33004<details><summary><sub>Notes</sub></summary>App #1 (new start), Fri 12/4 12:30 PM, Dr. Lucas (Grafted tap in Chi West 12/4; AJ set her to Grafting): Grafix 3x3 LYA-250533\_33004 (exp 5/2/27) from the Alexian WCC shelf, \$1,115.50 (Alexian 3x3 rate; case sheet \$1,115.5). AJ's case sheet photo with the tap 12/4. Alexian patient ID not on file yet (needed to match the bill-only PO). Case sheet page: case-sheets/cs-1204.</details> | \$1,115.50 | 🟡&nbsp;Needs&nbsp;PO |
 |   | **Grafix 2x3** · St. Joseph Elgin · Veronica Pappas<br>PO 712063913<details><summary><sub>Notes</sub></summary>Sale order (AJ 11/10): nothing to submit; it posts to SFDC on its own the next day. Elgin clinic order on PO 712063913 (PO date 12/4/26, PO photo from AJ 12/4 10:02 AM; ship to the Elgin Receiving Department, 77 N. Airlite St.): 2 x Grafix PL 2x3 (item 70001605, PS13023) at \$900.00 each, PO total \$1,800.00 (Elgin 2x3 rate); unit 1 of 2. Shelf stock for the Elgin clinic, no patient on the PO; counts as a sale when it ships. On the Elgin shelf from Sat 12/5 (AJ 12/4 rule). Not a logged case. Lot/SN to come with the shipment.</details> | \$900 | 🔵&nbsp;Submitted |
 |   | **Grafix 2x3** · St. Joseph Elgin · Veronica Pappas<br>PO 712063913<details><summary><sub>Notes</sub></summary>Sale order (AJ 11/10): nothing to submit; it posts to SFDC on its own the next day. Elgin clinic order on PO 712063913 (PO date 12/4/26, PO photo from AJ 12/4 10:02 AM; ship to the Elgin Receiving Department, 77 N. Airlite St.): 2 x Grafix PL 2x3 (item 70001605, PS13023) at \$900.00 each, PO total \$1,800.00 (Elgin 2x3 rate); unit 2 of 2. Shelf stock for the Elgin clinic, no patient on the PO; counts as a sale when it ships. On the Elgin shelf from Sat 12/5 (AJ 12/4 rule). Not a logged case. Lot/SN to come with the shipment.</details> | \$900 | 🔵&nbsp;Submitted |
 | **12/3** | **Grafix 3x3** · St. Joseph Elgin · Veronica Pappas<br>PO 712063889<details><summary><sub>Notes</sub></summary>Sale order (AJ 11/10): nothing to submit; it posts to SFDC on its own the next day. Elgin clinic order on PO 712063889 (PO date 12/3/26, PO photo from AJ 12/3 4:50 PM; ship to the Elgin Receiving Department, 77 N. Airlite St.): 2 x Grafix PL Prime 3x3 (item 70002795, PS13033) at \$1,115.50 each, PO total \$2,231.00 (Elgin 3x3 rate); unit 1 of 2. Shelf stock for the Elgin clinic, no patient on the PO; counts as a sale when it ships. AJ's Elgin shelf photo 12/3 shows no 3x3 left, so these two cover P.H.'s next weekly 3x3 visits (Tue 12/8, Tue 12/15). Not a logged case: P.H.'s visits come off the shelf with no new sale. Lot/SN to come with the shipment.</details> | \$1,115.50 | 🔵&nbsp;Submitted |
