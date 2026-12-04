@@ -2,13 +2,13 @@
 
 # Grafting
 
-**BIOT Chicago West** · 139 patients · updated Fri 12/4, 10:52 AM CT
+**BIOT Chicago West** · 139 patients · updated Fri 12/4, 12:49 PM CT
 
 | [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;38](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | <ins>**👥&nbsp;Patients**</ins> | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 
 
-| [👥&nbsp;All&nbsp;patients&nbsp;·&nbsp;139](../Patients.md) | [📅&nbsp;This&nbsp;week](../patients/week.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;32](../patients/todo.md) |
+| [👥&nbsp;All&nbsp;patients&nbsp;·&nbsp;139](../Patients.md) | [📅&nbsp;This&nbsp;week](../patients/week.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;31](../patients/todo.md) |
 |:-:|:-:|:-:|
 
 **Grafting 33** · [Potential New Start 3](../patients/potential-new-start.md) · [Pending 4](../patients/pending.md) · [Potential IVR 0](../patients/potential-ivr.md) · [On hold 14](../patients/on-hold.md) · [OR 45](../patients/or.md) · [Done 33](../patients/done.md) · [Denied 7](../patients/denied.md)
@@ -92,6 +92,6 @@
 
 | Patient | Graft · next visit | Apps | Notes |
 | :-- | :-- | :-- | :-- |
-| **S.G.**<br>🔴&nbsp;No&nbsp;follow-up | GRAFIX&nbsp;1.5x2 · Weekly · Dr.&nbsp;Rojas<br>**Next&nbsp;Wed&nbsp;12/9&nbsp;9:30&nbsp;AM · Lombard** | 🟢 5 | 🔴 Verify: Assumed weekly (AJ 11/6): Wed 12/9 9:30 AM<br>A1 Wed 10/14 10:30 AM, Grafix 3x4 or 5x5 (AJ's calendar); initials TBD. Potential new start next week (week of 10/12); initials not known yet. Projected weekly: 5x5 upside, 3x4 downside. |
+| **S.G.** | GRAFIX&nbsp;1.5x2 · Weekly · Dr.&nbsp;Rojas<br>**Next&nbsp;Wed&nbsp;12/9&nbsp;11:00&nbsp;AM · Lombard** | 🟢 5 | A1 Wed 10/14 10:30 AM, Grafix 3x4 or 5x5 (AJ's calendar); initials TBD. Potential new start next week (week of 10/12); initials not known yet. Projected weekly: 5x5 upside, 3x4 downside. |
 
 </details>
