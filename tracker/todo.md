@@ -2,7 +2,7 @@
 
 # To do
 
-**BIOT Chicago West** · P12 · day 4 of 23 · updated Fri 12/4, 2:54 PM CT
+**BIOT Chicago West** · P12 · day 4 of 23 · updated Fri 12/4, 4:27 PM CT
 
 | [🏠&nbsp;Home](../README.md) | <ins>**✅&nbsp;To&nbsp;do&nbsp;·&nbsp;42**</ins> | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | [👥&nbsp;Patients](../Patients.md) | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
@@ -112,7 +112,7 @@ Upload an SFDC report in the app and Claude marks what shows up.
 | 12/4 | — | St. Joseph Elgin · Veronica Pappas | Grafix 3x4 | 712063910 | \$1,210.50 |
 | 12/4 | — | St. Joseph Elgin · Veronica Pappas | Grafix 3x4 | 712063910 | \$1,210.50 |
 | 12/4 | — | Good Sam | Grafix 1.5x2 ×1, 16mm ×2 | PO006331623 | \$1,631 |
-| 12/4 | — | Good Sam | OASIS Ultra 7x10 meshed · 1 box of 6 | PO006331623 | \$4,243.75 |
+| 12/4 | — | Good Sam | OASIS Ultra 7x10 meshed · 1 box of 5 | PO006331623 | \$4,243.75 |
 | 12/9 | D.R. | NW Suburban F&A · Goldkind | Grafix 3x3 | DR120926 | \$855 |
 | 12/10 | M.A. | NW Suburban F&A · Goldkind | Grafix 16mm | MA121026 | \$190 |
 

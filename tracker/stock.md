@@ -2,7 +2,7 @@
 
 # Stock
 
-**BIOT Chicago West** · P12 · day 4 of 23 · updated Fri 12/4, 2:54 PM CT
+**BIOT Chicago West** · P12 · day 4 of 23 · updated Fri 12/4, 4:27 PM CT
 
 | [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;42](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | <ins>**📦&nbsp;Stock**</ins> | [👥&nbsp;Patients](../Patients.md) | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
@@ -251,7 +251,7 @@ OASIS is counted in sheets and bought by the box, so update Sheets left when you
 | **2x3**<br>Grafix | **1** | — | 0 projected use through 12/31 · PO006130658 (10/29)<br><sub>AJ's Good Sam shelf count Thu 12/3 10:38 AM (3 photos, taken after K.P.'s 5x5 and C.B.'s 1.5x2 came off): 1 x 2x3 on the shelf (LYA-260077\_23013, the same unit…</sub> |
 | **1.5x2**<br>Grafix | **0** | — | 7 projected use through 12/31 · PO006130658 (10/29) + PO006180799 (11/6) + PO006220787 (11/16) + PO006300784 (12/1) + PO006331623 (12/4)<br><sub>On order: 1 ordered 12/4 on PO006331623 (AJ's shipping report 12/4: 1 x Grafix 1.5x2, \$780, in December sales row 66); on the shelf from 12/5 (AJ 12/4 rule).</sub> |
 | **3x3.5**<br>OASIS&nbsp;Wound | **0** sheets | — | box of 10<br><sub>AJ 12/3: the 1 OASIS Wound 3x3.5 is off the Good Sam WCC stock count (not on the shelf in his 10:38 AM photos; AJ said to remove it).</sub> |
-| **7x10 meshed**<br>OASIS&nbsp;Ultra | **1** sheet | Order 1 box (upside) | 2/wk · box of 5<br><sub>On order: 6 ordered 12/4 on PO006331623 (AJ 12/4: this box is 6 sheets, not the chart's 5; December sales row 67, \$4,243.75); on the shelf from 12/5 (AJ 12/4 r…</sub> |
+| **7x10 meshed**<br>OASIS&nbsp;Ultra | **1** sheet | Order 1 box (upside) | 2/wk · box of 5<br><sub>On order: 5 ordered 12/4 on PO006331623 (one box of 5; AJ 12/4: 5 sheets (he first said 6, then corrected it); December sales row 67, \$4,243.75); on the shelf …</sub> |
 
 <details><summary><b>About this shelf</b></summary>
 
