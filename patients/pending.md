@@ -2,9 +2,9 @@
 
 # Pending
 
-**BIOT Chicago West** · 139 patients · updated Thu 12/3, 9:37 PM CT
+**BIOT Chicago West** · 139 patients · updated Thu 12/3, 10:23 PM CT
 
-| [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;38](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | <ins>**👥&nbsp;Patients**</ins> | [🎯&nbsp;Targets](../Prospects.md) |
+| [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;37](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | <ins>**👥&nbsp;Patients**</ins> | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 
 
@@ -16,12 +16,11 @@
 <a href="https://github.com/ajpeterson113/Graft-Tracker/new/main/inbox/new-patients?filename=new-patient.md&value=Initials%3A%0AName%3A%0AAccount%3A%0ASurgeon%3A%0AStatus%3A+Pending%0AProduct%3A%0ASuggested+size%3A%0ANext+appointment+%28date+and+time%29%3A%0ANotes%3A%0A"><img src="../view/btn_new.png" width="139" alt="+ New patient"></a> <a href="https://github.com/ajpeterson113/Graft-Tracker/upload/main/inbox/associate-notes"><img src="../view/btn_notes.png" width="92" alt="+ Notes"></a>
 
 <a name="good-sam"></a>
-<details open><summary><b>Good Sam</b> · 2</summary>
+<details open><summary><b>Good Sam</b> · 1</summary>
 
 | Patient | Graft · next visit | Apps | Notes |
 | :-- | :-- | :-- | :-- |
 | **K.B.** | OASIS · Dr.&nbsp;Ayesh |   | Denied for GRAFIX with Aetna at the Wellness Center. Dr. Ayesh is having K.B. come to the WCC to get coverage for OASIS (rerun). Emailed Karen 10/6. |
-| **C.W.** | GRAFIX · Dr.&nbsp;Ayesh |   | Pending (AJ 12/3): GRAFIX with Dr. Ayesh at Advocate Podiatry, his other Advocate office (also called the Good Sam Wellness Center), BCBS Illinois. Prior auth pending; S+N followed up with the payer 12/3 (case 06847813). No size or visit yet. A different patient from the other C.W. at Good Sam (AJ 12/3).<br>_12/3:_ Logged as pending from the S+N Chatter notice AJ sent 12/3. |
 
 </details>
 
@@ -40,5 +39,14 @@
 | Patient | Graft · next visit | Apps | Notes |
 | :-- | :-- | :-- | :-- |
 | **M.S.** | GRAFIX · Dr.&nbsp;Francis |   | Pending (AJ 12/3): GRAFIX with Dr. Elizabeth Francis at the Advocate Sherman Wound Care Center, Blue Cross Community Health Plan. Prior auth pending; S+N followed up with the payer 12/3 (case 06848214). No size or visit yet. Not the M.S. at NWSFA.<br>_12/3:_ Logged as pending from the S+N Chatter notice AJ sent 12/3. |
+
+</details>
+
+<a name="advocate-podiatry"></a>
+<details open><summary><b>Advocate Podiatry</b> · 1</summary>
+
+| Patient | Graft · next visit | Apps | Notes |
+| :-- | :-- | :-- | :-- |
+| **C.W.** | GRAFIX · Dr.&nbsp;Ayesh |   | Pending (AJ 12/3): GRAFIX with Dr. Ayesh at Advocate Podiatry, BCBS Illinois. Advocate Podiatry is its own account, separate from Good Sam (AJ 12/3; also called the Good Sam Wellness Center). Prior auth pending; S+N followed up with the payer 12/3 (case 06847813). No size or visit yet. A different patient from the C.W. at Good Sam (Dr. Malik's OR case).<br>_12/3:_ AJ 12/3: moved from Good Sam to Advocate Podiatry, its own account. |
 
 </details>
