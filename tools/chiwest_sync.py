@@ -143,17 +143,22 @@ def stock_users(stock, patients, today=None):
     next week's grafts (AJ 11/6: never a fraction of a graft)."""
     t = dt.date.fromisoformat(str(today or dt.date.today().isoformat())[:10])
     ws = t - dt.timedelta(days=t.weekday())
-    shelf = {'alexian': 'Alexian Brothers Wound Center', 'goodsamwcc': 'Advocate Good Samaritan Hospital'}
+    shelf = {'alexian': 'Alexian Brothers Wound Center', 'goodsamwcc': 'Advocate Good Samaritan Hospital',
+             'stjoeelgin': 'Saint Joseph Hospital - Elgin'}
+    clinic = ('goodsamwcc', 'stjoeelgin')   # typed-count clinic shelves: next week's visits are checked against the shelf (AJ 12/4)
     fam = lambda p: ('OASIS Ultra' if re.search(r'ultra', p, re.I) else 'OASIS Burn' if re.search(r'burn', p, re.I) else
                      'OASIS Wound' if re.search(r'oasis', p, re.I) else 'Grafix' if re.search(r'grafix', p, re.I) else '')
     def parts(p):
         prod, out = fam(p.get('product') or ''), []
         for chunk in re.split(r'\s*\+\s*|,\s*|\band\b', str(p.get('size') or '')):
+            lead = re.match(r'\s*(\d+)\s*x\s+(?=\d+(?:\.\d+)?\s*x|\d+\s*mm)', chunk, re.I)   # "2x 5x5" = two 5x5, not a 2x5
+            if lead:
+                chunk = chunk[lead.end():]
             m = re.search(r'(\d+(?:\.\d+)?\s*x\s*\d+(?:\.\d+)?|\d+\s*mm)', chunk, re.I)
             if not m:
                 continue
             q = re.search(r'\((?:x\s*)?(\d+)(?:\s*sheets?)?\)|\b(\d+)x\s*(?=\d+\s*x)|^\s*\((\d+)\)', chunk, re.I)
-            n = next((int(g) for g in (q.groups() if q else ()) if g), 1)
+            n = int(lead.group(1)) if lead else next((int(g) for g in (q.groups() if q else ()) if g), 1)
             f = fam(chunk) or prod
             out.append((f, re.sub(r'\s+', '', m.group(1).lower()), n))
         return out
@@ -165,6 +170,7 @@ def stock_users(stock, patients, today=None):
         for s in loc.get('sizes', []):
             sz = re.sub(r'\s+', '', str(s.get('size') or '').lower())
             users, weeks, who = [], [0] * 5, [[] for _ in range(5)]
+            need, need_who = 0, []
             for p in ppl:
                 for f, size, n in parts(p):
                     if f == s.get('product') and (sz == size or sz.startswith(size)):
@@ -174,6 +180,13 @@ def stock_users(stock, patients, today=None):
                             d = dt.date.fromisoformat(str(p.get('next'))[:10])
                         except ValueError:
                             continue
+                        if p.get('status') in ('active', 'approved'):   # a booked visit next week needs stock (AJ 12/4)
+                            dn = d
+                            while dn < t:
+                                dn += dt.timedelta(days=step)
+                            if (dn - ws).days // 7 == 1:
+                                need += n
+                                need_who.append(f"{p.get('ini')}" + (f" x{n}" if n > 1 else ''))
                         if p.get('status') != 'active':
                             continue
                         while d < t:
@@ -185,9 +198,45 @@ def stock_users(stock, patients, today=None):
             s['users'] = users
             s['useWeeks'] = weeks
             s['useWho'] = who
-            if s.get('usePerWeek') in (None, '') and loc.get('key') == 'goodsamwcc':
+            if s.get('usePerWeek') in (None, '') and loc.get('key') in clinic:
                 s['usePerWeek'] = weeks[1]
                 s['patients'] = sum(1 for u in users if u['status'] == 'active')
+            # AJ 12/4: "if we don't have stock for a patient the following week then notify me". Shelf stock is never
+            # assigned to a patient: the whole shelf count of a size (an order counts from the day after it is placed)
+            # against every booked visit on that size next week.
+            if loc.get('key') in clinic and need and str(s.get('product') or '').startswith('Grafix'):
+                have = int(s.get('onHand') or 0) + incoming_of(s)
+                if need > have:
+                    nw = ws + dt.timedelta(days=7)
+                    loc.setdefault('alerts', []).append({'level': 'bad', 'title': f"{s.get('product')} {s.get('size')}: short next week",
+                        'text': f"Week of {nw.month}/{nw.day}: {need} needed ({', '.join(need_who)}), {have} on the shelf. Order {need - have}."})
+                    print(f"SHORT NEXT WEEK {loc.get('name')}: {s.get('product')} {s.get('size')} week of {nw.month}/{nw.day}: "
+                          f"{need} needed ({', '.join(need_who)}), {have} on the shelf or ordered -> tell AJ")
+        if loc.get('key') in clinic:   # a size a patient is booked for next week that the shelf does not list at all
+            listed = {re.sub(r'\s+', '', str(s.get('size') or '').lower()) for s in loc.get('sizes', []) if str(s.get('product') or '').startswith('Grafix')}
+            miss = {}
+            for p in ppl:
+                if p.get('status') not in ('active', 'approved'):
+                    continue
+                try:
+                    d = dt.date.fromisoformat(str(p.get('next'))[:10])
+                except ValueError:
+                    continue
+                step = 14 if re.search(r'2 weeks|biweekly', str(p.get('freq') or ''), re.I) else 7
+                while d < t:
+                    d += dt.timedelta(days=step)
+                if (d - ws).days // 7 != 1:
+                    continue
+                for f, size, n in parts(p):
+                    if f == 'Grafix' and not any(z == size or z.startswith(size) for z in listed):
+                        miss.setdefault(size, []).append((p.get('ini'), n))
+            nw = ws + dt.timedelta(days=7)
+            for size, L in miss.items():
+                need = sum(n for _, n in L)
+                who = ', '.join(f"{i}" + (f" x{n}" if n > 1 else '') for i, n in L)
+                loc.setdefault('alerts', []).append({'level': 'bad', 'title': f"Grafix {size}: short next week",
+                    'text': f"Week of {nw.month}/{nw.day}: {need} needed ({who}), none on the shelf. Order {need}."})
+                print(f"SHORT NEXT WEEK {loc.get('name')}: Grafix {size} week of {nw.month}/{nw.day}: {need} needed ({who}), none on the shelf -> tell AJ")
     return stock
 
 

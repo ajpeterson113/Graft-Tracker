@@ -595,6 +595,23 @@ def parse_stock(wb_v, items, today):
                      'counted': None, 'about': 'Wound care center shelf. Bought on Good Sam POs, so it counts as a sale when it ships; the forecast takes '
                      'out the visits this stock will cover so nothing is counted twice.', 'summary': '', 'note': '',
                      'alerts': [], 'sizes': sizes, 'users': [], 'boxes': [], 'units': [], 'usedUnits': []})
+    # St. Joe Elgin clinic shelf (AJ 12/4): the Elgin rows of the same Projections stock table. Orders are registered
+    # here as shelf stock, never assigned to a patient; tools/chiwest_sync.py alerts when next week's visits are short.
+    el_items = [i for i in items if i['acct'] == 'Saint Joseph Hospital - Elgin' and i['g'] in ('wcc', 'oasis')]
+    if el_items:
+        sizes = []
+        for i in el_items:
+            if i['g'] == 'wcc':
+                sizes.append({'product': i['product'], 'size': i['size'], 'onHand': i['inStock'], 'usePerWeek': None,
+                              'covers': i['unitsUp'], 'status': '', 'note': i['note'], 'po': i['po']})
+            else:
+                sizes.append({'product': i['product'], 'size': i['size'], 'onHand': i['onHand'], 'usePerWeek': i['usePerWeek'],
+                              'perBox': i['perBox'], 'status': ('Order ' + str(int(i['boxesUp'])) + ' box (upside)') if i['boxesUp'] else '',
+                              'note': i['note']})
+        locs.append({'key': 'stjoeelgin', 'name': 'St. Joe Elgin', 'acct': 'Saint Joseph Hospital - Elgin', 'kind': 'Clinic stock',
+                     'counted': None, 'about': 'Clinic shelf. Bought on St. Joseph Elgin sale orders; an order counts on the shelf the day '
+                     'after it is placed. Stock is not assigned to a patient.', 'summary': '', 'note': '',
+                     'alerts': [], 'sizes': sizes, 'users': [], 'boxes': [], 'units': [], 'usedUnits': []})
     # OR shelves
     for sheet, key, name, acct, kind in [
         ('St Alexius Stock', 'stalexius', 'St. Alexius OR', 'Ascension Saint Alexius', 'Bill & replace'),
