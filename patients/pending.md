@@ -2,13 +2,13 @@
 
 # Pending
 
-**BIOT Chicago West** · 139 patients · updated Fri 12/4, 1:45 PM CT
+**BIOT Chicago West** · 139 patients · updated Fri 12/4, 1:47 PM CT
 
 | [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;40](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | <ins>**👥&nbsp;Patients**</ins> | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 
 
-| [👥&nbsp;All&nbsp;patients&nbsp;·&nbsp;139](../Patients.md) | [📅&nbsp;This&nbsp;week](../patients/week.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;22](../patients/todo.md) |
+| [👥&nbsp;All&nbsp;patients&nbsp;·&nbsp;139](../Patients.md) | [📅&nbsp;This&nbsp;week](../patients/week.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;13](../patients/todo.md) |
 |:-:|:-:|:-:|
 
 [Grafting 34](../patients/grafting.md) · [Potential New Start 3](../patients/potential-new-start.md) · **Pending 4** · [Potential IVR 0](../patients/potential-ivr.md) · [On hold 14](../patients/on-hold.md) · [OR 45](../patients/or.md) · [Done 32](../patients/done.md) · [Denied 7](../patients/denied.md)
@@ -29,7 +29,7 @@
 
 | Patient | Graft · next visit | Apps | Notes |
 | :-- | :-- | :-- | :-- |
-| **M.S.** | GRAFIX · Dr.&nbsp;Goldkind |   | Pending (AJ 12/3): new IVR received 12/3 for GRAFIX with Dr. Goldkind at NWSFA, Cigna (S+N case 06860804, clinicals received). No size or visit yet. Not the M.S. at Advocate Sherman.<br>_12/3:_ Logged as pending from the S+N Chatter notice AJ sent 12/3. |
+| **M.S.** | GRAFIX · Dr.&nbsp;Goldkind<br>**Next&nbsp;Tue&nbsp;12/8&nbsp;9:30&nbsp;AM · Hoffman&nbsp;Estates** |   | NWSFA schedule wk of 12/7 (AJ 12/4): Tue 12/8 9:30 AM Dr. G (HE); the list says the IVR with A1C was sent. Still pending, no size yet. Pending (AJ 12/3): new IVR received 12/3 for GRAFIX with Dr. Goldkind at NWSFA, Cigna (S+N case 06860804, clinicals received). Not the M.S. at Advocate Sherman.<br>_12/3:_ Logged as pending from the S+N Chatter notice AJ sent 12/3. |
 
 </details>
 
