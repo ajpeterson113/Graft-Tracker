@@ -2,9 +2,9 @@
 
 # Stock
 
-**BIOT Chicago West** · P12 · day 4 of 24 · updated Thu 12/3, 7:22 PM CT
+**BIOT Chicago West** · P12 · day 4 of 24 · updated Thu 12/3, 9:24 PM CT
 
-| [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;35](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | <ins>**📦&nbsp;Stock**</ins> | [👥&nbsp;Patients](../Patients.md) | [🎯&nbsp;Targets](../Prospects.md) |
+| [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;38](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | <ins>**📦&nbsp;Stock**</ins> | [👥&nbsp;Patients](../Patients.md) | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 
 
@@ -26,7 +26,7 @@
 | Size | On hand | Status | Use and dates |
 | :-- | --: | :-- | :-- |
 | **16mm**<br>Grafix | **8**<br>target&nbsp;5⁠–⁠15 | 🟢 OK | 7/wk · 1.1 wks left · out week of 12/7 · next exp 4/22/28<br><sub>12/2 shelf count (AJ's photos): 8 on the shelf, all from the restock delivered 12/1 (LYA-260373 x4, LYA-260377 x1, LYA-260380 x3, exp 4/22/28).</sub> |
-| **1.5x2**<br>Grafix | **9**<br>target&nbsp;5⁠–⁠10 | 🟢 OK | 2/wk · 4.5 wks left · out week of 12/28 · next exp 1/13/28<br><sub>12/2 shelf count (AJ's photos): 9 on the shelf; 7 came in with the 12/1 restock (LYA-260214 x5, LYA-260222 x2, exp 3/3/28).</sub> |
+| **1.5x2**<br>Grafix | **9**<br>target&nbsp;5⁠–⁠10 | 🟢 OK | 1/wk · 9.0 wks left · out week of 2/1 · next exp 1/13/28<br><sub>12/2 shelf count (AJ's photos): 9 on the shelf; 7 came in with the 12/1 restock (LYA-260214 x5, LYA-260222 x2, exp 3/3/28).</sub> |
 | **2x3**<br>Grafix | **10**<br>target&nbsp;5⁠–⁠10 | 🟢 OK | 1/wk · 10.0 wks left · out week of 2/8 · next exp 11/3/27<br><sub>12/2 shelf count (AJ's photos): 10 on the shelf; 5 came in with the 12/1 restock (LYA-260121 x4, LYA-260123 x1, exp 1/13/28).</sub> |
 | **3x3**<br>Grafix | **7**<br>target&nbsp;5⁠–⁠10 | 🟢 OK | 1/wk · 7.0 wks left · out week of 1/18 · next exp 5/2/27 |
 | **3x4**<br>Grafix | **6**<br>target&nbsp;5⁠–⁠10 | 🔴 1 expire before use | 1/wk · 6.0 wks left · out week of 1/11 · next exp 12/18/26<br><sub>12/2 shelf count (AJ's photos): 6 on the shelf; 3 came in with the 12/1 restock (LYA-250726, exp 8/12/27).</sub> |
@@ -41,46 +41,46 @@
 
 | Product | Size | Lot / SN | Expiry | Est. use | Status | Flag |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| Grafix | 1.5x2 | LYA-260159\_15019 | 1/13/28 | 12/6 | On shelf |   |
-| Grafix | 1.5x2 | LYA-260159\_15018 | 1/13/28 | 12/10 | On shelf |   |
-| Grafix | 1.5x2 | LYA-260214\_15002 | 3/3/28 | 12/13 | On shelf |   |
-| Grafix | 1.5x2 | LYA-260214\_15007 | 3/3/28 | 12/17 | On shelf |   |
-| Grafix | 1.5x2 | LYA-260214\_15008 | 3/3/28 | 12/20 | On shelf |   |
-| Grafix | 1.5x2 | LYA-260214\_15009 | 3/3/28 | 12/24 | On shelf |   |
-| Grafix | 1.5x2 | LYA-260214\_15010 | 3/3/28 | 12/27 | On shelf |   |
-| Grafix | 1.5x2 | LYA-260222\_15004 | 3/3/28 | 12/31 | On shelf |   |
-| Grafix | 1.5x2 | LYA-260222\_15005 | 3/3/28 | 1/3 | On shelf |   |
-| Grafix | 16mm | LYA-260373\_16011 | 4/22/28 | 12/4 | On shelf |   |
-| Grafix | 16mm | LYA-260373\_16013 | 4/22/28 | 12/5 | On shelf |   |
-| Grafix | 16mm | LYA-260373\_16014 | 4/22/28 | 12/6 | On shelf |   |
-| Grafix | 16mm | LYA-260373\_16015 | 4/22/28 | 12/7 | On shelf |   |
-| Grafix | 16mm | LYA-260377\_16011 | 4/22/28 | 12/8 | On shelf |   |
-| Grafix | 16mm | LYA-260380\_16001 | 4/22/28 | 12/9 | On shelf |   |
-| Grafix | 16mm | LYA-260380\_16002 | 4/22/28 | 12/10 | On shelf |   |
-| Grafix | 16mm | LYA-260380\_16003 | 4/22/28 | 12/11 | On shelf |   |
-| Grafix | 2x3 | LYA-250868\_23006 | 11/3/27 | 12/10 | On shelf |   |
-| Grafix | 2x3 | LYA-250868\_23005 | 11/3/27 | 12/17 | On shelf |   |
-| Grafix | 2x3 | LYA-250866\_23007 | 11/3/27 | 12/24 | On shelf |   |
-| Grafix | 2x3 | LYA-250866\_23008 | 11/3/27 | 12/31 | On shelf |   |
-| Grafix | 2x3 | LYA-250866\_23002 | 11/3/27 | 1/7 | On shelf |   |
-| Grafix | 2x3 | LYA-260123\_23013 | 1/13/28 | 1/14 | On shelf |   |
-| Grafix | 2x3 | LYA-260121\_23006 | 1/13/28 | 1/21 | On shelf |   |
-| Grafix | 2x3 | LYA-260121\_23008 | 1/13/28 | 1/28 | On shelf |   |
-| Grafix | 2x3 | LYA-260121\_23009 | 1/13/28 | 2/4 | On shelf |   |
-| Grafix | 2x3 | LYA-260121\_23012 | 1/13/28 | 2/11 | On shelf |   |
-| Grafix | 3x3 | LYA-250533\_33004 | 5/2/27 | 12/10 | On shelf |   |
-| Grafix | 3x3 | LYA-250742\_33003 | 8/12/27 | 12/17 | On shelf |   |
-| Grafix | 3x3 | LYA-260073\_33009 | 11/25/27 | 12/24 | On shelf |   |
-| Grafix | 3x3 | LYA-260073\_33010 | 11/25/27 | 12/31 | On shelf |   |
-| Grafix | 3x3 | LYA-260074\_33003 | 11/25/27 | 1/7 | On shelf |   |
-| Grafix | 3x3 | LYA-260074\_33004 | 11/25/27 | 1/14 | On shelf |   |
-| Grafix | 3x3 | LYA-260074\_33005 | 11/25/27 | 1/21 | On shelf |   |
-| Grafix | 3x4 | LYA-250012\_34013 | 12/18/26 | 12/10 | On shelf |   |
-| Grafix | 3x4 | LYA-250008\_34013 | 12/18/26 | 12/17 | On shelf |   |
-| Grafix | 3x4 | LYA-250008\_34002 | 12/18/26 | 12/24 | On shelf | 🔴 Expires before use |
-| Grafix | 3x4 | LYA-250726\_34001 | 8/12/27 | 12/31 | On shelf |   |
-| Grafix | 3x4 | LYA-250726\_34002 | 8/12/27 | 1/7 | On shelf |   |
-| Grafix | 3x4 | LYA-250726\_34003 | 8/12/27 | 1/14 | On shelf |   |
+| Grafix | 1.5x2 | LYA-260159\_15019 | 1/13/28 | 12/11 | On shelf |   |
+| Grafix | 1.5x2 | LYA-260159\_15018 | 1/13/28 | 12/18 | On shelf |   |
+| Grafix | 1.5x2 | LYA-260214\_15002 | 3/3/28 | 12/25 | On shelf |   |
+| Grafix | 1.5x2 | LYA-260214\_15007 | 3/3/28 | 1/1 | On shelf |   |
+| Grafix | 1.5x2 | LYA-260214\_15008 | 3/3/28 | 1/8 | On shelf |   |
+| Grafix | 1.5x2 | LYA-260214\_15009 | 3/3/28 | 1/15 | On shelf |   |
+| Grafix | 1.5x2 | LYA-260214\_15010 | 3/3/28 | 1/22 | On shelf |   |
+| Grafix | 1.5x2 | LYA-260222\_15004 | 3/3/28 | 1/29 | On shelf |   |
+| Grafix | 1.5x2 | LYA-260222\_15005 | 3/3/28 | 2/5 | On shelf |   |
+| Grafix | 16mm | LYA-260373\_16011 | 4/22/28 | 12/5 | On shelf |   |
+| Grafix | 16mm | LYA-260373\_16013 | 4/22/28 | 12/6 | On shelf |   |
+| Grafix | 16mm | LYA-260373\_16014 | 4/22/28 | 12/7 | On shelf |   |
+| Grafix | 16mm | LYA-260373\_16015 | 4/22/28 | 12/8 | On shelf |   |
+| Grafix | 16mm | LYA-260377\_16011 | 4/22/28 | 12/9 | On shelf |   |
+| Grafix | 16mm | LYA-260380\_16001 | 4/22/28 | 12/10 | On shelf |   |
+| Grafix | 16mm | LYA-260380\_16002 | 4/22/28 | 12/11 | On shelf |   |
+| Grafix | 16mm | LYA-260380\_16003 | 4/22/28 | 12/12 | On shelf |   |
+| Grafix | 2x3 | LYA-250868\_23006 | 11/3/27 | 12/11 | On shelf |   |
+| Grafix | 2x3 | LYA-250868\_23005 | 11/3/27 | 12/18 | On shelf |   |
+| Grafix | 2x3 | LYA-250866\_23007 | 11/3/27 | 12/25 | On shelf |   |
+| Grafix | 2x3 | LYA-250866\_23008 | 11/3/27 | 1/1 | On shelf |   |
+| Grafix | 2x3 | LYA-250866\_23002 | 11/3/27 | 1/8 | On shelf |   |
+| Grafix | 2x3 | LYA-260123\_23013 | 1/13/28 | 1/15 | On shelf |   |
+| Grafix | 2x3 | LYA-260121\_23006 | 1/13/28 | 1/22 | On shelf |   |
+| Grafix | 2x3 | LYA-260121\_23008 | 1/13/28 | 1/29 | On shelf |   |
+| Grafix | 2x3 | LYA-260121\_23009 | 1/13/28 | 2/5 | On shelf |   |
+| Grafix | 2x3 | LYA-260121\_23012 | 1/13/28 | 2/12 | On shelf |   |
+| Grafix | 3x3 | LYA-250533\_33004 | 5/2/27 | 12/11 | On shelf |   |
+| Grafix | 3x3 | LYA-250742\_33003 | 8/12/27 | 12/18 | On shelf |   |
+| Grafix | 3x3 | LYA-260073\_33009 | 11/25/27 | 12/25 | On shelf |   |
+| Grafix | 3x3 | LYA-260073\_33010 | 11/25/27 | 1/1 | On shelf |   |
+| Grafix | 3x3 | LYA-260074\_33003 | 11/25/27 | 1/8 | On shelf |   |
+| Grafix | 3x3 | LYA-260074\_33004 | 11/25/27 | 1/15 | On shelf |   |
+| Grafix | 3x3 | LYA-260074\_33005 | 11/25/27 | 1/22 | On shelf |   |
+| Grafix | 3x4 | LYA-250012\_34013 | 12/18/26 | 12/11 | On shelf |   |
+| Grafix | 3x4 | LYA-250008\_34013 | 12/18/26 | 12/18 | On shelf |   |
+| Grafix | 3x4 | LYA-250008\_34002 | 12/18/26 | 12/25 | On shelf | 🔴 Expires before use |
+| Grafix | 3x4 | LYA-250726\_34001 | 8/12/27 | 1/1 | On shelf |   |
+| Grafix | 3x4 | LYA-250726\_34002 | 8/12/27 | 1/8 | On shelf |   |
+| Grafix | 3x4 | LYA-250726\_34003 | 8/12/27 | 1/15 | On shelf |   |
 | Grafix | 5x5 | LYA-250866\_55015 | 11/3/27 |   | On shelf |   |
 | Grafix | 5x5 | LYA-250866\_55002 | 11/3/27 |   | On shelf |   |
 | Grafix | 5x5 | LYA-250866\_55001 | 11/3/27 |   | On shelf |   |
@@ -108,15 +108,15 @@
 
 </details>
 
-<details><summary><b>Patients using this shelf</b> · 19 active</summary>
+<details><summary><b>Patients using this shelf</b> · 18 active</summary>
 
 | Pt | Surgeon | Graft | Status | Use / wk | Note |
 | :-- | :-- | :-- | :-- | :-- | :-- |
 | **T.T.** | Lucas | Grafix 16mm | Done | — | Healed Tue 10/27 (not grafted): done after 7 applications (A7 10/6) |
 | **D.G.** | Lucas | Grafix 16mm | Done | — | Done (AJ, Chi West 11/17: healed, not grafted Tue 11/17). A4 Tue 11/10 9:00 AM, 16mm LYA-260256\_16009 (AJ: most likely last graft, almost healed). Held 10/13-11/3; still on 16mm weekly |
-| **J.L.** | Lucas | Grafix 16mm | Active | 1 | A2 on the right foot Tue 11/24 9:40 AM, 16mm LYA-260309\_16009 (case sheet jl-1124). A1 on the right foot Tue 11/17 9:40 AM, 16mm LYA-260294\_16020 (case sheet jl-1117; AJ set A#1). Left foot: Not grafted Tue 11/10 (insurance: rerunning for Grafix for the right wound). A5 Tue 10/27 LYA-260221\_16003. A4 Tue 10/20 LYA-260146\_16007 (case sheet 10/27). A3 10/13 LYA-260174\_16008 |
+| **J.L.** | Lucas | Grafix 16mm | Active | 1 | AJ 12/3: application numbers carry on across both feet, one per PO: 11/17 is A6 and 11/24 is A7 (7 done, Alexian cap 8). \| A7 (second on the right foot) Tue 11/24 9:40 AM, 16mm LYA-260309\_16009 (case sheet jl-1124). A6 (first on the right foot) Tue 11/17 9:40 AM, 16mm LYA-260294\_16020 (case sheet jl-1117). Left foot: Not grafted Tue 11/10 (insurance: rerunning for Grafix for the right wound). A5 Tue 10/27 LYA-260221\_16003. A4 Tue 10/20 LYA-260146\_16007 (case sheet 10/27). A3 10/13 LYA-260174\_16008 |
 | **A.N.** | Joshi | Grafix 16mm | Done | — | Held 10/13 (wound very small) and 10/20 (not grafted): done after 4 applications |
-| **M.L.** | Joshi | Grafix 16mm | Done | — | Done (AJ, Chi West 11/17): A8 Tue 11/17 1:00 PM, 16mm LYA-260294\_16019 (case sheet ml-1117), the last under the Alexian cap of 8. A7 Tue 11/10 1:00 PM, 16mm LYA-260256\_16010 (case sheet ml-1110). A6 Tue 11/3 LYA-260221\_16006 (case sheet in the Patients app 11/3, filed 11/4). A5 Tue 10/27 LYA-260221\_16001 (case sheet 10/27). A4 Tue 10/20 LYA-260146\_16005 (case sheet 10/27). A3 10/13 LYA-260174\_16007 (filed 10/14) |
+| **M.L.** | Joshi | Grafix 16mm | Done | — | Held Tue 11/24 and not grafted since (AJ 12/3). Done (AJ, Chi West 11/17): A8 Tue 11/17 1:00 PM, 16mm LYA-260294\_16019 (case sheet ml-1117), the last under the Alexian cap of 8. A7 Tue 11/10 1:00 PM, 16mm LYA-260256\_16010 (case sheet ml-1110). A6 Tue 11/3 LYA-260221\_16006 (case sheet in the Patients app 11/3, filed 11/4). A5 Tue 10/27 LYA-260221\_16001 (case sheet 10/27). A4 Tue 10/20 LYA-260146\_16005 (case sheet 10/27). A3 10/13 LYA-260174\_16007 (filed 10/14) |
 | **A.P.** | Hussain | Grafix 16mm | Done | — | Done: A8 Thu 11/5 LYA-260221\_16005 (the last one under the cap of 8; marked Done in Chi West 11/5). A7 Wed 10/28 LYA-260221\_16015 (case sheet in the Patients app 10/28; Dr. Joshi on the sheet). A6 Wed 10/21 LYA-260159\_16003. A5 10/14 LYA-260146\_16008 (filed 10/14) |
 | **D.C.** | Adelstein | Grafix 16mm | Done | — | Done for now (AJ 11/2): off the Thu 11/5 schedule. Held 10/29, 10/15 (wound got larger, vascular consult) and 10/8 · down to 16mm as of 9/24 |
 | **V.D.** | Ramani | Grafix 16mm | Done | — | Done 10/9 after 6 applications |
@@ -128,29 +128,29 @@
 | **D.V.** | Hussain | OASIS Wound 3x7 | Active | 4 | A7 Wed 12/2 1:45 PM: 3 sheets OASIS Wound 3x7 LB1754906 + 1 sheet 3x3.5 LB1741499 (sticker photo, Chi West 12/2). Was: A6 Wed 11/11 1:45 PM: 4 sheets OASIS Wound 3x7 from the WCC shelf (Grafted in Chi West; no PO, box lot not given). A2 10/14: 4 sheets (A1 10/7: 3). 4 a visit, weekly |
 | **J.B.** | Adelstein | OASIS Burn 3x7 | Done | — | Done for now (AJ 11/2). A3 10/8 from the shelf (Burn 3x7); no-show Thu 10/15 (Caroline covered); not grafted 10/22 or 10/29 |
 | **B.P.** | Joshi | OASIS Burn 3x7 | Active | 1 | Back on the schedule (AJ 11/30): A9 Mon 11/30 1:30 PM, OASIS Burn 3x3.5 lot LB1732662 from the shelf box, no PO (past 8 with medical necessity through Holly). Next assumed Mon 12/7 1:00 PM (not confirmed with the office yet). \| Done (AJ, Chi West 11/23): A8 Mon 11/23 OASIS Burn 3x7 from the shelf box, no PO. A6 Mon 11/9 (Grafted in Chi West; Burn 3x7 from the shelf box, no PO). Moved down to Burn 3x7 at A3 10/19 (never back up); A1 10/5 and A2 10/12 were Burn 5x7 meshed from the shelf. The only Burn 3x7 patient now (J.B. done for now 11/2) |
-| **J.B.** | Adelstein | Grafix 2x3 | On hold | — | On hold (AJ, Chi West 12/3): not grafted Thu 12/3, infection \| A3 Wed 11/25, 1.5x2 LYA-260159\_15010 with Dr. Hussain (case sheet jb-1125, sent 12/1). Still listed on 2x3. A2 Thu 11/5 8:00 AM, 2x3 LYA-250516\_23004 (case sheet in Chi West 11/5). Started: A1 Thu 10/29 8:00 AM, 2x3 LYA-250516\_23003 from the WCC shelf (case sheet in the Patients app; PO 660040000286395). Weekly. Not the OASIS Burn J.B. |
+| **J.B.** | Adelstein | Grafix 2x3 | On hold | — | On hold (AJ, Chi West 12/3): not grafted Thu 12/3, infection \| A4 Wed 11/25, 1.5x2 LYA-260159\_15010 with Dr. Hussain (case sheet jb-1125, sent 12/1). A3 Thu 11/19, 2x3 LYA-250625\_23013 (case sheet jb-1119, sent 12/3). Still listed on 2x3. A2 Thu 11/5 8:00 AM, 2x3 LYA-250516\_23004 (case sheet in Chi West 11/5). Started: A1 Thu 10/29 8:00 AM, 2x3 LYA-250516\_23003 from the WCC shelf (case sheet in the Patients app; PO 660040000286395). Weekly. Not the OASIS Burn J.B. |
 | **D.K.** | Lucas | Grafix 16mm | Active | 1 | A6 Tue 12/1 12:05 PM, 16mm LYA-260346\_16009 (case sheet dk-1201). A5 Tue 11/24 11:40 AM, 16mm LYA-260309\_16008 (case sheet dk-1124). A4 Tue 11/17 11:40 AM with Dr. Lucas, 16mm LYA-260294\_16018 (case sheet dk-1117). A3 Thu 11/5, 16mm LYA-260221\_16004. Not grafted Thu 11/12 (holding; switching to Dr. Lucas, AJ 11/12). Next Tue 11/17 11:40 AM. A2 Thu 10/29 1:15 PM, 16mm LYA-260220\_16005 from the WCC shelf (case sheet in the Patients app; PO to come). A1 Thu 10/22 1:15 PM, 16mm LYA-260221\_16012. Weekly |
 | **D.S.** | Joshi | Grafix 3x4 | Active | 1 | A7 Tue 12/1 9:15 AM, 3x4 LYA-250008\_34012 (case sheet ds-1201). A6 Tue 11/24 9:15 AM, 3x4 LYA-250012\_34012 (case sheet ds-1124, in 12/2). A5 Tue 11/17 9:15 AM, 3x4 LYA-250008\_34005 (case sheet ds-1117). A4 Tue 11/10 9:15 AM, 3x4 LYA-250008\_34004 (size changed to 3x4 by AJ in Chi West 11/10). A2 Tue 10/27 LYA-250866\_55013. A1 Tue 10/20 9:15 AM, 5x5 LYA-250866\_55009 |
 | **C.P.** | Joshi | Grafix 1.5x2 | Active | 1 | A5 Mon 11/30 1:15 PM, 1.5x2 LYA-260159\_15020 from the WCC shelf (case sheet cp-1130; Caroline covered). A4 Mon 11/16 1.5x2 per PO 660040000287797 (Caroline covered), LYA-250733\_15011 from the WCC shelf (AJ's case sheet photo 11/24; case sheet cp-1116). A3 Mon 11/9 1:15 PM, 1.5x2 LYA-250668\_15009 from the WCC shelf (AJ's case sheet photo in Chi West 11/9). A2 Mon 11/2 1:15 PM, 1.5x2 LYA-260068\_15005 from the WCC shelf (case sheet in the app 11/2). A1 Mon 10/26 LYA-260068\_15002. Weekly |
 | **D.L.** | Joshi | OASIS Burn | Approved | — | Approved 10/20; not grafted Tue 10/20 (out-of-pocket too high, office checking); next Tue 10/27 10:15 AM (verify with the office). OASIS suggested |
 | **E.N.** | Turayhi | OASIS Wound 3x3.5 | Active | 1 | A2 Wed 11/11 9:15 AM: OASIS Wound 3x3.5 lot LB1741499 (sticker in Chi West 11/11). Started: A1 Wed 11/4 9:15 AM (Patients app). Weekly; next Wed 11/18 9:15 AM (assumed weekly) |
-| **V.T.** | Halihan | Grafix 1.5x2 | Active | 1 | A1 Thu 11/12 1:50 PM, 1.5x2 LYA-260108\_15004 from the shelf (new start; AJ set Active and size 1.5x2 in Chi West 11/12). Weekly; next assumed Thu 11/19 (not confirmed with the office yet). |
+| **V.T.** | Halihan | Grafix 1.5x2 | Done | — | Done (AJ, Chi West 12/3: healed). A2 Thu 11/19, 16mm LYA-260294\_16017 (case sheet vt-1119, sent 12/3). A1 Thu 11/12 1:50 PM, 1.5x2 LYA-260108\_15004 from the shelf (new start; AJ set Active and size 1.5x2 in Chi West 11/12). Weekly; next assumed Thu 11/19 (not confirmed with the office yet). |
 | **G.M.** | Goldkind | OASIS Wound 3x3.5 | Approved | — | PA approved 10/27/26–2/15/27 (BCBS Illinois): OASIS Wound 3x3.5, one a visit, weekly once booked; no visit booked yet. (New 10/20) |
 | **G.H.** | Lucas | Grafix 16mm | Active | 1 | A4 Fri 11/27, 16mm LYA-260344\_16010 from the WCC shelf (case sheet gh-1127, sent 12/1). A3 Fri 11/20 12:40 PM, 16mm LYA-260256\_16012 from the WCC shelf (case sheet gh-1120). A2 Fri 11/13 12:40 PM, 16mm LYA-260294\_16021 from the WCC shelf (case sheet gh-1113). A1 Fri 11/6 12:40 PM, 16mm LYA-260256\_16008 from the WCC shelf (case sheet in Chi West 11/6). Weekly 16mm |
-| **C.B.** | Goldkind | Grafix 2x3 | Active | 1 | A4 Mon 11/30 1:45 PM, 16mm LYA-260344\_16011 (case sheet cb-1130; Caroline covered; patient size still 2x3 in the Patients app). A3 Mon 11/23 2:00 PM, 16mm LYA-260306\_16030 (case sheet cb-1123; patient size still 2x3 in the Patients app). A1 Mon 11/9 2:15 PM, 2x3 LYA-250558\_23005 from the WCC shelf (case sheet in Chi West 11/9). Weekly 2x3; next Mon 11/16 (not confirmed with the office yet) |
+| **C.B.** | Goldkind | Grafix 2x3 | Active | 1 | A4 Mon 11/30 1:45 PM, 16mm LYA-260344\_16011 (case sheet cb-1130; Caroline covered; patient size still 2x3 in the Patients app). A3 Mon 11/23 2:00 PM, 16mm LYA-260306\_16030 (case sheet cb-1123; patient size still 2x3 in the Patients app). A2 Mon 11/16, 1.5x2 LYA-260108\_15005 (case sheet cb-1116, sent 12/3). A1 Mon 11/9 2:15 PM, 2x3 LYA-250558\_23005 from the WCC shelf (case sheet in Chi West 11/9). Weekly 2x3; next Mon 11/16 (not confirmed with the office yet) |
 | **E.J.** | Lucas | Grafix 16mm | Active | 1 | New start Fri 11/27 (AJ 11/27): A1 Grafix 16mm with Dr. Lucas (December tab, P12), covered by Ron Sangha; next Fri 12/4 1:40 PM. Alexian cap 8. |
 | **J.S.** | Joshi | Grafix 16mm | Active | 1 | A1 Wed 12/2 1:45 PM, 16mm (Grafted tap in Chi West 12/2; unit lot/SN to come, so the shelf list still counts it). Was: Approved new start (AJ 12/1): binder filled out; first visit Wed 12/2 1:45 PM |
 | **C.S.** | Lucas | Grafix 3x3 | Starting | 1 | Approved new start (AJ 12/1): binder filled out; first visit Fri 12/4 12:30 PM |
 | **S.M.** | Goldkind | Grafix 16mm | Starting | 1 | Approved new start (AJ 12/1): binder filled out; first visit Mon 12/7 1:30 PM |
 | **** |   | OASIS Boxes |   | — |   |
 | **Lot** | REF | Product Size | Sheets left | — | Flag |
-| **LB1741499** | 8213-1000-33 | OASIS Wound 3x3.5 | 3 | 424 |   |
-| **LB1732662** | 8213-3000-16 | OASIS Burn 3x3.5 | 2 | 487 |   |
+| **LB1741499** | 8213-1000-33 | OASIS Wound 3x3.5 | 3 | 423 |   |
+| **LB1732662** | 8213-3000-16 | OASIS Burn 3x3.5 | 2 | 486 |   |
 | **LB1732663** | 8213-3000-18 | OASIS Burn 3x7 | 0 | — |   |
-| **LB1639811** | 8213-3000-13 | OASIS Burn 5x7 meshed | 1 | 220 |   |
+| **LB1639811** | 8213-3000-13 | OASIS Burn 5x7 meshed | 1 | 219 |   |
 | **LB1754906** | 8213-1000-37 | OASIS Wound 3x7 | 0 | — |   |
 | **LB1745837** | 8213-1000-37 | OASIS Wound 3x7 | 0 | — |   |
-| **LB1704636** | 8213-3000-18 | OASIS Burn 3x7 | 2 | 258 |   |
+| **LB1704636** | 8213-3000-18 | OASIS Burn 3x7 | 2 | 257 |   |
 | **Shipped 10/29 (consignment)** | 8213-1000-37 | OASIS Wound 3x7 | 0 | — |   |
 
 </details>
@@ -170,12 +170,12 @@
 | LYA-250733\_15011 | Grafix 1.5x2 | Used Nov |
 | LYA-250668\_15009 | Grafix 1.5x2 | Used Nov |
 | LYA-260108\_15004 | Grafix 1.5x2 | Used Nov |
-| LYA-260108\_15005 | Grafix 1.5x2 | Not in 12/2 count |
-| LYA-260108\_15006 | Grafix 1.5x2 | Not in 12/2 count |
+| LYA-260108\_15005 | Grafix 1.5x2 | Used Dec |
+| LYA-260108\_15006 | Grafix 1.5x2 | Transferred out |
 | LYA-250516\_23003 | Grafix 2x3 | Used Oct |
 | LYA-250516\_23004 | Grafix 2x3 | Used Nov |
 | LYA-250625\_23005 | Grafix 2x3 | Used Dec |
-| LYA-250625\_23013 | Grafix 2x3 | Not in 12/2 count |
+| LYA-250625\_23013 | Grafix 2x3 | Used Dec |
 | LYA-250558\_23005 | Grafix 2x3 | Used Nov |
 | LYA-250742\_33004 | Grafix 3x3 | Used Dec |
 | LYA-250533\_33005 | Grafix 3x3 | Used Dec |
@@ -216,7 +216,7 @@
 | LYA-260159\_15003 | Grafix 1.5x2 | Used Dec |
 | LYA-260159\_15010 | Grafix 1.5x2 | Used Dec |
 | LYA-260159\_15020 | Grafix 1.5x2 | Used Dec |
-| LYA-260294\_16017 | Grafix 16mm | Not in 12/2 count |
+| LYA-260294\_16017 | Grafix 16mm | Used Dec |
 | LYA-260294\_16018 | Grafix 16mm | Used Dec |
 | LYA-260294\_16019 | Grafix 16mm | Used Dec |
 | LYA-260294\_16020 | Grafix 16mm | Used Dec |
