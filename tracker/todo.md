@@ -2,9 +2,9 @@
 
 # To do
 
-**BIOT Chicago West** · P12 · day 4 of 23 · updated Fri 12/4, 4:49 PM CT
+**BIOT Chicago West** · P12 · day 4 of 23 · updated Fri 12/4, 5:43 PM CT
 
-| [🏠&nbsp;Home](../README.md) | <ins>**✅&nbsp;To&nbsp;do&nbsp;·&nbsp;42**</ins> | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | [👥&nbsp;Patients](../Patients.md) | [🎯&nbsp;Targets](../Prospects.md) |
+| [🏠&nbsp;Home](../README.md) | <ins>**✅&nbsp;To&nbsp;do&nbsp;·&nbsp;41**</ins> | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | [👥&nbsp;Patients](../Patients.md) | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 
 
@@ -42,7 +42,7 @@ Not in the sales number, quota, commission or projection (AJ 11/24). Listed so t
 | 11/6 | [M.C.](../case-sheets/mc-1106-versajet.md) | Alexian Ambulatory · Lucas | VERSAJET II Exact handpiece 45° 14 mm | 660040000287570 | \$550 | Ready to submit |
 
 <a name="needspo"></a>
-## 🟡 Waiting on a PO · 23 · \$18,682
+## 🟡 Waiting on a PO · 22 · \$18,492
 
 | Date | Pt | Account | Graft | Since the case | Alexian ID | Amount |
 | :-- | :-- | :-- | :-- | :-- | :-- | --: |
@@ -51,7 +51,6 @@ Not in the sales number, quota, commission or projection (AJ 11/24). Listed so t
 | 10/14 | [M.W.](../case-sheets/mw-1014.md) | Romano Lombard · Rojas | Grafix 16mm | 🔴 51 days |   | \$190 |
 | 11/10 | [T.P.](../case-sheets/tp-1110.md) | Elmhurst · Farhan | Stravix 2x4 | 🔴 24 days |   | \$1,767 |
 | 11/11 | [S.G.](../case-sheets/sg-1111.md) | Romano Lombard · Rojas | Grafix 3x3 | 🔴 23 days |   | \$855 |
-| 11/12 | [M.A.](../case-sheets/ma-1112.md) | NW Suburban F&A · Goldkind | Grafix 16mm | 🔴 22 days |   | \$190 |
 | 11/13 | [G.H.](../case-sheets/gh-1113.md) | Alexian WCC · Lucas | Grafix 16mm | 🔴 21 days | 0003095154 | \$360 |
 | 11/16 | [C.B.](../case-sheets/cb-1116.md) | Alexian WCC · Goldkind | Grafix 1.5x2 | 🔴 18 days | 0003103740 | \$600 |
 | 11/17 | [D.S.](../case-sheets/ds-1117.md) | Alexian WCC · Joshi | Grafix 3x4 | 🔴 17 days | 0003081837 | \$1,140 |
