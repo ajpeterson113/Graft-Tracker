@@ -2,7 +2,7 @@
 
 # P12 projection
 
-**BIOT Chicago West** · P12 · day 4 of 23 · updated Fri 12/4, 7:19 PM CT
+**BIOT Chicago West** · P12 · day 4 of 23 · updated Fri 12/4, 7:29 PM CT
 
 | [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;41](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | <ins>**📈&nbsp;Projection**</ins> | [📦&nbsp;Stock](../tracker/stock.md) | [👥&nbsp;Patients](../Patients.md) | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
@@ -20,6 +20,9 @@
 | % of target | 112% | 89% |
 | Gap to target | ✅ over by \$14,824 | \$12,719 |
 | **Projected commission** | **\$13,352** | **\$7,418** |
+
+
+**VERSAJET in P12: \$550** (1 PO in hand, not submitted), 5.5% of the \$10,000 VERSAJET year target. It has its own target and is not in the numbers above.
 
 
 > [!NOTE]
