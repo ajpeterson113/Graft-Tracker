@@ -82,6 +82,16 @@ def checks(core, cases, forecast):
                 same(f'Projected year ({side.lower()}) against year to date + what {pid} still projects',
                      Y['projYtd' + side], n(Y.get('ytd')) + n(F[side.lower()]) - n(S.get('total')), 0.02)
                 same(f'Projected year percent ({side.lower()})', n(Y.get('projPct' + side)) * 100, round(n(Y['projYtd' + side]) / n(Y['target']), 2) * 100)
+    # Month by month (AJ 12/4: "The year data is wrong"; P11 showed 97% of an old target instead of 103% of the tissue target).
+    # A month that has a tab shows that tab's tissue target, and the months add up to the SFDC year to date.
+    M = core.get('months') or []
+    for t in core.get('tabs') or []:
+        ym = str(t.get('ym') or '')
+        if t.get('target') and len(ym) == 7 and ym[5:].isdigit() and int(ym[5:]) <= len(M):
+            m = M[int(ym[5:]) - 1]
+            same(f"{t.get('period')} target in the month by month chart against the {t.get('tab')} tab's target", m.get('target'), t.get('target'))
+    if len(M) == 12 and Y.get('sfdcYtd') is not None and all(m.get('sales') is not None for m in M):
+        same('Months added up against the SFDC year to date', sum(n(m.get('sales')) for m in M), Y.get('sfdcYtd'), 1.0)
     if pid in SHIP_DAYS and P.get('start') and P.get('end'):
         import datetime as dt
         d, end, hol, days, first = dt.date.fromisoformat(P['start']), dt.date.fromisoformat(P['end']), set(P.get('holidays') or []), 0, ''
