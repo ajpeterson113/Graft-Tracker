@@ -2,7 +2,7 @@
 
 # To do
 
-**BIOT Chicago West** · P12 · day 4 of 23 · updated Fri 12/4, 6:04 PM CT
+**BIOT Chicago West** · P12 · day 4 of 23 · updated Fri 12/4, 6:20 PM CT
 
 | [🏠&nbsp;Home](../README.md) | <ins>**✅&nbsp;To&nbsp;do&nbsp;·&nbsp;41**</ins> | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | [👥&nbsp;Patients](../Patients.md) | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
@@ -70,36 +70,12 @@ Not in the sales number, quota, commission or projection (AJ 11/24). Listed so t
 | 12/4 | [M.D.](../case-sheets/md-1204.md) | Good Sam · Luetkehans | Grafix 5x5 | — |   | \$2,500 |
 
 <a name="submitted"></a>
-## 🔵 Submitted, not in SFDC yet · 34 · \$61,509
+## 🔵 Submitted, not in SFDC yet · 8 · \$14,936
 
 Upload an SFDC report in the app and Claude marks what shows up.
 
 | Date | Pt | Account | Graft | PO | Amount |
 | :-- | :-- | :-- | :-- | :-- | --: |
-| 11/6 | [M.C.](../case-sheets/mc-1106.md) | Alexian Ambulatory · Lucas | Stravix 2x4 + 3x6 ×2 | …287480 | \$4,022.10 |
-| 11/6 | [G.H.](../case-sheets/gh-1106.md) | Alexian WCC · Lucas | Grafix 16mm | …287280 | \$360 |
-| 11/6 | [E.D.](../case-sheets/ed-1106.md) | St. Joseph Elgin · Bryniczka | Stravix 2x4 | 712063707 | \$1,650 |
-| 11/6 | [K.C.](../case-sheets/kc-1106.md) | St. Joseph Elgin · Bryniczka | Stravix 2x4 | 712063705 | \$1,650 |
-| 11/9 | [C.P.](../case-sheets/cp-1109.md) | Alexian WCC · Joshi | Grafix 1.5x2 | …287281 | \$600 |
-| 11/9 | [C.B.](../case-sheets/cb-1109.md) | Alexian WCC · Goldkind | Grafix 2x3 | …287282 | \$925.35 |
-| 11/10 | [D.S.](../case-sheets/ds-1110.md) | Alexian WCC · Joshi | Grafix 3x4 | …287457 | \$1,140 |
-| 11/10 | [D.G.](../case-sheets/dg-1110.md) | Alexian WCC · Lucas | Grafix 16mm | …287456 | \$360 |
-| 11/10 | [O.O.](../case-sheets/oo-1110.md) | Alexian WCC · Vedantham | Grafix 16mm | …287458 | \$360 |
-| 11/10 | [M.L.](../case-sheets/ml-1110.md) | Alexian WCC · Joshi | Grafix 16mm | …287459 | \$360 |
-| 11/11 | [R.N.](../case-sheets/rn-1111.md) | GlenOaks · McKanna | Stravix 3x6 ×5 | PO-1001102396 | \$12,345 |
-| 11/11 | [D.M.](../case-sheets/dm-1111.md) | Good Sam · Luetkehans | Stravix 3x6 ×2 | PO006220374 | \$5,311 |
-| 11/12 | [V.T.](../case-sheets/vt-1112.md) | Alexian WCC · Halihan | Grafix 1.5x2 | …287571 | \$600 |
-| 11/13 | [M.C.](../case-sheets/mc-1113.md) | Alexian Ambulatory · Lucas | Stravix 3x6 | …288440 | \$2,469 |
-| 11/13 | [S.W.](../case-sheets/sw-1113.md) | Good Sam · Ayesh | Stravix 2x4 | PO006237157 | \$1,695 |
-| 11/16 | [C.P.](../case-sheets/cp-1116.md) | Alexian WCC · Joshi | Grafix 1.5x2 | …287797 | \$600 |
-| 11/16 | [C.W.](../case-sheets/cw-1116.md) | Good Sam · Malik | Stravix 2x4 | PO006237839 | \$1,695 |
-| 11/18 | [—](../case-sheets/luetkehans-1118.md) | Good Sam · Luetkehans | Stravix 3x6 | PO006262218 | \$2,655.50 |
-| 11/19 | [D.F.](../case-sheets/df-1119.md) | Good Sam · Luetkehans | Stravix 3x6 | PO006262212 | \$2,655.50 |
-| 11/20 | [G.H.](../case-sheets/gh-1120.md) | Alexian WCC · Lucas | Grafix 16mm | …288174 | \$360 |
-| 11/24 | — | NW Suburban F&A | OASIS Ultra 3x3.5 (2 boxes of 5) | Oasis11/27 | \$1,543.50 |
-| 11/24 | — | NW Suburban F&A | OASIS Wound 3x3.5 · 1 box of 10 | Oasis11/27 | \$1,126.50 |
-| 12/2 | D.R. | NW Suburban F&A · Goldkind | Grafix 3x3 | DR120226 | \$855 |
-| 12/4 | M.A. | NW Suburban F&A · Goldkind | Grafix 16mm | MA120326 | \$190 |
 | 12/4 | — | St. Joseph Elgin · Veronica Pappas | Grafix 2x3 | 712063913 | \$900 |
 | 12/4 | — | St. Joseph Elgin · Veronica Pappas | Grafix 2x3 | 712063913 | \$900 |
 | 12/4 | — | St. Joseph Elgin · Veronica Pappas | Grafix 5x5 | 712063910 | \$2,420 |
@@ -108,8 +84,6 @@ Upload an SFDC report in the app and Claude marks what shows up.
 | 12/4 | — | St. Joseph Elgin · Veronica Pappas | Grafix 3x4 | 712063910 | \$1,210.50 |
 | 12/4 | — | Good Sam | Grafix 1.5x2 ×1, 16mm ×2 | PO006331623 | \$1,631 |
 | 12/4 | — | Good Sam | OASIS Ultra 7x10 meshed · 1 box of 5 | PO006331623 | \$4,243.75 |
-| 12/9 | D.R. | NW Suburban F&A · Goldkind | Grafix 3x3 | DR120926 | \$855 |
-| 12/10 | M.A. | NW Suburban F&A · Goldkind | Grafix 16mm | MA121026 | \$190 |
 
 <a name="look"></a>
 ## 🔴 Needs a look · 3

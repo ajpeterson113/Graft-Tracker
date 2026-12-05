@@ -2,7 +2,7 @@
 
 # Graft Tracker
 
-**BIOT Chicago West** · P12 · day 4 of 23 · updated Fri 12/4, 6:04 PM CT
+**BIOT Chicago West** · P12 · day 4 of 23 · updated Fri 12/4, 6:20 PM CT
 
 | <ins>**🏠&nbsp;Home**</ins> | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;41](tracker/todo.md) | [📋&nbsp;Cases](tracker/cases.md) | [📈&nbsp;Projection](tracker/projection.md) | [📦&nbsp;Stock](tracker/stock.md) | [👥&nbsp;Patients](Patients.md) | [🎯&nbsp;Targets](Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
@@ -79,7 +79,7 @@ Scheduled visits this week count until they're filed; once a visit is in Decembe
 
 ### 2026 full year
 
-**87%** of \$1,237,893 · \$163,142 to go — \$981,497 in SFDC (12/3) + \$93,254 in this tracker, not in SFDC yet. Through P12: \$1.15M upside / \$1.12M downside (93% / 90%).
+**94%** of \$1,237,893 · \$78,741 to go — \$1,112,472 in SFDC (12/3) + \$46,681 in this tracker, not in SFDC yet. Through P12: \$1.23M upside / \$1.20M downside (99% / 97%).
 
 
 <details><summary><b>By month (SFDC)</b></summary>
@@ -96,8 +96,8 @@ Scheduled visits this week count until they're filed; once a visit is in Decembe
 | Aug | \$62,039 | \$104,285 | 59% |
 | Sep | \$65,468 | \$99,804 | 66% |
 | Oct / P10 (final, SFDC 11/6) | \$174,896 | \$134,875 | ✅ 130% |
-| Nov / P11 (to date, SFDC 11/24) | \$46,351 | \$99,196 | 47% |
-| Dec | — | \$126,038 | — |
+| Nov / P11 (final, SFDC dashboard 12/4) | \$95,840 | \$99,196 | 97% |
+| Dec / P12 (to date, SFDC through 12/3) | \$15,401 | \$126,038 | 12% |
 
 </details>
 
@@ -107,7 +107,7 @@ Scheduled visits this week count until they're filed; once a visit is in Decembe
 | :-- | :-- | :-- | :-- | --: |
 | **P9** | Aug 30 - Sep 26 | 10/26/26 | 11/20/26 | \$4,582.67 |
 | **P10** | Sep 27 - Oct 31 | 11/30/26 | 12/18/26 | \$17,489.58 |
-| **P11** | Nov 1 - Nov 25 | 1/4/27 | 1/29/27 | \$9,292.42 |
+| **P11** | Nov 1 - Nov 25 | 1/4/27 | 1/29/27 | \$9,583.97 |
 | **P12** | Nov 26 - Dec 31 | 2/1/27 | 2/26/27 | \$2,123.56 so far (7%) |
 
 </details>
@@ -117,7 +117,7 @@ Scheduled visits this week count until they're filed; once a visit is in Decembe
 
 |  | File | Updated |
 | :-: | :-- | :-- |
-| ⬇ | [Graft tracker (Excel)](https://github.com/ajpeterson113/Graft-Tracker/raw/main/Graft_Tracker_BIOT_Chicago_West.xlsx) | Graft\_Tracker\_BIOT\_Chicago\_West\_2026-12-04.xlsx · Fri 12/4, 6:01 PM CT |
+| ⬇ | [Graft tracker (Excel)](https://github.com/ajpeterson113/Graft-Tracker/raw/main/Graft_Tracker_BIOT_Chicago_West.xlsx) | Graft\_Tracker\_BIOT\_Chicago\_West\_2026-12-04.xlsx · Fri 12/4, 6:19 PM CT |
 | ⬇ | [Patient list (Excel)](https://github.com/ajpeterson113/Graft-Tracker/raw/main/Chi_West_Patient_List.xlsx) | from Chi West |
 | ⬇ | [Target workbook (Excel)](https://github.com/ajpeterson113/Graft-Tracker/raw/main/Chi_West_Surgeon_Targets.xlsx) | surgeon targets |
 
