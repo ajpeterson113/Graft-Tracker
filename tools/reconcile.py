@@ -92,6 +92,16 @@ def checks(core, cases, forecast):
         same('VERSAJET in the projections against the VERSAJET lines on the period tab', V.get('amt'), sum(n(c.get('price')) for c in vrows))
         if V.get('sheet') is not None:
             same("VERSAJET on the tracker's Projections tab against the VERSAJET lines on the period tab", V.get('sheet'), V.get('amt'))
+    # CENTRIO has its own line too (AJ 12/4): what the build sends must equal the tracker's Projections tab line, its
+    # percent is (in SFDC + projected) over the CENTRIO year target, and it is never part of Booked or the projected total
+    CT = F.get('ct') or {}
+    if CT:
+        if CT.get('sheetUp') is not None:
+            same("CENTRIO projected (upside) against the tracker's Projections tab", CT.get('up'), CT.get('sheetUp'))
+            same("CENTRIO projected (downside) against the tracker's Projections tab", CT.get('down'), CT.get('sheetDown'))
+        if CT.get('target'):
+            same('CENTRIO percent of its year target (upside)', n(CT.get('pctUp')) * 100, round((n(CT.get('ytd')) + n(CT.get('up'))) / n(CT['target']), 4) * 100)
+            same('CENTRIO percent of its year target (downside)', n(CT.get('pctDown')) * 100, round((n(CT.get('ytd')) + n(CT.get('down'))) / n(CT['target']), 4) * 100)
     M = core.get('months') or []
     for t in core.get('tabs') or []:
         ym = str(t.get('ym') or '')

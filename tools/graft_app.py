@@ -1147,6 +1147,31 @@ def cmd_build(xlsx, cs_dir, out, opts):
             'amt': amt, 'n': len(vjc), 'target': vt, 'pct': round(amt / vt, 4) if vt else None, 'sheet': summary.get('vjSheet'),
             'lines': [{'acct': c.get('short') or c.get('acct'), 'ini': c.get('ini') or '', 'price': c.get('price') or 0,
                        'po': c.get('po') or '', 'status': c.get('status'), 'label': VST.get(c.get('status'), 'Needs a look')} for c in vjc]}
+    # CENTRIO in the period (AJ 12/4: "Yes add Centrio line next to VersaJet line. Add Centrio into projections"): its own
+    # line, measured against the CENTRIO year target and never added to the tissue numbers. It is kept on the Analytics
+    # tab under the year targets (projected upside / downside, in SFDC year to date); `sheetUp` / `sheetDown` are the
+    # Projections tab's own CENTRIO figures, for tools/reconcile.py.
+    if 'Analytics' in wb_v.sheetnames:
+        wa = wb_v['Analytics']
+        A = {str(wa.cell(r, 1).value or '').strip(): r for r in range(15, 30)}
+        av = lambda pre: next((num(wa.cell(r, 2).value) for lab, r in A.items() if lab.startswith(pre)), None)
+        cu, cd, cnote = None, None, ''
+        ctg, cy = av('CENTRIO full-year target'), av('CENTRIO in SFDC')
+        for lab, r in A.items():
+            if lab.startswith('CENTRIO projected in') and lab.endswith('upside'):
+                cu = num(wa.cell(r, 2).value); cnote = txt(wa.cell(r, 3).value)
+            if lab.startswith('CENTRIO projected in') and lab.endswith('downside'):
+                cd = num(wa.cell(r, 2).value)
+        if cu is not None:
+            wp = wb_v['Projections']
+            sh = next((r for r in range(3, 30) if str(wp.cell(r, 9).value or '').startswith('CENTRIO in ')), None)
+            cy = cy or 0
+            snap['forecast']['ct'] = {
+                'up': cu, 'down': cd if cd is not None else cu, 'target': ctg, 'ytd': cy,
+                'pctUp': round((cy + cu) / ctg, 4) if ctg else None,
+                'pctDown': round((cy + (cd if cd is not None else cu)) / ctg, 4) if ctg else None,
+                'sub': cnote.split(': ')[0].strip(),
+                'sheetUp': num(wp.cell(sh, 10).value) if sh else None, 'sheetDown': num(wp.cell(sh, 11).value) if sh else None}
     forecast = {'items': items, 'oasisPatients': oasis_pts, 'rules': rules, 'projectFrom': summary['projectFrom']}
     for d in ('meta', 'months', 'files'):
         os.makedirs(os.path.join(out, d), exist_ok=True)
