@@ -383,6 +383,7 @@ def parse_projections(wb_v):
         'gapUp': num(g('Gap to target')), 'gapDown': num(g('Gap to target', 1)),
         'commUp': num(g('Projected commission')), 'commDown': num(g('Projected commission', 1)),
     }
+    summary['vjSheet'] = next((num(S[lab][0]) for lab in S if lab.startswith('VERSAJET in ')), None)
     for lab in S:
         if lab.startswith('Current ') and lab.endswith(' sales'):
             summary['current'] = num(S[lab][0]); summary['currentLabel'] = lab
@@ -1132,6 +1133,20 @@ def cmd_build(xlsx, cs_dir, out, opts):
         'months': ymonths, 'periods': periods, 'weekly': weekly,
         'tabs': [{'tab': m['tab'], 'ym': m['ym'], 'period': m['period'], 'n': len(m['cases']), 'sales': m['hdr']['sales'], 'target': m['hdr'].get('quota')} for m in months],
     }
+    # VERSAJET in the period (AJ 12/4: "Add my VersaJet PO from ambulatory to projections"): its own line in the
+    # projections, measured against the VERSAJET year target (Analytics, "VERSAJET full-year target"), never added to
+    # the tissue numbers. `sheet` is the Projections tab's own VERSAJET figure, for tools/reconcile.py.
+    vjc = [c for c in cases if is_vj(c)]
+    if vjc or summary.get('vjSheet'):
+        wa = wb_v['Analytics'] if 'Analytics' in wb_v.sheetnames else None
+        vt = next((num(wa.cell(r, 2).value) for r in range(15, 30)
+                   if wa is not None and str(wa.cell(r, 1).value or '').startswith('VERSAJET full-year target')), None)
+        VST = {'ready': 'PO in hand, not submitted', 'submitted': 'Submitted', 'insfdc': 'In SFDC', 'needspo': 'Waiting on a PO'}
+        amt = tot(vjc)
+        snap['forecast']['vj'] = {
+            'amt': amt, 'n': len(vjc), 'target': vt, 'pct': round(amt / vt, 4) if vt else None, 'sheet': summary.get('vjSheet'),
+            'lines': [{'acct': c.get('short') or c.get('acct'), 'ini': c.get('ini') or '', 'price': c.get('price') or 0,
+                       'po': c.get('po') or '', 'status': c.get('status'), 'label': VST.get(c.get('status'), 'Needs a look')} for c in vjc]}
     forecast = {'items': items, 'oasisPatients': oasis_pts, 'rules': rules, 'projectFrom': summary['projectFrom']}
     for d in ('meta', 'months', 'files'):
         os.makedirs(os.path.join(out, d), exist_ok=True)
