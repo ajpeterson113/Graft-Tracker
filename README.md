@@ -2,7 +2,7 @@
 
 # Graft Tracker
 
-**BIOT Chicago West** · P12 · day 4 of 23 · updated Fri 12/4, 6:20 PM CT
+**BIOT Chicago West** · P12 · day 4 of 23 · updated Fri 12/4, 6:36 PM CT
 
 | <ins>**🏠&nbsp;Home**</ins> | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;41](tracker/todo.md) | [📋&nbsp;Cases](tracker/cases.md) | [📈&nbsp;Projection](tracker/projection.md) | [📦&nbsp;Stock](tracker/stock.md) | [👥&nbsp;Patients](Patients.md) | [🎯&nbsp;Targets](Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
@@ -89,15 +89,15 @@ Scheduled visits this week count until they're filed; once a visit is in Decembe
 | Jan | \$78,531 | \$80,416 | 98% |
 | Feb | \$101,264 | \$91,015 | ✅ 111% |
 | Mar | \$98,214 | \$96,468 | ✅ 102% |
-| Apr | \$171,853 | \$128,888 | ✅ 133% |
-| May | \$86,732 | \$98,773 | 88% |
-| Jun | \$65,830 | \$104,206 | 63% |
+| Apr | \$169,733 | \$128,888 | ✅ 132% |
+| May | \$84,612 | \$98,773 | 86% |
+| Jun | \$64,240 | \$104,206 | 62% |
 | Jul | \$102,235 | \$123,929 | 82% |
 | Aug | \$62,039 | \$104,285 | 59% |
-| Sep | \$65,468 | \$99,804 | 66% |
-| Oct / P10 (final, SFDC 11/6) | \$174,896 | \$134,875 | ✅ 130% |
-| Nov / P11 (final, SFDC dashboard 12/4) | \$95,840 | \$99,196 | 97% |
-| Dec / P12 (to date, SFDC through 12/3) | \$15,401 | \$126,038 | 12% |
+| Sep | \$65,468 | \$94,819 | 69% |
+| Oct / P10 (final) | \$174,896 | \$129,015 | ✅ 136% |
+| Nov / P11 (final, 103%) | \$95,840 | \$92,891 | ✅ 103% |
+| Dec / P12 (to date, in SFDC) | \$15,401 | \$118,694 | 13% |
 
 </details>
 
@@ -117,7 +117,7 @@ Scheduled visits this week count until they're filed; once a visit is in Decembe
 
 |  | File | Updated |
 | :-: | :-- | :-- |
-| ⬇ | [Graft tracker (Excel)](https://github.com/ajpeterson113/Graft-Tracker/raw/main/Graft_Tracker_BIOT_Chicago_West.xlsx) | Graft\_Tracker\_BIOT\_Chicago\_West\_2026-12-04.xlsx · Fri 12/4, 6:19 PM CT |
+| ⬇ | [Graft tracker (Excel)](https://github.com/ajpeterson113/Graft-Tracker/raw/main/Graft_Tracker_BIOT_Chicago_West.xlsx) | Graft\_Tracker\_BIOT\_Chicago\_West\_2026-12-04.xlsx · Fri 12/4, 6:36 PM CT |
 | ⬇ | [Patient list (Excel)](https://github.com/ajpeterson113/Graft-Tracker/raw/main/Chi_West_Patient_List.xlsx) | from Chi West |
 | ⬇ | [Target workbook (Excel)](https://github.com/ajpeterson113/Graft-Tracker/raw/main/Chi_West_Surgeon_Targets.xlsx) | surgeon targets |
 
