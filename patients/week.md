@@ -2,16 +2,16 @@
 
 # This week
 
-**BIOT Chicago West** · 141 patients · updated Fri 12/4, 6:54 PM CT
+**BIOT Chicago West** · 142 patients · updated Fri 12/4, 7:19 PM CT
 
 | [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;41](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | <ins>**👥&nbsp;Patients**</ins> | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 
 
-| [👥&nbsp;All&nbsp;patients&nbsp;·&nbsp;141](../Patients.md) | <ins>**📅&nbsp;This&nbsp;week**</ins> | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;16](../patients/todo.md) |
+| [👥&nbsp;All&nbsp;patients&nbsp;·&nbsp;142](../Patients.md) | <ins>**📅&nbsp;This&nbsp;week**</ins> | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;16](../patients/todo.md) |
 |:-:|:-:|:-:|
 
-[Grafting 35](../patients/grafting.md) · [Potential New Start 3](../patients/potential-new-start.md) · [Pending 5](../patients/pending.md) · [Potential IVR 0](../patients/potential-ivr.md) · [On hold 14](../patients/on-hold.md) · [OR 45](../patients/or.md) · [Done 32](../patients/done.md) · [Denied 7](../patients/denied.md)
+[Grafting 35](../patients/grafting.md) · [Potential New Start 4](../patients/potential-new-start.md) · [Pending 5](../patients/pending.md) · [Potential IVR 0](../patients/potential-ivr.md) · [On hold 14](../patients/on-hold.md) · [OR 45](../patients/or.md) · [Done 32](../patients/done.md) · [Denied 7](../patients/denied.md)
 
 <a href="https://github.com/ajpeterson113/Graft-Tracker/new/main/inbox/new-patients?filename=new-patient.md&value=Initials%3A%0AName%3A%0AAccount%3A%0ASurgeon%3A%0AStatus%3A+Pending%0AProduct%3A%0ASuggested+size%3A%0ANext+appointment+%28date+and+time%29%3A%0ANotes%3A%0A"><img src="../view/btn_new.png" width="139" alt="+ New patient"></a> <a href="https://github.com/ajpeterson113/Graft-Tracker/upload/main/inbox/associate-notes"><img src="../view/btn_notes.png" width="92" alt="+ Notes"></a>
 
@@ -133,7 +133,7 @@
 | **All clinics** | **8** | **7** | **8** | **11** | **8** | **42** | GRAFIX 16mm ×10 · GRAFIX 1.5x2 ×4 · OASIS Ultra 3x3.5 ×4 · GRAFIX 3x3 ×3 · OASIS Wound 3x7 + 3x3.5 (1 sheet) ×3 · GRAFIX 3x4 ×2 · GRAFIX 5x5 ×2 · OASIS Ultra 7x10 ×2 · OASIS Wound 3x3.5 ×2 · OASIS Burn 3x3.5 ×1 · OASIS Wound Matrix 3x3.5 ×1 · STRAVIX 3x6 ×1 |
 
 
-<details><summary><b>Next week</b> · 39 visits booked so far</summary>
+<details><summary><b>Next week</b> · 40 visits booked so far</summary>
 
 <a name="next-mon"></a>
 ### Monday, Dec 7
@@ -187,7 +187,7 @@
 <a name="next-thu"></a>
 ### Thursday, Dec 10
 
-7 visits · **Grafts:** GRAFIX 16mm ×3 · OASIS Wound 3x3.5 ×2 · GRAFIX 1.5x2 · GRAFIX 2x 5x5 + 3x4 + 2x3 · OASIS Ultra 3x3.5
+8 visits · **Grafts:** GRAFIX 16mm ×3 · OASIS Wound 3x3.5 ×2 · CENTRIO · GRAFIX 1.5x2 · GRAFIX 2x 5x5 + 3x4 + 2x3 · OASIS Ultra 3x3.5
 
 | Time | Patient | Visit | Clinic | Status |
 | :-- | :-- | :-- | :-- | :-- |
@@ -198,6 +198,7 @@
 | **2:30&nbsp;PM** | **J.D.** | **A1 · New start** · GRAFIX 2x 5x5 + 3x4 + 2x3 | St.&nbsp;Joseph&nbsp;Elgin<br>Dr.&nbsp;Bhagat |   |
 | **2:45&nbsp;PM** | **L.D.** | **A31** · GRAFIX 1.5x2 | Good&nbsp;Sam<br>Dr.&nbsp;Luetkehans |   |
 | **3:00&nbsp;PM** | **P.J.** | **A11** · GRAFIX (2) 16mm | Good&nbsp;Sam<br>Dr.&nbsp;Luetkehans |   |
+| **4:30&nbsp;PM** | **M.H.** | **A1 · New start** · CENTRIO | Suburban&nbsp;F&A<br>Dr.&nbsp;Shah |   |
 
 
 🔴 **No follow-up · usually seen Thursdays** · 3
