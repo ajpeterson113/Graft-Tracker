@@ -1130,7 +1130,7 @@ def cmd_build(xlsx, cs_dir, out, opts):
         'accounts': accounts,
         'year': {**yr, **{k: v for k, v in pyear.items() if v is not None}},
         'months': ymonths, 'periods': periods, 'weekly': weekly,
-        'tabs': [{'tab': m['tab'], 'ym': m['ym'], 'period': m['period'], 'n': len(m['cases']), 'sales': m['hdr']['sales']} for m in months],
+        'tabs': [{'tab': m['tab'], 'ym': m['ym'], 'period': m['period'], 'n': len(m['cases']), 'sales': m['hdr']['sales'], 'target': m['hdr'].get('quota')} for m in months],
     }
     forecast = {'items': items, 'oasisPatients': oasis_pts, 'rules': rules, 'projectFrom': summary['projectFrom']}
     for d in ('meta', 'months', 'files'):
