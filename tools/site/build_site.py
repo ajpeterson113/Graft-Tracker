@@ -1570,10 +1570,10 @@ def page_projection(tr, counts, sub):
     CT = Fo.get('ct') or {}
     if CT.get('up') is not None:
         # CENTRIO has its own line and its own year target; it is never in the tissue numbers above (AJ 12/4)
-        pc = lambda v: f"{(num(v) or 0) * 100:.1f}".rstrip('0').rstrip('.')
+        pc1 = lambda v: f"{(num(v) or 0) * 100:.1f}".rstrip('0').rstrip('.')
         out.append(f"\n**CENTRIO in {T(P.get('id', ''))}, projected: {T(m0(CT['up']))} ({T(m0(CT.get('down')))})**"
                    + (f" · {T(CT.get('sub'))}" if CT.get('sub') else '')
-                   + (f". With {T(m0(CT.get('ytd')))} in SFDC that is {pc(CT.get('pctUp'))}% ({pc(CT.get('pctDown'))}%) of the {T(m0(CT['target']))} CENTRIO year target" if CT.get('target') else '')
+                   + (f". With {T(m0(CT.get('ytd')))} in SFDC that is {pc1(CT.get('pctUp'))}% ({pc1(CT.get('pctDown'))}%) of the {T(m0(CT['target']))} CENTRIO year target" if CT.get('target') else '')
                    + '. It has its own target and is not in the numbers above.\n')
     lo, hi = num(P.get('rateMiss')) or .07, num(P.get('rateHit')) or .1
     down = num(Fo.get('down')) or 0

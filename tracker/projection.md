@@ -2,7 +2,7 @@
 
 # P12 projection
 
-**BIOT Chicago West** · P12 · day 4 of 23 · updated Fri 12/4, 7:29 PM CT
+**BIOT Chicago West** · P12 · day 4 of 23 · updated Fri 12/4, 7:44 PM CT
 
 | [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;41](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | <ins>**📈&nbsp;Projection**</ins> | [📦&nbsp;Stock](../tracker/stock.md) | [👥&nbsp;Patients](../Patients.md) | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
@@ -23,6 +23,9 @@
 
 
 **VERSAJET in P12: \$550** (1 PO in hand, not submitted), 5.5% of the \$10,000 VERSAJET year target. It has its own target and is not in the numbers above.
+
+
+**CENTRIO in P12, projected: \$1,920 (\$960)** · M.H. · Suburban F&A · Office Single Kit weekly from 12/10. With \$5,830 in SFDC that is 30.6% (26.8%) of the \$25,349 CENTRIO year target. It has its own target and is not in the numbers above.
 
 
 > [!NOTE]
