@@ -84,6 +84,14 @@ def checks(core, cases, forecast):
                 same(f'Projected year percent ({side.lower()})', n(Y.get('projPct' + side)) * 100, round(n(Y['projYtd' + side]) / n(Y['target']), 2) * 100)
     # Month by month (AJ 12/4: "The year data is wrong"; P11 showed 97% of an old target instead of 103% of the tissue target).
     # A month that has a tab shows that tab's tissue target, and the months add up to the SFDC year to date.
+    # VERSAJET has its own line in the projections (AJ 12/4): it must equal the VERSAJET lines on the period tab,
+    # and it is never part of Booked or the projected total (those are checked above with VERSAJET left out)
+    V = F.get('vj') or {}
+    vrows = [c for c in (cases.get('cases') or []) if c.get('period') == pid and VJ.match(c.get('product') or '')]
+    if V or vrows:
+        same('VERSAJET in the projections against the VERSAJET lines on the period tab', V.get('amt'), sum(n(c.get('price')) for c in vrows))
+        if V.get('sheet') is not None:
+            same("VERSAJET on the tracker's Projections tab against the VERSAJET lines on the period tab", V.get('sheet'), V.get('amt'))
     M = core.get('months') or []
     for t in core.get('tabs') or []:
         ym = str(t.get('ym') or '')

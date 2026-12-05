@@ -1557,6 +1557,16 @@ def page_projection(tr, counts, sub):
                  T(m0(gd)) if gd else f"✅ over by {T(m0((num(Fo.get('down')) or 0) - tgt))}"])
     rows.append(['**Projected commission**', f"**{T(m0(Fo.get('commUp')))}**", f"**{T(m0(Fo.get('commDown')))}**"])
     out.append(table(['', 'Upside', 'Downside'], rows, ['l', 'r', 'r']))
+    V = Fo.get('vj') or {}
+    if V.get('amt'):
+        # VERSAJET has its own line and its own year target; it is never in the tissue numbers above (AJ 11/24, 12/4)
+        labs = {}
+        for l in V.get('lines') or []:
+            labs[l.get('label') or ''] = labs.get(l.get('label') or '', 0) + 1
+        how = ', '.join(f"{c} {k}" for k, c in labs.items() if k)
+        out.append(f"\n**VERSAJET in {T(P.get('id', ''))}: {T(m0(V['amt']))}**" + (f" ({T(how)})" if how else '')
+                   + (f", {f"{(num(V.get('pct')) or 0) * 100:.1f}".rstrip('0').rstrip('.')}% of the {T(m0(V['target']))} VERSAJET year target" if V.get('target') else '')
+                   + '. It has its own target and is not in the numbers above.\n')
     lo, hi = num(P.get('rateMiss')) or .07, num(P.get('rateHit')) or .1
     down = num(Fo.get('down')) or 0
     if tgt and down < tgt:
