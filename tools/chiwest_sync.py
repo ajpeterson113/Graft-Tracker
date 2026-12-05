@@ -476,6 +476,13 @@ def build_patients(xlsx, today, extra=None, events=None):
         for i, v in enumerate(fut):
             v['app'] = int(x['apps']) + 1 + i
     log.sort(key=lambda x: x['date'], reverse=True)
+    # data/patients sits at the 256 KiB document limit (12/4 6 PM: 263,203 bytes, refused again after LOG_NOTE). A log
+    # entry's empty cover / time / loc / note is left out: Chi West reads each as `l.x||''` and assoc_view.py / build_site.py
+    # use .get(), so nothing shown changes.
+    for e in log:
+        for k in ('cover', 'time', 'loc', 'note'):
+            if k in e and e[k] in ('', None):
+                del e[k]
     notes = []
     for r in rows(wb['Day Notes']):
         d = iso(r.get('Date'))

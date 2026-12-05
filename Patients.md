@@ -2,21 +2,21 @@
 
 # Patients
 
-**BIOT Chicago West** · 140 patients · updated Fri 12/4, 5:43 PM CT
+**BIOT Chicago West** · 141 patients · updated Fri 12/4, 6:04 PM CT
 
 | [🏠&nbsp;Home](README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;41](tracker/todo.md) | [📋&nbsp;Cases](tracker/cases.md) | [📈&nbsp;Projection](tracker/projection.md) | [📦&nbsp;Stock](tracker/stock.md) | <ins>**👥&nbsp;Patients**</ins> | [🎯&nbsp;Targets](Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 
 
-| <ins>**👥&nbsp;All&nbsp;patients&nbsp;·&nbsp;140**</ins> | [📅&nbsp;This&nbsp;week](patients/week.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;15](patients/todo.md) |
+| <ins>**👥&nbsp;All&nbsp;patients&nbsp;·&nbsp;141**</ins> | [📅&nbsp;This&nbsp;week](patients/week.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;16](patients/todo.md) |
 |:-:|:-:|:-:|
 
-[Grafting 34](patients/grafting.md) · [Potential New Start 3](patients/potential-new-start.md) · [Pending 5](patients/pending.md) · [Potential IVR 0](patients/potential-ivr.md) · [On hold 14](patients/on-hold.md) · [OR 45](patients/or.md) · [Done 32](patients/done.md) · [Denied 7](patients/denied.md)
+[Grafting 35](patients/grafting.md) · [Potential New Start 3](patients/potential-new-start.md) · [Pending 5](patients/pending.md) · [Potential IVR 0](patients/potential-ivr.md) · [On hold 14](patients/on-hold.md) · [OR 45](patients/or.md) · [Done 32](patients/done.md) · [Denied 7](patients/denied.md)
 
 <a href="https://github.com/ajpeterson113/Graft-Tracker/new/main/inbox/new-patients?filename=new-patient.md&value=Initials%3A%0AName%3A%0AAccount%3A%0ASurgeon%3A%0AStatus%3A+Pending%0AProduct%3A%0ASuggested+size%3A%0ANext+appointment+%28date+and+time%29%3A%0ANotes%3A%0A"><img src="view/btn_new.png" width="139" alt="+ New patient"></a> <a href="https://github.com/ajpeterson113/Graft-Tracker/upload/main/inbox/associate-notes"><img src="view/btn_notes.png" width="92" alt="+ Notes"></a>
 
 
-**Accounts:** [Good Sam 35](#good-sam) · [Alexian WCC 36](#alexian-wcc) · [Alexian Ambulatory 3](#alexian-ambulatory) · [Alexian Main OR 1](#alexian-main-or) · [NW Suburban F&A 22](#nw-suburban-f-a) · [St. Joseph Elgin 10](#st-joseph-elgin) · [Sherman 5](#sherman) · [St. Alexius 10](#st-alexius) · [Central DuPage 2](#central-dupage) · [Elmhurst 2](#elmhurst) · [GlenOaks 5](#glenoaks) · [Suburban F&A 3](#suburban-f-a) · [Romano Lombard 3](#romano-lombard) · [Hoffman Surgery Ctr 1](#hoffman-surgery-ctr) · [Advocate Podiatry 1](#advocate-podiatry)
+**Accounts:** [Good Sam 35](#good-sam) · [Alexian WCC 36](#alexian-wcc) · [Alexian Ambulatory 3](#alexian-ambulatory) · [Alexian Main OR 1](#alexian-main-or) · [NW Suburban F&A 22](#nw-suburban-f-a) · [St. Joseph Elgin 10](#st-joseph-elgin) · [Sherman 6](#sherman) · [St. Alexius 10](#st-alexius) · [Central DuPage 2](#central-dupage) · [Elmhurst 2](#elmhurst) · [GlenOaks 5](#glenoaks) · [Suburban F&A 3](#suburban-f-a) · [Romano Lombard 3](#romano-lombard) · [Hoffman Surgery Ctr 1](#hoffman-surgery-ctr) · [Advocate Podiatry 1](#advocate-podiatry)
 
 Click initials to show a name. Apps: 🟢 0–9 · 🟡 10–11 · 🔴 12+ (Alexian WCC stops at 8: 🟡 7 · 🔴 8). Each clinic lists upcoming visits first, then pending, denied, on hold and done.
 
@@ -176,10 +176,11 @@ Click initials to show a name. Apps: 🟢 0–9 · 🟡 10–11 · 🔴 12+ (Ale
 </details>
 
 <a name="sherman"></a>
-<details open><summary><b>Sherman</b> · 0 grafting · 5 total</summary>
+<details open><summary><b>Sherman</b> · 1 grafting · 6 total</summary>
 
 | Patient | Graft · next visit | Apps | Notes |
 | :-- | :-- | :-- | :-- |
+| **C.L.**<br>Grafting<br>🔴&nbsp;No&nbsp;follow-up | GRAFIX&nbsp;16mm · Weekly · Dr.&nbsp;Perez<br>**Next&nbsp;Tue&nbsp;12/8 · Wound&nbsp;Care&nbsp;Center** | 🟢 1 | 🔴 Next 12/8, no time<br>AJ does not attend these visits (AJ 12/4): no coverage needed, never on the coverage email. Advocate Sherman Wound Care Center, Dr. Perez, Grafix 16mm weekly on Tuesdays. The clinic orders one 16mm per visit on its own PO about a week ahead: PO006256490 for A1 12/1, PO006307706 for A2 12/8. Visit time not known.<br>_12/4:_ AJ 12/4: active, Grafix 16mm every week with Dr. Perez. AJ does not go to these appointments: keep on the schedule weekly and project weekly sales. |
 | **O.B.**<br>OR | STRAVIX · Dr.&nbsp;Adam&nbsp;Bryniczka<br>**OR&nbsp;Tue&nbsp;12/15 · OR&nbsp;in&nbsp;11&nbsp;days** |   | RESCHEDULED (AJ 11/29, Barb's email 11/19): the canceled Fri 11/20 case is now Tue 12/15 7:30 AM at Advocate Sherman Hospital, Dr. Adam Bryniczka. Secondary repair of Achilles tendon and repair of fascial defect, left ankle. Needs STRAVIX PL; size not given. Scheduler: Barb, Northwest Podiatry Center-Streamwood, 630-830-2155. CANCELED (AJ 11/20): the Fri 11/20 7:30 AM case did not happen. Upcoming OR case Fri 11/20 7:30-8:30 AM at Advocate Sherman Hospital (Dr. Adam Bryniczka, STRAVIX), confirmed on AJ's Outlook 11/5. Patient and size not given. Sherman contract prices confirmed 11/2 - projected 3x6 upside / 2x4 downside. Still to confirm: how Sherman orders (PO vs bill & replace). Same time as Dr. Greg Bryniczka's St. Joseph Elgin case. |
 | **M.S.**<br>Pending | GRAFIX · Dr.&nbsp;Francis |   | Pending (AJ 12/3): GRAFIX with Dr. Elizabeth Francis at the Advocate Sherman Wound Care Center, Blue Cross Community Health Plan. Prior auth pending; S+N followed up with the payer 12/3 (case 06848214). No size or visit yet. Not the M.S. at NWSFA.<br>_12/3:_ Logged as pending from the S+N Chatter notice AJ sent 12/3. |
 | **R.F.**<br>Denied | Dr.&nbsp;Perez |   |   |

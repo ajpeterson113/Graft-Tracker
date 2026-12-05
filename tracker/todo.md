@@ -2,7 +2,7 @@
 
 # To do
 
-**BIOT Chicago West** · P12 · day 4 of 23 · updated Fri 12/4, 5:43 PM CT
+**BIOT Chicago West** · P12 · day 4 of 23 · updated Fri 12/4, 6:04 PM CT
 
 | [🏠&nbsp;Home](../README.md) | <ins>**✅&nbsp;To&nbsp;do&nbsp;·&nbsp;41**</ins> | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | [👥&nbsp;Patients](../Patients.md) | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
@@ -70,7 +70,7 @@ Not in the sales number, quota, commission or projection (AJ 11/24). Listed so t
 | 12/4 | [M.D.](../case-sheets/md-1204.md) | Good Sam · Luetkehans | Grafix 5x5 | — |   | \$2,500 |
 
 <a name="submitted"></a>
-## 🔵 Submitted, not in SFDC yet · 38 · \$67,500
+## 🔵 Submitted, not in SFDC yet · 34 · \$61,509
 
 Upload an SFDC report in the app and Claude marks what shows up.
 
@@ -98,11 +98,7 @@ Upload an SFDC report in the app and Claude marks what shows up.
 | 11/20 | [G.H.](../case-sheets/gh-1120.md) | Alexian WCC · Lucas | Grafix 16mm | …288174 | \$360 |
 | 11/24 | — | NW Suburban F&A | OASIS Ultra 3x3.5 (2 boxes of 5) | Oasis11/27 | \$1,543.50 |
 | 11/24 | — | NW Suburban F&A | OASIS Wound 3x3.5 · 1 box of 10 | Oasis11/27 | \$1,126.50 |
-| 12/1 | — | Alexian WCC | OASIS Wound 3x7 · 10 sheets = 1 box | …288877 | \$2,206.20 |
 | 12/2 | D.R. | NW Suburban F&A · Goldkind | Grafix 3x3 | DR120226 | \$855 |
-| 12/2 | — | St. Alexius | Stravix 2x4 | …216106 | \$1,553.10 |
-| 12/3 | — | St. Joseph Elgin · Veronica Pappas | Grafix 3x3 | 712063889 | \$1,115.50 |
-| 12/3 | — | St. Joseph Elgin · Veronica Pappas | Grafix 3x3 | 712063889 | \$1,115.50 |
 | 12/4 | M.A. | NW Suburban F&A · Goldkind | Grafix 16mm | MA120326 | \$190 |
 | 12/4 | — | St. Joseph Elgin · Veronica Pappas | Grafix 2x3 | 712063913 | \$900 |
 | 12/4 | — | St. Joseph Elgin · Veronica Pappas | Grafix 2x3 | 712063913 | \$900 |
@@ -134,6 +130,6 @@ Upload an SFDC report in the app and Claude marks what shows up.
 > - **Stravix 2x4: 3 on the shelf (target 4)** · Restock not counted in the forecast · [St. Alexius OR](stock.md#stalexius)
 
 <a name="patients"></a>
-## 👥 Patients · 15
+## 👥 Patients · 16
 
-3 to verify · 11 with no follow-up booked · 1 IVR to follow up → [Patient to-do](../patients/todo.md)
+3 to verify · 12 with no follow-up booked · 1 IVR to follow up → [Patient to-do](../patients/todo.md)
