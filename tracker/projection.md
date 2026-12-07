@@ -2,7 +2,7 @@
 
 # P12 projection
 
-**BIOT Chicago West** · P12 · day 4 of 23 · updated Sun 12/6, 6:53 PM CT
+**BIOT Chicago West** · P12 · day 4 of 23 · updated Sun 12/6, 9:30 PM CT
 
 | [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;41](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | <ins>**📈&nbsp;Projection**</ins> | [📦&nbsp;Stock](../tracker/stock.md) | [👥&nbsp;Patients](../Patients.md) | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
@@ -361,7 +361,7 @@ Sold so far: **\$190** · 1 case
 | **J.B.** | Alexian WCC | Adelstein | OASIS Burn 3x7 | Done (for now) | A3 | Done for now (AJ 11/2); not grafted 10/22 or 10/29. |
 | **D.S.** | Alexian WCC | Lucas | OASIS Wound 3x3.5 | Done | A8 | Done (AJ, Chi West 11/6). |
 | **M.I.** | Alexian WCC | Russo | OASIS Wound 3x3.5 | Done | A2 | Done (moved in the app 10/11) |
-| **M.C.** | Alexian Ambulatory | Lucas | Stravix 3x6 | Grafting (Stravix since 11/13) | A15 | Projected since 12/6 (AJ): upside Stravix 3x6 on 12/11 and 12/18, downside one 2x4 on 12/18, none 12/25 (holiday); see the Stravix section, row 103. \| A15 Fri 12/4 Strav… |
+| **M.C.** | Alexian Ambulatory | Lucas | Stravix 3x6 | Grafting (Stravix since 11/13) | A15 | Projected since 12/6 (AJ): upside Stravix 3x6 on 12/11 and 12/18, downside a 3x6 on 12/11 and a 2x4 on 12/18, none 12/25 (holiday); see the Stravix section, row 103. \| A… |
 | **C.C.** | NW Suburban F&A | Adelstein | OASIS Ultra 3x3.5 | Grafting | A12 | A12 Mon 10/19 11:30 AM (HE). |
 | **J.M.** | NW Suburban F&A | Adelstein | OASIS Wound 3x3.5 | Grafting | A3 | A3 10/14 (Pete covered, Elk Grove). |
 | **F.A.** | NW Suburban F&A | Adelstein | OASIS Ultra 3x7 | Grafting | A12 | Tue 10/20 11:30 AM (HE) held, not grafted — office running a new IVR (10/16). |
