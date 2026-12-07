@@ -2,9 +2,9 @@
 
 # To do
 
-**BIOT Chicago West** · P12 · day 5 of 23 · updated Mon 12/7, 6:51 AM CT
+**BIOT Chicago West** · P12 · day 5 of 23 · updated Mon 12/7, 9:14 AM CT
 
-| [🏠&nbsp;Home](../README.md) | <ins>**✅&nbsp;To&nbsp;do&nbsp;·&nbsp;41**</ins> | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | [👥&nbsp;Patients](../Patients.md) | [🎯&nbsp;Targets](../Prospects.md) |
+| [🏠&nbsp;Home](../README.md) | <ins>**✅&nbsp;To&nbsp;do&nbsp;·&nbsp;42**</ins> | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | [👥&nbsp;Patients](../Patients.md) | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 
 
@@ -39,10 +39,10 @@ Not in the sales number, quota, commission or projection (AJ 11/24). Listed so t
 
 | Date | Pt | Account | Item | PO | Amount | Status |
 | :-- | :-- | :-- | :-- | :-- | --: | :-- |
-| 11/6 | [M.C.](../case-sheets/mc-1106-versajet.md) | Alexian Ambulatory · Lucas | VERSAJET II Exact handpiece 45° 14 mm | 660040000287570 | \$550 | Ready to submit |
+| 11/6 | [M.C.](../case-sheets/mc-1106-versajet.md) | Alexian Ambulatory · Lucas | VERSAJET II Exact handpiece 45° 14 mm | 660040000287570 | \$550 | Submitted, not in SFDC yet |
 
 <a name="needspo"></a>
-## 🟡 Waiting on a PO · 22 · \$18,492
+## 🟡 Waiting on a PO · 23 · \$20,992
 
 | Date | Pt | Account | Graft | Since the case | Alexian ID | Amount |
 | :-- | :-- | :-- | :-- | :-- | :-- | --: |
@@ -68,6 +68,7 @@ Not in the sales number, quota, commission or projection (AJ 11/24). Listed so t
 | 12/4 | [C.S.](../case-sheets/cs-1204.md) | Alexian WCC · Lucas | Grafix 3x3 | 🟠 3 days | 0003065321 | \$1,115.50 |
 | 12/4 | [E.J.](../case-sheets/ej-1204.md) | Alexian WCC · Lucas | Grafix 16mm | 🟠 3 days | 0003013245 | \$360 |
 | 12/4 | [M.D.](../case-sheets/md-1204.md) | Good Sam · Luetkehans | Grafix 5x5 | 🟠 3 days |   | \$2,500 |
+| 12/5 | [J.D.](../case-sheets/jd-1205.md) | Good Sam · Ayesh | Grafix 5x5 | 🟠 2 days |   | \$2,500 |
 
 <a name="submitted"></a>
 ## 🔵 Submitted, not in SFDC yet · 2 · \$5,875

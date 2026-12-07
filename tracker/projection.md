@@ -2,34 +2,34 @@
 
 # P12 projection
 
-**BIOT Chicago West** · P12 · day 5 of 23 · updated Mon 12/7, 6:51 AM CT
+**BIOT Chicago West** · P12 · day 5 of 23 · updated Mon 12/7, 9:14 AM CT
 
-| [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;41](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | <ins>**📈&nbsp;Projection**</ins> | [📦&nbsp;Stock](../tracker/stock.md) | [👥&nbsp;Patients](../Patients.md) | [🎯&nbsp;Targets](../Prospects.md) |
+| [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;42](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | <ins>**📈&nbsp;Projection**</ins> | [📦&nbsp;Stock](../tracker/stock.md) | [👥&nbsp;Patients](../Patients.md) | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 
 
 |  | Upside | Downside |
 | :-- | --: | --: |
-| Sold so far (December tab) | \$62,081 | \$62,081 |
+| Sold so far (December tab) | \$64,581 | \$64,581 |
 | \+ Projected Grafix, net of WCC stock | \$29,294 | \$19,358 |
 | \+ Upcoming Stravix | \$9,876 | \$7,128 |
 | \+ Potential new starts | \$20,536 | \$14,585 |
 | \+ OASIS reorders (estimated) | \$13,047 | \$5,208 |
-| **P12 forecast** | **\$134,834** | **\$108,361** |
+| **P12 forecast** | **\$137,334** | **\$110,861** |
 | P12 target | \$118,694 | \$118,694 |
-| % of target | 114% | 91% |
-| Gap to target | ✅ over by \$16,140 | \$10,333 |
-| **Projected commission** | **\$13,483** | **\$7,585** |
+| % of target | 116% | 93% |
+| Gap to target | ✅ over by \$18,640 | \$7,833 |
+| **Projected commission** | **\$13,733** | **\$7,760** |
 
 
-**VERSAJET in P12: \$550** (1 PO in hand, not submitted), 5.5% of the \$10,000 VERSAJET year target. It has its own target and is not in the numbers above.
+**VERSAJET in P12: \$550** (1 Submitted), 5.5% of the \$10,000 VERSAJET year target. It has its own target and is not in the numbers above.
 
 
 **CENTRIO in P12, projected: \$1,920 (\$960)** · M.H. · Suburban F&A · Office Single Kit weekly from 12/10. With \$5,830 in SFDC that is 30.6% (26.8%) of the \$25,349 CENTRIO year target. It has its own target and is not in the numbers above.
 
 
 > [!NOTE]
-> Hitting target pays 10% on everything. Closing the \$10,333 downside gap adds about **\$4,284** in commission.
+> Hitting target pays 10% on everything. Closing the \$7,833 downside gap adds about **\$4,109** in commission.
 
 
 <sub>Scheduled visits this week count until they're filed; once a visit is in December sales it isn't projected again. Upside = current plan; a patient never goes back up a size once they move down. Downside: sizes &gt;16mm with more than 4 applications drop one size from next week; 16mm with more than 4 applications have one last application; Dr. Bach patients start next week, every 2 weeks. Projected from 12/7.</sub>
@@ -42,7 +42,7 @@
 | :-- | --: | --: | --: | --: | --: |
 | [Alexian WCC](#alexian-wcc) | \$16,187 | \$23,014 | \$17,544 | **\$39,201** | **\$33,731** |
 | [St. Joseph Elgin](#st-joseph-elgin) | \$12,942 | \$16,752 | \$13,000 | **\$29,694** | **\$25,942** |
-| [Good Sam](#good-sam) | \$12,422 | \$14,473 | \$3,830 | **\$26,895** | **\$16,251** |
+| [Good Sam](#good-sam) | \$14,922 | \$14,473 | \$3,830 | **\$29,395** | **\$18,751** |
 | [Alexian Ambulatory](#x) | \$7,407 | \$4,938 | \$4,022 | **\$12,345** | **\$11,429** |
 | [St. Alexius](#st-alexius) | \$6,491 | \$2,469 | \$1,553 | **\$8,960** | **\$8,044** |
 | [NW Suburban F&A](#nw-suburban-f-a) | — | \$5,651 | \$2,552 | **\$5,651** | **\$2,552** |
@@ -55,7 +55,7 @@
 | GlenOaks | — | — | — | — | — |
 | Alexian Main OR | — | — | — | — | — |
 | Advocate Podiatry | — | — | — | — | — |
-| **Total** | **\$62,081** | **\$72,753** | **\$46,280** | **\$134,834** | **\$108,361** |
+| **Total** | **\$64,581** | **\$72,753** | **\$46,280** | **\$137,334** | **\$110,861** |
 
 
 ## Account by account
@@ -139,9 +139,9 @@ Sold so far: **\$12,942** · 9 cases
 </details>
 
 <a name="good-sam"></a>
-<details><summary><b>Good Sam</b> · upside &#36;26,895 · downside &#36;16,251</summary>
+<details><summary><b>Good Sam</b> · upside &#36;29,395 · downside &#36;18,751</summary>
 
-Sold so far: **\$12,422** · 4 cases
+Sold so far: **\$14,922** · 5 cases
 
 **Weekly and biweekly patients**
 
