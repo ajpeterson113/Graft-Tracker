@@ -2,13 +2,13 @@
 
 # Potential New Start
 
-**BIOT Chicago West** · 143 patients · updated Mon 12/7, 10:50 AM CT
+**BIOT Chicago West** · 143 patients · updated Mon 12/7, 12:13 PM CT
 
 | [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;42](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | <ins>**👥&nbsp;Patients**</ins> | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 
 
-| [👥&nbsp;All&nbsp;patients&nbsp;·&nbsp;143](../Patients.md) | [📅&nbsp;This&nbsp;week](../patients/week.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;13](../patients/todo.md) |
+| [👥&nbsp;All&nbsp;patients&nbsp;·&nbsp;143](../Patients.md) | [📅&nbsp;This&nbsp;week](../patients/week.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;16](../patients/todo.md) |
 |:-:|:-:|:-:|
 
 [Grafting 36](../patients/grafting.md) · **Potential New Start 3** · [Pending 5](../patients/pending.md) · [Potential IVR 0](../patients/potential-ivr.md) · [On hold 14](../patients/on-hold.md) · [OR 46](../patients/or.md) · [Done 32](../patients/done.md) · [Denied 7](../patients/denied.md)
@@ -20,7 +20,7 @@
 
 | Patient | Graft · next visit | Apps | Notes |
 | :-- | :-- | :-- | :-- |
-| **S.M.** | GRAFIX&nbsp;16mm&nbsp;suggested · Weekly · Dr.&nbsp;Goldkind<br>**Next&nbsp;Mon&nbsp;12/7&nbsp;1:30&nbsp;PM** | 🟢 0 of 8 | Potential new start (AJ 12/1): approved, binder filled out. First visit Mon 12/7 1:30 PM with Dr. Goldkind, Grafix 16mm.<br>_12/1:_ Approved new start (AJ's list 12/1): binder filled out; first visit Mon 12/7 1:30 PM, Grafix 16mm. |
+| **S.M.** | GRAFIX&nbsp;16mm&nbsp;suggested · Weekly · Dr.&nbsp;Goldkind<br>**Next&nbsp;Mon&nbsp;12/7&nbsp;1:30&nbsp;PM · Pete&nbsp;covering** | 🟢 0 of 8 | Potential new start (AJ 12/1): approved, binder filled out. First visit Mon 12/7 1:30 PM with Dr. Goldkind, Grafix 16mm.<br>_12/1:_ Approved new start (AJ's list 12/1): binder filled out; first visit Mon 12/7 1:30 PM, Grafix 16mm. |
 | **V.T.** | GRAFIX&nbsp;16mm&nbsp;suggested · Dr.&nbsp;Halihan<br>**Next&nbsp;Thu&nbsp;12/10&nbsp;1:30&nbsp;PM · Pete&nbsp;covering** | 🟢 2 of 8 | _12/4:_ AJ 12/4: insurance rerun, potential new start (approved). |
 
 </details>
