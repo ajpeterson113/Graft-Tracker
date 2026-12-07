@@ -2,7 +2,7 @@
 
 # Patient to-do
 
-**BIOT Chicago West** · 142 patients · updated Sun 12/6, 9:37 PM CT
+**BIOT Chicago West** · 142 patients · updated Mon 12/7, 6:51 AM CT
 
 | [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;41](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | <ins>**👥&nbsp;Patients**</ins> | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
@@ -58,11 +58,11 @@
 
 | Patient | Clinic | IVR | Coverage / notes |
 | :-- | :-- | :-- | :-- |
-| **K.B.** | Good Sam · Ayesh | 🔴 Added 10/6 · 61 days ago · follow up | Denied for GRAFIX (Aetna); rerunning for OASIS · Denied for GRAFIX with Aetna at the Wellness Center. Dr. Ayesh is having K.B. come to the WCC to get coverage for OASIS (rerun). Emailed … |
-| **M.S.** | NW Suburban F&A · Goldkind | IVR sent 12/3 · 3 days ago | Pending - Cigna (IVR received 12/3) · NWSFA schedule wk of 12/7 (AJ 12/4): Tue 12/8 9:30 AM Dr. G (HE); the list says the IVR with A1C was sent. Still pending, no size yet. Pe… |
-| **M.S.** | Sherman · Francis | Added 12/3 · 3 days ago | Pending - Blue Cross Community Health Plan (PA pending) · Pending (AJ 12/3): GRAFIX with Dr. Elizabeth Francis at the Advocate Sherman Wound Care Center, Blue Cross Community Health Plan. Prior a… |
-| **M.L.** | Suburban F&A · Shah | Added 12/4 · 2 days ago | New 12/4 |
-| **C.W.** | Advocate Podiatry · Ayesh | Added 12/3 · 3 days ago | Pending - BCBS Illinois (PA pending) · Pending (AJ 12/3): GRAFIX with Dr. Ayesh at Advocate Podiatry, BCBS Illinois. Advocate Podiatry is its own account, separate from Good Sa… |
+| **K.B.** | Good Sam · Ayesh | 🔴 Added 10/6 · 62 days ago · follow up | Denied for GRAFIX (Aetna); rerunning for OASIS · Denied for GRAFIX with Aetna at the Wellness Center. Dr. Ayesh is having K.B. come to the WCC to get coverage for OASIS (rerun). Emailed … |
+| **M.S.** | NW Suburban F&A · Goldkind | IVR sent 12/3 · 4 days ago | Pending - Cigna (IVR received 12/3) · NWSFA schedule wk of 12/7 (AJ 12/4): Tue 12/8 9:30 AM Dr. G (HE); the list says the IVR with A1C was sent. Still pending, no size yet. Pe… |
+| **M.S.** | Sherman · Francis | Added 12/3 · 4 days ago | Pending - Blue Cross Community Health Plan (PA pending) · Pending (AJ 12/3): GRAFIX with Dr. Elizabeth Francis at the Advocate Sherman Wound Care Center, Blue Cross Community Health Plan. Prior a… |
+| **M.L.** | Suburban F&A · Shah | Added 12/4 · 3 days ago | New 12/4 |
+| **C.W.** | Advocate Podiatry · Ayesh | Added 12/3 · 4 days ago | Pending - BCBS Illinois (PA pending) · Pending (AJ 12/3): GRAFIX with Dr. Ayesh at Advocate Podiatry, BCBS Illinois. Advocate Podiatry is its own account, separate from Good Sa… |
 
 <a name="hold"></a>
 

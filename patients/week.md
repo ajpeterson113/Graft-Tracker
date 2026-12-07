@@ -2,7 +2,7 @@
 
 # This week
 
-**BIOT Chicago West** · 142 patients · updated Sun 12/6, 9:37 PM CT
+**BIOT Chicago West** · 142 patients · updated Mon 12/7, 6:51 AM CT
 
 | [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;41](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | <ins>**👥&nbsp;Patients**</ins> | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
@@ -16,15 +16,15 @@
 <a href="https://github.com/ajpeterson113/Graft-Tracker/new/main/inbox/new-patients?filename=new-patient.md&value=Initials%3A%0AName%3A%0AAccount%3A%0ASurgeon%3A%0AStatus%3A+Pending%0AProduct%3A%0ASuggested+size%3A%0ANext+appointment+%28date+and+time%29%3A%0ANotes%3A%0A"><img src="../view/btn_new.png" width="139" alt="+ New patient"></a> <a href="https://github.com/ajpeterson113/Graft-Tracker/upload/main/inbox/associate-notes"><img src="../view/btn_notes.png" width="92" alt="+ Notes"></a>
 
 
-**Next week · Dec 7–11** · 🟠 to verify · 🔴 no follow-up booked
+**This week · Dec 7–11** · 🟠 to verify · 🔴 no follow-up booked
 
-| [Mon 7](#mon) | [Tue 8](#tue) | [Wed 9](#wed) | [Thu 10](#thu) | [Fri 11](#fri) |
+| [Mon 7 · today](#mon) | [Tue 8](#tue) | [Wed 9](#wed) | [Thu 10](#thu) | [Fri 11](#fri) |
 | :-: | :-: | :-: | :-: | :-: |
 | **8** | **9** | **8** | **8** 🔴 | **7** 🟠 |
 
 
 <a name="mon"></a>
-### Monday, Dec 7
+### Monday, Dec 7 · Today
 
 8 visits · **Grafts:** OASIS Ultra 3x3.5 ×3 · GRAFIX 16mm ×2 · GRAFIX 1.5x2 · GRAFIX 3x4 · OASIS Burn 3x3.5 · **Covering:** Pete 4
 
