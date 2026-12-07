@@ -2,13 +2,13 @@
 
 # This week
 
-**BIOT Chicago West** · 143 patients · updated Mon 12/7, 12:13 PM CT
+**BIOT Chicago West** · 143 patients · updated Mon 12/7, 12:49 PM CT
 
 | [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;42](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | <ins>**👥&nbsp;Patients**</ins> | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 
 
-| [👥&nbsp;All&nbsp;patients&nbsp;·&nbsp;143](../Patients.md) | <ins>**📅&nbsp;This&nbsp;week**</ins> | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;16](../patients/todo.md) |
+| [👥&nbsp;All&nbsp;patients&nbsp;·&nbsp;143](../Patients.md) | <ins>**📅&nbsp;This&nbsp;week**</ins> | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;17](../patients/todo.md) |
 |:-:|:-:|:-:|
 
 [Grafting 36](../patients/grafting.md) · [Potential New Start 3](../patients/potential-new-start.md) · [Pending 5](../patients/pending.md) · [Potential IVR 0](../patients/potential-ivr.md) · [On hold 14](../patients/on-hold.md) · [OR 46](../patients/or.md) · [Done 32](../patients/done.md) · [Denied 7](../patients/denied.md)
@@ -26,14 +26,14 @@
 <a name="mon"></a>
 ### Monday, Dec 7 · Today
 
-8 visits · 3 logged · **Grafts:** GRAFIX 16mm ×2 · GRAFIX 1.5x2 · OASIS Burn 3x3.5 · OASIS Ultra 3x3.5 · **Covering:** Pete 5
+8 visits · 4 logged · **Grafts:** GRAFIX 16mm ×2 · GRAFIX 1.5x2 · OASIS Burn 3x3.5 · **Covering:** Pete 4
 
 | Time | Patient | Visit | Clinic | Status |
 | :-- | :-- | :-- | :-- | :-- |
 | **10:30&nbsp;AM** | **R.E.** | **A5** · OASIS Ultra 3x3.5 | NW&nbsp;Suburban&nbsp;F&A · HE<br>Dr.&nbsp;Hussain | ✅&nbsp;Grafted&nbsp;A5 |
 | **11:00&nbsp;AM** | **G.K.** | OASIS Ultra 3x3.5 | NW&nbsp;Suburban&nbsp;F&A · HE<br>Dr.&nbsp;Adelstein | ➖&nbsp;Not&nbsp;grafted&nbsp;·&nbsp;Infection |
 | **11:00&nbsp;AM** | **J.D.** | **A5** · GRAFIX 3x4 | NW&nbsp;Suburban&nbsp;F&A · HE<br>Dr.&nbsp;Hussain | ✅&nbsp;Grafted&nbsp;A5 |
-| **11:45&nbsp;AM** | **C.C.** | **A19** · OASIS Ultra 3x3.5 | NW&nbsp;Suburban&nbsp;F&A · HE<br>Dr.&nbsp;Adelstein | 👤&nbsp;Pete&nbsp;covering |
+| **11:45&nbsp;AM** | **C.C.** | **A19** · OASIS Ultra 3x3.5 | NW&nbsp;Suburban&nbsp;F&A · HE<br>Dr.&nbsp;Adelstein | ✅ Grafted A19 · Grafted tap in Chi West 12/7. OASIS from the clinic's box: no PO, no new sale |
 | **1:00&nbsp;PM** | **B.P.** | **A10** · OASIS Burn 3x3.5 | Alexian&nbsp;WCC<br>Dr.&nbsp;Joshi · MA&nbsp;Donna | 👤&nbsp;Pete&nbsp;covering |
 | **1:30&nbsp;PM** | **S.M.** | **A1 · New start** · GRAFIX 16mm | Alexian&nbsp;WCC<br>Dr.&nbsp;Goldkind · MA&nbsp;Denise | 👤&nbsp;Pete&nbsp;covering |
 | **1:30&nbsp;PM** | **C.P.** | **A6** · GRAFIX 1.5x2 | Alexian&nbsp;WCC<br>Dr.&nbsp;Joshi · MA&nbsp;Donna | 👤&nbsp;Pete&nbsp;covering |
@@ -134,21 +134,22 @@
 | **All clinics** | **8** | **9** | **8** | **8** | **7** | **40** | GRAFIX 16mm ×14 · OASIS Wound 3x3.5 ×6 · OASIS Wound 3x7 ×4 · GRAFIX 1.5x2 ×3 · GRAFIX 3x3 ×3 · OASIS Ultra 3x3.5 ×3 · GRAFIX 3x4 ×2 · OASIS Ultra 7x10 ×2 · CENTRIO ×1 · GRAFIX ×1 · GRAFIX 2x 5x5 + 3x4 + 2x3 ×1 · OASIS Burn 3x3.5 ×1 · OASIS Wound Matrix 3x3.5 ×1 · STRAVIX 3x6 ×1 |
 
 
-**Covering this week:** Caroline 8 · Pete 13
+**Covering this week:** Caroline 8 · Pete 12
 
 
-<details><summary><b>Next week</b> · 10 visits booked so far</summary>
+<details><summary><b>Next week</b> · 11 visits booked so far</summary>
 
 <a name="next-mon"></a>
 ### Monday, Dec 14
 
-3 visits · **Grafts:** OASIS Ultra 3x3.5 ×2 · GRAFIX 3x4
+4 visits · **Grafts:** OASIS Ultra 3x3.5 ×3 · GRAFIX 3x4
 
 | Time | Patient | Visit | Clinic | Status |
 | :-- | :-- | :-- | :-- | :-- |
 | **10:30&nbsp;AM** | **R.E.** | **A6** · OASIS Ultra 3x3.5 | NW&nbsp;Suburban&nbsp;F&A · HE<br>Dr.&nbsp;Hussain |   |
 | **11:00&nbsp;AM** | **G.K.** | **A10** · OASIS Ultra 3x3.5 | NW&nbsp;Suburban&nbsp;F&A · HE<br>Dr.&nbsp;Adelstein |   |
 | **11:00&nbsp;AM** | **J.D.** | **A6** · GRAFIX 3x4 | NW&nbsp;Suburban&nbsp;F&A · HE<br>Dr.&nbsp;Hussain |   |
+| **11:45&nbsp;AM** | **C.C.** | **A20** · OASIS Ultra 3x3.5 | NW&nbsp;Suburban&nbsp;F&A · HE<br>Dr.&nbsp;Adelstein |   |
 
 <a name="next-tue"></a>
 ### Tuesday, Dec 15
