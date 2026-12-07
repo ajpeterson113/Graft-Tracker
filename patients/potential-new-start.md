@@ -2,7 +2,7 @@
 
 # Potential New Start
 
-**BIOT Chicago West** · 142 patients · updated Sun 12/6, 9:30 PM CT
+**BIOT Chicago West** · 142 patients · updated Sun 12/6, 9:37 PM CT
 
 | [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;41](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | <ins>**👥&nbsp;Patients**</ins> | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
@@ -21,7 +21,7 @@
 | Patient | Graft · next visit | Apps | Notes |
 | :-- | :-- | :-- | :-- |
 | **S.M.** | GRAFIX&nbsp;16mm&nbsp;suggested · Weekly · Dr.&nbsp;Goldkind<br>**Next&nbsp;Mon&nbsp;12/7&nbsp;1:30&nbsp;PM** | 🟢 0 of 8 | Potential new start (AJ 12/1): approved, binder filled out. First visit Mon 12/7 1:30 PM with Dr. Goldkind, Grafix 16mm.<br>_12/1:_ Approved new start (AJ's list 12/1): binder filled out; first visit Mon 12/7 1:30 PM, Grafix 16mm. |
-| **V.T.** | GRAFIX&nbsp;16mm&nbsp;suggested · Dr.&nbsp;Halihan<br>**Next&nbsp;Thu&nbsp;12/10&nbsp;1:30&nbsp;PM · Not&nbsp;covered** | 🟢 2 of 8 | _12/4:_ AJ 12/4: insurance rerun, potential new start (approved). |
+| **V.T.** | GRAFIX&nbsp;16mm&nbsp;suggested · Dr.&nbsp;Halihan<br>**Next&nbsp;Thu&nbsp;12/10&nbsp;1:30&nbsp;PM · Pete&nbsp;covering** | 🟢 2 of 8 | _12/4:_ AJ 12/4: insurance rerun, potential new start (approved). |
 
 </details>
 
