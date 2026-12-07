@@ -2,7 +2,7 @@
 
 # To do
 
-**BIOT Chicago West** · P12 · day 4 of 23 · updated Sun 12/6, 6:55 AM CT
+**BIOT Chicago West** · P12 · day 4 of 23 · updated Sun 12/6, 6:39 PM CT
 
 | [🏠&nbsp;Home](../README.md) | <ins>**✅&nbsp;To&nbsp;do&nbsp;·&nbsp;41**</ins> | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | [👥&nbsp;Patients](../Patients.md) | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
@@ -70,18 +70,12 @@ Not in the sales number, quota, commission or projection (AJ 11/24). Listed so t
 | 12/4 | [M.D.](../case-sheets/md-1204.md) | Good Sam · Luetkehans | Grafix 5x5 | 🟠 2 days |   | \$2,500 |
 
 <a name="submitted"></a>
-## 🔵 Submitted, not in SFDC yet · 8 · \$14,936
+## 🔵 Submitted, not in SFDC yet · 2 · \$5,875
 
 Upload an SFDC report in the app and Claude marks what shows up.
 
 | Date | Pt | Account | Graft | PO | Amount |
 | :-- | :-- | :-- | :-- | :-- | --: |
-| 12/4 | — | St. Joseph Elgin · Veronica Pappas | Grafix 2x3 | 712063913 | \$900 |
-| 12/4 | — | St. Joseph Elgin · Veronica Pappas | Grafix 2x3 | 712063913 | \$900 |
-| 12/4 | — | St. Joseph Elgin · Veronica Pappas | Grafix 5x5 | 712063910 | \$2,420 |
-| 12/4 | — | St. Joseph Elgin · Veronica Pappas | Grafix 5x5 | 712063910 | \$2,420 |
-| 12/4 | — | St. Joseph Elgin · Veronica Pappas | Grafix 3x4 | 712063910 | \$1,210.50 |
-| 12/4 | — | St. Joseph Elgin · Veronica Pappas | Grafix 3x4 | 712063910 | \$1,210.50 |
 | 12/4 | — | Good Sam | Grafix 1.5x2 ×1, 16mm ×2 | PO006331623 | \$1,631 |
 | 12/4 | — | Good Sam | OASIS Ultra 7x10 meshed · 1 box of 5 | PO006331623 | \$4,243.75 |
 
