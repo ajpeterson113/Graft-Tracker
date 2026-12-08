@@ -2,37 +2,11 @@
 
 # To do
 
-**BIOT Chicago West** · P12 · day 5 of 23 · updated Mon 12/7, 6:43 PM CT
+**BIOT Chicago West** · P12 · day 5 of 23 · updated Mon 12/7, 7:49 PM CT
 
-| [🏠&nbsp;Home](../README.md) | <ins>**✅&nbsp;To&nbsp;do&nbsp;·&nbsp;42**</ins> | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | [👥&nbsp;Patients](../Patients.md) | [🎯&nbsp;Targets](../Prospects.md) |
+| [🏠&nbsp;Home](../README.md) | <ins>**✅&nbsp;To&nbsp;do&nbsp;·&nbsp;24**</ins> | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | [👥&nbsp;Patients](../Patients.md) | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 
-
-<a name="ready"></a>
-## 🟢 Submit to SFDC · 18 · \$17,018
-
-Case sheet and PO matched. Submit, then tap **Submitted** in Chi West (or tell Claude).
-
-| Date | Pt | Account | Graft | PO | Amount |
-| :-- | :-- | :-- | :-- | :-- | --: |
-| 11/17 | [M.L.](../case-sheets/ml-1117.md) | Alexian WCC · Joshi | Grafix 16mm | 660040000288888 | \$360 |
-| 11/20 | [M.C.](../case-sheets/mc-1120.md) | Alexian Ambulatory · Lucas | Stravix 3x6 | 660040000288908 | \$2,469 |
-| 11/23 | [C.B.](../case-sheets/cb-1123.md) | Alexian WCC · Goldkind | Grafix 16mm | 660040000288878 | \$360 |
-| 11/24 | [D.S.](../case-sheets/ds-1124.md) | Alexian WCC · Joshi | Grafix 3x4 | 660040000288879 | \$1,140 |
-| 11/24 | [J.L.](../case-sheets/jl-1124.md) | Alexian WCC · Lucas | Grafix 16mm | 660040000288880 | \$360 |
-| 11/24 | [O.O.](../case-sheets/oo-1124.md) | Alexian WCC · Vedantham | Grafix 16mm | 660040000288882 | \$360 |
-| 11/24 | [D.K.](../case-sheets/dk-1124.md) | Alexian WCC · Lucas | Grafix 16mm | 660040000288881 | \$360 |
-| 11/25 | [J.B.](../case-sheets/jb-1125.md) | Alexian WCC · Hussain | Grafix 1.5x2 | 660040000288883 | \$600 |
-| 11/27 | [M.C.](../case-sheets/mc-1127.md) | Alexian Ambulatory · Lucas | Stravix 3x6 | 660040000289002 | \$2,469 |
-| 11/27 | [E.J.](../case-sheets/ej-1127.md) | Alexian WCC · Lucas | Grafix 16mm | 660040000288884 | \$360 |
-| 11/27 | [G.H.](../case-sheets/gh-1127.md) | Alexian WCC · Lucas | Grafix 16mm | 660040000288885 | \$360 |
-| 11/30 | [C.P.](../case-sheets/cp-1130.md) | Alexian WCC · Joshi | Grafix 1.5x2 | 660040000288886 | \$600 |
-| 11/30 | [C.B.](../case-sheets/cb-1130.md) | Alexian WCC · Goldkind | Grafix 16mm | 660040000288906 | \$360 |
-| 12/1 | [D.S.](../case-sheets/ds-1201.md) | Alexian WCC · Joshi | Grafix 3x4 | 660040000288887 | \$1,140 |
-| 12/1 | [D.K.](../case-sheets/dk-1201.md) | Alexian WCC · Lucas | Grafix 16mm | 660040000288889 | \$360 |
-| 12/1 | [O.O.](../case-sheets/oo-1201.md) | Alexian WCC · Vedantham | Grafix 16mm | 660040000288907 | \$360 |
-| 12/4 | [M.D.](../case-sheets/md-1204.md) | Good Sam · Luetkehans | Grafix 5x5 | PO006338293 | \$2,500 |
-| 12/5 | [J.D.](../case-sheets/jd-1205.md) | Good Sam · Ayesh | Grafix 5x5 | PO006340170 | \$2,500 |
 
 <a name="versajet"></a>
 ## 🟣 VERSAJET · 1
@@ -71,14 +45,32 @@ Not in the sales number, quota, commission or projection (AJ 11/24). Listed so t
 | 12/4 | [E.J.](../case-sheets/ej-1204.md) | Alexian WCC · Lucas | Grafix 16mm | 🟠 3 days | 0003013245 | \$360 |
 
 <a name="submitted"></a>
-## 🔵 Submitted, not in SFDC yet · 2 · \$5,875
+## 🔵 Submitted, not in SFDC yet · 20 · \$22,893
 
 Upload an SFDC report in the app and Claude marks what shows up.
 
 | Date | Pt | Account | Graft | PO | Amount |
 | :-- | :-- | :-- | :-- | :-- | --: |
+| 11/17 | [M.L.](../case-sheets/ml-1117.md) | Alexian WCC · Joshi | Grafix 16mm | …288888 | \$360 |
+| 11/20 | [M.C.](../case-sheets/mc-1120.md) | Alexian Ambulatory · Lucas | Stravix 3x6 | …288908 | \$2,469 |
+| 11/23 | [C.B.](../case-sheets/cb-1123.md) | Alexian WCC · Goldkind | Grafix 16mm | …288878 | \$360 |
+| 11/24 | [D.S.](../case-sheets/ds-1124.md) | Alexian WCC · Joshi | Grafix 3x4 | …288879 | \$1,140 |
+| 11/24 | [J.L.](../case-sheets/jl-1124.md) | Alexian WCC · Lucas | Grafix 16mm | …288880 | \$360 |
+| 11/24 | [O.O.](../case-sheets/oo-1124.md) | Alexian WCC · Vedantham | Grafix 16mm | …288882 | \$360 |
+| 11/24 | [D.K.](../case-sheets/dk-1124.md) | Alexian WCC · Lucas | Grafix 16mm | …288881 | \$360 |
+| 11/25 | [J.B.](../case-sheets/jb-1125.md) | Alexian WCC · Hussain | Grafix 1.5x2 | …288883 | \$600 |
+| 11/27 | [M.C.](../case-sheets/mc-1127.md) | Alexian Ambulatory · Lucas | Stravix 3x6 | …289002 | \$2,469 |
+| 11/27 | [E.J.](../case-sheets/ej-1127.md) | Alexian WCC · Lucas | Grafix 16mm | …288884 | \$360 |
+| 11/27 | [G.H.](../case-sheets/gh-1127.md) | Alexian WCC · Lucas | Grafix 16mm | …288885 | \$360 |
+| 11/30 | [C.P.](../case-sheets/cp-1130.md) | Alexian WCC · Joshi | Grafix 1.5x2 | …288886 | \$600 |
+| 11/30 | [C.B.](../case-sheets/cb-1130.md) | Alexian WCC · Goldkind | Grafix 16mm | …288906 | \$360 |
+| 12/1 | [D.S.](../case-sheets/ds-1201.md) | Alexian WCC · Joshi | Grafix 3x4 | …288887 | \$1,140 |
+| 12/1 | [D.K.](../case-sheets/dk-1201.md) | Alexian WCC · Lucas | Grafix 16mm | …288889 | \$360 |
+| 12/1 | [O.O.](../case-sheets/oo-1201.md) | Alexian WCC · Vedantham | Grafix 16mm | …288907 | \$360 |
+| 12/4 | [M.D.](../case-sheets/md-1204.md) | Good Sam · Luetkehans | Grafix 5x5 | PO006338293 | \$2,500 |
 | 12/4 | — | Good Sam | Grafix 1.5x2 ×1, 16mm ×2 | PO006331623 | \$1,631 |
 | 12/4 | — | Good Sam | OASIS Ultra 7x10 meshed · 1 box of 5 | PO006331623 | \$4,243.75 |
+| 12/5 | [J.D.](../case-sheets/jd-1205.md) | Good Sam · Ayesh | Grafix 5x5 | PO006340170 | \$2,500 |
 
 <a name="look"></a>
 ## 🔴 Needs a look · 3
