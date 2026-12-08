@@ -2,7 +2,7 @@
 
 # Stock
 
-**BIOT Chicago West** · P12 · day 5 of 23 · updated Mon 12/7, 8:07 PM CT
+**BIOT Chicago West** · P12 · day 5 of 23 · updated Mon 12/7, 8:41 PM CT
 
 | [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;24](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | <ins>**📦&nbsp;Stock**</ins> | [👥&nbsp;Patients](../Patients.md) | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
@@ -28,7 +28,7 @@
 
 | Size | On hand | Status | Use and dates |
 | :-- | --: | :-- | :-- |
-| **16mm**<br>Grafix | **6**<br>target&nbsp;5⁠–⁠15 | 🟢 OK | 8/wk · 0.8 wks left · out week of 12/7 · next exp 4/22/28<br><sub>12/2 shelf count (AJ's photos): 8 on the shelf, all from the restock delivered 12/1 (LYA-260373 x4, LYA-260377 x1, LYA-260380 x3, exp 4/22/28).</sub> |
+| **16mm**<br>Grafix | **6**<br>target&nbsp;5⁠–⁠15 | On order | 8/wk · 1.4 wks left · out week of 12/14 · +5 incoming · next exp 4/22/28<br><sub>On order: 5 ordered 12/7 (AJ 12/7 evening: "I just ordered 5 GRAFIX 16mm to Alexian WCC for delivery tomorrow"), arriving Tue 12/8.</sub> |
 | **1.5x2**<br>Grafix | **9**<br>target&nbsp;5⁠–⁠10 | 🟢 OK | 1/wk · 9.0 wks left · out week of 2/8 · next exp 1/13/28<br><sub>12/2 shelf count (AJ's photos): 9 on the shelf; 7 came in with the 12/1 restock (LYA-260214 x5, LYA-260222 x2, exp 3/3/28).</sub> |
 | **2x3**<br>Grafix | **10**<br>target&nbsp;5⁠–⁠10 | No patients on it | next exp 11/3/27<br><sub>12/2 shelf count (AJ's photos): 10 on the shelf; 5 came in with the 12/1 restock (LYA-260121 x4, LYA-260123 x1, exp 1/13/28).</sub> |
 | **3x3**<br>Grafix | **6**<br>target&nbsp;5⁠–⁠10 | 🟢 OK | 1/wk · 6.0 wks left · out week of 1/18 · next exp 8/12/27 |
