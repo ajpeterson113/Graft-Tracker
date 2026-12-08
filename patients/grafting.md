@@ -2,7 +2,7 @@
 
 # Grafting
 
-**BIOT Chicago West** · 143 patients · updated Mon 12/7, 7:49 PM CT
+**BIOT Chicago West** · 143 patients · updated Mon 12/7, 8:07 PM CT
 
 | [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;24](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | <ins>**👥&nbsp;Patients**</ins> | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
@@ -39,7 +39,7 @@
 | **D.K.** | GRAFIX&nbsp;16mm · Weekly · Dr.&nbsp;Lucas<br>**Next&nbsp;Tue&nbsp;12/8&nbsp;11:30&nbsp;AM · Caroline&nbsp;covering** | 🟢 6 of 8 | Switched to Lucas care A2 Thu 10/29 1:15 PM, Dr. Halihan: Grafix 16mm LYA-260220\_16005 from the WCC shelf (case sheet in the app; filed in the tracker 10/29, October row 102). PO 660040000286413 (10/29, bill only) — ready to submit. A1 Thu 10/22 1:15 PM: 16mm LYA-260221\_16012 (PO 660040000285936, in SFDC). Weekly; next assumed Thu 11/5 1:15 PM — verify with the office. Alexian WCC stops at 8. |
 | **O.O.** | GRAFIX&nbsp;16mm · Weekly · Dr.&nbsp;Vedantham<br>**Next&nbsp;Tue&nbsp;12/8&nbsp;12:50&nbsp;PM** | 🟡 7 of 8 | A3 Tue 10/27 12:50 PM: 16mm LYA-260221\_16002 (PO …286196). A2 Tue 10/20: 16mm LYA-260146\_16006 (case sheet photo sent 10/27, PO …285611). A1 Tue 10/13: 16mm LYA-260174\_16006 (PO …285021). |
 | **E.N.** | OASIS&nbsp;Wound&nbsp;3x3.5 · Weekly · Dr.&nbsp;Turayhi<br>**Next&nbsp;Wed&nbsp;12/9&nbsp;9:00&nbsp;AM** | 🟢 3 of 8 | Next assumed Wed 10/28 9:15 AM (same time as the Wed 10/21 visit; AJ 10/25) — verify with the office. Suggest oasis |
-| **D.V.** | OASIS&nbsp;Wound&nbsp;3x7&nbsp;(4&nbsp;sheets) · Weekly · Dr.&nbsp;Hussain<br>**Next&nbsp;Wed&nbsp;12/9&nbsp;1:15&nbsp;PM** | 🟡 7 of 8 | Next assumed Wed 10/28 1:45 PM (same time as the Wed 10/21 visit; AJ 10/25) — verify with the office. A1 10/7: 3 sheets OASIS Wound 3x7 from the WCC shelf. 3 a visit, weekly. |
+| **D.V.** | OASIS&nbsp;Wound&nbsp;3x7&nbsp;(3&nbsp;sheets)&nbsp;+&nbsp;3x3.5&nbsp;(1&nbsp;sheet) · Weekly · Dr.&nbsp;Hussain<br>**Next&nbsp;Wed&nbsp;12/9&nbsp;1:15&nbsp;PM** | 🟡 7 of 8 | Next assumed Wed 10/28 1:45 PM (same time as the Wed 10/21 visit; AJ 10/25) — verify with the office. A1 10/7: 3 sheets OASIS Wound 3x7 from the WCC shelf. 3 a visit, weekly. |
 | **J.S.** | GRAFIX&nbsp;16mm · Weekly · Dr.&nbsp;Joshi<br>**Next&nbsp;Wed&nbsp;12/9&nbsp;1:15&nbsp;PM** | 🟢 1 of 8 | Potential new start (AJ 12/1): approved, binder filled out. First visit Wed 12/2 1:45 PM with Dr. Joshi, Grafix 16mm.<br>_12/1:_ Approved new start (AJ's list 12/1): binder filled out; first visit Wed 12/2 1:45 PM, Grafix 16mm. |
 | **C.S.** | GRAFIX&nbsp;3x3 · Weekly · Dr.&nbsp;Lucas<br>**Next&nbsp;Fri&nbsp;12/11&nbsp;12:30&nbsp;PM · Pete&nbsp;covering** | 🟢 1 of 8 | Potential new start (AJ 12/1): approved, binder filled out. First visit Fri 12/4 12:30 PM with Dr. Lucas, Grafix 3x3.<br>_12/1:_ Approved new start (AJ's list 12/1): binder filled out; first visit Fri 12/4 12:30 PM, Grafix 3x3. |
 | **G.H.** | GRAFIX&nbsp;16mm · Dr.&nbsp;Lucas<br>**Next&nbsp;Fri&nbsp;12/11&nbsp;12:50&nbsp;PM · Pete&nbsp;covering** | 🟢 5 of 8 |   |

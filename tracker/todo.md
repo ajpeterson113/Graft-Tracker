@@ -2,7 +2,7 @@
 
 # To do
 
-**BIOT Chicago West** · P12 · day 5 of 23 · updated Mon 12/7, 7:49 PM CT
+**BIOT Chicago West** · P12 · day 5 of 23 · updated Mon 12/7, 8:07 PM CT
 
 | [🏠&nbsp;Home](../README.md) | <ins>**✅&nbsp;To&nbsp;do&nbsp;·&nbsp;24**</ins> | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | [👥&nbsp;Patients](../Patients.md) | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
@@ -82,12 +82,13 @@ Upload an SFDC report in the app and Claude marks what shows up.
 | 11/4 | [S.G.](../case-sheets/sg-1104.md) | Romano Lombard · Rojas | Grafix 3x3 | Account not set up in SFDC yet · can't submit PO SG110426 |
 
 <a name="stock"></a>
-## 📦 Stock · 2
+## 📦 Stock · 3
 
 > [!CAUTION]
 > - **Grafix 3x4: 2 expire 12/18/26** · 1 patient(s) on it · \$6,840 of consignment · [Alexian WCC](stock.md#alexian)
 
 > [!WARNING]
+> - **OASIS Wound 3x3.5: 3 sheets** · Order 1 box now · runs out week of 12/14 · [Alexian WCC](stock.md#alexian)
 > - **Stravix 2x4: 3 on the shelf (target 4)** · Restock not counted in the forecast · [St. Alexius OR](stock.md#stalexius)
 
 <a name="patients"></a>

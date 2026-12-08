@@ -2,7 +2,7 @@
 
 # P12 projection
 
-**BIOT Chicago West** · P12 · day 5 of 23 · updated Mon 12/7, 7:49 PM CT
+**BIOT Chicago West** · P12 · day 5 of 23 · updated Mon 12/7, 8:07 PM CT
 
 | [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;24](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | <ins>**📈&nbsp;Projection**</ins> | [📦&nbsp;Stock](../tracker/stock.md) | [👥&nbsp;Patients](../Patients.md) | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
@@ -14,12 +14,12 @@
 | \+ Projected Grafix, net of WCC stock | \$27,854 | \$17,918 |
 | \+ Upcoming Stravix | \$9,876 | \$7,128 |
 | \+ Potential new starts | \$19,816 | \$13,865 |
-| \+ OASIS reorders (estimated) | \$12,275 | \$4,437 |
-| **P12 forecast** | **\$134,402** | **\$107,929** |
+| \+ OASIS reorders (estimated) | \$10,069 | \$4,437 |
+| **P12 forecast** | **\$132,196** | **\$107,929** |
 | P12 target | \$118,694 | \$118,694 |
-| % of target | 113% | 91% |
-| Gap to target | ✅ over by \$15,708 | \$10,765 |
-| **Projected commission** | **\$13,440** | **\$7,555** |
+| % of target | 111% | 91% |
+| Gap to target | ✅ over by \$13,502 | \$10,765 |
+| **Projected commission** | **\$13,220** | **\$7,555** |
 
 
 **VERSAJET in P12: \$550** (1 Submitted), 5.5% of the \$10,000 VERSAJET year target. It has its own target and is not in the numbers above.
@@ -40,7 +40,7 @@
 
 | Account | Sold | To come (up) | To come (down) | Upside | Downside |
 | :-- | --: | --: | --: | --: | --: |
-| [Alexian WCC](#alexian-wcc) | \$16,187 | \$20,083 | \$14,612 | **\$36,270** | **\$30,799** |
+| [Alexian WCC](#alexian-wcc) | \$16,187 | \$17,877 | \$14,612 | **\$34,064** | **\$30,799** |
 | [St. Joseph Elgin](#st-joseph-elgin) | \$12,942 | \$16,752 | \$13,000 | **\$29,694** | **\$25,942** |
 | [Good Sam](#good-sam) | \$14,922 | \$14,473 | \$3,830 | **\$29,395** | **\$18,751** |
 | [Alexian Ambulatory](#x) | \$7,407 | \$4,938 | \$4,022 | **\$12,345** | **\$11,429** |
@@ -55,13 +55,13 @@
 | GlenOaks | — | — | — | — | — |
 | Alexian Main OR | — | — | — | — | — |
 | Advocate Podiatry | — | — | — | — | — |
-| **Total** | **\$64,581** | **\$69,821** | **\$43,348** | **\$134,402** | **\$107,929** |
+| **Total** | **\$64,581** | **\$67,615** | **\$43,348** | **\$132,196** | **\$107,929** |
 
 
 ## Account by account
 
 <a name="alexian-wcc"></a>
-<details><summary><b>Alexian WCC</b> · upside &#36;36,270 · downside &#36;30,799</summary>
+<details><summary><b>Alexian WCC</b> · upside &#36;34,064 · downside &#36;30,799</summary>
 
 Sold so far: **\$16,187** · 27 cases
 
@@ -101,9 +101,9 @@ Sold so far: **\$16,187** · 27 cases
 
 | Who | Plan | Upside | Downside | Note |
 | :-- | :-- | --: | --: | :-- |
-| **Dr. Hussain** | OASIS Wound 3x7 · 2 up / 1 down boxes · D.V. (started 10/7) | \$4,412 | \$2,206 | AJ 12/4: the 12/1 box counts as on the shelf from 12/2 (the day after the order); on hand here is the Stock tab count, which now includes it once. |
+| **Dr. Hussain** | OASIS Wound 3x7 · 1 up / 1 down box · D.V. (started 10/7) | \$2,206 | \$2,206 | AJ 12/4: the 12/1 box counts as on the shelf from 12/2 (the day after the order); on hand here is the Stock tab count, which now includes it once. |
 | **Dr. Adelstein** | OASIS Burn 3x7 · 0 up / 0 down boxes · Nobody now (B.P. moved to Burn 3x3.5 at A9 11/30; J.B. done for now 11/2) | — | — |   |
-| **Dr. Lucas** | OASIS Wound 3x3.5 · 1 up / 1 down box · E.N. (started 11/4; D.S., M.I. done) | \$1,104 | \$1,104 | Stock tab: 7 on the shelf as of 10/12 (D.S. A8 10/9), 1 a week. |
+| **Dr. Turayhi / Dr. Hussain** | OASIS Wound 3x3.5 · 1 up / 1 down box · E.N. (started 11/4), D.V. (1 a visit with his 3x7, AJ 12/7; D.S., M.I. done) | \$1,104 | \$1,104 | Stock tab: 7 on the shelf as of 10/12 (D.S. A8 10/9), 1 a week. |
 | **Dr. Joshi** | OASIS Burn 3x3.5 · 0 up / 0 down boxes · Nobody now (B.P. done 12/7 after A10, Burn 3x3.5; was the Burn 5x7 meshed row) | — | — |   |
 
 </details>
@@ -349,7 +349,7 @@ Sold so far: **\$190** · 1 case
 | Less Good Sam WCC stock already sold | 9 | -\$6,788 | -\$6,398 |
 | Upcoming Stravix | 7 | \$9,876 | \$7,128 |
 | Potential new starts | 18 | \$19,816 | \$13,865 |
-| OASIS reorders (estimated) | 9 | \$12,275 | \$4,437 |
+| OASIS reorders (estimated) | 9 | \$10,069 | \$4,437 |
 
 
 <details><summary><b>OASIS patients</b> · 20 · reorders come from the OASIS lines above</summary>
