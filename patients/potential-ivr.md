@@ -2,7 +2,7 @@
 
 # Potential IVR
 
-**BIOT Chicago West** · 143 patients · updated Mon 12/7, 8:41 PM CT
+**BIOT Chicago West** · 143 patients · updated Tue 12/8, 6:50 AM CT
 
 | [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;24](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | <ins>**👥&nbsp;Patients**</ins> | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|

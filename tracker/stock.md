@@ -2,7 +2,7 @@
 
 # Stock
 
-**BIOT Chicago West** · P12 · day 5 of 23 · updated Mon 12/7, 8:41 PM CT
+**BIOT Chicago West** · P12 · day 6 of 23 · updated Tue 12/8, 6:50 AM CT
 
 | [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;24](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | <ins>**📦&nbsp;Stock**</ins> | [👥&nbsp;Patients](../Patients.md) | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
@@ -16,9 +16,9 @@
 
 ## Alexian WCC
 
-**Consignment shelf** · counted 12/2/26 · 46 grafts · 18 OASIS sheets
+**Consignment shelf** · counted 12/2/26 · 51 grafts · 18 OASIS sheets
 
-46 Grafix units on hand (\$51,272 consignment). 1 size(s) to reorder now. \$2,280 expiring before it can be used.
+51 Grafix units on hand (\$53,072 consignment). 1 size(s) to reorder now. \$2,280 expiring before it can be used.
 
 > [!CAUTION]
 > - **Grafix 3x4: 2 expire 12/18/26** · 1 patient(s) on it · \$6,840 of consignment
@@ -28,7 +28,7 @@
 
 | Size | On hand | Status | Use and dates |
 | :-- | --: | :-- | :-- |
-| **16mm**<br>Grafix | **6**<br>target&nbsp;5⁠–⁠15 | On order | 8/wk · 1.4 wks left · out week of 12/14 · +5 incoming · next exp 4/22/28<br><sub>On order: 5 ordered 12/7 (AJ 12/7 evening: "I just ordered 5 GRAFIX 16mm to Alexian WCC for delivery tomorrow"), arriving Tue 12/8.</sub> |
+| **16mm**<br>Grafix | **11**<br>target&nbsp;5⁠–⁠15 | 🟢 OK | 8/wk · 1.4 wks left · out week of 12/14 · next exp 4/22/28<br><sub>On order: 5 ordered 12/7 (AJ 12/7 evening: "I just ordered 5 GRAFIX 16mm to Alexian WCC for delivery tomorrow"), arriving Tue 12/8.</sub> |
 | **1.5x2**<br>Grafix | **9**<br>target&nbsp;5⁠–⁠10 | 🟢 OK | 1/wk · 9.0 wks left · out week of 2/8 · next exp 1/13/28<br><sub>12/2 shelf count (AJ's photos): 9 on the shelf; 7 came in with the 12/1 restock (LYA-260214 x5, LYA-260222 x2, exp 3/3/28).</sub> |
 | **2x3**<br>Grafix | **10**<br>target&nbsp;5⁠–⁠10 | No patients on it | next exp 11/3/27<br><sub>12/2 shelf count (AJ's photos): 10 on the shelf; 5 came in with the 12/1 restock (LYA-260121 x4, LYA-260123 x1, exp 1/13/28).</sub> |
 | **3x3**<br>Grafix | **6**<br>target&nbsp;5⁠–⁠10 | 🟢 OK | 1/wk · 6.0 wks left · out week of 1/18 · next exp 8/12/27 |
@@ -44,21 +44,21 @@
 
 | Product | Size | Lot / SN | Expiry | Est. use | Status | Flag |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| Grafix | 1.5x2 | LYA-260159\_15019 | 1/13/28 | 12/14 | On shelf |   |
-| Grafix | 1.5x2 | LYA-260159\_15018 | 1/13/28 | 12/21 | On shelf |   |
-| Grafix | 1.5x2 | LYA-260214\_15002 | 3/3/28 | 12/28 | On shelf |   |
-| Grafix | 1.5x2 | LYA-260214\_15007 | 3/3/28 | 1/4 | On shelf |   |
-| Grafix | 1.5x2 | LYA-260214\_15008 | 3/3/28 | 1/11 | On shelf |   |
-| Grafix | 1.5x2 | LYA-260214\_15009 | 3/3/28 | 1/18 | On shelf |   |
-| Grafix | 1.5x2 | LYA-260214\_15010 | 3/3/28 | 1/25 | On shelf |   |
-| Grafix | 1.5x2 | LYA-260222\_15004 | 3/3/28 | 2/1 | On shelf |   |
-| Grafix | 1.5x2 | LYA-260222\_15005 | 3/3/28 | 2/8 | On shelf |   |
-| Grafix | 16mm | LYA-260373\_16011 | 4/22/28 | 12/7 | On shelf |   |
-| Grafix | 16mm | LYA-260373\_16013 | 4/22/28 | 12/8 | On shelf |   |
-| Grafix | 16mm | LYA-260377\_16011 | 4/22/28 | 12/9 | On shelf |   |
-| Grafix | 16mm | LYA-260380\_16001 | 4/22/28 | 12/10 | On shelf |   |
-| Grafix | 16mm | LYA-260380\_16002 | 4/22/28 | 12/11 | On shelf |   |
-| Grafix | 16mm | LYA-260380\_16003 | 4/22/28 | 12/12 | On shelf |   |
+| Grafix | 1.5x2 | LYA-260159\_15019 | 1/13/28 | 12/15 | On shelf |   |
+| Grafix | 1.5x2 | LYA-260159\_15018 | 1/13/28 | 12/22 | On shelf |   |
+| Grafix | 1.5x2 | LYA-260214\_15002 | 3/3/28 | 12/29 | On shelf |   |
+| Grafix | 1.5x2 | LYA-260214\_15007 | 3/3/28 | 1/5 | On shelf |   |
+| Grafix | 1.5x2 | LYA-260214\_15008 | 3/3/28 | 1/12 | On shelf |   |
+| Grafix | 1.5x2 | LYA-260214\_15009 | 3/3/28 | 1/19 | On shelf |   |
+| Grafix | 1.5x2 | LYA-260214\_15010 | 3/3/28 | 1/26 | On shelf |   |
+| Grafix | 1.5x2 | LYA-260222\_15004 | 3/3/28 | 2/2 | On shelf |   |
+| Grafix | 1.5x2 | LYA-260222\_15005 | 3/3/28 | 2/9 | On shelf |   |
+| Grafix | 16mm | LYA-260373\_16011 | 4/22/28 | 12/8 | On shelf |   |
+| Grafix | 16mm | LYA-260373\_16013 | 4/22/28 | 12/9 | On shelf |   |
+| Grafix | 16mm | LYA-260377\_16011 | 4/22/28 | 12/10 | On shelf |   |
+| Grafix | 16mm | LYA-260380\_16001 | 4/22/28 | 12/11 | On shelf |   |
+| Grafix | 16mm | LYA-260380\_16002 | 4/22/28 | 12/12 | On shelf |   |
+| Grafix | 16mm | LYA-260380\_16003 | 4/22/28 | 12/13 | On shelf |   |
 | Grafix | 2x3 | LYA-250868\_23006 | 11/3/27 |   | On shelf |   |
 | Grafix | 2x3 | LYA-250868\_23005 | 11/3/27 |   | On shelf |   |
 | Grafix | 2x3 | LYA-250866\_23007 | 11/3/27 |   | On shelf |   |
@@ -69,18 +69,18 @@
 | Grafix | 2x3 | LYA-260121\_23008 | 1/13/28 |   | On shelf |   |
 | Grafix | 2x3 | LYA-260121\_23009 | 1/13/28 |   | On shelf |   |
 | Grafix | 2x3 | LYA-260121\_23012 | 1/13/28 |   | On shelf |   |
-| Grafix | 3x3 | LYA-250742\_33003 | 8/12/27 | 12/14 | On shelf |   |
-| Grafix | 3x3 | LYA-260073\_33009 | 11/25/27 | 12/21 | On shelf |   |
-| Grafix | 3x3 | LYA-260073\_33010 | 11/25/27 | 12/28 | On shelf |   |
-| Grafix | 3x3 | LYA-260074\_33003 | 11/25/27 | 1/4 | On shelf |   |
-| Grafix | 3x3 | LYA-260074\_33004 | 11/25/27 | 1/11 | On shelf |   |
-| Grafix | 3x3 | LYA-260074\_33005 | 11/25/27 | 1/18 | On shelf |   |
-| Grafix | 3x4 | LYA-250012\_34013 | 12/18/26 | 12/14 | On shelf |   |
-| Grafix | 3x4 | LYA-250008\_34013 | 12/18/26 | 12/21 | On shelf | 🔴 Expires before use |
-| Grafix | 3x4 | LYA-250008\_34002 | 12/18/26 | 12/28 | On shelf | 🔴 Expires before use |
-| Grafix | 3x4 | LYA-250726\_34001 | 8/12/27 | 1/4 | On shelf |   |
-| Grafix | 3x4 | LYA-250726\_34002 | 8/12/27 | 1/11 | On shelf |   |
-| Grafix | 3x4 | LYA-250726\_34003 | 8/12/27 | 1/18 | On shelf |   |
+| Grafix | 3x3 | LYA-250742\_33003 | 8/12/27 | 12/15 | On shelf |   |
+| Grafix | 3x3 | LYA-260073\_33009 | 11/25/27 | 12/22 | On shelf |   |
+| Grafix | 3x3 | LYA-260073\_33010 | 11/25/27 | 12/29 | On shelf |   |
+| Grafix | 3x3 | LYA-260074\_33003 | 11/25/27 | 1/5 | On shelf |   |
+| Grafix | 3x3 | LYA-260074\_33004 | 11/25/27 | 1/12 | On shelf |   |
+| Grafix | 3x3 | LYA-260074\_33005 | 11/25/27 | 1/19 | On shelf |   |
+| Grafix | 3x4 | LYA-250012\_34013 | 12/18/26 | 12/15 | On shelf |   |
+| Grafix | 3x4 | LYA-250008\_34013 | 12/18/26 | 12/22 | On shelf | 🔴 Expires before use |
+| Grafix | 3x4 | LYA-250008\_34002 | 12/18/26 | 12/29 | On shelf | 🔴 Expires before use |
+| Grafix | 3x4 | LYA-250726\_34001 | 8/12/27 | 1/5 | On shelf |   |
+| Grafix | 3x4 | LYA-250726\_34002 | 8/12/27 | 1/12 | On shelf |   |
+| Grafix | 3x4 | LYA-250726\_34003 | 8/12/27 | 1/19 | On shelf |   |
 | Grafix | 5x5 | LYA-250866\_55015 | 11/3/27 |   | On shelf |   |
 | Grafix | 5x5 | LYA-250866\_55002 | 11/3/27 |   | On shelf |   |
 | Grafix | 5x5 | LYA-250866\_55001 | 11/3/27 |   | On shelf |   |
@@ -145,13 +145,13 @@
 | **D.V.** | Hussain | OASIS Wound 3x3.5 | Active | 1 | AJ 12/7: "DV is getting three oasis wound 3x7 and one oasis wound 3x3.5": 1 sheet of Wound 3x3.5 a visit, with 3 sheets of 3x7 (D.V.'s 3x7 line above). Second line for the same patient so each size's use per week is right. First used A7 Wed 12/2 (1 sheet, lot LB1741499). |
 | **** |   | OASIS Boxes |   | — |   |
 | **Lot** | REF | Product Size | Sheets left | — | Flag |
-| **LB1741499** | 8213-1000-33 | OASIS Wound 3x3.5 | 3 | 420 |   |
-| **LB1732662** | 8213-3000-16 | OASIS Burn 3x3.5 | 2 | 483 |   |
+| **LB1741499** | 8213-1000-33 | OASIS Wound 3x3.5 | 3 | 419 |   |
+| **LB1732662** | 8213-3000-16 | OASIS Burn 3x3.5 | 2 | 482 |   |
 | **LB1732663** | 8213-3000-18 | OASIS Burn 3x7 | 0 | — |   |
-| **LB1639811** | 8213-3000-13 | OASIS Burn 5x7 meshed | 1 | 216 |   |
+| **LB1639811** | 8213-3000-13 | OASIS Burn 5x7 meshed | 1 | 215 |   |
 | **LB1754906** | 8213-1000-37 | OASIS Wound 3x7 | 0 | — |   |
 | **LB1745837** | 8213-1000-37 | OASIS Wound 3x7 | 0 | — |   |
-| **LB1704636** | 8213-3000-18 | OASIS Burn 3x7 | 2 | 254 |   |
+| **LB1704636** | 8213-3000-18 | OASIS Burn 3x7 | 2 | 253 |   |
 | **Shipped 10/29 (consignment)** | 8213-1000-37 | OASIS Wound 3x7 | 0 | — |   |
 
 </details>
