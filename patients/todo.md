@@ -2,31 +2,32 @@
 
 # Patient to-do
 
-**BIOT Chicago West** · 143 patients · updated Mon 12/7, 3:49 PM CT
+**BIOT Chicago West** · 143 patients · updated Mon 12/7, 6:43 PM CT
 
 | [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;42](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | <ins>**👥&nbsp;Patients**</ins> | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 
 
-| [👥&nbsp;All&nbsp;patients&nbsp;·&nbsp;143](../Patients.md) | [📅&nbsp;This&nbsp;week](../patients/week.md) | <ins>**✅&nbsp;To&nbsp;do&nbsp;·&nbsp;16**</ins> |
+| [👥&nbsp;All&nbsp;patients&nbsp;·&nbsp;143](../Patients.md) | [📅&nbsp;This&nbsp;week](../patients/week.md) | <ins>**✅&nbsp;To&nbsp;do&nbsp;·&nbsp;18**</ins> |
 |:-:|:-:|:-:|
 
-[Grafting 36](../patients/grafting.md) · [Potential New Start 3](../patients/potential-new-start.md) · [Pending 5](../patients/pending.md) · [Potential IVR 0](../patients/potential-ivr.md) · [On hold 14](../patients/on-hold.md) · [OR 46](../patients/or.md) · [Done 32](../patients/done.md) · [Denied 7](../patients/denied.md)
+[Grafting 34](../patients/grafting.md) · [Potential New Start 4](../patients/potential-new-start.md) · [Pending 4](../patients/pending.md) · [Potential IVR 0](../patients/potential-ivr.md) · [On hold 14](../patients/on-hold.md) · [OR 46](../patients/or.md) · [Done 34](../patients/done.md) · [Denied 7](../patients/denied.md)
 
 <a href="https://github.com/ajpeterson113/Graft-Tracker/new/main/inbox/new-patients?filename=new-patient.md&value=Initials%3A%0AName%3A%0AAccount%3A%0ASurgeon%3A%0AStatus%3A+Pending%0AProduct%3A%0ASuggested+size%3A%0ANext+appointment+%28date+and+time%29%3A%0ANotes%3A%0A"><img src="../view/btn_new.png" width="139" alt="+ New patient"></a> <a href="https://github.com/ajpeterson113/Graft-Tracker/upload/main/inbox/associate-notes"><img src="../view/btn_notes.png" width="92" alt="+ Notes"></a>
 
 <a name="verify"></a>
 
-## 🟠 Verify · 2
+## 🟠 Verify · 3
 
 | Patient | Clinic | Graft | Check |
 | :-- | :-- | :-- | :-- |
+| **C.P.** | Alexian WCC · Joshi | GRAFIX 1.5x2 | Not confirmed with the office yet: Mon 12/14 1:30 PM |
 | **E.J.** | Alexian WCC · Lucas | GRAFIX 16mm | Not confirmed with the office yet: Fri 12/11 1:40 PM |
 | **Upcoming · Dr. Liao** | Hoffman Surgery Ctr · Liao | STRAVIX | Time not given yet: Wed 12/16 (surgery center's email 11/24) |
 
 <a name="nofu"></a>
 
-## 🔴 No Follow-Up · 13
+## 🔴 No Follow-Up · 14
 
 | Patient | Clinic | Graft | Why |
 | :-- | :-- | :-- | :-- |
@@ -36,6 +37,7 @@
 | **D.F.** | Good Sam · Luetkehans | GRAFIX 5x5 | Verify: Assumed weekly (AJ 11/6): Thu 11/12 1:00 PM · usually Thu |
 | **L.D.** | Good Sam · Luetkehans | GRAFIX 1.5x2 | Verify: Assumed weekly (AJ 11/6): Thu 12/10 2:45 PM · usually Thu |
 | **P.J.** | Good Sam · Luetkehans | GRAFIX (2) 16mm | Verify: Assumed weekly (AJ 11/6): Thu 12/10 3:00 PM · usually Thu |
+| **S.M.** | Alexian WCC · Goldkind | GRAFIX 16mm | Next 12/21, nothing booked next week · usually Mon |
 | **C.C.** | NW Suburban F&A · Adelstein | OASIS Ultra 3x3.5 | Verify: Assumed weekly (AJ 11/6): Mon 12/14 11:45 AM · usually Mon |
 | **G.K.** | NW Suburban F&A · Adelstein | OASIS Ultra 3x3.5 | Verify: Assumed weekly (AJ 11/6): Mon 12/14 11:00 AM · usually Mon |
 | **J.D.** | NW Suburban F&A · Hussain | GRAFIX 3x4 | Verify: Assumed weekly (AJ 11/6): Mon 12/14 11:00 AM · usually Mon |
@@ -46,22 +48,22 @@
 
 <a name="ns"></a>
 
-## 🔵 Potential New Starts · 3
+## 🔵 Potential New Starts · 4
 
 | Patient | Clinic | Graft | Start |
 | :-- | :-- | :-- | :-- |
-| **S.M.** | Alexian WCC · Goldkind | GRAFIX 16mm suggested | A1 Mon 12/7 1:30 PM |
+| **S.M.** | Alexian WCC · Goldkind | GRAFIX 16mm suggested | A1 Mon 12/21 1:30 PM |
 | **V.T.** | Alexian WCC · Halihan | GRAFIX 16mm suggested | A1 Thu 12/10 1:30 PM |
+| **M.S.** | NW Suburban F&A · Goldkind | GRAFIX | A1 Tue 12/8 9:30 AM |
 | **M.H.** | Suburban F&A · Shah | CENTRIO | A1 Thu 12/10 4:30 PM |
 
 <a name="pending"></a>
 
-## 🟠 Pending IVRs · 5 · 1 to follow up
+## 🟠 Pending IVRs · 4 · 1 to follow up
 
 | Patient | Clinic | IVR | Coverage / notes |
 | :-- | :-- | :-- | :-- |
 | **K.B.** | Good Sam · Ayesh | 🔴 Added 10/6 · 62 days ago · follow up | Denied for GRAFIX (Aetna); rerunning for OASIS · Denied for GRAFIX with Aetna at the Wellness Center. Dr. Ayesh is having K.B. come to the WCC to get coverage for OASIS (rerun). Emailed … |
-| **M.S.** | NW Suburban F&A · Goldkind | IVR sent 12/3 · 4 days ago | Pending - Cigna (IVR received 12/3) · NWSFA schedule wk of 12/7 (AJ 12/4): Tue 12/8 9:30 AM Dr. G (HE); the list says the IVR with A1C was sent. Still pending, no size yet. Pe… |
 | **M.S.** | Sherman · Francis | Added 12/3 · 4 days ago | Pending - Blue Cross Community Health Plan (PA pending) · Pending (AJ 12/3): GRAFIX with Dr. Elizabeth Francis at the Advocate Sherman Wound Care Center, Blue Cross Community Health Plan. Prior a… |
 | **M.L.** | Suburban F&A · Shah | Added 12/4 · 3 days ago | New 12/4 |
 | **C.W.** | Advocate Podiatry · Ayesh | Added 12/3 · 4 days ago | Pending - BCBS Illinois (PA pending) · Pending (AJ 12/3): GRAFIX with Dr. Ayesh at Advocate Podiatry, BCBS Illinois. Advocate Podiatry is its own account, separate from Good Sa… |

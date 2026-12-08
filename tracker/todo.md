@@ -2,14 +2,14 @@
 
 # To do
 
-**BIOT Chicago West** · P12 · day 5 of 23 · updated Mon 12/7, 3:49 PM CT
+**BIOT Chicago West** · P12 · day 5 of 23 · updated Mon 12/7, 6:43 PM CT
 
 | [🏠&nbsp;Home](../README.md) | <ins>**✅&nbsp;To&nbsp;do&nbsp;·&nbsp;42**</ins> | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | [👥&nbsp;Patients](../Patients.md) | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 
 
 <a name="ready"></a>
-## 🟢 Submit to SFDC · 16 · \$12,018
+## 🟢 Submit to SFDC · 18 · \$17,018
 
 Case sheet and PO matched. Submit, then tap **Submitted** in Chi West (or tell Claude).
 
@@ -31,6 +31,8 @@ Case sheet and PO matched. Submit, then tap **Submitted** in Chi West (or tell C
 | 12/1 | [D.S.](../case-sheets/ds-1201.md) | Alexian WCC · Joshi | Grafix 3x4 | 660040000288887 | \$1,140 |
 | 12/1 | [D.K.](../case-sheets/dk-1201.md) | Alexian WCC · Lucas | Grafix 16mm | 660040000288889 | \$360 |
 | 12/1 | [O.O.](../case-sheets/oo-1201.md) | Alexian WCC · Vedantham | Grafix 16mm | 660040000288907 | \$360 |
+| 12/4 | [M.D.](../case-sheets/md-1204.md) | Good Sam · Luetkehans | Grafix 5x5 | PO006338293 | \$2,500 |
+| 12/5 | [J.D.](../case-sheets/jd-1205.md) | Good Sam · Ayesh | Grafix 5x5 | PO006340170 | \$2,500 |
 
 <a name="versajet"></a>
 ## 🟣 VERSAJET · 1
@@ -42,7 +44,7 @@ Not in the sales number, quota, commission or projection (AJ 11/24). Listed so t
 | 11/6 | [M.C.](../case-sheets/mc-1106-versajet.md) | Alexian Ambulatory · Lucas | VERSAJET II Exact handpiece 45° 14 mm | 660040000287570 | \$550 | Submitted, not in SFDC yet |
 
 <a name="needspo"></a>
-## 🟡 Waiting on a PO · 23 · \$20,992
+## 🟡 Waiting on a PO · 21 · \$15,992
 
 | Date | Pt | Account | Graft | Since the case | Alexian ID | Amount |
 | :-- | :-- | :-- | :-- | :-- | :-- | --: |
@@ -67,8 +69,6 @@ Not in the sales number, quota, commission or projection (AJ 11/24). Listed so t
 | 12/4 | [G.H.](../case-sheets/gh-1204.md) | Alexian WCC · Lucas | Grafix 16mm | 🟠 3 days | 0003095154 | \$360 |
 | 12/4 | [C.S.](../case-sheets/cs-1204.md) | Alexian WCC · Lucas | Grafix 3x3 | 🟠 3 days | 0003065321 | \$1,115.50 |
 | 12/4 | [E.J.](../case-sheets/ej-1204.md) | Alexian WCC · Lucas | Grafix 16mm | 🟠 3 days | 0003013245 | \$360 |
-| 12/4 | [M.D.](../case-sheets/md-1204.md) | Good Sam · Luetkehans | Grafix 5x5 | 🟠 3 days |   | \$2,500 |
-| 12/5 | [J.D.](../case-sheets/jd-1205.md) | Good Sam · Ayesh | Grafix 5x5 | 🟠 2 days |   | \$2,500 |
 
 <a name="submitted"></a>
 ## 🔵 Submitted, not in SFDC yet · 2 · \$5,875
@@ -99,6 +99,6 @@ Upload an SFDC report in the app and Claude marks what shows up.
 > - **Stravix 2x4: 3 on the shelf (target 4)** · Restock not counted in the forecast · [St. Alexius OR](stock.md#stalexius)
 
 <a name="patients"></a>
-## 👥 Patients · 16
+## 👥 Patients · 18
 
-2 to verify · 13 with no follow-up booked · 1 IVR to follow up → [Patient to-do](../patients/todo.md)
+3 to verify · 14 with no follow-up booked · 1 IVR to follow up → [Patient to-do](../patients/todo.md)
