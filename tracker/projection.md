@@ -2,7 +2,7 @@
 
 # P12 projection
 
-**BIOT Chicago West** · P12 · day 6 of 23 · updated Tue 12/8, 10:52 AM CT
+**BIOT Chicago West** · P12 · day 6 of 23 · updated Tue 12/8, 11:28 AM CT
 
 | [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;25](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | <ins>**📈&nbsp;Projection**</ins> | [📦&nbsp;Stock](../tracker/stock.md) | [👥&nbsp;Patients](../Patients.md) | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
@@ -128,6 +128,12 @@ Sold so far: **\$12,942** · 9 cases
 | **WCC stock** | Grafix 2x3 · 2 on the shelf cover 0 projected · 712063226 (10/29) + 712063518 (11/10) + 712063913 (12/4) | \$0 | -\$2,700 | AJ 12/4 (projections must show the true month): the Elgin 2x3 already sold are one pool of 4 (2 on the shelf + 2 on PO 712063913), counted once. |
 | **WCC stock** | Grafix 5x5 · 3 on the shelf cover 0 projected · 712063226 (10/29) + 712063910 (12/4) | — | — |   |
 | **WCC stock** | Grafix 3x4 · 2 on the shelf cover 0 projected · 712063910 (12/4) | — | — |   |
+
+**Upcoming Stravix**
+
+| Who | Plan | Upside | Downside | Note |
+| :-- | :-- | --: | --: | :-- |
+| **K.N. · Dr. Adam Bryniczka** | Stravix 3x6 (assumed) · Fri 1/8 · K.N. | — | — |   |
 
 **Potential new starts**
 
@@ -350,7 +356,7 @@ Sold so far: **\$190** · 1 case
 | :-- | --: | --: | --: |
 | Weekly and biweekly patients | 36 | \$34,096 | \$23,986 |
 | Less Good Sam WCC stock already sold | 9 | -\$5,672 | -\$6,398 |
-| Upcoming Stravix | 7 | \$9,876 | \$7,128 |
+| Upcoming Stravix | 8 | \$9,876 | \$7,128 |
 | Potential new starts | 18 | \$19,816 | \$13,865 |
 | OASIS reorders (estimated) | 9 | \$10,069 | \$4,437 |
 
