@@ -2,16 +2,16 @@
 
 # This week
 
-**BIOT Chicago West** · 144 patients · updated Wed 12/9, 12:05 PM CT
+**BIOT Chicago West** · 144 patients · updated Wed 12/9, 3:54 PM CT
 
-| [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;28](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | <ins>**👥&nbsp;Patients**</ins> | [🎯&nbsp;Targets](../Prospects.md) |
+| [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;29](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | <ins>**👥&nbsp;Patients**</ins> | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 
 
-| [👥&nbsp;All&nbsp;patients&nbsp;·&nbsp;144](../Patients.md) | <ins>**📅&nbsp;This&nbsp;week**</ins> | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;28](../patients/todo.md) |
+| [👥&nbsp;All&nbsp;patients&nbsp;·&nbsp;144](../Patients.md) | <ins>**📅&nbsp;This&nbsp;week**</ins> | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;30](../patients/todo.md) |
 |:-:|:-:|:-:|
 
-[Grafting 33](../patients/grafting.md) · [Potential New Start 3](../patients/potential-new-start.md) · [Pending 4](../patients/pending.md) · [Potential IVR 0](../patients/potential-ivr.md) · [On hold 14](../patients/on-hold.md) · [OR 47](../patients/or.md) · [Done 36](../patients/done.md) · [Denied 7](../patients/denied.md)
+[Grafting 32](../patients/grafting.md) · [Potential New Start 3](../patients/potential-new-start.md) · [Pending 4](../patients/pending.md) · [Potential IVR 0](../patients/potential-ivr.md) · [On hold 14](../patients/on-hold.md) · [OR 47](../patients/or.md) · [Done 37](../patients/done.md) · [Denied 7](../patients/denied.md)
 
 <a href="https://github.com/ajpeterson113/Graft-Tracker/new/main/inbox/new-patients?filename=new-patient.md&value=Initials%3A%0AName%3A%0AAccount%3A%0ASurgeon%3A%0AStatus%3A+Pending%0AProduct%3A%0ASuggested+size%3A%0ANext+appointment+%28date+and+time%29%3A%0ANotes%3A%0A"><img src="../view/btn_new.png" width="139" alt="+ New patient"></a> <a href="https://github.com/ajpeterson113/Graft-Tracker/upload/main/inbox/associate-notes"><img src="../view/btn_notes.png" width="92" alt="+ Notes"></a>
 
@@ -69,7 +69,7 @@
 <a name="wed"></a>
 ### Wednesday, Dec 9 · Today
 
-8 visits · 5 logged · **Grafts:** OASIS Wound 3x7 + 3x3.5 (1 sheet) ×3 · GRAFIX 16mm · OASIS Wound 3x3.5 · **Covering:** Pete 1
+8 visits · 8 logged
 
 | Time | Patient | Visit | Clinic | Status |
 | :-- | :-- | :-- | :-- | :-- |
@@ -78,9 +78,9 @@
 | **10:00&nbsp;AM** | **E.P.** | **A11** · OASIS Wound 3x3.5 | NW&nbsp;Suburban&nbsp;F&A · HE<br>Dr.&nbsp;Goldkind | ✅&nbsp;Grafted&nbsp;A11 |
 | **11:00&nbsp;AM** | **S.G.** | **A6** · GRAFIX 16mm | Romano&nbsp;Lombard · Lombard<br>Dr.&nbsp;Rojas | ✅ Grafted A6 · Sticker: Grafix PL Prime 16mm LYA-260377\_16012 (transfer from the Alexian WCC shelf, AJ 12/2) |
 | **11:15&nbsp;AM** | **D.R.** | **A5** · GRAFIX 3x3 | NW&nbsp;Suburban&nbsp;F&A · HE<br>Dr.&nbsp;Goldkind | ✅ Grafted A5 · Move to 2x3 next week. Sale order DR120926 (A5, already filed). Lot/SN to come with the case sheet or sticker |
-| **12:30&nbsp;PM** | **J.M.** | **A4** · OASIS Wound 3x3.5 | NW&nbsp;Suburban&nbsp;F&A · EG<br>Dr.&nbsp;Adelstein | 👤&nbsp;Pete&nbsp;covering |
-| **1:15&nbsp;PM** | **D.V.** | **A8** · OASIS Wound 3x7 (3 sheets) + 3x3.5 (1 sheet) | Alexian&nbsp;WCC<br>Dr.&nbsp;Hussain · MA&nbsp;Denise |   |
-| **1:15&nbsp;PM** | **J.S.** | **A2** · GRAFIX 16mm | Alexian&nbsp;WCC<br>Dr.&nbsp;Joshi · MA&nbsp;Donna |   |
+| **12:30&nbsp;PM** | **J.M.** | **A4** · OASIS Wound 3x3.5 | NW&nbsp;Suburban&nbsp;F&A · EG<br>Dr.&nbsp;Adelstein | ✅ Grafted A4 · Grafted tap in Chi West 12/9. OASIS Wound 3x3.5 from the clinic box (no PO, no new sale) |
+| **1:15&nbsp;PM** | **D.V.** | **A9 · Done** · OASIS Wound 3x7 (3 sheets) + 3x3.5 (1 sheet) | Alexian&nbsp;WCC<br>Dr.&nbsp;Hussain | ✅ Grafted A9 · Grafted tap in Chi West 12/9 (AJ set A9 and Done). OASIS Wound 3x7 x3 + 3x3.5 x1 from the WCC shelf (no PO, no new sale) |
+| **1:15&nbsp;PM** | **J.S.** | **A2** · GRAFIX 16mm | Alexian&nbsp;WCC<br>Dr.&nbsp;Joshi | ✅ Grafted A2 · Grafted tap in Chi West 12/9. GRAFIX 16mm LYA-260373\_16011 (AJ's case sheet photo with the tap; Dr. Hussain on the sheet). Bill-only PO to come |
 
 
 <a name="thu"></a>
@@ -142,10 +142,10 @@
 | **All clinics** | **8** | **9** | **8** | **8** | **7** | **40** | GRAFIX 16mm ×12 · OASIS Wound 3x3.5 ×6 · GRAFIX 3x3 ×3 · OASIS Ultra 3x3.5 ×3 · OASIS Wound 3x7 + 3x3.5 (1 sheet) ×3 · CENTRIO ×1 · GRAFIX 1.5x2 ×1 · GRAFIX 2x 5x5 + 3x4 + 2x3 ×1 · GRAFIX 3x4 ×1 · OASIS Burn 3x3.5 ×1 · OASIS Wound Matrix 3x3.5 ×1 · STRAVIX 3x6 ×1 |
 
 
-**Covering this week:** Caroline 3 · Pete 6
+**Covering this week:** Caroline 3 · Pete 5
 
 
-<details><summary><b>Next week</b> · 24 visits booked so far</summary>
+<details><summary><b>Next week</b> · 26 visits booked so far</summary>
 
 <a name="next-mon"></a>
 ### Monday, Dec 14
@@ -188,7 +188,7 @@
 <a name="next-wed"></a>
 ### Wednesday, Dec 16
 
-7 visits · **Grafts:** OASIS Ultra 7x10 ×2 · OASIS Wound 3x3.5 ×2 · STRAVIX ×2 · GRAFIX 16mm · GRAFIX 3x3 · **Covering:** Not covered 1
+9 visits · **Grafts:** OASIS Wound 3x3.5 ×3 · GRAFIX 16mm ×2 · OASIS Ultra 7x10 ×2 · STRAVIX ×2 · GRAFIX 3x3 · **Covering:** Not covered 1
 
 | Time | Patient | Visit | Clinic | Status |
 | :-- | :-- | :-- | :-- | :-- |
@@ -198,6 +198,8 @@
 | **10:00&nbsp;AM** | **E.P.** | **A12** · OASIS Wound 3x3.5 | NW&nbsp;Suburban&nbsp;F&A · HE<br>Dr.&nbsp;Goldkind |   |
 | **11:00&nbsp;AM** | **S.G.** | **A7** · GRAFIX 16mm | Romano&nbsp;Lombard · Lombard<br>Dr.&nbsp;Rojas |   |
 | **11:15&nbsp;AM** | **D.R.** | **A6** · GRAFIX 3x3 | NW&nbsp;Suburban&nbsp;F&A · HE<br>Dr.&nbsp;Goldkind |   |
+| **12:30&nbsp;PM** | **J.M.** | **A5** · OASIS Wound 3x3.5 | NW&nbsp;Suburban&nbsp;F&A · EG<br>Dr.&nbsp;Adelstein |   |
+| **1:15&nbsp;PM** | **J.S.** | **A3** · GRAFIX 16mm | Alexian&nbsp;WCC<br>Dr.&nbsp;Joshi · MA&nbsp;Donna | 🟠 Verify: Not confirmed with the office yet: Wed 12/16 1:15 PM |
 | — | **Upcoming · Dr. Liao** | **OR** · STRAVIX | Hoffman&nbsp;Surgery&nbsp;Ctr<br>Dr.&nbsp;Liao | 🟠 Verify: Time not given yet: Wed 12/16 (surgery center's email 11/24) · 🔴&nbsp;No&nbsp;time · 👤&nbsp;Not&nbsp;covered |
 
 <a name="next-thu"></a>
