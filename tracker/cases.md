@@ -2,9 +2,9 @@
 
 # Cases
 
-**BIOT Chicago West** · P12 · day 7 of 23 · updated Wed 12/9, 10:50 AM CT
+**BIOT Chicago West** · P12 · day 7 of 23 · updated Wed 12/9, 12:05 PM CT
 
-| [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;27](../tracker/todo.md) | <ins>**📋&nbsp;Cases**</ins> | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | [👥&nbsp;Patients](../Patients.md) | [🎯&nbsp;Targets](../Prospects.md) |
+| [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;28](../tracker/todo.md) | <ins>**📋&nbsp;Cases**</ins> | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | [👥&nbsp;Patients](../Patients.md) | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 
 
@@ -13,10 +13,11 @@
 <a name="2026-12"></a>
 ## P12 · December
 
-**63 entries · \$65,917** · 🟢 5 Ready · 🟡 19 Needs PO · 🔵 21 Submitted · 🔴 3 Check · 🟤 1 Clinic stock · ⚪ 14 In SFDC
+**64 entries · \$66,107** · 🟢 5 Ready · 🟡 20 Needs PO · 🔵 21 Submitted · 🔴 3 Check · 🟤 1 Clinic stock · ⚪ 14 In SFDC
 
 | Date | Case | Amount | Status |
 | :-- | :-- | --: | :-- |
+| **12/9** | [**S.G.**](../case-sheets/sg-1209.md) 📄 · Romano Lombard · Rojas<br>Grafix 16mm · no PO yet · LYA-260377\_16012<details><summary><sub>Notes</sub></summary>App #6 Wed 12/9 11:00 AM, Dr. Rojas: Grafix PL Prime 16mm LYA-260377\_16012 (exp 4/22/28), \$190 (Romano \$95/cm2 x 2 cm2). Grafted tap and sticker photo from Chi West 12/9 (tap and sticker agree: 16mm). Size follows the last graft: S.G. is on 16mm from 12/9 (was 1.5x2). TRANSFER (AJ 12/2: S.G.'s grafts are transferred from Alexian WCC to Romano): assumed from the Alexian WCC shelf (253985); SN 16012 is not on the shelf list, so it is taken as one of the 5 16mm delivered 12/8 (AJ to confirm). Transport log typed 12/9 (case-sheets/sg-1209-transport-log), Transfers tab. Case sheet made from the sticker photo (case-sheets/sg-1209). Waiting on the sale-order PO (Romano account not set up in SFDC yet, AJ 11/24).</details> | \$190 | 🟡&nbsp;Needs&nbsp;PO<br>🔁&nbsp;Transfer |
 | **12/8** | [**M.S.**](../case-sheets/ms-1208.md) 📄 · NW Suburban F&A · Goldkind<br>Grafix 16mm · PO MS120826 · LYA-260380\_16001<details><summary><sub>Notes</sub></summary>App #1 (new start), Tue 12/8 9:30 AM (Hoffman Estates), Dr. Goldkind, Pete covering (AJ's Grafted tap in Chi West 12/8): Grafix PL Prime 16mm LYA-260380\_16001 (exp 4/22/28) per AJ's sticker photo (three labels, one unit; confirmed by his clean sticker photo 12/9: LOT LYA-260380, SN 16001, REF PS13016, exp 22APR2028, 16 mm). AJ's note: "This 16mm was a transfer from Alexian WCC": the unit was on the Alexian WCC shelf list (restock delivered 12/1) and comes off it here; billed to NWSFA at \$190 (NWSFA 16mm rate). Transport log typed 12/8: case-sheets/ms-1208-transport-log. Case sheet made from the sticker (case-sheets/ms-1208). PO MS120826 assigned by AJ 12/9 ("Assign the PO as MS120826"): PO Match Certain, ready to submit (the unit was a transfer from the Alexian WCC shelf, not shipped on a sale order, so it is not filed as a sale order that posts on its own). Case sheet re-made 12/9 with the clean sticker photo, upright, and the PO on it.</details> | \$190 | 🟢&nbsp;Ready<br>🔁&nbsp;Transfer |
 |   | [**O.O.**](../case-sheets/oo-1208.md) 📄 · Alexian WCC · Vedantham<br>Grafix 16mm · PO 660040000289493 · LYA-260373\_16013<details><summary><sub>Notes</sub></summary>App #8, Tue 12/8 12:50 PM, Dr. Vedantham (AJ's Grafted tap in Chi West 12/8): Grafix PL Prime 16mm LYA-260373\_16013 (exp 4/22/28) from the Alexian WCC shelf, \$360 (Alexian 16mm rate; case sheet \$360). AJ's own case sheet photo with the tap (case sheet oo-1208). Waiting on the bill-only PO (Alexian ID 0003052679). AJ marked O.O. Done at A8 (Chi West 12/8). PO 660040000289493 (Ascension bill only, dated 12/8; patient ID 0003052679, DOS 12/8, Dr. Vedantham, PS13016 16mm \$360.00): matched by patient ID and date of service. PO PDF from AJ 12/8 9:01 PM, ready to submit.</details> | \$360 | 🟢&nbsp;Ready |
 |   | [**D.K.**](../case-sheets/dk-1208.md) 📄 · Alexian WCC · Lucas<br>Grafix 16mm · no PO yet · LYA-260380\_16003<details><summary><sub>Notes</sub></summary>App #7, Tue 12/8 11:30 AM, Dr. Lucas, Caroline covering (AJ's Grafted tap in Chi West 12/8): Grafix PL Prime 16mm LYA-260380\_16003 (exp 4/22/28) from the Alexian WCC shelf (restock delivered 12/1), \$360 (Alexian 16mm rate). AJ's own case sheet photo with the tap (case sheet dk-1208). Waiting on the bill-only PO (Alexian ID 0003096605). A7: 1 left, then Holly's approval.</details> | \$360 | 🟡&nbsp;Needs&nbsp;PO |
@@ -316,6 +317,7 @@ Grafts used at one account while consigned to another. Each has a typed transpor
 
 | Used | Pt | Graft | Lot / SN | From (consignment) | To | Surgeon |  |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| 12/9 | S.G. | Grafix PL Prime 16mm disc | LYA-260377\_16012 | Alexian Brothers Wound Center (WCC shelf) (253985) | Romano Orthopaedics - Lombard | Dr. Rojas | [log](../case-sheets/sg-1209-transport-log.jpg) · [case sheet](../case-sheets/sg-1209.md) |
 | 12/8 | M.S. | Grafix PL Prime 16mm disc | LYA-260380\_16001 | Alexian Brothers Wound Center (WCC shelf) (253985) | Northwest Suburban Foot and Ankle Clinic (Hoffman Estates) (251965) | Dr. Goldkind | [log](../case-sheets/ms-1208-transport-log.jpg) · [case sheet](../case-sheets/ms-1208.md) |
 | 12/2 | S.G. | Grafix PL Prime 1.5x2 | LYA-260222\_15011 | Alexian Brothers Wound Center (WCC shelf) (253985) | Romano Orthopaedics - Lombard | Dr. Rojas | [log](../case-sheets/sg-1202-transport-log.jpg) · [case sheet](../case-sheets/sg-1202.md) |
 | 11/25 | S.G. | Grafix PL Prime 1.5x2 | LYA-260159\_15003 | Alexian Brothers Wound Center (WCC shelf) (253985) | Romano Orthopaedics - Lombard | Dr. Rojas | [log](../case-sheets/sg-1125-transport-log.jpg) · [case sheet](../case-sheets/sg-1125.md) |
