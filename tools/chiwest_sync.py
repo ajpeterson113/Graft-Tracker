@@ -31,6 +31,8 @@ Excel and to Chi West's `patients` / `outreach` / `todos` collections, then mark
 batch as the refreshed data (see tools/chiwest_HOWTO.md).
 """
 import argparse, datetime as dt, glob, hashlib, json, os, re, sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import target_offices  # office addresses and weekdays per target (AJ 12/9)
 import openpyxl
 
 SHORT = {
@@ -577,9 +579,11 @@ def build_targets(xlsx, outreach_dir, plans_dir=None):
                     'lunch': o.get('lunch') or None, 'using': o.get('using') or [],
                     'fav': bool(o.get('fav')), 'assoc': bool(o.get('assoc'))})  # AJ 11/9: Set Target / Assign to Associates
         out[-1]['vj'] = versajet(r, hosp)
+        out[-1]['_office'] = r.get('Office(s)')  # the whole text, for the address list (AJ 12/9)
         out[-1]['aff'] = hospitals(r.get('Hospital affiliation (source)'), f"{hosp} {r.get('Hospital') or ''}")
         if (o.get('edits') or {}).get('office'):  # office corrected in the Targets app
             out[-1]['office'] = cut(o['edits']['office'], 160)
+            out[-1]['_office'] = o['edits']['office']
     for tid, o in orx.items():  # contacts added in the Targets app (e.g. cwl-*)
         if tid in seen:
             continue
@@ -598,6 +602,7 @@ def build_targets(xlsx, outreach_dir, plans_dir=None):
                                         'Practice': a.get('practice'), 'Hospital': a.get('hosp')}, a.get('hosp') or ''),
                         'aff': hospitals(a.get('affil'), a.get('hosp') or ''),
                         'hist': [{'d': (h.get('d') or '')[:10], 'a': h.get('a'), 'n': cut(h.get('n'), 200), 'who': h.get('who') or ''} for h in (o.get('history') or [])][-6:]})
+            out[-1]['_office'] = e.get('office') or a.get('office')
             continue
         out.append({'id': tid, 'name': e.get('name') or tid.replace('cwl-', '').replace('-', ' ').title(), 'cred': '', 'tier': '',
                     'hosp': e.get('hospital') or 'NM CDH / Delnor expansion' if 'cdh' in tid or tid.startswith('cwl-') else '', 'acct': '',
@@ -605,6 +610,12 @@ def build_targets(xlsx, outreach_dir, plans_dir=None):
                     'grp': 'Office / scheduling contact', 'spec': e.get('role') or '', 'office': cut(e.get('officeContact'), 160),
                     'status': o.get('status') or 'none', 'followUp': o.get('followUp') or '', 'onote': cut(o.get('note'), 400), 'obj': '',
                     'hist': [{'d': (h.get('d') or '')[:10], 'a': h.get('a'), 'n': cut(h.get('n'), 200), 'who': h.get('who') or ''} for h in (o.get('history') or [])][-6:]})
+    for t in out:  # AJ 12/9: each office as its own address (and the weekdays there, when research found them): tools/target_offices.py
+        locs, note = target_offices.offices(t['id'], t.pop('_office', None) or t.get('office'), t.get('phone'))
+        if locs:
+            t['locs'] = locs
+        if note:
+            t['locNote'] = note
     for t in out:  # AJ 11/9: Archive / Current customer take a surgeon off the target list; Chi West hides both and lists them for Restore
         o = orx.get(t['id'], {})
         if o.get('archived'):
