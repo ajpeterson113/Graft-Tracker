@@ -2,13 +2,13 @@
 
 # Patient to-do
 
-**BIOT Chicago West** · 144 patients · updated Wed 12/9, 6:49 AM CT
+**BIOT Chicago West** · 144 patients · updated Wed 12/9, 10:14 AM CT
 
 | [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;27](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | <ins>**👥&nbsp;Patients**</ins> | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 
 
-| [👥&nbsp;All&nbsp;patients&nbsp;·&nbsp;144](../Patients.md) | [📅&nbsp;This&nbsp;week](../patients/week.md) | <ins>**✅&nbsp;To&nbsp;do&nbsp;·&nbsp;23**</ins> |
+| [👥&nbsp;All&nbsp;patients&nbsp;·&nbsp;144](../Patients.md) | [📅&nbsp;This&nbsp;week](../patients/week.md) | <ins>**✅&nbsp;To&nbsp;do&nbsp;·&nbsp;24**</ins> |
 |:-:|:-:|:-:|
 
 [Grafting 33](../patients/grafting.md) · [Potential New Start 3](../patients/potential-new-start.md) · [Pending 4](../patients/pending.md) · [Potential IVR 0](../patients/potential-ivr.md) · [On hold 14](../patients/on-hold.md) · [OR 47](../patients/or.md) · [Done 36](../patients/done.md) · [Denied 7](../patients/denied.md)
@@ -17,7 +17,7 @@
 
 <a name="verify"></a>
 
-## 🟠 Verify · 6
+## 🟠 Verify · 7
 
 | Patient | Clinic | Graft | Check |
 | :-- | :-- | :-- | :-- |
@@ -26,6 +26,7 @@
 | **D.K.** | Alexian WCC · Lucas | GRAFIX 16mm | Not confirmed with the office yet: Tue 12/15 11:30 AM |
 | **E.J.** | Alexian WCC · Lucas | GRAFIX 16mm | Not confirmed with the office yet: Fri 12/11 1:40 PM |
 | **J.L.** | Alexian WCC · Lucas | GRAFIX 16mm | Not confirmed with the office yet: Tue 12/15 9:40 AM |
+| **E.N.** | Alexian WCC · Turayhi | OASIS Wound 3x3.5 | Not confirmed with the office yet: Wed 12/16 9:00 AM |
 | **Upcoming · Dr. Liao** | Hoffman Surgery Ctr · Liao | STRAVIX | Time not given yet: Wed 12/16 (surgery center's email 11/24) |
 
 <a name="nofu"></a>
