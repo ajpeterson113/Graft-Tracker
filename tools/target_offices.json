@@ -71,5 +71,73 @@
     "p": "630-495-3338"
    }
   ]
+ },
+ "nicholas-a-esposito-nm-cdh-delnor-expansion": {
+  "at": "2026-12-07",
+  "src": "AJ 12/7, told at the Warrenville desk; second office from his card",
+  "note": "Warrenville days from the desk (AJ 12/7). No days on file for Glen Ellyn. An earlier listing showed 351 Delnor Dr Ste 410, Geneva; not on his card.",
+  "locs": [
+   {
+    "n": "Warrenville",
+    "a": "27650 Ferry Rd, Warrenville",
+    "p": "630-225-2663",
+    "days": {
+     "3": "",
+     "5": ""
+    }
+   },
+   {
+    "n": "Glen Ellyn",
+    "a": "885 Roosevelt Rd Ste 300, Glen Ellyn",
+    "p": ""
+   }
+  ]
+ },
+ "brian-j-medernach-st-alexius-alexian": {
+  "at": "2026-12-08",
+  "src": "Pete 12/8, at the Hinsdale office",
+  "note": "Hinsdale on Tuesdays (Pete 12/8). No days on file for Hoffman Estates or Lombard.",
+  "locs": [
+   {
+    "n": "Hinsdale",
+    "a": "950 N York Rd Ste 100, Hinsdale",
+    "p": "",
+    "days": {
+     "2": ""
+    }
+   },
+   {
+    "n": "Hoffman Estates, St. Alexius campus",
+    "a": "1585 Barrington Rd Ste 501, Bldg 2, Hoffman Estates",
+    "p": ""
+   },
+   {
+    "n": "Lombard",
+    "a": "1S072 Luther Ave, Lombard",
+    "p": ""
+   }
+  ]
+ },
+ "cwl-jessica-pool": {
+  "at": "2026-11-02",
+  "src": "her business card, marked Tues/Fri (AJ 11/2)",
+  "note": "Her days in, from her card. These are not Dr. Pastore's clinic days.",
+  "locs": [
+   {
+    "n": "Central DuPage Foot & Ankle, Winfield",
+    "a": "1N141 County Farm Rd, Winfield",
+    "p": "630-510-0098",
+    "days": {
+     "2": "",
+     "5": ""
+    }
+   }
+  ]
+ },
+ "robin-l-pastore-nm-cdh-delnor-expansion": {
+  "at": "2026-12-09",
+  "src": "checked 12/9",
+  "note": "The Tues/Fri in the notes are Jessica Pool's days at the front desk (her card), not Dr. Pastore's clinic days. Her days are not on file.",
+  "locs": []
  }
 }
