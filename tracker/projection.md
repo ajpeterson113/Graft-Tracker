@@ -2,7 +2,7 @@
 
 # P12 projection
 
-**BIOT Chicago West** · P12 · day 6 of 23 · updated Tue 12/8, 9:08 PM CT
+**BIOT Chicago West** · P12 · day 7 of 23 · updated Wed 12/9, 2:44 AM CT
 
 | [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;27](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | <ins>**📈&nbsp;Projection**</ins> | [📦&nbsp;Stock](../tracker/stock.md) | [👥&nbsp;Patients](../Patients.md) | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
@@ -83,7 +83,7 @@ Sold so far: **\$16,907** · 29 cases
 | **G.H. · Dr. Lucas** | 16mm · Weekly · 3 visits · from 12/11 | \$1,080 | \$360 | A5 Fri 12/4 16mm LYA-260373\_16015 filed 12/4 from AJ's case sheet with his Grafted tap (December row 58, waiting on the PO), so 5 applications done; next Fri 12/11 12:50 PM (AJ's time 12/4) \| A4 Fri 11/27 filed 12/1 fro… |
 | **C.B. · Dr. Goldkind** | DONE (AJ 12/7, Chi West): healed, not grafted Mon 12/7; total applications 4, so nothing projected (units/visit set to 0). | — | — |   |
 | **E.J. · Dr. Lucas** | 16mm · Weekly · 3 visits · from 12/11 | \$1,080 | \$1,080 | A2 Fri 12/4 1:40 PM 16mm LYA-260373\_16014 filed 12/4 from AJ's case sheet with his Grafted tap (December row 60, waiting on the PO), so 2 applications done; next Fri 12/11 1:40 PM (assumed weekly). |
-| **J.S. · Dr. Joshi** | 16mm · Weekly · 4 visits · from 12/9 | \$1,440 | \$1,440 | Moved from Potential new starts (AJ 11/30 rule: first graft in, so projected with the regular patients). |
+| **J.S. · Dr. Joshi** | 16mm · Weekly · 4 visits | \$1,440 | \$1,440 | Moved from Potential new starts (AJ 11/30 rule: first graft in, so projected with the regular patients). |
 | **C.S. · Dr. Lucas** | 3x3 · Weekly · 3 visits · from 12/11 | \$3,347 | \$3,347 | Moved from Potential new starts (AJ 11/30 rule: first graft in, so projected with the regular patients). |
 
 **Potential new starts**
@@ -269,7 +269,7 @@ Sold so far: **\$3,230** · 7 cases
 
 | Who | Plan | Upside | Downside | Note |
 | :-- | :-- | --: | --: | :-- |
-| **S.G. · Dr. Rojas** | 1.5x2 · Weekly · 4 visits · from 12/9 | \$1,140 | \$760 | 12/2: A5 Wed 12/2 filed (1.5x2 LYA-260222\_15011, December row 48); next Wed 12/9 (assumed weekly). |
+| **S.G. · Dr. Rojas** | 1.5x2 · Weekly · 4 visits | \$1,140 | \$760 | 12/2: A5 Wed 12/2 filed (1.5x2 LYA-260222\_15011, December row 48); next Wed 12/9 (assumed weekly). |
 | **M.W. · Dr. Rojas** | Healed Wed 10/21 (not grafted, per the Patients app), so nothing projected (upside or downside). | — | — |   |
 
 </details>
