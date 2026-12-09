@@ -2,19 +2,20 @@
 
 # To do
 
-**BIOT Chicago West** · P12 · day 7 of 23 · updated Wed 12/9, 10:14 AM CT
+**BIOT Chicago West** · P12 · day 7 of 23 · updated Wed 12/9, 10:16 AM CT
 
 | [🏠&nbsp;Home](../README.md) | <ins>**✅&nbsp;To&nbsp;do&nbsp;·&nbsp;27**</ins> | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | [👥&nbsp;Patients](../Patients.md) | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 
 
 <a name="ready"></a>
-## 🟢 Submit to SFDC · 4 · \$2,026
+## 🟢 Submit to SFDC · 5 · \$2,386
 
 Case sheet and PO matched. Submit, then tap **Submitted** in Chi West (or tell Claude).
 
 | Date | Pt | Account | Graft | PO | Amount |
 | :-- | :-- | :-- | :-- | :-- | --: |
+| 12/2 | [J.S.](../case-sheets/js-1202.md) | Alexian WCC · Joshi | Grafix 16mm | 660040000289019 | \$360 |
 | 12/4 | [G.H.](../case-sheets/gh-1204.md) | Alexian WCC · Lucas | Grafix 16mm | 660040000289445 | \$360 |
 | 12/4 | [C.S.](../case-sheets/cs-1204.md) | Alexian WCC · Lucas | Grafix 3x3 | 660040000289444 | \$1,115.50 |
 | 12/8 | [M.S.](../case-sheets/ms-1208.md) | NW Suburban F&A · Goldkind | Grafix 16mm | MS120826 · 🔁 transfer log on the sheet | \$190 |
@@ -30,7 +31,7 @@ Not in the sales number, quota, commission or projection (AJ 11/24). Listed so t
 | 11/6 | [M.C.](../case-sheets/mc-1106-versajet.md) | Alexian Ambulatory · Lucas | VERSAJET II Exact handpiece 45° 14 mm | 660040000287570 | \$550 | Submitted, not in SFDC yet |
 
 <a name="needspo"></a>
-## 🟡 Waiting on a PO · 20 · \$14,876
+## 🟡 Waiting on a PO · 19 · \$14,516
 
 | Date | Pt | Account | Graft | Since the case | Alexian ID | Amount |
 | :-- | :-- | :-- | :-- | :-- | :-- | --: |
@@ -50,7 +51,6 @@ Not in the sales number, quota, commission or projection (AJ 11/24). Listed so t
 | 11/20 | [J.B.](../case-sheets/jb-1120.md) | St. Joseph Elgin · Bryniczka | Stravix 2x4 | 🔴 19 days |   | \$1,650 |
 | 11/25 | [S.G.](../case-sheets/sg-1125.md) | Romano Lombard · Rojas | Grafix 1.5x2 | 🟠 14 days |   | \$285 |
 | 12/2 | [S.G.](../case-sheets/sg-1202.md) | Romano Lombard · Rojas | Grafix 1.5x2 | 🟠 7 days |   | \$285 |
-| 12/2 | [J.S.](../case-sheets/js-1202.md) | Alexian WCC · Joshi | Grafix 16mm | 🟠 7 days | 0003097500 | \$360 |
 | 12/4 | [M.C.](../case-sheets/mc-1204.md) | Alexian Ambulatory · Lucas | Stravix 3x6 | 🟠 5 days |   | \$2,469 |
 | 12/4 | [E.J.](../case-sheets/ej-1204.md) | Alexian WCC · Lucas | Grafix 16mm | 🟠 5 days | 0003013245 | \$360 |
 | 12/8 | [D.K.](../case-sheets/dk-1208.md) | Alexian WCC · Lucas | Grafix 16mm | 🟠 1 day | 0003096605 | \$360 |
