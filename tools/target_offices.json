@@ -1,0 +1,75 @@
+{
+ "cdiamond": {
+  "at": "2026-12-04",
+  "src": "AJ's Zocdoc screenshots 12/3 (week of 12/7), read office by office; Genesis site",
+  "note": "From one week of Zocdoc openings. No clinic showed on Thursday (may be an OR day). Oak Brook suite is listed as 103 and as 207A. Confirm with the office, 630-377-1188.",
+  "locs": [
+   {
+    "n": "Genesis Orthopedics, St. Charles",
+    "a": "2900 Foxfield Rd Ste 102, St. Charles",
+    "p": "630-377-1188",
+    "days": {
+     "1": "PM 1:15-4",
+     "2": "from 8:45"
+    }
+   },
+   {
+    "n": "Genesis Orthopedics, Oak Brook",
+    "a": "2425 W 22nd St Ste 207A, Oak Brook",
+    "p": "",
+    "days": {
+     "3": "9-4"
+    }
+   },
+   {
+    "n": "Genesis Orthopedics, Oak Park",
+    "a": "1125 Westgate St, Oak Park",
+    "p": "",
+    "days": {
+     "5": "8:30-1:30"
+    }
+   },
+   {
+    "n": "Genesis Orthopedics, Little Village",
+    "a": "4111 W 26th St Ste 200, Chicago",
+    "p": ""
+   }
+  ]
+ },
+ "myron-i-wolf-st-alexius-alexian": {
+  "at": "2026-12-04",
+  "src": "office hours on his own site; Endeavor and Ascension directories",
+  "note": "Office hours from his site; they shift around his surgery schedule. Tuesday or Thursday is the safest drop-in. No days on file for Hoffman Estates.",
+  "locs": [
+   {
+    "n": "Endeavor Health Medical Group, Schaumburg",
+    "a": "519 S Roselle Rd, 3rd floor, Schaumburg",
+    "p": "847-618-0326",
+    "days": {
+     "1": "10-6",
+     "2": "9-5",
+     "3": "9-2",
+     "4": "9-5",
+     "5": "9-12"
+    }
+   },
+   {
+    "n": "Ascension listing, beside St. Alexius",
+    "a": "1585 N Barrington Rd Ste 103, Hoffman Estates",
+    "p": "847-609-9442"
+   }
+  ]
+ },
+ "christopher-cklamovski-dpm-mph-glenoaks": {
+  "at": "2026-12-04",
+  "src": "Zocdoc",
+  "note": "Days not published. Zocdoc's only opening for 12/10 to 12/23 was a Thursday in Lombard: one data point. He also mentions a Melrose Park clinic (no address found).",
+  "locs": [
+   {
+    "n": "Midwest Foot & Ankle Specialists",
+    "a": "2340 S Highland Ave Ste 100, Lombard",
+    "p": "630-495-3338"
+   }
+  ]
+ }
+}
