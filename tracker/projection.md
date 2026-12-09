@@ -2,7 +2,7 @@
 
 # P12 projection
 
-**BIOT Chicago West** · P12 · day 6 of 23 · updated Tue 12/8, 2:43 PM CT
+**BIOT Chicago West** · P12 · day 6 of 23 · updated Tue 12/8, 9:08 PM CT
 
 | [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;27](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | <ins>**📈&nbsp;Projection**</ins> | [📦&nbsp;Stock](../tracker/stock.md) | [👥&nbsp;Patients](../Patients.md) | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
@@ -10,8 +10,8 @@
 
 |  | Upside | Downside |
 | :-- | --: | --: |
-| Sold so far (December tab) | \$65,491 | \$65,491 |
-| \+ Projected Grafix, net of WCC stock | \$25,642 | \$15,166 |
+| Sold so far (December tab) | \$65,917 | \$65,917 |
+| \+ Projected Grafix, net of WCC stock | \$25,216 | \$14,741 |
 | \+ Upcoming Stravix | \$9,876 | \$7,128 |
 | \+ Potential new starts | \$19,816 | \$13,865 |
 | \+ OASIS reorders (estimated) | \$10,069 | \$4,437 |
@@ -49,13 +49,13 @@
 | [Romano Lombard](#romano-lombard) | \$3,230 | \$1,140 | \$760 | **\$4,370** | **\$3,990** |
 | [Hoffman Surgery Ctr](#hoffman-surgery-ctr) | — | \$2,469 | \$1,553 | **\$2,469** | **\$1,553** |
 | [Elmhurst](#elmhurst) | \$1,767 | \$0 | \$0 | **\$1,767** | **\$1,767** |
-| [Sherman](#sherman) | \$426 | \$1,277 | \$1,277 | **\$1,702** | **\$1,702** |
+| [Sherman](#sherman) | \$851 | \$851 | \$851 | **\$1,702** | **\$1,702** |
 | [Central DuPage](#central-dupage) | \$1,020 | \$0 | \$0 | **\$1,020** | **\$1,020** |
 | [Suburban F&A](#suburban-f-a) | \$190 | \$570 | \$190 | **\$760** | **\$380** |
 | GlenOaks | — | — | — | — | — |
 | Alexian Main OR | — | — | — | — | — |
 | Advocate Podiatry | — | — | — | — | — |
-| **Total** | **\$65,491** | **\$65,403** | **\$40,596** | **\$130,894** | **\$106,087** |
+| **Total** | **\$65,917** | **\$64,977** | **\$40,170** | **\$130,894** | **\$106,087** |
 
 
 ## Account by account
@@ -295,13 +295,13 @@ Sold so far: **\$1,767** · 1 case
 <a name="sherman"></a>
 <details><summary><b>Sherman</b> · upside &#36;1,702 · downside &#36;1,702</summary>
 
-Sold so far: **\$426** · 1 case
+Sold so far: **\$851** · 2 cases
 
 **Weekly and biweekly patients**
 
 | Who | Plan | Upside | Downside | Note |
 | :-- | :-- | --: | --: | :-- |
-| **C.L. · Dr. Perez** | 16mm · Weekly · 3 visits · from 12/15 | \$1,277 | \$1,277 | AJ 12/4: active at the Advocate Sherman Wound Care Center with Dr. Perez, Grafix 16mm every week; AJ does not go to the visits. |
+| **C.L. · Dr. Perez** | 16mm · Weekly · 2 visits · from 12/22 | \$851 | \$851 | AJ 12/4: active at the Advocate Sherman Wound Care Center with Dr. Perez, Grafix 16mm every week; AJ does not go to the visits. |
 
 </details>
 
@@ -354,7 +354,7 @@ Sold so far: **\$190** · 1 case
 
 | Type | Lines | Upside | Downside |
 | :-- | --: | --: | --: |
-| Weekly and biweekly patients | 36 | \$31,314 | \$21,564 |
+| Weekly and biweekly patients | 36 | \$30,888 | \$21,138 |
 | Less Good Sam WCC stock already sold | 9 | -\$5,672 | -\$6,398 |
 | Upcoming Stravix | 8 | \$9,876 | \$7,128 |
 | Potential new starts | 18 | \$19,816 | \$13,865 |

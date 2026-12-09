@@ -2,11 +2,22 @@
 
 # To do
 
-**BIOT Chicago West** · P12 · day 6 of 23 · updated Tue 12/8, 2:43 PM CT
+**BIOT Chicago West** · P12 · day 6 of 23 · updated Tue 12/8, 9:08 PM CT
 
 | [🏠&nbsp;Home](../README.md) | <ins>**✅&nbsp;To&nbsp;do&nbsp;·&nbsp;27**</ins> | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | [👥&nbsp;Patients](../Patients.md) | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 
+
+<a name="ready"></a>
+## 🟢 Submit to SFDC · 3 · \$1,836
+
+Case sheet and PO matched. Submit, then tap **Submitted** in Chi West (or tell Claude).
+
+| Date | Pt | Account | Graft | PO | Amount |
+| :-- | :-- | :-- | :-- | :-- | --: |
+| 12/4 | [G.H.](../case-sheets/gh-1204.md) | Alexian WCC · Lucas | Grafix 16mm | 660040000289445 | \$360 |
+| 12/4 | [C.S.](../case-sheets/cs-1204.md) | Alexian WCC · Lucas | Grafix 3x3 | 660040000289444 | \$1,115.50 |
+| 12/8 | [O.O.](../case-sheets/oo-1208.md) | Alexian WCC · Vedantham | Grafix 16mm | 660040000289493 | \$360 |
 
 <a name="versajet"></a>
 ## 🟣 VERSAJET · 1
@@ -18,7 +29,7 @@ Not in the sales number, quota, commission or projection (AJ 11/24). Listed so t
 | 11/6 | [M.C.](../case-sheets/mc-1106-versajet.md) | Alexian Ambulatory · Lucas | VERSAJET II Exact handpiece 45° 14 mm | 660040000287570 | \$550 | Submitted, not in SFDC yet |
 
 <a name="needspo"></a>
-## 🟡 Waiting on a PO · 24 · \$16,902
+## 🟡 Waiting on a PO · 21 · \$15,066
 
 | Date | Pt | Account | Graft | Since the case | Alexian ID | Amount |
 | :-- | :-- | :-- | :-- | :-- | :-- | --: |
@@ -40,15 +51,12 @@ Not in the sales number, quota, commission or projection (AJ 11/24). Listed so t
 | 12/2 | [S.G.](../case-sheets/sg-1202.md) | Romano Lombard · Rojas | Grafix 1.5x2 | 🟠 6 days |   | \$285 |
 | 12/2 | [J.S.](../case-sheets/js-1202.md) | Alexian WCC · Joshi | Grafix 16mm | 🟠 6 days | 0003097500 | \$360 |
 | 12/4 | [M.C.](../case-sheets/mc-1204.md) | Alexian Ambulatory · Lucas | Stravix 3x6 | 🟠 4 days |   | \$2,469 |
-| 12/4 | [G.H.](../case-sheets/gh-1204.md) | Alexian WCC · Lucas | Grafix 16mm | 🟠 4 days | 0003095154 | \$360 |
-| 12/4 | [C.S.](../case-sheets/cs-1204.md) | Alexian WCC · Lucas | Grafix 3x3 | 🟠 4 days | 0003065321 | \$1,115.50 |
 | 12/4 | [E.J.](../case-sheets/ej-1204.md) | Alexian WCC · Lucas | Grafix 16mm | 🟠 4 days | 0003013245 | \$360 |
 | 12/8 | [M.S.](../case-sheets/ms-1208.md) | NW Suburban F&A · Goldkind | Grafix 16mm | — |   | \$190 |
 | 12/8 | [D.K.](../case-sheets/dk-1208.md) | Alexian WCC · Lucas | Grafix 16mm | — | 0003096605 | \$360 |
-| 12/8 | [O.O.](../case-sheets/oo-1208.md) | Alexian WCC · Vedantham | Grafix 16mm | — | 0003052679 | \$360 |
 
 <a name="submitted"></a>
-## 🔵 Submitted, not in SFDC yet · 20 · \$22,893
+## 🔵 Submitted, not in SFDC yet · 21 · \$23,318
 
 Upload an SFDC report in the app and Claude marks what shows up.
 
@@ -74,6 +82,7 @@ Upload an SFDC report in the app and Claude marks what shows up.
 | 12/4 | — | Good Sam | Grafix 1.5x2 ×1, 16mm ×2 | PO006331623 | \$1,631 |
 | 12/4 | — | Good Sam | OASIS Ultra 7x10 meshed · 1 box of 5 | PO006331623 | \$4,243.75 |
 | 12/5 | [J.D.](../case-sheets/jd-1205.md) | Good Sam · Ayesh | Grafix 5x5 | PO006340170 | \$2,500 |
+| 12/8 | C.L. | Sherman · Perez | Grafix 16mm | PO006346146 | \$425.50 |
 
 <a name="look"></a>
 ## 🔴 Needs a look · 3
@@ -83,6 +92,15 @@ Upload an SFDC report in the app and Claude marks what shows up.
 | 9/29 | [Y.L.](../case-sheets/yl-0929.md) | Suburban F&A · Grinberg | Grafix 16mm | Account not set up in SFDC yet · can't submit PO YL092926 |
 | 10/7 | [M.W.](../case-sheets/mw-1007.md) | Romano Lombard · Rojas | Grafix 16mm | Account not set up in SFDC yet · can't submit PO MW100726 |
 | 11/4 | [S.G.](../case-sheets/sg-1104.md) | Romano Lombard · Rojas | Grafix 3x3 | Account not set up in SFDC yet · can't submit PO SG110426 |
+
+<a name="sheets"></a>
+## ⏳ Case sheets to come · 1
+
+Sale orders already billed. Add the case sheet after the visit so the lot/SN gets filed.
+
+| Date | Pt | Account | Graft | PO | Visit |
+| :-- | :-- | :-- | :-- | :-- | :-- |
+| 12/8 | C.L. | Sherman · Perez | Grafix 16mm | PO006346146 | Seen Tue 12/8 |
 
 <a name="stock"></a>
 ## 📦 Stock · 3
