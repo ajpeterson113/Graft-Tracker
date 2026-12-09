@@ -2,13 +2,13 @@
 
 # Patient to-do
 
-**BIOT Chicago West** · 144 patients · updated Wed 12/9, 10:16 AM CT
+**BIOT Chicago West** · 144 patients · updated Wed 12/9, 10:50 AM CT
 
 | [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;27](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | <ins>**👥&nbsp;Patients**</ins> | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 
 
-| [👥&nbsp;All&nbsp;patients&nbsp;·&nbsp;144](../Patients.md) | [📅&nbsp;This&nbsp;week](../patients/week.md) | <ins>**✅&nbsp;To&nbsp;do&nbsp;·&nbsp;24**</ins> |
+| [👥&nbsp;All&nbsp;patients&nbsp;·&nbsp;144](../Patients.md) | [📅&nbsp;This&nbsp;week](../patients/week.md) | <ins>**✅&nbsp;To&nbsp;do&nbsp;·&nbsp;25**</ins> |
 |:-:|:-:|:-:|
 
 [Grafting 33](../patients/grafting.md) · [Potential New Start 3](../patients/potential-new-start.md) · [Pending 4](../patients/pending.md) · [Potential IVR 0](../patients/potential-ivr.md) · [On hold 14](../patients/on-hold.md) · [OR 47](../patients/or.md) · [Done 36](../patients/done.md) · [Denied 7](../patients/denied.md)
@@ -31,12 +31,13 @@
 
 <a name="nofu"></a>
 
-## 🔴 No Follow-Up · 16
+## 🔴 No Follow-Up · 17
 
 | Patient | Clinic | Graft | Why |
 | :-- | :-- | :-- | :-- |
 | **C.B.** | Good Sam · Ayesh | GRAFIX 1.5x2 | Verify: Assumed every 2 weeks (AJ 11/6): Thu 12/17 9:30 AM · usually Thu |
 | **K.P.** | Good Sam · Ayesh | GRAFIX 5x5 | Verify: Assumed every 2 weeks (AJ 11/6): Thu 12/17 10:15 AM · usually Thu |
+| **L.J.** | Good Sam · Bach | OASIS Ultra 7x10 (x2) | Verify: Assumed weekly (AJ 11/6): Wed 12/16 9:00 AM · usually Wed |
 | **D.F.** | Good Sam · Luetkehans | GRAFIX 5x5 | Verify: Assumed weekly (AJ 11/6): Thu 11/12 1:00 PM · usually Thu |
 | **L.D.** | Good Sam · Luetkehans | GRAFIX 1.5x2 | Verify: Assumed weekly (AJ 11/6): Thu 12/10 2:45 PM · usually Thu |
 | **P.J.** | Good Sam · Luetkehans | GRAFIX (2) 16mm | Verify: Assumed weekly (AJ 11/6): Thu 12/10 3:00 PM · usually Thu |
