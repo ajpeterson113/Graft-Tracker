@@ -616,6 +616,9 @@ def build_targets(xlsx, outreach_dir, plans_dir=None):
             t['locs'] = locs
         if note:
             t['locNote'] = note
+        if t['id'] not in target_offices.overrides() and not any(l.get('days') for l in locs):  # AJ 12/9: a note that names the days someone is in must reach the weekday strip
+            for line in target_offices.day_mentions(orx.get(t['id'], {})):
+                print(f"OFFICE DAYS TO CHECK {t.get('name')} ({t['id']}): \"{line}\" -> add the days to tools/target_offices.json and rebuild, or tell AJ why not")
     for t in out:  # AJ 11/9: Archive / Current customer take a surgeon off the target list; Chi West hides both and lists them for Restore
         o = orx.get(t['id'], {})
         if o.get('archived'):

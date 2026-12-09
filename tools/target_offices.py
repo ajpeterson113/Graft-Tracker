@@ -15,7 +15,14 @@ Where it comes from:
      {"<target id>": {"locs": [...], "note": "...", "at": "2026-12-04", "src": "where the days came from"}}
      Research adds or corrects an entry whenever it finds clinic days by office (rule in .claude/CLAUDE.md).
      Never guess a weekday: a day goes in only when a source showed it, and `note` says how firm it is.
-  2. Otherwise the target's "Office(s)" text is split into its addresses (parse()). No weekdays come from parsing.
+  2. Otherwise the target's "Office(s)" text is split into its addresses (parse()). A weekday comes from that text
+     only when it is written in brackets right after an address as the days the person is in, the way a filing run
+     writes down what AJ was told: "27650 Ferry Rd (in office Wed and Fri, AJ 12/7)", "(in on Tuesdays)",
+     "(Mon PM, Tue)". Practice hours ("open Mon to Fri 8 to 4", "Office hours ...") are never read as the person's days.
+  3. AJ 12/9 ("I submitted notes that he's at Warrenville Wednesday and Friday"; the note was on file, the strip was
+     blank): a note of his that says which days someone is at an office must reach the strip. day_mentions() finds
+     note lines that name weekdays for a target with no days on file; tools/chiwest_sync.py prints each as an
+     "OFFICE DAYS TO CHECK" line, and the run adds the entry to target_offices.json and rebuilds (tools/chiwest_HOWTO.md).
 
 Usage (check what the parser makes of the workbook):  python3 -I tools/target_offices.py Chi_West_Surgeon_Targets.xlsx
 """
@@ -27,6 +34,47 @@ STREET = (r'(?:Rd|Road|Ave|Avenue|St|Street|Dr|Drive|Blvd|Boulevard|Ln|Lane|Hwy|
 ADDR = re.compile(r'\b\d{1,5}[NSEW]?\d{0,3}\s+(?:[NSEW]\.?\s+)?(?:[A-Z0-9][\w\'’.\-]*\s+){1,4}?' + STREET + r'\b\.?')
 PHONE = re.compile(r'\(?\b\d{3}\)?[\s.\-]\d{3}[\s.\-]\d{4}\b')
 STOP = re.compile(r'\s+[—–]\s+|\s+-\s+|;|,?\s*\(?\b(?:phone|fax|hours|tel)\b|\s*\(?\d{3}\)?[\s.\-]\d{3}[\s.\-]\d{4}|\s*\((?!Bldg|Building|Suite|Ste)|\s+and/or\s+|\s+and\s+|\s+\+\s+|\s+or\s+(?=\d)|\.\s+[A-Z]')
+
+
+DAYW = {'mon': 1, 'tue': 2, 'tues': 2, 'wed': 3, 'weds': 3, 'thu': 4, 'thur': 4, 'thurs': 4, 'fri': 5, 'sat': 6}
+DAYRE = r'(?:Mon|Tues?|Wed(?:nes)?|Thu(?:rs?)?|Fri|Sat(?:ur)?)(?:days?)?\b\.?'
+DAYTOK = re.compile(r'\b(Mon|Tues?|Weds?|Thu(?:rs?)?|Fri|Sat)(?:nes|ur)?(?:days?)?\b\.?(?:\s+(AM|PM|mornings?|afternoons?)\b)?', re.I)
+INDAYS = re.compile(r'^\s*(?:(?:he|she)\s+is\s+)?(?:in\s+(?:the\s+)?office|in\s+on|in|there(?:\s+on)?|clinic(?:\s+days?)?:?|days?:?)?\s*(?:on\s+)?(?=' + DAYRE + ')', re.I)
+
+
+def days_in(par):
+    """Weekdays written in the brackets after an address ("in office Wed and Fri, AJ 12/7") -> {"3": "", "5": ""}.
+    {} when the text is practice hours, a range, a date, or anything else that is not plainly the person's days."""
+    par = str(par or '')
+    if re.search(r'\b(open|hours?|closed|to|through|thru)\b|\d\s*(?:-|–|to)\s*\d', par.split(',')[0], re.I) or not INDAYS.search(par):
+        return {}
+    body = re.split(r',\s*(?:AJ|Pete|Caroline|per|from|her|his)\b|;', par)[0]
+    if re.search(r'\d{1,2}/\d{1,2}', body):
+        return {}
+    out = {}
+    for m in DAYTOK.finditer(body):
+        t = (m.group(2) or '').lower()
+        out[str(DAYW[m.group(1).lower()])] = 'AM' if t.startswith(('am', 'morn')) else 'PM' if t.startswith(('pm', 'after')) else ''
+    left = DAYTOK.sub('', INDAYS.sub('', body))
+    return out if not re.search(r'[A-Za-z]{3,}', re.sub(r'\b(and|or|only|all day)\b', '', left, flags=re.I)) else {}
+
+
+def day_mentions(o):
+    """Lines in a target's outreach record (its note and its history) that name weekdays someone is in: the lines a
+    run has to carry into target_offices.json. Meeting dates ("Mon 12/14") and practice hours are left out."""
+    seen, out = set(), []
+    texts = [o.get('note')] + [h.get('n') for h in (o.get('history') or [])] + [(o.get('edits') or {}).get(k) for k in ('office', 'officeContact', 'best')]
+    for t in texts:
+        for sent in re.split(r'(?<=[.;])\s+', str(t or '')):
+            if not re.search(r'\b' + DAYRE + r'(?!\s*\d{1,2}/)', sent) or re.search(r'\bhours\b|\bopen\b|lunch|booked|follow.?up moved|Zocdoc', sent, re.I):
+                continue
+            if not re.search(r'\boffice\b|\bclinic\b|\bthere\b|\bin on\b|days in\b|\bmarked\b|\breach\b', sent, re.I):
+                continue
+            k = re.sub(r'\W+', ' ', sent.lower()).strip()
+            if k not in seen:
+                seen.add(k)
+                out.append(sent.strip())
+    return out
 
 
 def _phone(seg):
@@ -65,9 +113,11 @@ def parse(text, phone=''):
                 if len(name) < 4 or len(name) > 70 or PHONE.search(name) or '(' in name or '/' in name[-2:]:
                     name = ''
             p = _phone(seg[m.end():end])
+            par = re.match(r'[^()]{0,40}\(([^()]*)\)', rest)
+            dy = days_in(par.group(1)) if par else {}
             if any(l['a'].lower() == addr.lower() for l in locs):
                 continue
-            locs.append({'n': name, 'a': addr, 'p': p})
+            locs.append({'n': name, 'a': addr, 'p': p, **({'days': dy} if dy else {})})
     all_p = re.search(r'\ball\s+(' + PHONE.pattern + ')', text)
     for l in locs:
         if not l['p'] and all_p:
