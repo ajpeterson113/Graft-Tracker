@@ -2,7 +2,7 @@
 
 # Patients
 
-**BIOT Chicago West** · 144 patients · updated Thu 12/10, 6:51 AM CT
+**BIOT Chicago West** · 144 patients · updated Thu 12/10, 10:51 AM CT
 
 | [🏠&nbsp;Home](README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;29](tracker/todo.md) | [📋&nbsp;Cases](tracker/cases.md) | [📈&nbsp;Projection](tracker/projection.md) | [📦&nbsp;Stock](tracker/stock.md) | <ins>**👥&nbsp;Patients**</ins> | [🎯&nbsp;Targets](Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
@@ -249,7 +249,7 @@ Click initials to show a name. Apps: 🟢 0–9 · 🟡 10–11 · 🔴 12+ (Ale
 | :-- | :-- | :-- | :-- |
 | **M.H.**<br>Potential&nbsp;New&nbsp;Start | CENTRIO · Weekly · Dr.&nbsp;Shah<br>**Next&nbsp;Thu&nbsp;12/10&nbsp;4:30&nbsp;PM** | 🟢 0 | Approved for CENTRIO. Potential new start Thu 12/10 4:30 PM (AJ 12/4). One application a week, CENTRIO Office Single Kit each time (AJ 12/4). CENTRIO is its own bucket: never in the tissue projections; projected against the CENTRIO target only. |
 | **Upcoming · Dr. McKanna**<br>OR | STRAVIX · Dr.&nbsp;McKanna<br>**OR&nbsp;11/4** |   | Post-op follow-up Wed 11/4 4:45 PM at Suburban Foot & Ankle Center, Bloomingdale office (303 E Army Trail Rd, Suite 101, Bloomingdale, IL 60108; (630) 893-3668) with Dr. Alexander McKanna, DPM. The Stravix was already applied in the OR and was donated, so no sale and nothing in projections. Patient name to come after the visit. |
-| **M.L.**<br>Pending | GRAFIX&nbsp;16mm · Weekly · Dr.&nbsp;Shah<br>**Next&nbsp;Thu&nbsp;12/17** | 🟢 0 | New 12/4 |
+| **M.L.**<br>Pending | GRAFIX&nbsp;16mm · Weekly · Dr.&nbsp;Shah<br>**Next&nbsp;Thu&nbsp;12/17&nbsp;5:15&nbsp;PM** | 🟢 0 | New 12/4 |
 | **Y.L.**<br>On&nbsp;hold | GRAFIX&nbsp;16mm · Weekly · Dr.&nbsp;Grinberg<br>**Last&nbsp;graft&nbsp;9/29** | 🟢 1 | ON HOLD: infection on the right foot 10/5 (sent to the ER). Dr. Grinberg texted 10/12: he saw her and she's alright; he's working on the right foot for now and will say when he wants to graft the left foot again. A1 9/29 (PO YL092926). Seen at the Elmhurst office (183 W 1st St). 10/14: a 16mm from the Alexian WCC shelf is already at the office for her next application (not used yet). |
 
 </details>

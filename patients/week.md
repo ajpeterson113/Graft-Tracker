@@ -2,7 +2,7 @@
 
 # This week
 
-**BIOT Chicago West** · 144 patients · updated Thu 12/10, 6:51 AM CT
+**BIOT Chicago West** · 144 patients · updated Thu 12/10, 10:51 AM CT
 
 | [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;29](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | <ins>**👥&nbsp;Patients**</ins> | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
@@ -212,7 +212,7 @@
 | **8:30&nbsp;AM** | **W.K.** | **A8 · On hold** · GRAFIX 16mm | Good&nbsp;Sam<br>Dr.&nbsp;Ayesh |   |
 | **9:30&nbsp;AM** | **C.B.** | **A7** · GRAFIX 1.5x2 | Good&nbsp;Sam<br>Dr.&nbsp;Ayesh |   |
 | **10:15&nbsp;AM** | **K.P.** | **A11** · GRAFIX 5x5 | Good&nbsp;Sam<br>Dr.&nbsp;Ayesh |   |
-| — | **M.L.** | **Pending** · GRAFIX 16mm | Suburban&nbsp;F&A<br>Dr.&nbsp;Shah | 🔴&nbsp;No&nbsp;time |
+| **5:15&nbsp;PM** | **M.L.** | **Pending** · GRAFIX 16mm | Suburban&nbsp;F&A<br>Dr.&nbsp;Shah |   |
 
 
 🔴 **No follow-up · usually seen Thursdays** · 4
