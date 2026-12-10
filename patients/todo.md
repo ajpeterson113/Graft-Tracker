@@ -2,16 +2,16 @@
 
 # Patient to-do
 
-**BIOT Chicago West** · 144 patients · updated Thu 12/10, 10:51 AM CT
+**BIOT Chicago West** · 144 patients · updated Thu 12/10, 3:52 PM CT
 
 | [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;29](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | <ins>**👥&nbsp;Patients**</ins> | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 
 
-| [👥&nbsp;All&nbsp;patients&nbsp;·&nbsp;144](../Patients.md) | [📅&nbsp;This&nbsp;week](../patients/week.md) | <ins>**✅&nbsp;To&nbsp;do&nbsp;·&nbsp;30**</ins> |
+| [👥&nbsp;All&nbsp;patients&nbsp;·&nbsp;144](../Patients.md) | [📅&nbsp;This&nbsp;week](../patients/week.md) | <ins>**✅&nbsp;To&nbsp;do&nbsp;·&nbsp;28**</ins> |
 |:-:|:-:|:-:|
 
-[Grafting 32](../patients/grafting.md) · [Potential New Start 3](../patients/potential-new-start.md) · [Pending 4](../patients/pending.md) · [Potential IVR 0](../patients/potential-ivr.md) · [On hold 14](../patients/on-hold.md) · [OR 47](../patients/or.md) · [Done 37](../patients/done.md) · [Denied 7](../patients/denied.md)
+[Grafting 33](../patients/grafting.md) · [Potential New Start 2](../patients/potential-new-start.md) · [Pending 4](../patients/pending.md) · [Potential IVR 0](../patients/potential-ivr.md) · [On hold 14](../patients/on-hold.md) · [OR 47](../patients/or.md) · [Done 37](../patients/done.md) · [Denied 7](../patients/denied.md)
 
 <a href="https://github.com/ajpeterson113/Graft-Tracker/new/main/inbox/new-patients?filename=new-patient.md&value=Initials%3A%0AName%3A%0AAccount%3A%0ASurgeon%3A%0AStatus%3A+Pending%0AProduct%3A%0ASuggested+size%3A%0ANext+appointment+%28date+and+time%29%3A%0ANotes%3A%0A"><img src="../view/btn_new.png" width="139" alt="+ New patient"></a> <a href="https://github.com/ajpeterson113/Graft-Tracker/upload/main/inbox/associate-notes"><img src="../view/btn_notes.png" width="92" alt="+ Notes"></a>
 
@@ -32,7 +32,7 @@
 
 <a name="nofu"></a>
 
-## 🔴 No Follow-Up · 21
+## 🔴 No Follow-Up · 19
 
 | Patient | Clinic | Graft | Why |
 | :-- | :-- | :-- | :-- |
@@ -40,9 +40,8 @@
 | **K.P.** | Good Sam · Ayesh | GRAFIX 5x5 | Verify: Assumed every 2 weeks (AJ 11/6): Thu 12/17 10:15 AM · usually Thu |
 | **L.J.** | Good Sam · Bach | OASIS Ultra 7x10 (x2) | Verify: Assumed weekly (AJ 11/6): Wed 12/16 9:00 AM · usually Wed |
 | **D.F.** | Good Sam · Luetkehans | GRAFIX 5x5 | Verify: Assumed weekly (AJ 11/6): Thu 11/12 1:00 PM · usually Thu |
-| **L.D.** | Good Sam · Luetkehans | GRAFIX 1.5x2 | Verify: Assumed weekly (AJ 11/6): Thu 12/10 2:45 PM · usually Thu |
-| **P.J.** | Good Sam · Luetkehans | GRAFIX (2) 16mm | Verify: Assumed weekly (AJ 11/6): Thu 12/10 3:00 PM · usually Thu |
 | **S.M.** | Alexian WCC · Goldkind | GRAFIX 16mm | Next 12/21, nothing booked next week · usually Mon |
+| **H.P.** | Alexian Ambulatory · Ramani | OASIS Wound 3x3.5 | Verify: Assumed weekly (AJ 11/6): Thu 12/17 1:30 PM · usually Thu |
 | **C.C.** | NW Suburban F&A · Adelstein | OASIS Ultra 3x3.5 | Verify: Assumed weekly (AJ 11/6): Mon 12/14 11:45 AM · usually Mon |
 | **G.K.** | NW Suburban F&A · Adelstein | OASIS Ultra 3x3.5 | Verify: Assumed weekly (AJ 11/6): Mon 12/14 11:00 AM · usually Mon |
 | **J.M.** | NW Suburban F&A · Adelstein | OASIS Wound 3x3.5 | Verify: Assumed weekly (AJ 11/6): Wed 12/16 12:30 PM · usually Wed |
@@ -52,7 +51,6 @@
 | **M.S.** | NW Suburban F&A · Goldkind | GRAFIX 16mm | Verify: Assumed weekly (AJ 11/6): Tue 12/15 9:30 AM · usually Tue |
 | **J.D.** | NW Suburban F&A · Hussain | GRAFIX 3x4 | Verify: Assumed weekly (AJ 11/6): Mon 12/14 11:00 AM · usually Mon |
 | **R.E.** | NW Suburban F&A · Hussain | OASIS Ultra 3x3.5 | Verify: Assumed weekly (AJ 11/6): Mon 12/14 10:30 AM · usually Mon |
-| **J.D.** | St. Joseph Elgin · Bhagat | GRAFIX 2x 5x5 + 3x4 + 2x3 | Verify: Assumed weekly (AJ 11/6): Thu 12/10 2:30 PM · usually Thu |
 | **D.N.** | St. Joseph Elgin · Veronica Pappas | OASIS Wound Matrix 3x3.5 | Verify: Assumed weekly (AJ 11/6): Fri 12/11 1:00 PM · usually Fri |
 | **P.H.** | St. Joseph Elgin · Veronica Pappas | GRAFIX 3x3 | Verify: Assumed weekly (AJ 11/6): Tue 12/15 9:15 AM · usually Tue |
 | **C.L.** | Sherman · Perez | GRAFIX 16mm | Verify: Assumed weekly (AJ 11/6): Tue 12/15 · usually Tue |
@@ -60,12 +58,11 @@
 
 <a name="ns"></a>
 
-## 🔵 Potential New Starts · 3
+## 🔵 Potential New Starts · 2
 
 | Patient | Clinic | Graft | Start |
 | :-- | :-- | :-- | :-- |
 | **S.M.** | Alexian WCC · Goldkind | GRAFIX 16mm suggested | A1 Mon 12/21 1:30 PM |
-| **V.T.** | Alexian WCC · Halihan | GRAFIX 16mm suggested | A1 Thu 12/10 1:30 PM |
 | **M.H.** | Suburban F&A · Shah | CENTRIO | A1 Thu 12/10 4:30 PM |
 
 <a name="pending"></a>

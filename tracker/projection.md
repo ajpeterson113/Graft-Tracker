@@ -2,7 +2,7 @@
 
 # P12 projection
 
-**BIOT Chicago West** · P12 · day 8 of 23 · updated Thu 12/10, 10:51 AM CT
+**BIOT Chicago West** · P12 · day 8 of 23 · updated Thu 12/10, 3:52 PM CT
 
 | [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;29](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | <ins>**📈&nbsp;Projection**</ins> | [📦&nbsp;Stock](../tracker/stock.md) | [👥&nbsp;Patients](../Patients.md) | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
@@ -91,7 +91,7 @@ Sold so far: **\$17,267** · 30 cases
 | Who | Plan | Upside | Downside | Note |
 | :-- | :-- | --: | --: | :-- |
 | **J.C. · Dr. Joshi** | On hold (moved in the app 10/11). | — | — |   |
-| **V.T. · Dr. Halihan** | 16mm · Weekly · 4 visits | \$1,440 | \$720 | AJ 12/4: insurance was rerun, so V.T. is a potential new start again (approved). |
+| **V.T. · Dr. Halihan** | 16mm · Weekly · 4 visits | \$1,440 | \$720 | AJ 12/10 (Chi West taps): status Active, application count reset to 0 (new wound, next visit is A1), next visit Thu 12/10 1:30 PM. |
 | **G.C. · Dr. Joshi** | Approved in the Patients app, no size or start date yet, so nothing projected. | — | — |   |
 | **S.M. · Dr. Goldkind** | 16mm · Weekly · 2 visits · from 12/21 | \$720 | \$0 | Not grafted Mon 12/7 (AJ, Chi West); first visit moved to Mon 12/21 1:30 PM (AJ 12/7), so upside from 12/21 and downside two weeks later. |
 | **G.M. · Dr. Goldkind** | PA approved 10/27/26–2/15/27 (BCBS Illinois; OASIS Wound up to 130 sq cm / 12 applications, Dr. Goldkind). | — | — |   |
