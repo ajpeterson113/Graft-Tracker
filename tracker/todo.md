@@ -2,9 +2,9 @@
 
 # To do
 
-**BIOT Chicago West** · P12 · day 9 of 23 · updated Fri 12/11, 6:52 AM CT
+**BIOT Chicago West** · P12 · day 9 of 23 · updated Fri 12/11, 11:47 AM CT
 
-| [🏠&nbsp;Home](../README.md) | <ins>**✅&nbsp;To&nbsp;do&nbsp;·&nbsp;30**</ins> | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | [👥&nbsp;Patients](../Patients.md) | [🎯&nbsp;Targets](../Prospects.md) |
+| [🏠&nbsp;Home](../README.md) | <ins>**✅&nbsp;To&nbsp;do&nbsp;·&nbsp;31**</ins> | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | [👥&nbsp;Patients](../Patients.md) | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 
 
@@ -23,7 +23,7 @@ Case sheet and PO matched. Submit, then tap **Submitted** in Chi West (or tell C
 | 12/9 | [J.S.](../case-sheets/js-1209.md) | Alexian WCC · Joshi | Grafix 16mm | 660040000289723 | \$360 |
 
 <a name="needspo"></a>
-## 🟡 Waiting on a PO · 21 · \$15,066
+## 🟡 Waiting on a PO · 22 · \$17,535
 
 | Date | Pt | Account | Graft | Since the case | Alexian ID | Amount |
 | :-- | :-- | :-- | :-- | :-- | :-- | --: |
@@ -48,6 +48,7 @@ Case sheet and PO matched. Submit, then tap **Submitted** in Chi West (or tell C
 | 12/8 | [D.K.](../case-sheets/dk-1208.md) | Alexian WCC · Lucas | Grafix 16mm | 🟠 3 days | 0003096605 | \$360 |
 | 12/9 | [S.G.](../case-sheets/sg-1209.md) | Romano Lombard · Rojas | Grafix 16mm | 🟠 2 days |   | \$190 |
 | 12/10 | [V.T.](../case-sheets/vt-1210.md) | Alexian WCC · Halihan | Grafix 16mm | 🟠 1 day | 0003099658 | \$360 |
+| 12/11 | [M.C.](../case-sheets/mc-1211.md) | Alexian Ambulatory · Lucas | Stravix 3x6 | — |   | \$2,469 |
 
 <a name="look"></a>
 ## 🔴 Needs a look · 3
@@ -68,6 +69,6 @@ Case sheet and PO matched. Submit, then tap **Submitted** in Chi West (or tell C
 > - **Stravix 2x4: 3 on the shelf (target 4)** · Restock not counted in the forecast · [St. Alexius OR](stock.md#stalexius)
 
 <a name="patients"></a>
-## 👥 Patients · 35
+## 👥 Patients · 37
 
-9 to verify · 23 with no follow-up booked · 3 IVRs to follow up → [Patient to-do](../patients/todo.md)
+9 to verify · 25 with no follow-up booked · 3 IVRs to follow up → [Patient to-do](../patients/todo.md)

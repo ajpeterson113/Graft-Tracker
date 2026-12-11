@@ -2,24 +2,24 @@
 
 # P12 projection
 
-**BIOT Chicago West** · P12 · day 9 of 23 · updated Fri 12/11, 6:52 AM CT
+**BIOT Chicago West** · P12 · day 9 of 23 · updated Fri 12/11, 11:47 AM CT
 
-| [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;30](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | <ins>**📈&nbsp;Projection**</ins> | [📦&nbsp;Stock](../tracker/stock.md) | [👥&nbsp;Patients](../Patients.md) | [🎯&nbsp;Targets](../Prospects.md) |
+| [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;31](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | <ins>**📈&nbsp;Projection**</ins> | [📦&nbsp;Stock](../tracker/stock.md) | [👥&nbsp;Patients](../Patients.md) | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 
 
 |  | Upside | Downside |
 | :-- | --: | --: |
-| Sold so far (December tab) | \$66,827 | \$66,827 |
-| \+ Projected Grafix, net of WCC stock | \$40,787 | \$27,891 |
-| \+ Upcoming Stravix | \$9,876 | \$7,128 |
+| Sold so far (December tab) | \$69,296 | \$69,296 |
+| \+ Projected Grafix, net of WCC stock | \$39,887 | \$27,511 |
+| \+ Upcoming Stravix | \$7,407 | \$4,659 |
 | \+ Potential new starts | \$3,855 | \$1,045 |
 | \+ OASIS reorders (estimated) | \$7,863 | \$2,231 |
-| **P12 forecast** | **\$129,208** | **\$105,121** |
+| **P12 forecast** | **\$128,308** | **\$104,741** |
 | P12 target | \$118,694 | \$118,694 |
-| % of target | 109% | 89% |
-| Gap to target | ✅ over by \$10,514 | \$13,573 |
-| **Projected commission** | **\$12,921** | **\$7,358** |
+| % of target | 108% | 88% |
+| Gap to target | ✅ over by \$9,614 | \$13,953 |
+| **Projected commission** | **\$12,831** | **\$7,332** |
 
 
 **VERSAJET in P12: \$550** (1 In SFDC), 5.5% of the \$10,000 VERSAJET year target. It has its own target and is not in the numbers above.
@@ -29,7 +29,7 @@
 
 
 > [!NOTE]
-> Hitting target pays 10% on everything. Closing the \$13,573 downside gap adds about **\$4,511** in commission.
+> Hitting target pays 10% on everything. Closing the \$13,953 downside gap adds about **\$4,538** in commission.
 
 
 <sub>Scheduled visits this week count until they're filed; once a visit is in December sales it isn't projected again. Upside = current plan; a patient never goes back up a size once they move down. Downside: sizes &gt;16mm with more than 4 applications drop one size from next week; 16mm with more than 4 applications have one last application; Dr. Bach patients start next week, every 2 weeks. Projected from 12/7.</sub>
@@ -41,11 +41,11 @@
 | Account | Sold | To come (up) | To come (down) | Upside | Downside |
 | :-- | --: | --: | --: | --: | --: |
 | [Alexian WCC](#alexian-wcc) | \$17,627 | \$13,871 | \$11,686 | **\$31,498** | **\$29,313** |
-| [St. Joseph Elgin](#st-joseph-elgin) | \$12,942 | \$17,652 | \$13,000 | **\$30,594** | **\$25,942** |
+| [St. Joseph Elgin](#st-joseph-elgin) | \$12,942 | \$16,752 | \$13,000 | **\$29,694** | **\$25,942** |
 | [Good Sam](#good-sam) | \$14,922 | \$12,771 | \$2,128 | **\$27,693** | **\$17,049** |
-| [Alexian Ambulatory](#x) | \$7,407 | \$4,938 | \$4,022 | **\$12,345** | **\$11,429** |
+| [Alexian Ambulatory](#x) | \$9,876 | \$2,469 | \$1,553 | **\$12,345** | **\$11,429** |
 | [St. Alexius](#st-alexius) | \$6,491 | \$2,469 | \$1,553 | **\$8,960** | **\$8,044** |
-| [NW Suburban F&A](#nw-suburban-f-a) | \$190 | \$6,221 | \$3,122 | **\$6,411** | **\$3,312** |
+| [NW Suburban F&A](#nw-suburban-f-a) | \$190 | \$6,221 | \$2,742 | **\$6,411** | **\$2,932** |
 | [Romano Lombard](#romano-lombard) | \$3,420 | \$570 | \$190 | **\$3,990** | **\$3,610** |
 | [Hoffman Surgery Ctr](#hoffman-surgery-ctr) | — | \$2,469 | \$1,553 | **\$2,469** | **\$1,553** |
 | [Elmhurst](#elmhurst) | \$1,767 | \$0 | \$0 | **\$1,767** | **\$1,767** |
@@ -55,7 +55,7 @@
 | GlenOaks | — | — | — | — | — |
 | Alexian Main OR | — | — | — | — | — |
 | Advocate Podiatry | — | — | — | — | — |
-| **Total** | **\$66,827** | **\$62,381** | **\$38,294** | **\$129,208** | **\$105,121** |
+| **Total** | **\$69,296** | **\$59,012** | **\$35,445** | **\$128,308** | **\$104,741** |
 
 
 ## Account by account
@@ -109,7 +109,7 @@ Sold so far: **\$17,627** · 31 cases
 </details>
 
 <a name="st-joseph-elgin"></a>
-<details><summary><b>St. Joseph Elgin</b> · upside &#36;30,594 · downside &#36;25,942</summary>
+<details><summary><b>St. Joseph Elgin</b> · upside &#36;29,694 · downside &#36;25,942</summary>
 
 Sold so far: **\$12,942** · 9 cases
 
@@ -119,14 +119,14 @@ Sold so far: **\$12,942** · 9 cases
 | :-- | :-- | --: | --: | :-- |
 | **P.H. · Veronica Pappas** | 3x3 · Weekly · 3 visits · from 12/15 | \$3,347 | \$2,700 | 12/8: A9 Tue 12/8 3x3 from the Elgin shelf (AJ's Chi West tap, no new sale); next Tue 12/15 9:15 AM (assumed weekly), so projected weekly from 12/15. |
 | **M.B. · Veronica Pappas** | DONE (AJ 12/1, Chi West): not grafted Tue 12/1, wasn't progressing with Grafix, status Done, total applications 4, so nothing projected (units/visit set to 0). | — | — |   |
-| **J.D. · Dr. Bhagat** | 2× 5x5 · Weekly · 3 visits · from 12/17 + 3x4 · Weekly · 3 visits · from 12/17 + 2x3 · Weekly · 3 visits · from 12/17 | \$20,852 | \$14,520 | Moved from Potential new starts (AJ 11/30 rule: first graft in, so projected with the regular patients). Moved from Potential new starts (AJ 11/30 rule). |
+| **J.D. · Dr. Bhagat** | 2× 5x5 · Weekly · 3 visits · from 12/17 + 3x4 · Weekly · 3 visits · from 12/17 | \$18,152 | \$14,520 | AJ 12/11: the 2x3 is dropped; upside is two 5x5 and a 3x4 weekly. |
 
 **Less Good Sam WCC stock already sold**
 
 | Who | Plan | Upside | Downside | Note |
 | :-- | :-- | --: | --: | :-- |
 | **WCC stock** | Grafix 3x3 · 1 on the shelf cover 3 projected · 712063022 (10/16) + 712063227 (10/29) + 712063519 (11/10) + 712063889 (12/3) | -\$1,116 | \$0 | 12/8: P.H. used one 3x3 on Tue 12/8 (A9, Chi West tap) = 1 x 3x3 on the Elgin shelf, already sold; it covers P.H.'s 12/15 visit. |
-| **WCC stock** | Grafix 2x3 · 2 on the shelf cover 3 projected · 712063226 (10/29) + 712063518 (11/10) + 712063913 (12/4) | -\$1,800 | -\$1,800 | 12/10: J.D.'s rows moved to the Weekly / biweekly table after his first graft (Thu 12/10, no 2x3 used), so these offsets are back to the plain shelf count: 2 x 2x3 on the Elgin shelf, already sold. |
+| **WCC stock** | Grafix 2x3 · 2 on the shelf cover 0 projected · 712063226 (10/29) + 712063518 (11/10) + 712063913 (12/4) | \$0 | -\$1,800 | 12/10: J.D.'s rows moved to the Weekly / biweekly table after his first graft (Thu 12/10, no 2x3 used), so these offsets are back to the plain shelf count: 2 x 2x3 on the Elgin shelf, already sold. |
 | **WCC stock** | Grafix 5x5 · 1 on the shelf cover 6 projected · 712063226 (10/29) + 712063910 (12/4) | -\$2,420 | -\$2,420 | 12/10: J.D. used two 5x5 on Thu 12/10 (A1, AJ 12/10), count 3 -&gt; 1; 1 x 5x5 on the Elgin shelf, already sold. |
 | **WCC stock** | Grafix 3x4 · 1 on the shelf cover 3 projected · 712063910 (12/4) | -\$1,211 | \$0 | 12/10: J.D. used one 3x4 on Thu 12/10 (A1, AJ 12/10), count 2 -&gt; 1; 1 x 3x4 on the Elgin shelf, already sold. |
 
@@ -198,13 +198,13 @@ Sold so far: **\$14,922** · 5 cases
 <a name="x"></a>
 <details><summary><b>Alexian Ambulatory</b> · upside &#36;12,345 · downside &#36;11,429</summary>
 
-Sold so far: **\$7,407** · 3 cases
+Sold so far: **\$9,876** · 4 cases
 
 **Upcoming Stravix**
 
 | Who | Plan | Upside | Downside | Note |
 | :-- | :-- | --: | --: | :-- |
-| **M.C. · Dr. Lucas** | Stravix 3x6 · Fri 12/11 · M.C. | \$4,938 | \$4,022 | Projected visits (AJ 12/6): upside Stravix PL 3x6 on Fri 12/11 and Fri 12/18 at \$2,469.00 each (Alexian Ambulatory rate); no visit Fri 12/25 (holiday, AJ 12/6). |
+| **M.C. · Dr. Lucas** | Stravix 3x6 · Fri 12/11 · M.C. | \$2,469 | \$1,553 | 12/11: the Fri 12/11 3x6 is filed on the December tab (row 76, A16, \$2,469, PO to come), so 12/11 is out of J and P; left: upside a 3x6 on Fri 12/18, downside a 2x4 on Fri 12/18. |
 
 **Potential new starts**
 
@@ -229,7 +229,7 @@ Sold so far: **\$6,491** · 3 cases
 </details>
 
 <a name="nw-suburban-f-a"></a>
-<details><summary><b>NW Suburban F&amp;A</b> · upside &#36;6,411 · downside &#36;3,312</summary>
+<details><summary><b>NW Suburban F&amp;A</b> · upside &#36;6,411 · downside &#36;2,932</summary>
 
 Sold so far: **\$190** · 1 case
 
@@ -237,7 +237,7 @@ Sold so far: **\$190** · 1 case
 
 | Who | Plan | Upside | Downside | Note |
 | :-- | :-- | --: | --: | :-- |
-| **M.A. · Dr. Goldkind** | 16mm · Weekly · 3 visits · from 12/17 | \$570 | \$570 | AJ 11/24: sale orders MA120326 (Thu 12/3) and MA121026 (Thu 12/10) placed 11/24, shipping 11/25, in November sales (rows 90, 91), so the next visit to project is Thu 12/17 \| SFDC 11/24: sale orders MA111926 (Thu 11/19) … |
+| **M.A. · Dr. Goldkind** | 16mm · Weekly · 3 visits · from 12/17 | \$570 | \$190 | 12/11: Apps to date 2 -&gt; 7 (A7 Fri 12/11, Grafted tap; A6 Fri 12/4), to match the count on the patient record (AJ 12/3: application numbers checked every time); with more than 4 applications the 16mm downside is one las… |
 | **P.S. · Dr. Goldkind** | DONE (AJ 11/9, Chi West): healed Mon 11/9, total applications 4, so nothing projected (units/visit set to 0). | — | — |   |
 | **M.S. · Dr. Goldkind** | 16mm · Weekly · 3 visits · from 12/15 | \$570 | \$570 | New start (AJ 11/5 and 11/30 rules): A1 Tue 12/8 16mm (December row 69, transfer from the Alexian WCC shelf, waiting on NWSFA's PO), so it goes straight into the weekly table; weekly Tuesdays from 12/15 9:30 AM (assumed… |
 
@@ -354,9 +354,9 @@ Sold so far: **\$190** · 1 case
 
 | Type | Lines | Upside | Downside |
 | :-- | --: | --: | --: |
-| Weekly and biweekly patients | 40 | \$51,890 | \$35,808 |
-| Less Good Sam WCC stock already sold | 9 | -\$11,103 | -\$7,918 |
-| Upcoming Stravix | 8 | \$9,876 | \$7,128 |
+| Weekly and biweekly patients | 40 | \$49,190 | \$35,428 |
+| Less Good Sam WCC stock already sold | 9 | -\$9,303 | -\$7,918 |
+| Upcoming Stravix | 8 | \$7,407 | \$4,659 |
 | Potential new starts | 14 | \$3,855 | \$1,045 |
 | OASIS reorders (estimated) | 9 | \$7,863 | \$2,231 |
 
@@ -370,7 +370,7 @@ Sold so far: **\$190** · 1 case
 | **J.B.** | Alexian WCC | Adelstein | OASIS Burn 3x7 | Done (for now) | A3 | Done for now (AJ 11/2); not grafted 10/22 or 10/29. |
 | **D.S.** | Alexian WCC | Lucas | OASIS Wound 3x3.5 | Done | A8 | Done (AJ, Chi West 11/6). |
 | **M.I.** | Alexian WCC | Russo | OASIS Wound 3x3.5 | Done | A2 | Done (moved in the app 10/11) |
-| **M.C.** | Alexian Ambulatory | Lucas | Stravix 3x6 | Grafting (Stravix since 11/13) | A15 | Projected since 12/6 (AJ): upside Stravix 3x6 on 12/11 and 12/18, downside a 3x6 on 12/11 and a 2x4 on 12/18, none 12/25 (holiday); see the Stravix section, row 103. \| A… |
+| **M.C.** | Alexian Ambulatory | Lucas | Stravix 3x6 | Grafting (Stravix since 11/13) | A16 | A16 Fri 12/11 Stravix 3x6 LYU-260984\_36002 (\$2,469, December row 76, PO to come). |
 | **C.C.** | NW Suburban F&A | Adelstein | OASIS Ultra 3x3.5 | Grafting | A12 | A12 Mon 10/19 11:30 AM (HE). |
 | **J.M.** | NW Suburban F&A | Adelstein | OASIS Wound 3x3.5 | Grafting | A4 | A4 Wed 12/9 12:30 PM (EG), Grafted tap in Chi West 12/9; next Wed 12/16 12:30 PM (assumed weekly). |
 | **F.A.** | NW Suburban F&A | Adelstein | OASIS Ultra 3x7 | Grafting | A12 | Tue 10/20 11:30 AM (HE) held, not grafted — office running a new IVR (10/16). |
