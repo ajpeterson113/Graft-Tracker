@@ -2,7 +2,7 @@
 
 # Stock
 
-**BIOT Chicago West** · P12 · day 9 of 23 · updated Fri 12/11, 11:47 AM CT
+**BIOT Chicago West** · P12 · day 9 of 23 · updated Fri 12/11, 11:51 AM CT
 
 | [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;31](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | <ins>**📦&nbsp;Stock**</ins> | [👥&nbsp;Patients](../Patients.md) | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
