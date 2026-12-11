@@ -2,9 +2,9 @@
 
 # To do
 
-**BIOT Chicago West** · P12 · day 9 of 23 · updated Fri 12/11, 4:01 PM CT
+**BIOT Chicago West** · P12 · day 9 of 23 · updated Fri 12/11, 4:23 PM CT
 
-| [🏠&nbsp;Home](../README.md) | <ins>**✅&nbsp;To&nbsp;do&nbsp;·&nbsp;35**</ins> | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | [👥&nbsp;Patients](../Patients.md) | [🎯&nbsp;Targets](../Prospects.md) |
+| [🏠&nbsp;Home](../README.md) | <ins>**✅&nbsp;To&nbsp;do&nbsp;·&nbsp;36**</ins> | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | [👥&nbsp;Patients](../Patients.md) | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 
 
@@ -31,7 +31,7 @@ Case sheet and PO matched. Submit, then tap **Submitted** in Chi West (or tell C
 | 12/9 | [J.S.](../case-sheets/js-1209.md) | Alexian WCC · Joshi | Grafix 16mm | 660040000289723 | \$360 |
 
 <a name="needspo"></a>
-## 🟡 Waiting on a PO · 18 · \$15,266
+## 🟡 Waiting on a PO · 19 · \$32,668
 
 | Date | Pt | Account | Graft | Since the case | Alexian ID | Amount |
 | :-- | :-- | :-- | :-- | :-- | :-- | --: |
@@ -53,6 +53,7 @@ Case sheet and PO matched. Submit, then tap **Submitted** in Chi West (or tell C
 | 12/11 | [E.J.](../case-sheets/ej-1211.md) | Alexian WCC · Lucas | Grafix 16mm | — | 0003013245 | \$360 |
 | 12/11 | [C.S.](../case-sheets/cs-1211.md) | Alexian WCC · Lucas | Grafix 3x3 | — | 0003065321 | \$1,115.50 |
 | 12/11 | [G.H.](../case-sheets/gh-1211.md) | Alexian WCC · Lucas | Grafix 16mm | — | 0003095154 | \$360 |
+| 12/11 | [J.H.](../case-sheets/jh-1211.md) | Good Sam · Luetkehans | Stravix 3x6 ×4, 2x4 ×4 | — |   | \$17,402 |
 
 <a name="submitted"></a>
 ## 🔵 Submitted, not in SFDC yet · 3 · \$950

@@ -455,7 +455,11 @@ def build_patients(xlsx, today, extra=None, events=None):
         log.append({'date': d, 'acct': acct, 'ini': ini_of[pid], 'result': 'Grafted' if e.get('grafted') else 'Not grafted', 'size': str(e.get('size') or ''),
                     'app': e.get('app'), 'cover': e.get('cover') or '', 'note': cut(e.get('note'), LOG_NOTE), 'time': e.get('time') or '', 'loc': e.get('loc') or ''})
         st = ('Grafted' if e.get('grafted') else 'Not grafted') + (': ' + e['note'] if e.get('note') and not e.get('grafted') else '')
-        hit = [v for v in visits if v['acct'] == acct and (re.sub(r'[^A-Za-z]', '', v['ini']).upper() == _ini or v['ini'] in ('', '??')) and v['date'] == d and (v['time'] == (e.get('time') or '') or not v['time'])]
+        cand = [v for v in visits if v['acct'] == acct and v['date'] == d and (v['time'] == (e.get('time') or '') or not v['time'])]
+        # a visit booked under these initials wins; a visit with no initials yet is taken only when there is none,
+        # so one patient's graft never lands on another patient's blank-initials visit the same day (12/11: J.H.'s
+        # OR case had turned Dr. Taha's cancelled 12/11 OR visit into "J.H. Grafted")
+        hit = [v for v in cand if _ini and re.sub(r'[^A-Za-z]', '', v['ini']).upper() == _ini] or [v for v in cand if v['ini'] in ('', '??')]
         if hit:
             for v in hit:
                 v.update({'status': st, 'ini': ini_of[pid], 'app': e.get('app') or v.get('app'), 'size': str(e.get('size') or v.get('size') or ''), 'time': e.get('time') or v.get('time') or ''})
