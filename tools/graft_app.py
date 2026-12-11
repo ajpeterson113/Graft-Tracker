@@ -227,6 +227,30 @@ def case_status(c):
     return 'check'
 
 
+# Needs a look (AJ 12/11): "Put cases that I've been waiting on a PO for over 30 days into the needs a look category.
+# Also put all of Romano Lombard cases into needs a look." Only the pipeline box changes: the row, its price and the
+# tab total (Booked) stay as they are. Submitted / In SFDC rows are never moved (that would change the gauge and
+# the commission; no Romano row is submitted while the account is not set up).
+LOOK_DAYS = 30
+LOOK_ACCTS = ('Romano Orthopaedics - Lombard',)
+LOOK_WHY = {'romano': 'Romano Lombard', 'wait': 'Waiting on a PO over 30 days'}
+
+
+def look_rule(c, today):
+    """'romano' / 'wait' when the rule moves this case into Needs a look, else ''."""
+    if c.get('status') not in ('needspo', 'ready', 'check') or is_vj(c):
+        return ''
+    if c.get('acct') in LOOK_ACCTS:
+        return 'romano'
+    if c.get('status') == 'needspo' and c.get('date'):
+        try:
+            if (dt.date.fromisoformat(today) - dt.date.fromisoformat(str(c['date'])[:10])).days > LOOK_DAYS:
+                return 'wait'
+        except ValueError:
+            pass
+    return ''
+
+
 def parse_month(name, wb_v, wb_f, year, cs_dir, used_ids):
     ws, wf = wb_v[name], wb_f[name]
     H = headers(ws, 7)
@@ -1034,6 +1058,11 @@ def cmd_build(xlsx, cs_dir, out, opts):
     wb_v, wb_f, months = load_tracker(xlsx, cs_dir if have_repo else '', year)
     check_calculated(wb_v, wb_f, months, xlsx)
     months = [m for m in months if m['cases'] or m['hdr']['sales']]
+    for m in months:   # Needs a look (AJ 12/11): waiting on a PO over 30 days, and every Romano Lombard case
+        for c in m['cases']:
+            why = look_rule(c, today)
+            if why:
+                c['look'], c['status'] = why, 'check'
     known = {}
     for m in months:
         for c in m['cases']:
