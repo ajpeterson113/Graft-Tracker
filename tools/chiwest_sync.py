@@ -277,11 +277,11 @@ def build_tracker(gt, todos_dir=None):
     core['todos'] = [dict(id=k, **{f: v.get(f) for f in ('text', 'detail', 'acct', 'ini', 'caseId', 'due', 'src', 'ref', 'created', 'status', 'doneAt')})
                      for k, v in sorted(todos.items()) if v.get('status') != 'done' or _recent_done(v)]
     keep = ('id', 'date', 'ini', 'alx', 'acct', 'short', 'surgeon', 'prod', 'product', 'size', 'sz', 'qty', 'lots', 'price',
-            'po', 'poDate', 'match', 'submitted', 'status', 'flags', 'outstanding', 'gh')
+            'po', 'poDate', 'match', 'submitted', 'status', 'flags', 'outstanding', 'gh', 'look')
     cases = []
     for m in months[-3:]:
         for c in m['cases']:
-            d = {k: c.get(k) for k in keep}
+            d = {k: c.get(k) for k in keep if k != 'look' or c.get(k)}   # look: why the 12/11 rule put it in Needs a look
             d['notes'] = cut(c.get('notes'), 220)
             # the case's own files (case sheet, transport log) by file name; Chi West opens them from its copies listed in
             # its data/files doc (tools/chiwest_files.py keeps those in step with GT, AJ 11/5)
