@@ -2,13 +2,13 @@
 
 # This week
 
-**BIOT Chicago West** · 144 patients · updated Thu 12/10, 7:22 PM CT
+**BIOT Chicago West** · 144 patients · updated Fri 12/11, 6:52 AM CT
 
 | [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;30](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | <ins>**👥&nbsp;Patients**</ins> | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 
 
-| [👥&nbsp;All&nbsp;patients&nbsp;·&nbsp;144](../Patients.md) | <ins>**📅&nbsp;This&nbsp;week**</ins> | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;33](../patients/todo.md) |
+| [👥&nbsp;All&nbsp;patients&nbsp;·&nbsp;144](../Patients.md) | <ins>**📅&nbsp;This&nbsp;week**</ins> | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;35](../patients/todo.md) |
 |:-:|:-:|:-:|
 
 [Grafting 34](../patients/grafting.md) · [Potential New Start 1](../patients/potential-new-start.md) · [Pending 4](../patients/pending.md) · [Potential IVR 0](../patients/potential-ivr.md) · [On hold 14](../patients/on-hold.md) · [OR 47](../patients/or.md) · [Done 37](../patients/done.md) · [Denied 7](../patients/denied.md)
@@ -18,7 +18,7 @@
 
 **This week · Dec 7–11** · 🟠 to verify · 🔴 no follow-up booked
 
-| [Mon 7](#mon) | [Tue 8](#tue) | [Wed 9](#wed) | [Thu 10 · today](#thu) | [Fri 11](#fri) |
+| [Mon 7](#mon) | [Tue 8](#tue) | [Wed 9](#wed) | [Thu 10](#thu) | [Fri 11 · today](#fri) |
 | :-: | :-: | :-: | :-: | :-: |
 | **8** 🔴 | **9** | **8** | **7** 🔴 | **7** 🟠 |
 
@@ -84,7 +84,7 @@
 
 
 <a name="thu"></a>
-### Thursday, Dec 10 · Today
+### Thursday, Dec 10
 
 7 visits · 7 logged
 
@@ -96,7 +96,7 @@
 | **2:30&nbsp;PM** | **J.D.** | **A1** · GRAFIX 2x 5x5 + 3x4 | St.&nbsp;Joseph&nbsp;Elgin<br>Dr.&nbsp;Bhagat | ✅ Grafted A1 · Grafted tap 12/10 (AJ in chat: two 5x5 and a 3x4). Grafix 2x 5x5 + 3x4 from the St. Joe Elgin shelf (no new sale) |
 | **2:45&nbsp;PM** | **L.D.** | **A31** · GRAFIX 1.5x2 | Good&nbsp;Sam<br>Dr.&nbsp;Luetkehans | ✅ Grafted A31 · Grafted tap 12/10. Grafix from the Good Sam WCC shelf (no new sale) |
 | **3:00&nbsp;PM** | **P.J.** | **A11** · GRAFIX (2) 16mm | Good&nbsp;Sam<br>Dr.&nbsp;Luetkehans | ✅ Grafted A11 · Grafted tap 12/10. Grafix from the Good Sam WCC shelf (no new sale) |
-| **4:30&nbsp;PM** | **M.H.** | **A1** · CENTRIO | Suburban&nbsp;F&A<br>Dr.&nbsp;Shah | ✅ Grafted A1 · CENTRIO first application (Grafted tap 12/10). Kit sticker REF 66020190 LOT 1AC (exp 6/30/27) |
+| **4:30&nbsp;PM** | **M.H.** | **A1** · CENTRIO | Suburban&nbsp;F&A<br>Dr.&nbsp;Shah | ✅ Grafted A1 · CENTRIO first application (Grafted tap 12/10). Kit sticker REF 66020190 LOT 1AC (exp 6/30/27). PO MH121026, sale order (AJ's upload 12/10). |
 
 
 🔴 **No follow-up · usually seen Thursdays** · 3
@@ -110,7 +110,7 @@
 
 
 <a name="fri"></a>
-### Friday, Dec 11
+### Friday, Dec 11 · Today
 
 7 visits · 1 logged · **Grafts:** GRAFIX 16mm ×3 · GRAFIX 3x3 · OASIS Wound Matrix 3x3.5 · STRAVIX 3x6 · **Covering:** Pete 3
 
