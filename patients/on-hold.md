@@ -2,16 +2,16 @@
 
 # On hold
 
-**BIOT Chicago West** · 144 patients · updated Fri 12/11, 3:11 PM CT
+**BIOT Chicago West** · 144 patients · updated Fri 12/11, 3:41 PM CT
 
 | [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;35](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | <ins>**👥&nbsp;Patients**</ins> | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 
 
-| [👥&nbsp;All&nbsp;patients&nbsp;·&nbsp;144](../Patients.md) | [📅&nbsp;This&nbsp;week](../patients/week.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;40](../patients/todo.md) |
+| [👥&nbsp;All&nbsp;patients&nbsp;·&nbsp;144](../Patients.md) | [📅&nbsp;This&nbsp;week](../patients/week.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;22](../patients/todo.md) |
 |:-:|:-:|:-:|
 
-[Grafting 34](../patients/grafting.md) · [Potential New Start 1](../patients/potential-new-start.md) · [Pending 4](../patients/pending.md) · [Potential IVR 0](../patients/potential-ivr.md) · **On hold 14** · [OR 47](../patients/or.md) · [Done 37](../patients/done.md) · [Denied 7](../patients/denied.md)
+[Grafting 32](../patients/grafting.md) · [Potential New Start 1](../patients/potential-new-start.md) · [Pending 4](../patients/pending.md) · [Potential IVR 0](../patients/potential-ivr.md) · **On hold 16** · [OR 47](../patients/or.md) · [Done 37](../patients/done.md) · [Denied 7](../patients/denied.md)
 
 <a href="https://github.com/ajpeterson113/Graft-Tracker/new/main/inbox/new-patients?filename=new-patient.md&value=Initials%3A%0AName%3A%0AAccount%3A%0ASurgeon%3A%0AStatus%3A+Pending%0AProduct%3A%0ASuggested+size%3A%0ANext+appointment+%28date+and+time%29%3A%0ANotes%3A%0A"><img src="../view/btn_new.png" width="139" alt="+ New patient"></a> <a href="https://github.com/ajpeterson113/Graft-Tracker/upload/main/inbox/associate-notes"><img src="../view/btn_notes.png" width="92" alt="+ Notes"></a>
 
@@ -38,11 +38,13 @@
 </details>
 
 <a name="nw-suburban-f-a"></a>
-<details open><summary><b>NW Suburban F&amp;A</b> · 6</summary>
+<details open><summary><b>NW Suburban F&amp;A</b> · 8</summary>
 
 | Patient | Graft · next visit | Apps | Notes |
 | :-- | :-- | :-- | :-- |
 | **F.A.** | OASIS&nbsp;Ultra&nbsp;3x7 · Dr.&nbsp;Adelstein<br>**Last&nbsp;graft&nbsp;10/13** | 🔴 12 | On hold per the NWSFA schedule wk of 11/2 (10/30 note) — verify status with Chris; office was running a new IVR 10/16. NWSFA schedule wk of 10/26: Tue 10/27 11:30 AM Dr. Adelstein (HE). NWSFA schedule wk of 10/19: Tue 10/20 11:30 AM Dr. Adelstein (HE) — office running IVR 10/16. A11 10/6 (A10 the week of 9/28, exact date not recorded) |
+| **P.M.** | OASIS&nbsp;Wound&nbsp;3x3.5 · Dr.&nbsp;Adelstein<br>**Last&nbsp;graft&nbsp;12/8** | 🔴 14 | On hold (AJ 12/11, his decision card): the NWSFA schedule wk of 12/14 lists this patient as on hold. Last graft A14 Tue 12/8. AJ 12/11: ask Amber about the claims. NWSFA schedule wk of 12/7 (AJ 12/4): Tue 12/8 9:00 AM Dr. A (HE). NWSFA schedule wk of 11/30 (AJ 11/29): Mon 11/30 11:45 AM Dr. A (HE). NWSFA schedule wk of 11/23 (AJ 11/22): Mon 11/23 10:15 AM Dr. H (HE). NWSFA schedule wk of 11/16 (AJ 11/15): Mon 11/16 9:45 AM Dr. Adelstein (HE). NWSFA schedule wk of 11/2: Mon 11/2 1:15 PM Dr. Adelstein (HE). NWSFA schedule wk of 10/26: Mon 10/26 10:15 AM Dr. Adelstein (HE). NWSFA schedule wk of 10/19: Mon 10/19 11:45 AM Dr. Adelstein (HE). A7 10/12 (NWSFA graft log: Graft #7, OASIS Wound Matrix 3x3.5 lot LB1744562; AJ confirmed A7). A6 was 9/28; cancelled 10/5 (AJ 10/12). |
+| **E.P.** | OASIS&nbsp;Wound&nbsp;3x3.5 · Dr.&nbsp;Goldkind<br>**Last&nbsp;graft&nbsp;12/9** | 🟡 11 | On hold (AJ 12/11, his decision card): the NWSFA schedule wk of 12/14 lists this patient as on hold. Last graft A11 Wed 12/9. AJ 12/11: ask Amber about the claims. NWSFA schedule wk of 12/7 (AJ 12/4): Wed 12/9 10:00 AM Dr. G (HE). NWSFA schedule wk of 11/30 (AJ 11/29): Wed 12/2 3:45 PM Dr. G (HE). NWSFA schedule wk of 11/23 (AJ 11/22): Wed 11/25 3:45 PM Dr. G (HE) (list says 3:45 am; read as PM). NWSFA schedule wk of 11/16 (AJ 11/15): Wed 11/18 2:45 PM Dr. Goldkind (HE). NWSFA schedule wk of 11/2: Wed 11/4 3:45 PM Dr. Goldkind (HE). NWSFA schedule wk of 10/26: Wed 10/28 3:45 PM Dr. Goldkind (HE). NWSFA schedule wk of 10/19: Wed 10/21 3:45 PM Dr. Goldkind (HE). A2 10/7 (1st 9/30, OASIS Wound 3x3.5). Applied to left foot amp site. IVR submitted 9/10; was in global from 7/1 surgery, clinicals requested 9/14. |
 | **J.R.** | GRAFIX&nbsp;16mm · Dr.&nbsp;Goldkind | 🟢 6 | Verify status with Chris (not on NWSFA schedule wk of 10/5, 10/12 or 10/19) |
 | **R.D.** | OASIS&nbsp;Ultra&nbsp;3x3.5 · Dr.&nbsp;Hussain | 🟡 10 | Verify status with Chris (not on NWSFA schedule wk of 10/5, 10/12 or 10/19) |
 | **J.C.** | Oasis&nbsp;Ultra&nbsp;7x20 · Dr.&nbsp;Hussain | 🔴 12 | Verify status with Chris (not on NWSFA schedule wk of 10/5, 10/12 or 10/19). Last 7/27/26 |

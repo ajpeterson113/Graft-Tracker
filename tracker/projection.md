@@ -2,7 +2,7 @@
 
 # P12 projection
 
-**BIOT Chicago West** · P12 · day 9 of 23 · updated Fri 12/11, 3:11 PM CT
+**BIOT Chicago West** · P12 · day 9 of 23 · updated Fri 12/11, 3:41 PM CT
 
 | [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;35](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | <ins>**📈&nbsp;Projection**</ins> | [📦&nbsp;Stock](../tracker/stock.md) | [👥&nbsp;Patients](../Patients.md) | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
@@ -14,12 +14,12 @@
 | \+ Projected Grafix, net of WCC stock | \$38,052 | \$26,035 |
 | \+ Upcoming Stravix | \$7,407 | \$4,659 |
 | \+ Potential new starts | \$3,855 | \$1,045 |
-| \+ OASIS reorders (estimated) | \$7,863 | \$2,231 |
-| **P12 forecast** | **\$128,668** | **\$105,461** |
+| \+ OASIS reorders (estimated) | \$6,120 | \$1,104 |
+| **P12 forecast** | **\$126,924** | **\$104,335** |
 | P12 target | \$118,694 | \$118,694 |
-| % of target | 108% | 89% |
-| Gap to target | ✅ over by \$9,974 | \$13,233 |
-| **Projected commission** | **\$12,867** | **\$7,382** |
+| % of target | 107% | 88% |
+| Gap to target | ✅ over by \$8,230 | \$14,359 |
+| **Projected commission** | **\$12,692** | **\$7,303** |
 
 
 **VERSAJET in P12: \$550** (1 In SFDC), 5.5% of the \$10,000 VERSAJET year target. It has its own target and is not in the numbers above.
@@ -29,7 +29,7 @@
 
 
 > [!NOTE]
-> Hitting target pays 10% on everything. Closing the \$13,233 downside gap adds about **\$4,487** in commission.
+> Hitting target pays 10% on everything. Closing the \$14,359 downside gap adds about **\$4,566** in commission.
 
 
 <sub>Scheduled visits this week count until they're filed; once a visit is in December sales it isn't projected again. Upside = current plan; a patient never goes back up a size once they move down. Downside: sizes &gt;16mm with more than 4 applications drop one size from next week; 16mm with more than 4 applications have one last application; Dr. Bach patients start next week, every 2 weeks. Projected from 12/7.</sub>
@@ -45,7 +45,7 @@
 | [Good Sam](#good-sam) | \$14,922 | \$12,771 | \$2,128 | **\$27,693** | **\$17,049** |
 | [Alexian Ambulatory](#x) | \$9,876 | \$2,469 | \$1,553 | **\$12,345** | **\$11,429** |
 | [St. Alexius](#st-alexius) | \$6,491 | \$2,469 | \$1,553 | **\$8,960** | **\$8,044** |
-| [NW Suburban F&A](#nw-suburban-f-a) | \$190 | \$6,221 | \$2,742 | **\$6,411** | **\$2,932** |
+| [NW Suburban F&A](#nw-suburban-f-a) | \$190 | \$4,477 | \$1,615 | **\$4,667** | **\$1,805** |
 | [Romano Lombard](#romano-lombard) | \$3,420 | \$570 | \$190 | **\$3,990** | **\$3,610** |
 | [Hoffman Surgery Ctr](#hoffman-surgery-ctr) | — | \$2,469 | \$1,553 | **\$2,469** | **\$1,553** |
 | [Elmhurst](#elmhurst) | \$1,767 | \$0 | \$0 | **\$1,767** | **\$1,767** |
@@ -55,7 +55,7 @@
 | GlenOaks | — | — | — | — | — |
 | Alexian Main OR | — | — | — | — | — |
 | Advocate Podiatry | — | — | — | — | — |
-| **Total** | **\$71,491** | **\$57,177** | **\$33,970** | **\$128,668** | **\$105,461** |
+| **Total** | **\$71,491** | **\$55,433** | **\$32,843** | **\$126,924** | **\$104,335** |
 
 
 ## Account by account
@@ -229,7 +229,7 @@ Sold so far: **\$6,491** · 3 cases
 </details>
 
 <a name="nw-suburban-f-a"></a>
-<details><summary><b>NW Suburban F&amp;A</b> · upside &#36;6,411 · downside &#36;2,932</summary>
+<details><summary><b>NW Suburban F&amp;A</b> · upside &#36;4,667 · downside &#36;1,805</summary>
 
 Sold so far: **\$190** · 1 case
 
@@ -254,9 +254,9 @@ Sold so far: **\$190** · 1 case
 
 | Who | Plan | Upside | Downside | Note |
 | :-- | :-- | --: | --: | :-- |
-| **Dr. Adelstein / Dr. Hussain** | OASIS Ultra 3x3.5 · 0 up / 0 down boxes · C.C., G.K., R.E. (R.D., S.B. on hold) | — | — |   |
-| **Dr. Adelstein / Dr. Goldkind** | OASIS Wound 3x3.5 · 1 up / 1 down box · P.M., E.P., L.W., J.M. (J.M. set back to Grafting by AJ 12/2, not grafted 12/2; C.T. done) | \$1,127 | \$1,127 | AJ 12/2 (Chi West): J.M. back to Grafting (not grafted Wed 12/2), so 4 active patients; the use of up to 4 a week already counted him. |
-| **Dr. Goldkind** | OASIS Ultra 3x7 · 1 up / 0 down box · M.Z. (L) | \$1,389 | \$0 | P12 (11/28): about 4 Ultra 3x7 on hand (6 counted 11/15, M.Z. (L) used one 11/20 and 11/27); weekly Fridays 12/4, 12/11, 12/18 use 3, so a box of 5 (\$1,389.15) is needed before the last visit of the period (upside); dow… |
+| **Dr. Adelstein / Dr. Hussain** | OASIS Ultra 3x3.5 · 1 up / 0 down box · C.C., G.K., R.E., L.W. (R.D., S.B. on hold) | \$772 | \$0 | NWSFA shelf count Fri 12/11 (the office's list for the week of 12/14, sent by AJ 12/11): 7 OASIS Ultra (tri-layer) 3x3.5 on hand; the count replaces the 11/28 estimate. |
+| **Dr. Adelstein / Dr. Goldkind** | OASIS Wound 3x3.5 · 0 up / 0 down boxes · J.M. (P.M. and E.P. on hold, AJ 12/11; L.W. counted on Ultra 3x3.5; C.T. done) | — | — |   |
+| **Dr. Goldkind** | OASIS Ultra 3x7 · 0 up / 0 down boxes · Nobody now (M.Z. (L) done 12/4; F.A. on hold) | — | — |   |
 
 </details>
 
@@ -358,7 +358,7 @@ Sold so far: **\$190** · 1 case
 | Less Good Sam WCC stock already sold | 9 | -\$9,303 | -\$7,918 |
 | Upcoming Stravix | 8 | \$7,407 | \$4,659 |
 | Potential new starts | 14 | \$3,855 | \$1,045 |
-| OASIS reorders (estimated) | 9 | \$7,863 | \$2,231 |
+| OASIS reorders (estimated) | 9 | \$6,120 | \$1,104 |
 
 
 <details><summary><b>OASIS patients</b> · 20 · reorders come from the OASIS lines above</summary>
@@ -374,9 +374,9 @@ Sold so far: **\$190** · 1 case
 | **C.C.** | NW Suburban F&A | Adelstein | OASIS Ultra 3x3.5 | Grafting | A12 | A12 Mon 10/19 11:30 AM (HE). |
 | **J.M.** | NW Suburban F&A | Adelstein | OASIS Wound 3x3.5 | Grafting | A4 | A4 Wed 12/9 12:30 PM (EG), Grafted tap in Chi West 12/9; next Wed 12/16 12:30 PM (assumed weekly). |
 | **F.A.** | NW Suburban F&A | Adelstein | OASIS Ultra 3x7 | Grafting | A12 | Tue 10/20 11:30 AM (HE) held, not grafted — office running a new IVR (10/16). |
-| **P.M.** | NW Suburban F&A | Adelstein | OASIS Wound 3x3.5 | Grafting | A8 | A8 Mon 10/19 11:45 AM (HE). |
+| **P.M.** | NW Suburban F&A | Adelstein | OASIS Wound 3x3.5 | On hold | A8 | On hold (AJ 12/11; the NWSFA list for the week of 12/14). |
 | **C.T.** | NW Suburban F&A | Adelstein | OASIS Wound 3x3.5 | Grafting | A3 | A3 Thu 10/15 (AJ confirmed 10/18). |
-| **E.P.** | NW Suburban F&A | Goldkind | OASIS Wound 3x3.5 | Grafting | A3 | A3 10/14 (Pete covered, Hoffman Estates). |
+| **E.P.** | NW Suburban F&A | Goldkind | OASIS Wound 3x3.5 | On hold | A3 | On hold (AJ 12/11; the NWSFA list for the week of 12/14). |
 | **MZ (L)** | NW Suburban F&A | Goldkind | OASIS Ultra 3x7 | Done | A9 | Done (AJ, Chi West 12/4): not grafted Fri 12/4, "Done for the year. |
 | **R.D.** | NW Suburban F&A | Hussain | OASIS Ultra 3x3.5 | On hold | A10 | Verify status with Chris (not on NWSFA schedule wk of 10/5 or 10/12) |
 | **J.C.** | NW Suburban F&A | Hussain | OASIS Ultra 7x20 | On hold | A12 | Verify status with Chris (not on NWSFA schedule wk of 10/5 or 10/12). |
@@ -391,4 +391,4 @@ Sold so far: **\$190** · 1 case
 
 <sub>Good Sam WCC stock on hand and St. Joe Elgin clinic stock, already sold (Good Sam: AJ's shelf count of Thu 12/3 10:38 AM; Elgin: AJ's shelf photo of Thu 12/3, plus the 2 x 3x3 ordered 12/3 on PO 712063889. Also on the Elgin shelf with no projected use: 2 x 1.5x2 (LYA-260147\_15007, LYA-260193\_15005), 1 x 16mm (LYA-250895\_16022) and 2 boxes of OASIS Wound Matrix): covers the first projected P12 visits of the patients on those shelves, so nothing is counted twice. Units in stock (J) are the last known counts and need a fresh Good Sam shelf count for P12.</sub>
 
-<sub>OASIS reorders (estimated, by the box) for P12 (11/26 - 12/31, five visit weeks): NWSFA from the 11/15 shelf count plus the boxes shipped 11/20-11/25; Alexian WCC comes from the Stock tab; Good Sam from the last shelf photo (11/5) and the boxes since. Other accounts still wait for stock levels</sub>
+<sub>OASIS reorders (estimated, by the box) for P12 (11/26 - 12/31, five visit weeks): NWSFA from the 12/11 shelf count; Alexian WCC comes from the Stock tab; Good Sam from the last shelf photo (11/5) and the boxes since. Other accounts still wait for stock levels</sub>
