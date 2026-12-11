@@ -2,7 +2,7 @@
 
 # This week
 
-**BIOT Chicago West** · 144 patients · updated Fri 12/11, 3:41 PM CT
+**BIOT Chicago West** · 144 patients · updated Fri 12/11, 3:56 PM CT
 
 | [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;35](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | <ins>**👥&nbsp;Patients**</ins> | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
@@ -174,7 +174,7 @@
 <a name="next-wed"></a>
 ### Wednesday, Dec 16
 
-8 visits · **Grafts:** GRAFIX 16mm ×2 · OASIS Ultra 7x10 ×2 · OASIS Wound 3x3.5 ×2 · STRAVIX ×2 · GRAFIX 3x3 · **Covering:** Not covered 1
+8 visits · **Grafts:** GRAFIX 16mm ×2 · OASIS Ultra 7x10 ×2 · OASIS Wound 3x3.5 ×2 · STRAVIX ×2 · GRAFIX 2x3 · **Covering:** Not covered 1
 
 | Time | Patient | Visit | Clinic | Status |
 | :-- | :-- | :-- | :-- | :-- |
@@ -184,7 +184,7 @@
 | **11:00&nbsp;AM** | **S.G.** | **A7** · GRAFIX 16mm | Romano&nbsp;Lombard · Lombard<br>Dr.&nbsp;Rojas |   |
 | **12:00&nbsp;PM** | **J.M.** | **A5** · OASIS Wound 3x3.5 | NW&nbsp;Suburban&nbsp;F&A · EG<br>Dr.&nbsp;Adelstein |   |
 | **1:45&nbsp;PM** | **J.S.** | **A3** · GRAFIX 16mm | Alexian&nbsp;WCC<br>Dr.&nbsp;Joshi · MA&nbsp;Donna |   |
-| **6:00&nbsp;PM** | **D.R.** | **A6** · GRAFIX 3x3 | NW&nbsp;Suburban&nbsp;F&A · HE<br>Dr.&nbsp;Goldkind |   |
+| **6:00&nbsp;PM** | **D.R.** | **A6** · GRAFIX 2x3 | NW&nbsp;Suburban&nbsp;F&A · HE<br>Dr.&nbsp;Goldkind |   |
 | — | **Upcoming · Dr. Liao** | **OR** · STRAVIX | Hoffman&nbsp;Surgery&nbsp;Ctr<br>Dr.&nbsp;Liao | 🟠 Verify: Time not given yet: Wed 12/16 (surgery center's email 11/24) · 🔴&nbsp;No&nbsp;time · 👤&nbsp;Not&nbsp;covered |
 
 <a name="next-thu"></a>
