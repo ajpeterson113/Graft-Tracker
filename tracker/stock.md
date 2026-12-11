@@ -2,7 +2,7 @@
 
 # Stock
 
-**BIOT Chicago West** · P12 · day 9 of 23 · updated Fri 12/11, 3:09 PM CT
+**BIOT Chicago West** · P12 · day 9 of 23 · updated Fri 12/11, 3:11 PM CT
 
 | [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;35](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | <ins>**📦&nbsp;Stock**</ins> | [👥&nbsp;Patients](../Patients.md) | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
@@ -16,19 +16,19 @@
 
 ## Alexian WCC
 
-**Consignment shelf** · counted 12/2/26 · 43 grafts · 14 OASIS sheets
+**Consignment shelf** · counted 12/2/26 · 42 grafts · 14 OASIS sheets
 
-43 Grafix units on hand (\$49,436 consignment). 1 size(s) to reorder now. \$2,280 expiring before it can be used.
+42 Grafix units on hand (\$49,076 consignment). 1 size(s) to reorder now. \$2,280 expiring before it can be used.
 
 > [!CAUTION]
 > - **Grafix 3x4: 2 expire 12/18/26** · 1 patient(s) on it · \$6,840 of consignment
 
 > [!WARNING]
-> - **Grafix 16mm: 4 on hand (target 5–15)** · Order 11 now · runs out week of 12/07
+> - **Grafix 16mm: 3 on hand (target 5–15)** · Order 12 now · runs out week of 12/07
 
 | Size | On hand | Status | Use and dates |
 | :-- | --: | :-- | :-- |
-| **16mm**<br>Grafix | 🟠 **4**<br>target&nbsp;5⁠–⁠15 | 🟠 Reorder now · order 11 | 7/wk · 0.6 wks left · out week of 12/7<br><sub>12/9: 1 of the 5 ordered 12/7 (LYA-260377\_16012, not listed yet) was used 12/9 on S.G. at Romano (transfer, Transfers tab), so 4 of them are counted here until…</sub> |
+| **16mm**<br>Grafix | 🟠 **3**<br>target&nbsp;5⁠–⁠15 | 🟠 Reorder now · order 12 | 7/wk · 0.4 wks left · out week of 12/7<br><sub>12/11: 1 more of the 12/7 restock was used: LYA-260411\_16015 on E.J. 12/11 (the WCC receiving log of 12/8 shows four units of LYA-260411; none is on the shelf …</sub> |
 | **1.5x2**<br>Grafix | **9**<br>target&nbsp;5⁠–⁠10 | 🟢 OK | 1/wk · 9.0 wks left · out week of 2/8 · next exp 1/13/28<br><sub>12/2 shelf count (AJ's photos): 9 on the shelf; 7 came in with the 12/1 restock (LYA-260214 x5, LYA-260222 x2, exp 3/3/28).</sub> |
 | **2x3**<br>Grafix | **10**<br>target&nbsp;5⁠–⁠10 | No patients on it | next exp 11/3/27<br><sub>12/2 shelf count (AJ's photos): 10 on the shelf; 5 came in with the 12/1 restock (LYA-260121 x4, LYA-260123 x1, exp 1/13/28).</sub> |
 | **3x3**<br>Grafix | **5**<br>target&nbsp;5⁠–⁠10 | 🟢 OK | 1/wk · 5.0 wks left · out week of 1/11 · next exp 11/25/27 |
