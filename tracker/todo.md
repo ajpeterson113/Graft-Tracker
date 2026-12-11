@@ -2,9 +2,9 @@
 
 # To do
 
-**BIOT Chicago West** · P12 · day 9 of 23 · updated Fri 12/11, 1:16 PM CT
+**BIOT Chicago West** · P12 · day 9 of 23 · updated Fri 12/11, 3:09 PM CT
 
-| [🏠&nbsp;Home](../README.md) | <ins>**✅&nbsp;To&nbsp;do&nbsp;·&nbsp;32**</ins> | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | [👥&nbsp;Patients](../Patients.md) | [🎯&nbsp;Targets](../Prospects.md) |
+| [🏠&nbsp;Home](../README.md) | <ins>**✅&nbsp;To&nbsp;do&nbsp;·&nbsp;35**</ins> | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | [👥&nbsp;Patients](../Patients.md) | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 
 
@@ -31,7 +31,7 @@ Case sheet and PO matched. Submit, then tap **Submitted** in Chi West (or tell C
 | 12/9 | [J.S.](../case-sheets/js-1209.md) | Alexian WCC · Joshi | Grafix 16mm | 660040000289723 | \$360 |
 
 <a name="needspo"></a>
-## 🟡 Waiting on a PO · 15 · \$13,430
+## 🟡 Waiting on a PO · 18 · \$15,266
 
 | Date | Pt | Account | Graft | Since the case | Alexian ID | Amount |
 | :-- | :-- | :-- | :-- | :-- | :-- | --: |
@@ -50,6 +50,9 @@ Case sheet and PO matched. Submit, then tap **Submitted** in Chi West (or tell C
 | 12/9 | [S.G.](../case-sheets/sg-1209.md) | Romano Lombard · Rojas | Grafix 16mm | 🟠 2 days |   | \$190 |
 | 12/10 | [V.T.](../case-sheets/vt-1210.md) | Alexian WCC · Halihan | Grafix 16mm | 🟠 1 day | 0003099658 | \$360 |
 | 12/11 | [M.C.](../case-sheets/mc-1211.md) | Alexian Ambulatory · Lucas | Stravix 3x6 | — |   | \$2,469 |
+| 12/11 | [E.J.](../case-sheets/ej-1211.md) | Alexian WCC · Lucas | Grafix 16mm | — | 0003013245 | \$360 |
+| 12/11 | [C.S.](../case-sheets/cs-1211.md) | Alexian WCC · Lucas | Grafix 3x3 | — | 0003065321 | \$1,115.50 |
+| 12/11 | [G.H.](../case-sheets/gh-1211.md) | Alexian WCC · Lucas | Grafix 16mm | — | 0003095154 | \$360 |
 
 <a name="look"></a>
 ## 🔴 Needs a look · 3
@@ -61,15 +64,16 @@ Case sheet and PO matched. Submit, then tap **Submitted** in Chi West (or tell C
 | 11/4 | [S.G.](../case-sheets/sg-1104.md) | Romano Lombard · Rojas | Grafix 3x3 | Account not set up in SFDC yet · can't submit PO SG110426 |
 
 <a name="stock"></a>
-## 📦 Stock · 2
+## 📦 Stock · 3
 
 > [!CAUTION]
 > - **Grafix 3x4: 2 expire 12/18/26** · 1 patient(s) on it · \$6,840 of consignment · [Alexian WCC](stock.md#alexian)
 
 > [!WARNING]
+> - **Grafix 16mm: 4 on hand (target 5–15)** · Order 11 now · runs out week of 12/07 · [Alexian WCC](stock.md#alexian)
 > - **Stravix 2x4: 3 on the shelf (target 4)** · Restock not counted in the forecast · [St. Alexius OR](stock.md#stalexius)
 
 <a name="patients"></a>
-## 👥 Patients · 37
+## 👥 Patients · 36
 
-9 to verify · 25 with no follow-up booked · 3 IVRs to follow up → [Patient to-do](../patients/todo.md)
+8 to verify · 25 with no follow-up booked · 3 IVRs to follow up → [Patient to-do](../patients/todo.md)
