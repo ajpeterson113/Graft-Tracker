@@ -2,7 +2,7 @@
 
 # To do
 
-**BIOT Chicago West** · P12 · day 9 of 23 · updated Fri 12/11, 3:56 PM CT
+**BIOT Chicago West** · P12 · day 9 of 23 · updated Fri 12/11, 4:01 PM CT
 
 | [🏠&nbsp;Home](../README.md) | <ins>**✅&nbsp;To&nbsp;do&nbsp;·&nbsp;35**</ins> | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | [👥&nbsp;Patients](../Patients.md) | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
@@ -54,6 +54,17 @@ Case sheet and PO matched. Submit, then tap **Submitted** in Chi West (or tell C
 | 12/11 | [C.S.](../case-sheets/cs-1211.md) | Alexian WCC · Lucas | Grafix 3x3 | — | 0003065321 | \$1,115.50 |
 | 12/11 | [G.H.](../case-sheets/gh-1211.md) | Alexian WCC · Lucas | Grafix 16mm | — | 0003095154 | \$360 |
 
+<a name="submitted"></a>
+## 🔵 Submitted, not in SFDC yet · 3 · \$950
+
+Upload an SFDC report in the app and Claude marks what shows up.
+
+| Date | Pt | Account | Graft | PO | Amount |
+| :-- | :-- | :-- | :-- | :-- | --: |
+| 12/15 | M.S. | NW Suburban F&A · Goldkind | Grafix 16mm | MS121526 | \$190 |
+| 12/16 | D.R. | NW Suburban F&A · Goldkind | Grafix 2x3 | DR121626 | \$570 |
+| 12/17 | M.A. | NW Suburban F&A · Goldkind | Grafix 16mm | MA121726 | \$190 |
+
 <a name="look"></a>
 ## 🔴 Needs a look · 3
 
@@ -62,6 +73,17 @@ Case sheet and PO matched. Submit, then tap **Submitted** in Chi West (or tell C
 | 9/29 | [Y.L.](../case-sheets/yl-0929.md) | Suburban F&A · Grinberg | Grafix 16mm | Account not set up in SFDC yet · can't submit PO YL092926 |
 | 10/7 | [M.W.](../case-sheets/mw-1007.md) | Romano Lombard · Rojas | Grafix 16mm | Account not set up in SFDC yet · can't submit PO MW100726 |
 | 11/4 | [S.G.](../case-sheets/sg-1104.md) | Romano Lombard · Rojas | Grafix 3x3 | Account not set up in SFDC yet · can't submit PO SG110426 |
+
+<a name="sheets"></a>
+## ⏳ Case sheets to come · 3
+
+Sale orders already billed. Add the case sheet after the visit so the lot/SN gets filed.
+
+| Date | Pt | Account | Graft | PO | Visit |
+| :-- | :-- | :-- | :-- | :-- | :-- |
+| 12/15 | M.S. | NW Suburban F&A · Goldkind | Grafix 16mm | MS121526 | Coming up Tue 12/15 |
+| 12/16 | D.R. | NW Suburban F&A · Goldkind | Grafix 2x3 | DR121626 | Coming up Wed 12/16 |
+| 12/17 | M.A. | NW Suburban F&A · Goldkind | Grafix 16mm | MA121726 | Coming up Thu 12/17 |
 
 <a name="stock"></a>
 ## 📦 Stock · 3
