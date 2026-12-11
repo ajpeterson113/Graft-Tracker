@@ -2,19 +2,27 @@
 
 # To do
 
-**BIOT Chicago West** · P12 · day 9 of 23 · updated Fri 12/11, 11:51 AM CT
+**BIOT Chicago West** · P12 · day 9 of 23 · updated Fri 12/11, 1:16 PM CT
 
-| [🏠&nbsp;Home](../README.md) | <ins>**✅&nbsp;To&nbsp;do&nbsp;·&nbsp;31**</ins> | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | [👥&nbsp;Patients](../Patients.md) | [🎯&nbsp;Targets](../Prospects.md) |
+| [🏠&nbsp;Home](../README.md) | <ins>**✅&nbsp;To&nbsp;do&nbsp;·&nbsp;32**</ins> | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | [👥&nbsp;Patients](../Patients.md) | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 
 
 <a name="ready"></a>
-## 🟢 Submit to SFDC · 6 · \$2,746
+## 🟢 Submit to SFDC · 14 · \$7,211
 
 Case sheet and PO matched. Submit, then tap **Submitted** in Chi West (or tell Claude).
 
 | Date | Pt | Account | Graft | PO | Amount |
 | :-- | :-- | :-- | :-- | :-- | --: |
+| 11/13 | [G.H.](../case-sheets/gh-1113.md) | Alexian WCC · Lucas | Grafix 16mm | 660040000287796 | \$360 |
+| 11/16 | [C.B.](../case-sheets/cb-1116.md) | Alexian WCC · Goldkind | Grafix 1.5x2 | 660040000287798 | \$600 |
+| 11/17 | [D.S.](../case-sheets/ds-1117.md) | Alexian WCC · Joshi | Grafix 3x4 | 660040000287863 | \$1,140 |
+| 11/17 | [J.L.](../case-sheets/jl-1117.md) | Alexian WCC · Lucas | Grafix 16mm | 660040000287864 | \$360 |
+| 11/17 | [M.L.](../case-sheets/ml-1117.md) | Alexian WCC · Joshi | Grafix 16mm | 660040000287960 | \$360 |
+| 11/17 | [D.K.](../case-sheets/dk-1117.md) | Alexian WCC · Lucas | Grafix 16mm | 660040000287961 | \$360 |
+| 11/19 | [V.T.](../case-sheets/vt-1119.md) | Alexian WCC · Halihan | Grafix 16mm | 660040000288153 | \$360 |
+| 11/19 | [J.B.](../case-sheets/jb-1119.md) | Alexian WCC · Adelstein | Grafix 2x3 | 660040000288152 | \$925.35 |
 | 12/2 | [J.S.](../case-sheets/js-1202.md) | Alexian WCC · Joshi | Grafix 16mm | 660040000289019 | \$360 |
 | 12/4 | [G.H.](../case-sheets/gh-1204.md) | Alexian WCC · Lucas | Grafix 16mm | 660040000289445 | \$360 |
 | 12/4 | [C.S.](../case-sheets/cs-1204.md) | Alexian WCC · Lucas | Grafix 3x3 | 660040000289444 | \$1,115.50 |
@@ -23,7 +31,7 @@ Case sheet and PO matched. Submit, then tap **Submitted** in Chi West (or tell C
 | 12/9 | [J.S.](../case-sheets/js-1209.md) | Alexian WCC · Joshi | Grafix 16mm | 660040000289723 | \$360 |
 
 <a name="needspo"></a>
-## 🟡 Waiting on a PO · 22 · \$17,535
+## 🟡 Waiting on a PO · 15 · \$13,430
 
 | Date | Pt | Account | Graft | Since the case | Alexian ID | Amount |
 | :-- | :-- | :-- | :-- | :-- | :-- | --: |
@@ -32,14 +40,7 @@ Case sheet and PO matched. Submit, then tap **Submitted** in Chi West (or tell C
 | 10/14 | [M.W.](../case-sheets/mw-1014.md) | Romano Lombard · Rojas | Grafix 16mm | 🔴 58 days |   | \$190 |
 | 11/10 | [T.P.](../case-sheets/tp-1110.md) | Elmhurst · Farhan | Stravix 2x4 | 🔴 31 days |   | \$1,767 |
 | 11/11 | [S.G.](../case-sheets/sg-1111.md) | Romano Lombard · Rojas | Grafix 3x3 | 🔴 30 days |   | \$855 |
-| 11/13 | [G.H.](../case-sheets/gh-1113.md) | Alexian WCC · Lucas | Grafix 16mm | 🔴 28 days | 0003095154 | \$360 |
-| 11/16 | [C.B.](../case-sheets/cb-1116.md) | Alexian WCC · Goldkind | Grafix 1.5x2 | 🔴 25 days | 0003103740 | \$600 |
-| 11/17 | [D.S.](../case-sheets/ds-1117.md) | Alexian WCC · Joshi | Grafix 3x4 | 🔴 24 days | 0003081837 | \$1,140 |
-| 11/17 | [J.L.](../case-sheets/jl-1117.md) | Alexian WCC · Lucas | Grafix 16mm | 🔴 24 days | 0003074927 | \$360 |
-| 11/17 | [D.K.](../case-sheets/dk-1117.md) | Alexian WCC · Lucas | Grafix 16mm | 🔴 24 days | 0003096605 | \$360 |
 | 11/18 | [S.G.](../case-sheets/sg-1118.md) | Romano Lombard · Rojas | Grafix 2x3 | 🔴 23 days |   | \$570 |
-| 11/19 | [V.T.](../case-sheets/vt-1119.md) | Alexian WCC · Halihan | Grafix 16mm | 🔴 22 days | 0003099658 | \$360 |
-| 11/19 | [J.B.](../case-sheets/jb-1119.md) | Alexian WCC · Adelstein | Grafix 2x3 | 🔴 22 days | 0002601103 | \$925.35 |
 | 11/20 | [J.B.](../case-sheets/jb-1120.md) | St. Joseph Elgin · Bryniczka | Stravix 2x4 | 🔴 21 days |   | \$1,650 |
 | 11/25 | [S.G.](../case-sheets/sg-1125.md) | Romano Lombard · Rojas | Grafix 1.5x2 | 🔴 16 days |   | \$285 |
 | 12/2 | [S.G.](../case-sheets/sg-1202.md) | Romano Lombard · Rojas | Grafix 1.5x2 | 🟠 9 days |   | \$285 |
