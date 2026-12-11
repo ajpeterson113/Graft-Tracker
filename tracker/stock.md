@@ -2,7 +2,7 @@
 
 # Stock
 
-**BIOT Chicago West** · P12 · day 9 of 23 · updated Fri 12/11, 5:15 PM CT
+**BIOT Chicago West** · P12 · day 9 of 23 · updated Fri 12/11, 5:45 PM CT
 
 | [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;36](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | <ins>**📦&nbsp;Stock**</ins> | [👥&nbsp;Patients](../Patients.md) | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
@@ -267,12 +267,12 @@ Wound care center shelf. Bought on Good Sam POs, so it counts as a sale when it 
 
 ## St. Joe Elgin
 
-**Clinic stock** · 5 grafts
+**Clinic stock** · 7 grafts
 
 | Size | On hand | Status | Use and dates |
 | :-- | --: | :-- | :-- |
 | **3x3**<br>Grafix | **1** | — | 3 projected use through 12/31 · 712063022 (10/16) + 712063227 (10/29) + 712063519 (11/10) + 712063889 (12/3)<br><sub>12/8: P.H. used one 3x3 on Tue 12/8 (A9, Chi West tap) = 1 x 3x3 on the Elgin shelf, already sold; it covers P.H.'s 12/15 visit.</sub> |
-| **2x3**<br>Grafix | **2** | — | 0 projected use through 12/31 · 712063226 (10/29) + 712063518 (11/10) + 712063913 (12/4)<br><sub>12/10: J.D.'s rows moved to the Weekly / biweekly table after his first graft (Thu 12/10, no 2x3 used), so these offsets are back to the plain shelf count: 2 x…</sub> |
+| **2x3**<br>Grafix | **4** | — | 0 projected use through 12/31 · 712063226 (10/29) + 712063518 (11/10) + 712063913 (12/4)<br><sub>AJ 12/11 (5:41 PM): "Yes they're at the clinic": the 2 x 2x3 on PO 712063913 (ordered 12/4, in December sales) are on the Elgin shelf, count 2 -&gt; 4, already so…</sub> |
 | **5x5**<br>Grafix | **1** | — | 6 projected use through 12/31 · 712063226 (10/29) + 712063910 (12/4)<br><sub>12/10: J.D. used two 5x5 on Thu 12/10 (A1, AJ 12/10), count 3 -&gt; 1; 1 x 5x5 on the Elgin shelf, already sold.</sub> |
 | **3x4**<br>Grafix | **1** | — | 3 projected use through 12/31 · 712063910 (12/4)<br><sub>12/10: J.D. used one 3x4 on Thu 12/10 (A1, AJ 12/10), count 2 -&gt; 1; 1 x 3x4 on the Elgin shelf, already sold.</sub> |
 
