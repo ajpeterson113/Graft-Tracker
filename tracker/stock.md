@@ -2,7 +2,7 @@
 
 # Stock
 
-**BIOT Chicago West** · P12 · day 9 of 23 · updated Fri 12/11, 5:46 PM CT
+**BIOT Chicago West** · P12 · day 9 of 23 · updated Fri 12/11, 6:22 PM CT
 
 | [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;36](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | <ins>**📦&nbsp;Stock**</ins> | [👥&nbsp;Patients](../Patients.md) | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
@@ -362,22 +362,44 @@ Bill & replace stock on the OR shelf at Ascension Saint Alexius. Each unit used 
 
 ## Good Sam OR
 
-**Consigned** · counted 10/8/26 · 4 grafts
+**Consigned** · counted 12/8/26 · 7 grafts
 
 | Size | On hand | Status | Use and dates |
 | :-- | --: | :-- | :-- |
-| **5x5**<br>Grafix | **3** | — | next exp 11/3/27 |
-| **2x4**<br>Stravix | **1** | — | next exp 2/16/28 |
-| **3x6**<br>Stravix | **0** | — |   |
+| **5x5**<br>Grafix | **3** | — | +2 incoming · next exp 11/3/27 |
+| **2x4**<br>Stravix | **3** | — | +5 incoming · next exp 2/16/28 |
+| **3x6**<br>Stravix | **1** | — | +5 incoming · next exp 4/10/28 |
 
-<details><summary><b>Units on the shelf</b> · 4</summary>
+<details><summary><b>Units on the shelf</b> · 7</summary>
 
 | Product | Size | Lot / SN | Expiry | Est. use | Status | Flag |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| Grafix | 5x5 | TBD | — |   | On shelf |   |
 | Grafix | 5x5 | LYA-250872\_55013 | 11/3/27 |   | On shelf |   |
 | Grafix | 5x5 | LYA-260275\_55008 | 3/20/28 |   | On shelf |   |
+| Grafix | 5x5 | LYA-260341\_55005 | 3/20/28 |   | On shelf |   |
+| Stravix | 2x4 | TBD | — |   | On shelf |   |
 | Stravix | 2x4 | LYU-260474\_24002 | 2/16/28 |   | On shelf |   |
+| Stravix | 2x4 | LYU-260753\_24002 | 3/16/28 |   | On shelf |   |
+| Stravix | 3x6 | LYU-260834\_36004 | 4/10/28 |   | On shelf |   |
+
+</details>
+
+<details><summary><b>Incoming</b> · 12</summary>
+
+| Product | Size |  |
+| :-- | :-- | :-- |
+| Grafix | 5x5 | lot/SN when it arrives |
+| Grafix | 5x5 | lot/SN when it arrives |
+| Stravix | 3x6 | lot/SN when it arrives |
+| Stravix | 3x6 | lot/SN when it arrives |
+| Stravix | 3x6 | lot/SN when it arrives |
+| Stravix | 3x6 | lot/SN when it arrives |
+| Stravix | 3x6 | lot/SN when it arrives |
+| Stravix | 2x4 | lot/SN when it arrives |
+| Stravix | 2x4 | lot/SN when it arrives |
+| Stravix | 2x4 | lot/SN when it arrives |
+| Stravix | 2x4 | lot/SN when it arrives |
+| Stravix | 2x4 | lot/SN when it arrives |
 
 </details>
 
@@ -392,24 +414,24 @@ Bill & replace stock on the OR shelf at Ascension Saint Alexius. Each unit used 
 | LYU-260453\_36008 | Stravix 3x6 | Used 11/11 (D.M., Dr. Luetkehans) |
 | LYA-260341\_55006 | Grafix 5x5 | Used 12/5 (J.D., Dr. Ayesh) |
 | LYU-260753\_24001 | Stravix 2x4 | Used 11/13 (S.W., Dr. Ayesh) |
-| LYU-261230\_24001 | Stravix 2x4 | Used 12/11 (J.H., Dr. Luetkehans) |
 | LYU-260692\_36003 | Stravix 3x6 | Used 10/28 (R.C., Dr. Luetkehans) |
 | LYU-260692\_36004 | Stravix 3x6 | Used 10/28 (R.C., Dr. Luetkehans) |
 | LYU-260692\_36005 | Stravix 3x6 | Used 11/18 (Dr. Luetkehans) |
 | LYU-260834\_36003 | Stravix 3x6 | Used 11/19 (D.F., Dr. Luetkehans) |
-| LYU-260982\_36004 | Stravix 3x6 | Used 12/11 (J.H., Dr. Luetkehans) |
 | LYU-261181\_36004 | Stravix 3x6 | Used 12/11 (J.H., Dr. Luetkehans) |
 | LYU-260982\_36003 | Stravix 3x6 | Used 12/11 (J.H., Dr. Luetkehans) |
 | LYU-261226\_36001 | Stravix 3x6 | Used 12/11 (J.H., Dr. Luetkehans) |
 | LYU-261038\_24001 | Stravix 2x4 | Used 12/11 (J.H., Dr. Luetkehans) |
 | LYU-261230\_24003 | Stravix 2x4 | Used 12/11 (J.H., Dr. Luetkehans) |
 | LYU-261038\_24002 | Stravix 2x4 | Used 12/11 (J.H., Dr. Luetkehans) |
+| LYU-260982\_36004 | Stravix 3x6 | Used 12/11 (J.H., Dr. Luetkehans) |
+| LYU-261230\_24001 | Stravix 2x4 | Used 12/11 (J.H., Dr. Luetkehans) |
 
 </details>
 
 <details><summary><b>About this shelf</b></summary>
 
-Consigned on the OR shelf at Advocate Good Samaritan. Each unit used in a case is billed on its own Good Sam PO (Owens & Minor), so it counts as a sale when used (no projection offset). Counted 10/8 from shelf photo; used pieces taken out: Stravix 2x4 LYU-260468\_24002 (T.A. 10/1), Grafix 5x5 LYA-250878\_55010 (R.W. 10/2), Stravix 3x6 LYU-260453\_36006 + \_36007 (C.L. 10/6). Restock sent in 10/8: 2 Grafix 5x5, 2 Stravix 2x4, 3 Stravix 3x6 (consigned, not a sale; lot/SN when they arrive). 12/11: J.H.'s 8-piece case (Dr. Luetkehans) used 4 Stravix 3x6 and 4 Stravix 2x4, none of them on this list (rows 16, 21 to 27); source of those units to confirm with AJ.
+Consigned on the OR shelf at Advocate Good Samaritan. Each unit used in a case is billed on its own Good Sam PO (Owens & Minor), so it counts as a sale when used (no projection offset). Counted 10/8 from shelf photo; used pieces taken out: Stravix 2x4 LYU-260468\_24002 (T.A. 10/1), Grafix 5x5 LYA-250878\_55010 (R.W. 10/2), Stravix 3x6 LYU-260453\_36006 + \_36007 (C.L. 10/6). Restock sent in 10/8: 2 Grafix 5x5, 2 Stravix 2x4, 3 Stravix 3x6 (consigned, not a sale; lot/SN when they arrive). Counted again Tue 12/8 from AJ's shelf photo: 3 Grafix 5x5, 4 Stravix 2x4, 3 Stravix 3x6; AJ then sent in 3 Stravix 2x4 and 2 Stravix 3x6 (consigned). 12/11: J.H.'s case (Dr. Luetkehans) used 4 Stravix 3x6 and 4 Stravix 2x4, leaving 3 Grafix 5x5, 3 Stravix 2x4 (one sent-in unit, lot/SN to come) and 1 Stravix 3x6. AJ 12/11: 2 Grafix PL 5x5 sent in for delivery 12/9 are a maybe (not counted until he confirms the order was changed from cryo to PL), and 5 Stravix 3x6 + 5 Stravix 2x4 sent in for delivery Mon 12/14.
 
 </details>
 
