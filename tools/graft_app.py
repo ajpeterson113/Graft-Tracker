@@ -69,7 +69,7 @@ ACCT_SHORT = {
     'Central DuPage Foot and Ankle': 'Central DuPage',
     'Elmhurst Hospital': 'Elmhurst',
     'UChicago Medicine AdventHealth GlenOaks': 'GlenOaks',
-    'Suburban Foot and Ankle Center': 'Suburban F&A',
+    'Suburban Foot and Ankle Center': 'Suburban F&A',   # S+N payer 310947; ship-to 310950 Elmhurst, 310948 Bloomingdale, 310951 Hoffman Estates (AJ 12/11)
     'Romano Orthopaedics - Lombard': 'Romano Lombard',
     'Hoffman Estates Surgery Center': 'Hoffman Surgery Ctr',   # S+N acct 202505, bill only (AJ 11/30)
     'Advocate Podiatry': 'Advocate Podiatry',   # Dr. Ayesh's office, its own account, not Good Sam (AJ 12/3)
