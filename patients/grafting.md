@@ -2,13 +2,13 @@
 
 # Grafting
 
-**BIOT Chicago West** · 145 patients · updated Fri 12/11, 6:22 PM CT
+**BIOT Chicago West** · 145 patients · updated Sat 12/12, 4:08 AM CT
 
 | [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;36](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | <ins>**👥&nbsp;Patients**</ins> | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 
 
-| [👥&nbsp;All&nbsp;patients&nbsp;·&nbsp;145](../Patients.md) | [📅&nbsp;This&nbsp;week](../patients/week.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;22](../patients/todo.md) |
+| [👥&nbsp;All&nbsp;patients&nbsp;·&nbsp;145](../Patients.md) | [📅&nbsp;This&nbsp;week](../patients/week.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;23](../patients/todo.md) |
 |:-:|:-:|:-:|
 
 **Grafting 32** · [Potential New Start 1](../patients/potential-new-start.md) · [Pending 4](../patients/pending.md) · [Potential IVR 0](../patients/potential-ivr.md) · [On hold 16](../patients/on-hold.md) · [OR 48](../patients/or.md) · [Done 37](../patients/done.md) · [Denied 7](../patients/denied.md)
@@ -39,10 +39,10 @@
 | **D.K.** | GRAFIX&nbsp;16mm · Weekly · Dr.&nbsp;Lucas<br>**Next&nbsp;Tue&nbsp;12/15&nbsp;11:30&nbsp;AM** | 🟡 7 of 8 | Switched to Lucas care A2 Thu 10/29 1:15 PM, Dr. Halihan: Grafix 16mm LYA-260220\_16005 from the WCC shelf (case sheet in the app; filed in the tracker 10/29, October row 102). PO 660040000286413 (10/29, bill only) — ready to submit. A1 Thu 10/22 1:15 PM: 16mm LYA-260221\_16012 (PO 660040000285936, in SFDC). Weekly; next assumed Thu 11/5 1:15 PM — verify with the office. Alexian WCC stops at 8. |
 | **E.N.** | OASIS&nbsp;Wound&nbsp;3x3.5 · Weekly · Dr.&nbsp;Turayhi<br>**Next&nbsp;Wed&nbsp;12/16&nbsp;9:00&nbsp;AM** | 🟢 4 of 8 | Next assumed Wed 10/28 9:15 AM (same time as the Wed 10/21 visit; AJ 10/25) — verify with the office. Suggest oasis |
 | **J.S.** | GRAFIX&nbsp;16mm · Weekly · Dr.&nbsp;Joshi<br>**Next&nbsp;Wed&nbsp;12/16&nbsp;1:45&nbsp;PM** | 🟢 2 of 8 | Potential new start (AJ 12/1): approved, binder filled out. First visit Wed 12/2 1:45 PM with Dr. Joshi, Grafix 16mm. |
-| **V.T.** | GRAFIX&nbsp;16mm · Dr.&nbsp;Halihan<br>**Next&nbsp;Thu&nbsp;12/17&nbsp;2:00&nbsp;PM** | 🟢 1 of 8 | _12/4:_ AJ 12/4: insurance rerun, potential new start (approved). |
+| **V.T.** | GRAFIX&nbsp;16mm · Dr.&nbsp;Halihan<br>**Next&nbsp;Thu&nbsp;12/17&nbsp;2:00&nbsp;PM** | 🟢 1 of 8 |   |
 | **C.S.**<br>🟠&nbsp;Verify | GRAFIX&nbsp;3x3 · Weekly · Dr.&nbsp;Lucas<br>**Next&nbsp;Fri&nbsp;12/18&nbsp;12:30&nbsp;PM** | 🟢 2 of 8 | 🟠 **Verify:** Not confirmed with the office yet: Fri 12/18 12:30 PM<br>Potential new start (AJ 12/1): approved, binder filled out. First visit Fri 12/4 12:30 PM with Dr. Lucas, Grafix 3x3. |
 | **G.H.**<br>🟠&nbsp;Verify | GRAFIX&nbsp;16mm · Dr.&nbsp;Lucas<br>**Next&nbsp;Fri&nbsp;12/18&nbsp;12:50&nbsp;PM** | 🟢 6 of 8 | 🟠 **Verify:** Not confirmed with the office yet: Fri 12/18 12:50 PM |
-| **E.J.**<br>🟠&nbsp;Verify | GRAFIX&nbsp;16mm · Weekly · Dr.&nbsp;Lucas<br>**Next&nbsp;Fri&nbsp;12/18&nbsp;1:40&nbsp;PM** | 🟢 3 of 8 | 🟠 **Verify:** Not confirmed with the office yet: Fri 12/18 1:40 PM<br>New start Fri 11/27 (AJ 11/27): A1 Grafix 16mm with Dr. Lucas, covered by Ron Sangha. Next Fri 12/4 1:40 PM (Ron's text 11/27).<br>_12/4:_ A2 Fri 12/4 1:40 PM Grafix 16mm (Grafted tap). Patient sticker photo 12/4 confirms the Alexian ID and the first name as Ron texted it. |
+| **E.J.**<br>🟠&nbsp;Verify | GRAFIX&nbsp;16mm · Weekly · Dr.&nbsp;Lucas<br>**Next&nbsp;Fri&nbsp;12/18&nbsp;1:40&nbsp;PM** | 🟢 3 of 8 | 🟠 **Verify:** Not confirmed with the office yet: Fri 12/18 1:40 PM<br>New start Fri 11/27 (AJ 11/27): A1 Grafix 16mm with Dr. Lucas, covered by Ron Sangha. Next Fri 12/4 1:40 PM (Ron's text 11/27). |
 
 </details>
 
@@ -89,7 +89,7 @@
 
 | Patient | Graft · next visit | Apps | Notes |
 | :-- | :-- | :-- | :-- |
-| **C.L.**<br>🔴&nbsp;No&nbsp;follow-up | GRAFIX&nbsp;16mm · Weekly · Dr.&nbsp;Perez<br>**Next&nbsp;Tue&nbsp;12/15 · Wound&nbsp;Care&nbsp;Center** | 🟢 2 | 🔴 Verify: Assumed weekly (AJ 11/6): Tue 12/15<br>AJ does not attend these visits (AJ 12/4): no coverage needed, never on the coverage email. Advocate Sherman Wound Care Center, Dr. Perez, Grafix 16mm weekly on Tuesdays. The clinic orders one 16mm per visit on its own PO about a week ahead: PO006256490 for A1 12/1, PO006307706 for A2 12/8. Visit time not known.<br>_12/4:_ AJ 12/4: active, Grafix 16mm every week with Dr. Perez. AJ does not go to these appointments: keep on the schedule weekly and project weekly sales. |
+| **C.L.**<br>🔴&nbsp;No&nbsp;follow-up | GRAFIX&nbsp;16mm · Weekly · Dr.&nbsp;Perez<br>**Next&nbsp;Tue&nbsp;12/15 · Wound&nbsp;Care&nbsp;Center** | 🟢 2 | 🔴 Verify: Assumed weekly (AJ 11/6): Tue 12/15<br>AJ does not attend these visits (AJ 12/4): no coverage needed, never on the coverage email. Advocate Sherman Wound Care Center, Dr. Perez, Grafix 16mm weekly on Tuesdays. The clinic orders one 16mm per visit on its own PO about a week ahead: PO006256490 for A1 12/1, PO006307706 for A2 12/8. Visit time not known. |
 
 </details>
 

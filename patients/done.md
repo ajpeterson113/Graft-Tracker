@@ -2,13 +2,13 @@
 
 # Done
 
-**BIOT Chicago West** · 145 patients · updated Fri 12/11, 6:22 PM CT
+**BIOT Chicago West** · 145 patients · updated Sat 12/12, 4:08 AM CT
 
 | [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;36](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | <ins>**👥&nbsp;Patients**</ins> | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 
 
-| [👥&nbsp;All&nbsp;patients&nbsp;·&nbsp;145](../Patients.md) | [📅&nbsp;This&nbsp;week](../patients/week.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;22](../patients/todo.md) |
+| [👥&nbsp;All&nbsp;patients&nbsp;·&nbsp;145](../Patients.md) | [📅&nbsp;This&nbsp;week](../patients/week.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;23](../patients/todo.md) |
 |:-:|:-:|:-:|
 
 [Grafting 32](../patients/grafting.md) · [Potential New Start 1](../patients/potential-new-start.md) · [Pending 4](../patients/pending.md) · [Potential IVR 0](../patients/potential-ivr.md) · [On hold 16](../patients/on-hold.md) · [OR 48](../patients/or.md) · **Done 37** · [Denied 7](../patients/denied.md)
@@ -20,7 +20,6 @@
 
 | Patient | Graft · next visit | Apps | Notes |
 | :-- | :-- | :-- | :-- |
-| **Upcoming · Dr. Taha** | STRAVIX · Dr.&nbsp;Taha<br>**Next&nbsp;Fri&nbsp;12/11&nbsp;8:00&nbsp;AM** |   | Upcoming OR case Fri 12/11 8:00 AM at Good Sam OR (Dr. Taha): right Achilles tendon repair, excision of enthesopathy, Haglund's resection, possible gastroc recession; the OR schedule asks for an amniotic graft (about 2 h 20 min). From the OR scheduler's text, sent by AJ 11/30. Patient initials and size not given; product assumed STRAVIX. Projected 3x6 upside / 2x4 downside (P12). CANCELLED (AJ 12/2, Chi West): office said they no longer need product; marked Done, nothing projected. |
 | **Zahora** | Dr.&nbsp;Ayesh |   | Waiting on revascularization before running IVR |
 | **Z.G.** | GRAFIX&nbsp;16mm · Every&nbsp;2&nbsp;weeks · Dr.&nbsp;Ayesh<br>**Was&nbsp;due&nbsp;Thu&nbsp;12/3&nbsp;9:45&nbsp;AM** |   | New patient added in Chi West 11/5: Dr. Ayesh, GRAFIX 16mm every 2 weeks, first visit Thu 11/19. |
 | **R.T.** | OASIS&nbsp;Ultra&nbsp;7x10&nbsp;(2&nbsp;sheets&nbsp;per&nbsp;visit) · Dr.&nbsp;Bach |   | Not grafted 10/7 (was set to start OASIS Ultra 7x10, 2 sheets per visit, A1). OASIS approved 80%; GRAFIX still pending. No new start date yet. |
@@ -28,6 +27,7 @@
 | **I.S.** | OASIS&nbsp;Wound&nbsp;Matrix&nbsp;3x3.5 · Weekly · Dr.&nbsp;Patni<br>**Last&nbsp;graft&nbsp;10/6** | 🟢 6 | Healed 10/13 (Pete covered, not grafted): done after 6 applications. A6 10/6, OASIS Wound 3x3.5 from the Good Sam shelf (3 sheets left in the box). |
 | **P.P.** | GRAFIX&nbsp;16mm · Weekly · Dr.&nbsp;Patni<br>**Was&nbsp;due&nbsp;Tue&nbsp;12/8&nbsp;10:15&nbsp;AM** | 🟢 3 |   |
 | **J.B.** | OASIS&nbsp;Wound&nbsp;Matrix&nbsp;3x7&nbsp;and&nbsp;3x3.5 · Dr.&nbsp;Raigaga |   |   |
+| **Upcoming · Dr. Taha** | STRAVIX · Dr.&nbsp;Taha<br>**Was&nbsp;due&nbsp;Fri&nbsp;12/11&nbsp;8:00&nbsp;AM** |   | Upcoming OR case Fri 12/11 8:00 AM at Good Sam OR (Dr. Taha): right Achilles tendon repair, excision of enthesopathy, Haglund's resection, possible gastroc recession; the OR schedule asks for an amniotic graft (about 2 h 20 min). From the OR scheduler's text, sent by AJ 11/30. Patient initials and size not given; product assumed STRAVIX. Projected 3x6 upside / 2x4 downside (P12). CANCELLED (AJ 12/2, Chi West): office said they no longer need product; marked Done, nothing projected. |
 
 </details>
 

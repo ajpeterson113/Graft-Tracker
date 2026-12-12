@@ -2,19 +2,20 @@
 
 # To do
 
-**BIOT Chicago West** · P12 · day 9 of 23 · updated Fri 12/11, 6:22 PM CT
+**BIOT Chicago West** · P12 · day 9 of 23 · updated Sat 12/12, 4:08 AM CT
 
 | [🏠&nbsp;Home](../README.md) | <ins>**✅&nbsp;To&nbsp;do&nbsp;·&nbsp;36**</ins> | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | [👥&nbsp;Patients](../Patients.md) | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 
 
 <a name="ready"></a>
-## 🟢 Submit to SFDC · 14 · \$7,211
+## 🟢 Submit to SFDC · 15 · \$7,401
 
 Case sheet and PO matched. Submit, then tap **Submitted** in Chi West (or tell Claude).
 
 | Date | Pt | Account | Graft | PO | Amount |
 | :-- | :-- | :-- | :-- | :-- | --: |
+| 9/29 | [Y.L.](../case-sheets/yl-0929.md) | Suburban F&A · Grinberg | Grafix 16mm | YL092926 · 🔁 transfer log on the sheet | \$190 |
 | 11/13 | [G.H.](../case-sheets/gh-1113.md) | Alexian WCC · Lucas | Grafix 16mm | 660040000287796 | \$360 |
 | 11/16 | [C.B.](../case-sheets/cb-1116.md) | Alexian WCC · Goldkind | Grafix 1.5x2 | 660040000287798 | \$600 |
 | 11/17 | [D.S.](../case-sheets/ds-1117.md) | Alexian WCC · Joshi | Grafix 3x4 | 660040000287863 | \$1,140 |
@@ -35,16 +36,16 @@ Case sheet and PO matched. Submit, then tap **Submitted** in Chi West (or tell C
 
 | Date | Pt | Account | Graft | Since the case | Alexian ID | Amount |
 | :-- | :-- | :-- | :-- | :-- | :-- | --: |
-| 11/20 | [J.B.](../case-sheets/jb-1120.md) | St. Joseph Elgin · Bryniczka | Stravix 2x4 | 🔴 21 days |   | \$1,650 |
-| 12/4 | [M.C.](../case-sheets/mc-1204.md) | Alexian Ambulatory · Lucas | Stravix 3x6 | 🟠 7 days |   | \$2,469 |
-| 12/4 | [E.J.](../case-sheets/ej-1204.md) | Alexian WCC · Lucas | Grafix 16mm | 🟠 7 days | 0003013245 | \$360 |
-| 12/8 | [D.K.](../case-sheets/dk-1208.md) | Alexian WCC · Lucas | Grafix 16mm | 🟠 3 days | 0003096605 | \$360 |
-| 12/10 | [V.T.](../case-sheets/vt-1210.md) | Alexian WCC · Halihan | Grafix 16mm | 🟠 1 day | 0003099658 | \$360 |
-| 12/11 | [M.C.](../case-sheets/mc-1211.md) | Alexian Ambulatory · Lucas | Stravix 3x6 | — |   | \$2,469 |
-| 12/11 | [E.J.](../case-sheets/ej-1211.md) | Alexian WCC · Lucas | Grafix 16mm | — | 0003013245 | \$360 |
-| 12/11 | [C.S.](../case-sheets/cs-1211.md) | Alexian WCC · Lucas | Grafix 3x3 | — | 0003065321 | \$1,115.50 |
-| 12/11 | [G.H.](../case-sheets/gh-1211.md) | Alexian WCC · Lucas | Grafix 16mm | — | 0003095154 | \$360 |
-| 12/11 | [J.H.](../case-sheets/jh-1211.md) | Good Sam · Luetkehans | Stravix 3x6 ×4, 2x4 ×4 | — |   | \$17,402 |
+| 11/20 | [J.B.](../case-sheets/jb-1120.md) | St. Joseph Elgin · Bryniczka | Stravix 2x4 | 🔴 22 days |   | \$1,650 |
+| 12/4 | [M.C.](../case-sheets/mc-1204.md) | Alexian Ambulatory · Lucas | Stravix 3x6 | 🟠 8 days |   | \$2,469 |
+| 12/4 | [E.J.](../case-sheets/ej-1204.md) | Alexian WCC · Lucas | Grafix 16mm | 🟠 8 days | 0003013245 | \$360 |
+| 12/8 | [D.K.](../case-sheets/dk-1208.md) | Alexian WCC · Lucas | Grafix 16mm | 🟠 4 days | 0003096605 | \$360 |
+| 12/10 | [V.T.](../case-sheets/vt-1210.md) | Alexian WCC · Halihan | Grafix 16mm | 🟠 2 days | 0003099658 | \$360 |
+| 12/11 | [M.C.](../case-sheets/mc-1211.md) | Alexian Ambulatory · Lucas | Stravix 3x6 | 🟠 1 day |   | \$2,469 |
+| 12/11 | [E.J.](../case-sheets/ej-1211.md) | Alexian WCC · Lucas | Grafix 16mm | 🟠 1 day | 0003013245 | \$360 |
+| 12/11 | [C.S.](../case-sheets/cs-1211.md) | Alexian WCC · Lucas | Grafix 3x3 | 🟠 1 day | 0003065321 | \$1,115.50 |
+| 12/11 | [G.H.](../case-sheets/gh-1211.md) | Alexian WCC · Lucas | Grafix 16mm | 🟠 1 day | 0003095154 | \$360 |
+| 12/11 | [J.H.](../case-sheets/jh-1211.md) | Good Sam · Luetkehans | Stravix 3x6 ×4, 2x4 ×4 | 🟠 1 day |   | \$17,402 |
 
 <a name="submitted"></a>
 ## 🔵 Submitted, not in SFDC yet · 3 · \$950
@@ -58,12 +59,11 @@ Upload an SFDC report in the app and Claude marks what shows up.
 | 12/17 | M.A. | NW Suburban F&A · Goldkind | Grafix 16mm | MA121726 | \$190 |
 
 <a name="look"></a>
-## 🔴 Needs a look · 12
+## 🔴 Needs a look · 11
 
 | Date | Pt | Account | Graft | Why |
 | :-- | :-- | :-- | :-- | :-- |
 | 9/16 | [A.P.](../case-sheets/ap-0916.md) | Alexian WCC · Hussain | Grafix 1.5x2 | Waiting on a PO over 30 days |
-| 9/29 | [Y.L.](../case-sheets/yl-0929.md) | Suburban F&A · Grinberg | Grafix 16mm | Account not set up in SFDC yet · can't submit PO YL092926 |
 | 10/7 | [M.W.](../case-sheets/mw-1007.md) | Romano Lombard · Rojas | Grafix 16mm | Account not set up in SFDC yet · can't submit PO MW100726 |
 | 10/9 | [R.C.](../case-sheets/rc-1009-3x4.md) | Central DuPage · Luetkehans | Grafix 3x4 | Waiting on a PO over 30 days |
 | 10/14 | [M.W.](../case-sheets/mw-1014.md) | Romano Lombard · Rojas | Grafix 16mm | Romano Lombard · no PO yet |
@@ -90,13 +90,13 @@ Sale orders already billed. Add the case sheet after the visit so the lot/SN get
 ## 📦 Stock · 3
 
 > [!CAUTION]
-> - **Grafix 3x4: 2 expire 12/18/26** · 1 patient(s) on it · \$6,840 of consignment · [Alexian WCC](stock.md#alexian)
+> - **Grafix 3x4: 3 expire 12/18/26** · 1 patient(s) on it · \$6,840 of consignment · [Alexian WCC](stock.md#alexian)
 
 > [!WARNING]
 > - **Grafix 16mm: 3 on hand (target 5–15)** · Order 12 now · runs out week of 12/07 · [Alexian WCC](stock.md#alexian)
 > - **Stravix 2x4: 3 on the shelf (target 4)** · Restock not counted in the forecast · [St. Alexius OR](stock.md#stalexius)
 
 <a name="patients"></a>
-## 👥 Patients · 22
+## 👥 Patients · 23
 
-4 to verify · 15 with no follow-up booked · 3 IVRs to follow up → [Patient to-do](../patients/todo.md)
+4 to verify · 15 with no follow-up booked · 4 IVRs to follow up → [Patient to-do](../patients/todo.md)
