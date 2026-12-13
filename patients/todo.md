@@ -2,7 +2,7 @@
 
 # Patient to-do
 
-**BIOT Chicago West** · 145 patients · updated Sat 12/12, 6:51 AM CT
+**BIOT Chicago West** · 145 patients · updated Sun 12/13, 6:51 AM CT
 
 | [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;36](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | <ins>**👥&nbsp;Patients**</ins> | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
@@ -62,10 +62,10 @@
 
 | Patient | Clinic | IVR | Coverage / notes |
 | :-- | :-- | :-- | :-- |
-| **K.B.** | Good Sam · Ayesh | 🔴 Added 10/6 · 67 days ago · follow up | Denied for GRAFIX (Aetna); rerunning for OASIS · Denied for GRAFIX with Aetna at the Wellness Center. Dr. Ayesh is having K.B. come to the WCC to get coverage for OASIS (rerun). Emailed … |
-| **M.S.** | Sherman · Francis | 🔴 Added 12/3 · 9 days ago · follow up | Pending - Blue Cross Community Health Plan (PA pending) · Pending (AJ 12/3): GRAFIX with Dr. Elizabeth Francis at the Advocate Sherman Wound Care Center, Blue Cross Community Health Plan. Prior a… |
-| **M.L.** | Suburban F&A · Shah | 🔴 Added 12/4 · 8 days ago · follow up | New 12/4 |
-| **C.W.** | Advocate Podiatry · Ayesh | 🔴 Added 12/3 · 9 days ago · follow up | Pending - BCBS Illinois (PA pending) · Pending (AJ 12/3): GRAFIX with Dr. Ayesh at Advocate Podiatry, BCBS Illinois. Advocate Podiatry is its own account, separate from Good Sa… |
+| **K.B.** | Good Sam · Ayesh | 🔴 Added 10/6 · 68 days ago · follow up | Denied for GRAFIX (Aetna); rerunning for OASIS · Denied for GRAFIX with Aetna at the Wellness Center. Dr. Ayesh is having K.B. come to the WCC to get coverage for OASIS (rerun). Emailed … |
+| **M.S.** | Sherman · Francis | 🔴 Added 12/3 · 10 days ago · follow up | Pending - Blue Cross Community Health Plan (PA pending) · Pending (AJ 12/3): GRAFIX with Dr. Elizabeth Francis at the Advocate Sherman Wound Care Center, Blue Cross Community Health Plan. Prior a… |
+| **M.L.** | Suburban F&A · Shah | 🔴 Added 12/4 · 9 days ago · follow up | New 12/4 |
+| **C.W.** | Advocate Podiatry · Ayesh | 🔴 Added 12/3 · 10 days ago · follow up | Pending - BCBS Illinois (PA pending) · Pending (AJ 12/3): GRAFIX with Dr. Ayesh at Advocate Podiatry, BCBS Illinois. Advocate Podiatry is its own account, separate from Good Sa… |
 
 <a name="hold"></a>
 
