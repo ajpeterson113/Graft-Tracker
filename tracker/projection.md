@@ -2,7 +2,7 @@
 
 # P12 projection
 
-**BIOT Chicago West** · P12 · day 10 of 23 · updated Mon 12/14, 1:56 PM CT
+**BIOT Chicago West** · P12 · day 10 of 23 · updated Mon 12/14, 1:59 PM CT
 
 | [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;36](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | <ins>**📈&nbsp;Projection**</ins> | [📦&nbsp;Stock](../tracker/stock.md) | [👥&nbsp;Patients](../Patients.md) | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
@@ -10,16 +10,16 @@
 
 |  | Upside | Downside |
 | :-- | --: | --: |
-| Sold so far (December tab) | \$106,595 | \$106,595 |
-| \+ Projected Grafix, net of WCC stock | \$18,719 | \$12,230 |
+| Sold so far (December tab) | \$108,852 | \$108,852 |
+| \+ Projected Grafix, net of WCC stock | \$17,442 | \$10,953 |
 | \+ Upcoming Stravix | \$10,063 | \$6,354 |
 | \+ Potential new starts | \$3,570 | \$760 |
 | \+ OASIS reorders (estimated) | \$6,120 | \$1,104 |
-| **P12 forecast** | **\$145,066** | **\$127,043** |
+| **P12 forecast** | **\$146,046** | **\$128,024** |
 | P12 target | \$118,694 | \$118,694 |
-| % of target | 122% | 107% |
-| Gap to target | ✅ over by \$26,372 | ✅ over by \$8,349 |
-| **Projected commission** | **\$14,507** | **\$12,704** |
+| % of target | 123% | 108% |
+| Gap to target | ✅ over by \$27,352 | ✅ over by \$9,330 |
+| **Projected commission** | **\$14,605** | **\$12,802** |
 
 
 **VERSAJET in P12: \$550** (1 In SFDC), 5.5% of the \$10,000 VERSAJET year target. It has its own target and is not in the numbers above.
@@ -36,7 +36,7 @@
 
 | Account | Sold | To come (up) | To come (down) | Upside | Downside |
 | :-- | --: | --: | --: | --: | --: |
-| [Good Sam](#good-sam) | \$32,324 | \$13,796 | \$3,397 | **\$46,120** | **\$35,721** |
+| [Good Sam](#good-sam) | \$34,581 | \$12,519 | \$2,121 | **\$47,100** | **\$36,701** |
 | [Alexian WCC](#alexian-wcc) | \$19,823 | \$12,035 | \$10,211 | **\$31,858** | **\$30,033** |
 | [St. Joseph Elgin](#st-joseph-elgin) | \$29,694 | \$0 | \$0 | **\$29,694** | **\$29,694** |
 | [Alexian Ambulatory](#x) | \$9,876 | \$2,469 | \$1,553 | **\$12,345** | **\$11,429** |
@@ -51,15 +51,15 @@
 | GlenOaks | — | — | — | — | — |
 | Alexian Main OR | — | — | — | — | — |
 | Advocate Podiatry | — | — | — | — | — |
-| **Total** | **\$106,595** | **\$38,471** | **\$20,448** | **\$145,066** | **\$127,043** |
+| **Total** | **\$108,852** | **\$37,194** | **\$19,171** | **\$146,046** | **\$128,024** |
 
 
 ## Account by account
 
 <a name="good-sam"></a>
-<details><summary><b>Good Sam</b> · upside &#36;46,120 · downside &#36;35,721</summary>
+<details><summary><b>Good Sam</b> · upside &#36;47,100 · downside &#36;36,701</summary>
 
-Sold so far: **\$32,324** · 6 cases
+Sold so far: **\$34,581** · 7 cases
 
 **Weekly and biweekly patients**
 
@@ -79,9 +79,9 @@ Sold so far: **\$32,324** · 6 cases
 | Who | Plan | Upside | Downside | Note |
 | :-- | :-- | --: | --: | :-- |
 | **WCC stock** | Grafix 5x5 · 1 on the shelf cover 2 projected · PO006025726 (10/9) + PO006063828 (10/16) + PO006102148 (10/23) + PO006130658 (10/29) + PO006180799 (11/6) + PO006220787 (11/16) | -\$2,500 | \$0 | AJ's Good Sam shelf count Thu 12/3 10:38 AM (3 photos, taken after K.P.'s 5x5 and C.B.'s 1.5x2 came off): 1 x 5x5 on the shelf (LYA-260420\_55003). |
-| **WCC stock** | Grafix 16mm · 3 on the shelf cover 6 projected · PO005986967 + PO006025726 + PO006063828 + PO006102148 + PO006130658 + PO006180799 (11/6) + PO006220787 (11/16) + PO006257655 (11/20) + PO006300784 (12/1) + PO006331623 (12/4) | -\$1,277 | -\$1,277 | Delivered 12/5 (assumed, AJ 12/4: on the shelf the day after the order), count 1 -&gt; 3: 2 ordered 12/4 on PO006331623 (AJ's shipping report 12/4: 2 x Grafix 16mm, \$425.50 each, in December sales row 66); on the shelf fro… |
+| **WCC stock** | Grafix 16mm · 6 on the shelf cover 6 projected · PO005986967 + PO006025726 + PO006063828 + PO006102148 + PO006130658 + PO006180799 (11/6) + PO006220787 (11/16) + PO006257655 (11/20) + PO006300784 (12/1) + PO006331623 (12/4) + PO006371306 (12/11) | -\$2,553 | -\$2,553 | Delivered 12/12 (assumed, AJ 12/4: on the shelf the day after the order), count 3 -&gt; 6: 3 invoiced 12/11 on PO006371306 (AJ's SFDC dashboard photos 12/14; in December sales row 94, already sold); filed 12/14, so added t… |
 | **WCC stock** | Grafix 3x4 · 4 on the shelf cover 0 projected · PO005986967 + earlier + PO006102148 (10/23) + PO006220787 (11/16) + PO006300784 (12/1) | \$0 | -\$2,421 | AJ's Good Sam shelf count Thu 12/3 10:38 AM (3 photos, taken after K.P.'s 5x5 and C.B.'s 1.5x2 came off): 4 x 3x4 on the shelf (LYA-250329\_34022, LYA-250353\_34004, LYA-250693\_34001, LYA-250699\_34001). |
-| **WCC stock** | Grafix 2x3 · 1 on the shelf cover 0 projected · PO006130658 (10/29) | — | — |   |
+| **WCC stock** | Grafix 2x3 · 2 on the shelf cover 0 projected · PO006130658 (10/29) + PO006371306 (12/11) | — | — |   |
 | **WCC stock** | Grafix 1.5x2 · 1 on the shelf cover 5 projected · PO006130658 (10/29) + PO006180799 (11/6) + PO006220787 (11/16) + PO006300784 (12/1) + PO006331623 (12/4) | -\$780 | \$0 | Delivered 12/5 (assumed, AJ 12/4: on the shelf the day after the order), count 0 -&gt; 1: 1 ordered 12/4 on PO006331623 (AJ's shipping report 12/4: 1 x Grafix 1.5x2, \$780, in December sales row 66); on the shelf from 12/5 … |
 
 **Upcoming Stravix**
@@ -352,7 +352,7 @@ Sold so far: **\$190** · 1 case
 | Type | Lines | Upside | Downside |
 | :-- | --: | --: | --: |
 | Weekly and biweekly patients | 40 | \$44,773 | \$33,147 |
-| Less Good Sam WCC stock already sold | 9 | -\$26,055 | -\$20,918 |
+| Less Good Sam WCC stock already sold | 9 | -\$27,331 | -\$22,194 |
 | Upcoming Stravix | 9 | \$10,063 | \$6,354 |
 | Potential new starts | 14 | \$3,570 | \$760 |
 | OASIS reorders (estimated) | 9 | \$6,120 | \$1,104 |

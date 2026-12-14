@@ -2,7 +2,7 @@
 
 # To do
 
-**BIOT Chicago West** · P12 · day 10 of 23 · updated Mon 12/14, 1:56 PM CT
+**BIOT Chicago West** · P12 · day 10 of 23 · updated Mon 12/14, 1:59 PM CT
 
 | [🏠&nbsp;Home](../README.md) | <ins>**✅&nbsp;To&nbsp;do&nbsp;·&nbsp;36**</ins> | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | [👥&nbsp;Patients](../Patients.md) | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
@@ -48,7 +48,7 @@ Case sheet and PO matched. Submit, then tap **Submitted** in Chi West (or tell C
 | 12/11 | [M.C.](../case-sheets/mc-1211.md) | Alexian Ambulatory · Lucas | Stravix 3x6 | 🟠 3 days |   | \$2,469 |
 
 <a name="submitted"></a>
-## 🔵 Submitted, not in SFDC yet · 12 · \$17,702
+## 🔵 Submitted, not in SFDC yet · 9 · \$16,752
 
 Upload an SFDC report in the app and Claude marks what shows up.
 
@@ -63,9 +63,6 @@ Upload an SFDC report in the app and Claude marks what shows up.
 | 12/14 | — | St. Joseph Elgin | Grafix 3x4 | 712064063 | \$1,210.50 |
 | 12/14 | — | St. Joseph Elgin | Grafix 3x3 | 712064064 | \$1,115.50 |
 | 12/14 | — | St. Joseph Elgin | Grafix 3x3 | 712064064 | \$1,115.50 |
-| 12/15 | M.S. | NW Suburban F&A · Goldkind | Grafix 16mm | MS121526 | \$190 |
-| 12/16 | D.R. | NW Suburban F&A · Goldkind | Grafix 2x3 | DR121626 | \$570 |
-| 12/17 | M.A. | NW Suburban F&A · Goldkind | Grafix 16mm | MA121726 | \$190 |
 
 <a name="look"></a>
 ## 🔴 Needs a look · 11
