@@ -2,13 +2,13 @@
 
 # This week
 
-**BIOT Chicago West** · 146 patients · updated Mon 12/14, 11:10 AM CT
+**BIOT Chicago West** · 146 patients · updated Mon 12/14, 12:51 PM CT
 
 | [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;36](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | <ins>**👥&nbsp;Patients**</ins> | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 
 
-| [👥&nbsp;All&nbsp;patients&nbsp;·&nbsp;146](../Patients.md) | <ins>**📅&nbsp;This&nbsp;week**</ins> | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;15](../patients/todo.md) |
+| [👥&nbsp;All&nbsp;patients&nbsp;·&nbsp;146](../Patients.md) | <ins>**📅&nbsp;This&nbsp;week**</ins> | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;17](../patients/todo.md) |
 |:-:|:-:|:-:|
 
 [Grafting 31](../patients/grafting.md) · [Potential New Start 2](../patients/potential-new-start.md) · [Pending 3](../patients/pending.md) · [Potential IVR 0](../patients/potential-ivr.md) · [On hold 16](../patients/on-hold.md) · [OR 49](../patients/or.md) · [Done 38](../patients/done.md) · [Denied 7](../patients/denied.md)
@@ -26,14 +26,14 @@
 <a name="mon"></a>
 ### Monday, Dec 14 · Today
 
-5 visits · 2 logged · **Grafts:** OASIS Ultra 3x3.5 ×2 · GRAFIX 1.5x2
+5 visits · 4 logged · **Grafts:** GRAFIX 1.5x2
 
 | Time | Patient | Visit | Clinic | Status |
 | :-- | :-- | :-- | :-- | :-- |
 | **10:15&nbsp;AM** | **R.E.** | **A6** · OASIS Ultra 3x3.5 | NW&nbsp;Suburban&nbsp;F&A · HE<br>Dr.&nbsp;Hussain | ✅&nbsp;Grafted&nbsp;A6 |
-| **10:30&nbsp;AM** | **C.C.** | **A20** · OASIS Ultra 3x3.5 | NW&nbsp;Suburban&nbsp;F&A · HE<br>Dr.&nbsp;Adelstein |   |
+| **10:30&nbsp;AM** | **C.C.** | **A20** · OASIS Ultra 3x3.5 | NW&nbsp;Suburban&nbsp;F&A · HE<br>Dr.&nbsp;Adelstein | ✅ Grafted A20 · Grafted tap in Chi West 12/14. OASIS from the clinic's box: no PO, no new sale |
 | **10:45&nbsp;AM** | **J.D.** | **A6** · GRAFIX 3x4 | NW&nbsp;Suburban&nbsp;F&A · HE<br>Dr.&nbsp;Hussain | ✅&nbsp;Grafted&nbsp;A6 |
-| **11:30&nbsp;AM** | **G.K.** | **A10** · OASIS Ultra 3x3.5 | NW&nbsp;Suburban&nbsp;F&A · HE<br>Dr.&nbsp;Adelstein |   |
+| **11:30&nbsp;AM** | **G.K.** | OASIS Ultra 3x3.5 | NW&nbsp;Suburban&nbsp;F&A · HE<br>Dr.&nbsp;Adelstein | ➖ Not grafted · Infection; Re evaluate next week |
 | **1:45&nbsp;PM** | **C.P.** | **A6** · GRAFIX 1.5x2 | Alexian&nbsp;WCC<br>Dr.&nbsp;Joshi · MA&nbsp;Donna |   |
 
 
@@ -122,30 +122,32 @@
 | **Good Sam** | – | – | 1 | 5 | – | 6 | GRAFIX 16mm ×3 · GRAFIX 1.5x2 ×2 · OASIS Ultra 7x10 ×2 · GRAFIX 5x5 ×1 |
 | **Alexian WCC** | 1 | 3 | 2 | 1 | 3 | 10 | GRAFIX 16mm ×6 · GRAFIX 1.5x2 ×1 · GRAFIX 3x3 ×1 · GRAFIX 3x4 ×1 · OASIS Wound 3x3.5 ×1 |
 | **Alexian Ambulatory** | – | – | – | 1 | 1 | 2 | OASIS Wound 3x3.5 ×1 · STRAVIX 3x6 ×1 |
-| **NW Suburban F&A** | 4 | 1 | 2 | 2 | – | 9 | OASIS Ultra 3x3.5 ×4 · GRAFIX 16mm ×2 · GRAFIX 2x3 ×1 · GRAFIX 3x4 ×1 · OASIS Wound 3x3.5 ×1 |
+| **NW Suburban F&A** | 4 | 1 | 2 | 2 | – | 9 | OASIS Ultra 3x3.5 ×3 · GRAFIX 16mm ×2 · GRAFIX 2x3 ×1 · GRAFIX 3x4 ×1 · OASIS Wound 3x3.5 ×1 |
 | **St. Joseph Elgin** | – | 1 | – | 2 | 1 | 4 | GRAFIX 2x 5x5 + 3x4 ×1 · GRAFIX 3x3 ×1 · OASIS Wound 3x3.5 ×1 · OASIS Wound Matrix 3x3.5 ×1 |
 | **Sherman** | – | 2 | – | – | – | 2 | GRAFIX 16mm ×1 · STRAVIX ×1 |
 | **St. Alexius** | – | – | 1 | – | – | 1 | STRAVIX ×1 |
 | **Suburban F&A** | – | – | – | 2 | – | 2 | CENTRIO ×1 · GRAFIX 16mm ×1 |
 | **Romano Lombard** | – | – | 1 | – | – | 1 | GRAFIX 16mm ×1 |
 | **Hoffman Surgery Ctr** | – | – | 1 | – | – | 1 | STRAVIX ×1 |
-| **All clinics** | **5** | **7** | **8** | **13** | **5** | **38** | GRAFIX 16mm ×14 · OASIS Ultra 3x3.5 ×4 · OASIS Wound 3x3.5 ×4 · GRAFIX 1.5x2 ×3 · STRAVIX ×3 · GRAFIX 3x3 ×2 · GRAFIX 3x4 ×2 · OASIS Ultra 7x10 ×2 · CENTRIO ×1 · GRAFIX 2x 5x5 + 3x4 ×1 · GRAFIX 2x3 ×1 · GRAFIX 5x5 ×1 · OASIS Wound Matrix 3x3.5 ×1 · STRAVIX 3x6 ×1 |
+| **All clinics** | **5** | **7** | **8** | **13** | **5** | **38** | GRAFIX 16mm ×14 · OASIS Wound 3x3.5 ×4 · GRAFIX 1.5x2 ×3 · OASIS Ultra 3x3.5 ×3 · STRAVIX ×3 · GRAFIX 3x3 ×2 · GRAFIX 3x4 ×2 · OASIS Ultra 7x10 ×2 · CENTRIO ×1 · GRAFIX 2x 5x5 + 3x4 ×1 · GRAFIX 2x3 ×1 · GRAFIX 5x5 ×1 · OASIS Wound Matrix 3x3.5 ×1 · STRAVIX 3x6 ×1 |
 
 
 **Covering this week:** Caroline 7 · Pete 8
 
 
-<details><summary><b>Next week</b> · 3 visits booked so far</summary>
+<details><summary><b>Next week</b> · 5 visits booked so far</summary>
 
 <a name="next-mon"></a>
 ### Monday, Dec 21
 
-3 visits · **Grafts:** GRAFIX 16mm · GRAFIX 2x3 · OASIS Ultra 3x3.5
+5 visits · **Grafts:** OASIS Ultra 3x3.5 ×3 · GRAFIX 16mm · GRAFIX 2x3
 
 | Time | Patient | Visit | Clinic | Status |
 | :-- | :-- | :-- | :-- | :-- |
 | **10:15&nbsp;AM** | **R.E.** | **A7** · OASIS Ultra 3x3.5 | NW&nbsp;Suburban&nbsp;F&A · HE<br>Dr.&nbsp;Hussain |   |
+| **10:30&nbsp;AM** | **C.C.** | **A21** · OASIS Ultra 3x3.5 | NW&nbsp;Suburban&nbsp;F&A · HE<br>Dr.&nbsp;Adelstein |   |
 | **10:45&nbsp;AM** | **J.D.** | **A7** · GRAFIX 2x3 | NW&nbsp;Suburban&nbsp;F&A · HE<br>Dr.&nbsp;Hussain |   |
+| **11:30&nbsp;AM** | **G.K.** | **A10** · OASIS Ultra 3x3.5 | NW&nbsp;Suburban&nbsp;F&A · HE<br>Dr.&nbsp;Adelstein |   |
 | **1:30&nbsp;PM** | **S.M.** | **A1 · New start** · GRAFIX 16mm | Alexian&nbsp;WCC<br>Dr.&nbsp;Goldkind · MA&nbsp;Denise |   |
 
 </details>
