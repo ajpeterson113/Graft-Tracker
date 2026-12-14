@@ -2,7 +2,7 @@
 
 # P12 projection
 
-**BIOT Chicago West** · P12 · day 9 of 23 · updated Sun 12/13, 6:30 PM CT
+**BIOT Chicago West** · P12 · day 9 of 23 · updated Sun 12/13, 6:31 PM CT
 
 | [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;36](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | <ins>**📈&nbsp;Projection**</ins> | [📦&nbsp;Stock](../tracker/stock.md) | [👥&nbsp;Patients](../Patients.md) | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
@@ -11,15 +11,15 @@
 |  | Upside | Downside |
 | :-- | --: | --: |
 | Sold so far (December tab) | \$89,843 | \$89,843 |
-| \+ Projected Grafix, net of WCC stock | \$37,672 | \$24,945 |
+| \+ Projected Grafix, net of WCC stock | \$37,102 | \$24,755 |
 | \+ Upcoming Stravix | \$7,407 | \$4,659 |
 | \+ Potential new starts | \$2,430 | \$190 |
 | \+ OASIS reorders (estimated) | \$6,120 | \$1,104 |
-| **P12 forecast** | **\$143,471** | **\$120,742** |
+| **P12 forecast** | **\$142,901** | **\$120,552** |
 | P12 target | \$118,694 | \$118,694 |
-| % of target | 121% | 102% |
-| Gap to target | ✅ over by \$24,777 | ✅ over by \$2,048 |
-| **Projected commission** | **\$14,347** | **\$12,074** |
+| % of target | 120% | 102% |
+| Gap to target | ✅ over by \$24,207 | ✅ over by \$1,858 |
+| **Projected commission** | **\$14,290** | **\$12,055** |
 
 
 **VERSAJET in P12: \$550** (1 In SFDC), 5.5% of the \$10,000 VERSAJET year target. It has its own target and is not in the numbers above.
@@ -41,8 +41,8 @@
 | [St. Joseph Elgin](#st-joseph-elgin) | \$12,942 | \$16,752 | \$12,100 | **\$29,694** | **\$25,042** |
 | [Alexian Ambulatory](#x) | \$9,876 | \$2,469 | \$1,553 | **\$12,345** | **\$11,429** |
 | [St. Alexius](#st-alexius) | \$6,491 | \$2,469 | \$1,553 | **\$8,960** | **\$8,044** |
-| [Romano Lombard](#romano-lombard) | \$3,420 | \$570 | \$190 | **\$3,990** | **\$3,610** |
 | [NW Suburban F&A](#nw-suburban-f-a) | \$1,140 | \$2,672 | \$570 | **\$3,812** | **\$1,710** |
+| [Romano Lombard](#romano-lombard) | \$3,420 | \$0 | \$0 | **\$3,420** | **\$3,420** |
 | [Hoffman Surgery Ctr](#hoffman-surgery-ctr) | — | \$2,469 | \$1,553 | **\$2,469** | **\$1,553** |
 | [Elmhurst](#elmhurst) | \$1,767 | \$0 | \$0 | **\$1,767** | **\$1,767** |
 | [Sherman](#sherman) | \$851 | \$851 | \$851 | **\$1,702** | **\$1,702** |
@@ -51,7 +51,7 @@
 | GlenOaks | — | — | — | — | — |
 | Alexian Main OR | — | — | — | — | — |
 | Advocate Podiatry | — | — | — | — | — |
-| **Total** | **\$89,843** | **\$53,628** | **\$30,898** | **\$143,471** | **\$120,742** |
+| **Total** | **\$89,843** | **\$53,058** | **\$30,708** | **\$142,901** | **\$120,552** |
 
 
 ## Account by account
@@ -224,20 +224,6 @@ Sold so far: **\$6,491** · 3 cases
 
 </details>
 
-<a name="romano-lombard"></a>
-<details><summary><b>Romano Lombard</b> · upside &#36;3,990 · downside &#36;3,610</summary>
-
-Sold so far: **\$3,420** · 8 cases
-
-**Weekly and biweekly patients**
-
-| Who | Plan | Upside | Downside | Note |
-| :-- | :-- | --: | --: | :-- |
-| **S.G. · Dr. Rojas** | 16mm · Weekly · 3 visits · from 12/16 | \$570 | \$190 | 12/9: A6 Wed 12/9 filed (16mm LYA-260377\_16012, December row 73); size follows the last graft (AJ 12/3), so projected on 16mm (\$190) from Wed 12/16 (assumed weekly); 16mm with more than 4 applications = one last applica… |
-| **M.W. · Dr. Rojas** | Healed Wed 10/21 (not grafted, per the Patients app), so nothing projected (upside or downside). | — | — |   |
-
-</details>
-
 <a name="nw-suburban-f-a"></a>
 <details><summary><b>NW Suburban F&amp;A</b> · upside &#36;3,812 · downside &#36;1,710</summary>
 
@@ -267,6 +253,20 @@ Sold so far: **\$1,140** · 4 cases
 | **Dr. Adelstein / Dr. Hussain** | OASIS Ultra 3x3.5 · 1 up / 0 down box · C.C., G.K., R.E., L.W. (R.D., S.B. on hold) | \$772 | \$0 | NWSFA shelf count Fri 12/11 (the office's list for the week of 12/14, sent by AJ 12/11): 7 OASIS Ultra (tri-layer) 3x3.5 on hand; the count replaces the 11/28 estimate. |
 | **Dr. Adelstein / Dr. Goldkind** | OASIS Wound 3x3.5 · 0 up / 0 down boxes · J.M. (P.M. and E.P. on hold, AJ 12/11; L.W. counted on Ultra 3x3.5; C.T. done) | — | — |   |
 | **Dr. Goldkind** | OASIS Ultra 3x7 · 0 up / 0 down boxes · Nobody now (M.Z. (L) done 12/4; F.A. on hold) | — | — |   |
+
+</details>
+
+<a name="romano-lombard"></a>
+<details><summary><b>Romano Lombard</b> · upside &#36;3,420 · downside &#36;3,420</summary>
+
+Sold so far: **\$3,420** · 8 cases
+
+**Weekly and biweekly patients**
+
+| Who | Plan | Upside | Downside | Note |
+| :-- | :-- | --: | --: | :-- |
+| **S.G. · Dr. Rojas** | DONE 12/13 (AJ, Chi West): nothing projected (upside or downside) after A6 Wed 12/9. | — | — |   |
+| **M.W. · Dr. Rojas** | Healed Wed 10/21 (not grafted, per the Patients app), so nothing projected (upside or downside). | — | — |   |
 
 </details>
 
@@ -330,7 +330,7 @@ Sold so far: **\$190** · 1 case
 
 | Who | Plan | Upside | Downside | Note |
 | :-- | :-- | --: | --: | :-- |
-| **M.L. · Dr. Shah** | 16mm · Weekly · 3 visits · from 12/17 | \$570 | \$190 | New patient from Chi West 12/4 (pending) |
+| **M.L. · Dr. Shah** | 16mm · Weekly · 3 visits · from 12/17 | \$570 | \$190 | 12/13 (AJ, Chi West): category Pending to Approved; projection unchanged. |
 
 </details>
 
@@ -350,7 +350,7 @@ Sold so far: **\$190** · 1 case
 
 | Type | Lines | Upside | Downside |
 | :-- | --: | --: | --: |
-| Weekly and biweekly patients | 40 | \$46,974 | \$33,763 |
+| Weekly and biweekly patients | 40 | \$46,404 | \$33,573 |
 | Less Good Sam WCC stock already sold | 9 | -\$9,303 | -\$8,818 |
 | Upcoming Stravix | 8 | \$7,407 | \$4,659 |
 | Potential new starts | 14 | \$2,430 | \$190 |
