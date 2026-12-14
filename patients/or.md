@@ -2,24 +2,25 @@
 
 # OR
 
-**BIOT Chicago West** · 145 patients · updated Mon 12/14, 6:51 AM CT
+**BIOT Chicago West** · 146 patients · updated Mon 12/14, 9:48 AM CT
 
 | [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;36](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | <ins>**👥&nbsp;Patients**</ins> | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 
 
-| [👥&nbsp;All&nbsp;patients&nbsp;·&nbsp;145](../Patients.md) | [📅&nbsp;This&nbsp;week](../patients/week.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;14](../patients/todo.md) |
+| [👥&nbsp;All&nbsp;patients&nbsp;·&nbsp;146](../Patients.md) | [📅&nbsp;This&nbsp;week](../patients/week.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;14](../patients/todo.md) |
 |:-:|:-:|:-:|
 
-[Grafting 31](../patients/grafting.md) · [Potential New Start 2](../patients/potential-new-start.md) · [Pending 3](../patients/pending.md) · [Potential IVR 0](../patients/potential-ivr.md) · [On hold 16](../patients/on-hold.md) · **OR 48** · [Done 38](../patients/done.md) · [Denied 7](../patients/denied.md)
+[Grafting 31](../patients/grafting.md) · [Potential New Start 2](../patients/potential-new-start.md) · [Pending 3](../patients/pending.md) · [Potential IVR 0](../patients/potential-ivr.md) · [On hold 16](../patients/on-hold.md) · **OR 49** · [Done 38](../patients/done.md) · [Denied 7](../patients/denied.md)
 
 <a href="https://github.com/ajpeterson113/Graft-Tracker/new/main/inbox/new-patients?filename=new-patient.md&value=Initials%3A%0AName%3A%0AAccount%3A%0ASurgeon%3A%0AStatus%3A+Pending%0AProduct%3A%0ASuggested+size%3A%0ANext+appointment+%28date+and+time%29%3A%0ANotes%3A%0A"><img src="../view/btn_new.png" width="139" alt="+ New patient"></a> <a href="https://github.com/ajpeterson113/Graft-Tracker/upload/main/inbox/associate-notes"><img src="../view/btn_notes.png" width="92" alt="+ Notes"></a>
 
 <a name="good-sam"></a>
-<details open><summary><b>Good Sam</b> · 19</summary>
+<details open><summary><b>Good Sam</b> · 20</summary>
 
 | Patient | Graft · next visit | Apps | Notes |
 | :-- | :-- | :-- | :-- |
+| **Upcoming · Dr. Luetkehans** | STRAVIX · Dr.&nbsp;Luetkehans<br>**OR&nbsp;Wed&nbsp;12/30 · OR&nbsp;in&nbsp;16&nbsp;days** |   | Upcoming OR case Wed 12/30 1:30 PM at Good Sam, OR 03, day surgery, 150 min (Dr. Luetkehans): right heel, removal of bone at the Achilles insertion and of the superior posterior heel bone hypertrophy, reattachment of the Achilles tendon with anchors, application of amniotic graft to the right Achilles. From the OR scheduler's text ("Luetkehans 12/30@1330") and the hospital schedule screen, sent by AJ 12/14. Product and size not stated (the screen says "amniotic graft"); STRAVIX assumed until AJ or the implant record says otherwise. Initials to confirm with AJ (the name was covered on the photo). Bill only: PO + implant record. Projected 3x6 upside / 2x4 downside at the Good Sam rates (P12). |
 | **J.H.** | STRAVIX&nbsp;3x6&nbsp;(x4)&nbsp;+&nbsp;2x4&nbsp;(x4) · Dr.&nbsp;Luetkehans<br>**OR&nbsp;Fri&nbsp;12/11 · 3&nbsp;d&nbsp;post-op** |   | OR case Fri 12/11 at Good Sam (Dr. Luetkehans): 4 x STRAVIX 3x6 + 4 x STRAVIX 2x4. December row 84; Owens & Minor PO to come. Four units were on the Good Sam OR shelf in AJ's 12/8 count; the other four came from the consignment restock he sent in after it (AJ 12/11). Case sheet jh-1211.<br>_12/11:_ AJ 12/11: box sticker photo, all 8 used in Dr. Luetkehans's case today. Filed to the tracker. Same patient as the 9/4 OR record (gs-jh-or). |
 | **J.D.** | GRAFIX&nbsp;5x5 · Dr.&nbsp;Ayesh<br>**OR&nbsp;Sat&nbsp;12/5 · 1&nbsp;wk&nbsp;2&nbsp;d&nbsp;post-op** |   | One-time case Sat 12/5 at Good Sam (Dr. Ayesh): GRAFIX 5x5 LYA-260341\_55006. Not the J.D. at St. Joseph Elgin or at NWSFA.<br>_12/7:_ AJ 12/7: case from 12/5 at Good Sam with Dr. Ayesh (box sticker photo). Filed as a one-time hospital / OR case, waiting on the bill-only PO. |
 | **M.D.** | GRAFIX&nbsp;5x5 · Dr.&nbsp;Luetkehans<br>**OR&nbsp;Fri&nbsp;12/4 · 1&nbsp;wk&nbsp;3&nbsp;d&nbsp;post-op** |   | OR case Fri 12/4 12:00 PM at Good Sam OR (Dr. Luetkehans): GRAFIX 5x5 LYA-250872\_55010 (exp 11/3/27) from the OR consignment shelf (AJ's Edit 12/4: GRAFIX 5x5, not the STRAVIX on the OR schedule). December row 61; PO to come. Case sheet md-1204. |

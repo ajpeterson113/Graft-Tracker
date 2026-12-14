@@ -2,7 +2,7 @@
 
 # P12 projection
 
-**BIOT Chicago West** · P12 · day 10 of 23 · updated Mon 12/14, 6:51 AM CT
+**BIOT Chicago West** · P12 · day 10 of 23 · updated Mon 12/14, 9:48 AM CT
 
 | [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;36](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | <ins>**📈&nbsp;Projection**</ins> | [📦&nbsp;Stock](../tracker/stock.md) | [👥&nbsp;Patients](../Patients.md) | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
@@ -12,14 +12,14 @@
 | :-- | --: | --: |
 | Sold so far (December tab) | \$89,843 | \$89,843 |
 | \+ Projected Grafix, net of WCC stock | \$35,471 | \$24,330 |
-| \+ Upcoming Stravix | \$7,407 | \$4,659 |
+| \+ Upcoming Stravix | \$10,063 | \$6,354 |
 | \+ Potential new starts | \$2,430 | \$190 |
 | \+ OASIS reorders (estimated) | \$6,120 | \$1,104 |
-| **P12 forecast** | **\$141,270** | **\$120,126** |
+| **P12 forecast** | **\$143,926** | **\$121,821** |
 | P12 target | \$118,694 | \$118,694 |
-| % of target | 119% | 101% |
-| Gap to target | ✅ over by \$22,576 | ✅ over by \$1,432 |
-| **Projected commission** | **\$14,127** | **\$12,013** |
+| % of target | 121% | 103% |
+| Gap to target | ✅ over by \$25,232 | ✅ over by \$3,127 |
+| **Projected commission** | **\$14,393** | **\$12,182** |
 
 
 **VERSAJET in P12: \$550** (1 In SFDC), 5.5% of the \$10,000 VERSAJET year target. It has its own target and is not in the numbers above.
@@ -36,7 +36,7 @@
 
 | Account | Sold | To come (up) | To come (down) | Upside | Downside |
 | :-- | --: | --: | --: | --: | --: |
-| [Good Sam](#good-sam) | \$32,324 | \$11,140 | \$1,702 | **\$43,464** | **\$34,026** |
+| [Good Sam](#good-sam) | \$32,324 | \$13,796 | \$3,397 | **\$46,120** | **\$35,721** |
 | [Alexian WCC](#alexian-wcc) | \$19,823 | \$12,035 | \$10,211 | **\$31,858** | **\$30,033** |
 | [St. Joseph Elgin](#st-joseph-elgin) | \$12,942 | \$16,752 | \$12,100 | **\$29,694** | **\$25,042** |
 | [Alexian Ambulatory](#x) | \$9,876 | \$2,469 | \$1,553 | **\$12,345** | **\$11,429** |
@@ -51,13 +51,13 @@
 | GlenOaks | — | — | — | — | — |
 | Alexian Main OR | — | — | — | — | — |
 | Advocate Podiatry | — | — | — | — | — |
-| **Total** | **\$89,843** | **\$51,427** | **\$30,283** | **\$141,270** | **\$120,126** |
+| **Total** | **\$89,843** | **\$54,083** | **\$31,978** | **\$143,926** | **\$121,821** |
 
 
 ## Account by account
 
 <a name="good-sam"></a>
-<details><summary><b>Good Sam</b> · upside &#36;43,464 · downside &#36;34,026</summary>
+<details><summary><b>Good Sam</b> · upside &#36;46,120 · downside &#36;35,721</summary>
 
 Sold so far: **\$32,324** · 6 cases
 
@@ -88,6 +88,7 @@ Sold so far: **\$32,324** · 6 cases
 
 | Who | Plan | Upside | Downside | Note |
 | :-- | :-- | --: | --: | :-- |
+| **Dr. Luetkehans** | Stravix 3x6 (assumed) · Wed 12/30 | \$2,656 | \$1,695 | Upcoming OR case Wed 12/30 1:30 PM at Good Sam, OR 03, day surgery, 150 min (Dr. Luetkehans): right heel, removal of bone at the Achilles insertion and of the superior posterior heel bone hypertrophy, Achilles reattachm… |
 | **Dr. Taha** | Stravix 3x6 (assumed) · Fri 12/11 | — | — |   |
 | **Dr. Luetkehans** | Stravix 3x6 (assumed) · Fri 12/4 | — | — |   |
 
@@ -352,7 +353,7 @@ Sold so far: **\$190** · 1 case
 | :-- | --: | --: | --: |
 | Weekly and biweekly patients | 40 | \$44,773 | \$33,147 |
 | Less Good Sam WCC stock already sold | 9 | -\$9,303 | -\$8,818 |
-| Upcoming Stravix | 8 | \$7,407 | \$4,659 |
+| Upcoming Stravix | 9 | \$10,063 | \$6,354 |
 | Potential new starts | 14 | \$2,430 | \$190 |
 | OASIS reorders (estimated) | 9 | \$6,120 | \$1,104 |
 
