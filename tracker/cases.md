@@ -2,7 +2,7 @@
 
 # Cases
 
-**BIOT Chicago West** · P12 · day 10 of 23 · updated Mon 12/14, 10:03 AM CT
+**BIOT Chicago West** · P12 · day 10 of 23 · updated Mon 12/14, 10:52 AM CT
 
 | [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;36](../tracker/todo.md) | <ins>**📋&nbsp;Cases**</ins> | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | [👥&nbsp;Patients](../Patients.md) | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
