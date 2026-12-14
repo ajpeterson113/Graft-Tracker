@@ -2,7 +2,7 @@
 
 # Stock
 
-**BIOT Chicago West** · P12 · day 10 of 23 · updated Mon 12/14, 1:23 PM CT
+**BIOT Chicago West** · P12 · day 10 of 23 · updated Mon 12/14, 1:56 PM CT
 
 | [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;36](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | <ins>**📦&nbsp;Stock**</ins> | [👥&nbsp;Patients](../Patients.md) | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
@@ -271,7 +271,7 @@ Wound care center shelf. Bought on Good Sam POs, so it counts as a sale when it 
 
 | Size | On hand | Status | Use and dates |
 | :-- | --: | :-- | :-- |
-| **3x3**<br>Grafix | **1** | — | 3 projected use through 12/31 · 712063022 (10/16) + 712063227 (10/29) + 712063519 (11/10) + 712063889 (12/3)<br><sub>12/8: P.H. used one 3x3 on Tue 12/8 (A9, Chi West tap) = 1 x 3x3 on the Elgin shelf, already sold; it covers P.H.'s 12/15 visit.</sub> |
+| **3x3**<br>Grafix | **1** | — | 3 projected use through 12/31 · 712063022 (10/16) + 712063227 (10/29) + 712063519 (11/10) + 712063889 (12/3) + 712064064 (12/14)<br><sub>On order: 2 ordered 12/14 on PO 712064064 (AJ's photo of the PO 12/14: 2 x Grafix 3x3 sale order, \$1,115.50 each, in December sales rows 92-93; AJ 12/14: add t…</sub> |
 | **2x3**<br>Grafix | **4** | — | 0 projected use through 12/31 · 712063226 (10/29) + 712063518 (11/10) + 712063913 (12/4)<br><sub>AJ 12/11 (5:41 PM): "Yes they're at the clinic": the 2 x 2x3 on PO 712063913 (ordered 12/4, in December sales) are on the Elgin shelf, count 2 -&gt; 4, already so…</sub> |
 | **5x5**<br>Grafix | **1** | — | 6 projected use through 12/31 · 712063226 (10/29) + 712063910 (12/4) + 712064063 (12/14)<br><sub>On order: 5 ordered 12/14 on PO 712064063 (AJ's photo of the PO 12/14: 5 x Grafix 5x5 sale order, \$2,420 each, in December sales rows 85-89; AJ 12/14: add to s…</sub> |
 | **3x4**<br>Grafix | **1** | — | 3 projected use through 12/31 · 712063910 (12/4) + 712064063 (12/14)<br><sub>On order: 2 ordered 12/14 on PO 712064063 (AJ's photo of the PO 12/14: 2 x Grafix 3x4 sale order, \$1,210.50 each, in December sales rows 90-91; AJ 12/14: add t…</sub> |
