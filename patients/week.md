@@ -2,7 +2,7 @@
 
 # This week
 
-**BIOT Chicago West** · 146 patients · updated Mon 12/14, 10:52 AM CT
+**BIOT Chicago West** · 146 patients · updated Mon 12/14, 11:10 AM CT
 
 | [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;36](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | <ins>**👥&nbsp;Patients**</ins> | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
@@ -26,11 +26,11 @@
 <a name="mon"></a>
 ### Monday, Dec 14 · Today
 
-5 visits · 1 logged · **Grafts:** OASIS Ultra 3x3.5 ×3 · GRAFIX 1.5x2
+5 visits · 2 logged · **Grafts:** OASIS Ultra 3x3.5 ×2 · GRAFIX 1.5x2
 
 | Time | Patient | Visit | Clinic | Status |
 | :-- | :-- | :-- | :-- | :-- |
-| **10:15&nbsp;AM** | **R.E.** | **A6** · OASIS Ultra 3x3.5 | NW&nbsp;Suburban&nbsp;F&A · HE<br>Dr.&nbsp;Hussain |   |
+| **10:15&nbsp;AM** | **R.E.** | **A6** · OASIS Ultra 3x3.5 | NW&nbsp;Suburban&nbsp;F&A · HE<br>Dr.&nbsp;Hussain | ✅&nbsp;Grafted&nbsp;A6 |
 | **10:30&nbsp;AM** | **C.C.** | **A20** · OASIS Ultra 3x3.5 | NW&nbsp;Suburban&nbsp;F&A · HE<br>Dr.&nbsp;Adelstein |   |
 | **10:45&nbsp;AM** | **J.D.** | **A6** · GRAFIX 3x4 | NW&nbsp;Suburban&nbsp;F&A · HE<br>Dr.&nbsp;Hussain | ✅&nbsp;Grafted&nbsp;A6 |
 | **11:30&nbsp;AM** | **G.K.** | **A10** · OASIS Ultra 3x3.5 | NW&nbsp;Suburban&nbsp;F&A · HE<br>Dr.&nbsp;Adelstein |   |
@@ -135,16 +135,17 @@
 **Covering this week:** Caroline 7 · Pete 8
 
 
-<details><summary><b>Next week</b> · 2 visits booked so far</summary>
+<details><summary><b>Next week</b> · 3 visits booked so far</summary>
 
 <a name="next-mon"></a>
 ### Monday, Dec 21
 
-2 visits · **Grafts:** GRAFIX 16mm · GRAFIX 3x4
+3 visits · **Grafts:** GRAFIX 16mm · GRAFIX 2x3 · OASIS Ultra 3x3.5
 
 | Time | Patient | Visit | Clinic | Status |
 | :-- | :-- | :-- | :-- | :-- |
-| **10:45&nbsp;AM** | **J.D.** | **A7** · GRAFIX 3x4 | NW&nbsp;Suburban&nbsp;F&A · HE<br>Dr.&nbsp;Hussain |   |
+| **10:15&nbsp;AM** | **R.E.** | **A7** · OASIS Ultra 3x3.5 | NW&nbsp;Suburban&nbsp;F&A · HE<br>Dr.&nbsp;Hussain |   |
+| **10:45&nbsp;AM** | **J.D.** | **A7** · GRAFIX 2x3 | NW&nbsp;Suburban&nbsp;F&A · HE<br>Dr.&nbsp;Hussain |   |
 | **1:30&nbsp;PM** | **S.M.** | **A1 · New start** · GRAFIX 16mm | Alexian&nbsp;WCC<br>Dr.&nbsp;Goldkind · MA&nbsp;Denise |   |
 
 </details>

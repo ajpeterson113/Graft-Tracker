@@ -2,7 +2,7 @@
 
 # P12 projection
 
-**BIOT Chicago West** · P12 · day 10 of 23 · updated Mon 12/14, 10:52 AM CT
+**BIOT Chicago West** · P12 · day 10 of 23 · updated Mon 12/14, 11:10 AM CT
 
 | [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;36](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | <ins>**📈&nbsp;Projection**</ins> | [📦&nbsp;Stock](../tracker/stock.md) | [👥&nbsp;Patients](../Patients.md) | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
@@ -13,13 +13,13 @@
 | Sold so far (December tab) | \$89,843 | \$89,843 |
 | \+ Projected Grafix, net of WCC stock | \$35,471 | \$24,330 |
 | \+ Upcoming Stravix | \$10,063 | \$6,354 |
-| \+ Potential new starts | \$2,430 | \$190 |
+| \+ Potential new starts | \$3,570 | \$760 |
 | \+ OASIS reorders (estimated) | \$6,120 | \$1,104 |
-| **P12 forecast** | **\$143,926** | **\$121,821** |
+| **P12 forecast** | **\$145,066** | **\$122,391** |
 | P12 target | \$118,694 | \$118,694 |
-| % of target | 121% | 103% |
-| Gap to target | ✅ over by \$25,232 | ✅ over by \$3,127 |
-| **Projected commission** | **\$14,393** | **\$12,182** |
+| % of target | 122% | 103% |
+| Gap to target | ✅ over by \$26,372 | ✅ over by \$3,697 |
+| **Projected commission** | **\$14,507** | **\$12,239** |
 
 
 **VERSAJET in P12: \$550** (1 In SFDC), 5.5% of the \$10,000 VERSAJET year target. It has its own target and is not in the numbers above.
@@ -41,7 +41,7 @@
 | [St. Joseph Elgin](#st-joseph-elgin) | \$12,942 | \$16,752 | \$12,100 | **\$29,694** | **\$25,042** |
 | [Alexian Ambulatory](#x) | \$9,876 | \$2,469 | \$1,553 | **\$12,345** | **\$11,429** |
 | [St. Alexius](#st-alexius) | \$6,491 | \$2,469 | \$1,553 | **\$8,960** | **\$8,044** |
-| [NW Suburban F&A](#nw-suburban-f-a) | \$1,140 | \$2,672 | \$570 | **\$3,812** | **\$1,710** |
+| [NW Suburban F&A](#nw-suburban-f-a) | \$1,140 | \$3,812 | \$1,140 | **\$4,952** | **\$2,280** |
 | [Romano Lombard](#romano-lombard) | \$3,420 | \$0 | \$0 | **\$3,420** | **\$3,420** |
 | [Hoffman Surgery Ctr](#hoffman-surgery-ctr) | — | \$2,469 | \$1,553 | **\$2,469** | **\$1,553** |
 | [Elmhurst](#elmhurst) | \$1,767 | \$0 | \$0 | **\$1,767** | **\$1,767** |
@@ -51,7 +51,7 @@
 | GlenOaks | — | — | — | — | — |
 | Alexian Main OR | — | — | — | — | — |
 | Advocate Podiatry | — | — | — | — | — |
-| **Total** | **\$89,843** | **\$54,083** | **\$31,978** | **\$143,926** | **\$121,821** |
+| **Total** | **\$89,843** | **\$55,223** | **\$32,548** | **\$145,066** | **\$122,391** |
 
 
 ## Account by account
@@ -226,7 +226,7 @@ Sold so far: **\$6,491** · 3 cases
 </details>
 
 <a name="nw-suburban-f-a"></a>
-<details><summary><b>NW Suburban F&amp;A</b> · upside &#36;3,812 · downside &#36;1,710</summary>
+<details><summary><b>NW Suburban F&amp;A</b> · upside &#36;4,952 · downside &#36;2,280</summary>
 
 Sold so far: **\$1,140** · 4 cases
 
@@ -245,7 +245,7 @@ Sold so far: **\$1,140** · 4 cases
 | **L.W. · Dr. Adelstein** | A2 Thu 10/15 (3x3.5, AJ confirmed 10/18); A1 10/8 (3x7). | — | — |   |
 | **R.E. · Dr. Hussain** | Approved in the Patients app 11/2: IVRs received 11/2 (GRAFIX case 06579363, OASIS Wound case 06579505; Wellpoint Federal / BCBS Illinois), determinations pending; next … | — | — |   |
 | **D.R. · Dr. Goldkind** | 2x3 · Weekly · 2 visits · from 12/23 | \$1,140 | \$0 | AJ 12/11: next week's graft is already sold on sale order DR121626 (December tab, booked), so the projection starts 12/23. |
-| **J.D. · Dr. Hussain** | P12 (11/28): next visit and A# from the Chi West Patients app; projected weekly from it through 12/31. | — | — |   |
+| **J.D. · Dr. Hussain** | 2x3 · Weekly · 2 visits · from 12/21 | \$1,140 | \$570 | AJ 12/14: "We are moving to a 2x3 GRAFIX size for next week": Grafix 2x3 from Mon 12/21 (was 3x4 from the clinic shelf, A6 Mon 12/14), \$570 (NWSFA rate, \$95/cm2), a sale order per visit like D.R.'s, so the visits from 1… |
 
 **OASIS reorders (estimated)**
 
@@ -354,7 +354,7 @@ Sold so far: **\$190** · 1 case
 | Weekly and biweekly patients | 40 | \$44,773 | \$33,147 |
 | Less Good Sam WCC stock already sold | 9 | -\$9,303 | -\$8,818 |
 | Upcoming Stravix | 9 | \$10,063 | \$6,354 |
-| Potential new starts | 14 | \$2,430 | \$190 |
+| Potential new starts | 14 | \$3,570 | \$760 |
 | OASIS reorders (estimated) | 9 | \$6,120 | \$1,104 |
 
 

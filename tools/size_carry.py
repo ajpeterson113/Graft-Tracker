@@ -50,8 +50,8 @@ def carry(rec):
     e = last_graft(rec.get('log'))
     if not e or not str(e.get('size') or '').strip():
         return None
-    if str(rec.get('sizeAt') or '') > e['date']:
-        return None  # AJ set the size himself after that graft
+    if str(rec.get('sizeAt') or '') >= e['date']:
+        return None  # AJ set the size himself on or after that graft's day (HOWTO: a graft on or before sizeAt never moves the size back)
     used, cur = str(e['size']).strip(), str(rec.get('size') or '').strip()
     if mixed(used) or mixed(cur):
         return ('?', e['date']) if norm(used) != norm(cur) else None
