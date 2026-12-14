@@ -2,14 +2,14 @@
 
 # To do
 
-**BIOT Chicago West** · P12 · day 10 of 23 · updated Mon 12/14, 9:48 AM CT
+**BIOT Chicago West** · P12 · day 10 of 23 · updated Mon 12/14, 10:03 AM CT
 
 | [🏠&nbsp;Home](../README.md) | <ins>**✅&nbsp;To&nbsp;do&nbsp;·&nbsp;36**</ins> | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | [👥&nbsp;Patients](../Patients.md) | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 
 
 <a name="ready"></a>
-## 🟢 Submit to SFDC · 15 · \$7,401
+## 🟢 Submit to SFDC · 19 · \$9,596
 
 Case sheet and PO matched. Submit, then tap **Submitted** in Chi West (or tell Claude).
 
@@ -30,9 +30,13 @@ Case sheet and PO matched. Submit, then tap **Submitted** in Chi West (or tell C
 | 12/8 | [M.S.](../case-sheets/ms-1208.md) | NW Suburban F&A · Goldkind | Grafix 16mm | MS120826 · 🔁 transfer log on the sheet | \$190 |
 | 12/8 | [O.O.](../case-sheets/oo-1208.md) | Alexian WCC · Vedantham | Grafix 16mm | 660040000289493 | \$360 |
 | 12/9 | [J.S.](../case-sheets/js-1209.md) | Alexian WCC · Joshi | Grafix 16mm | 660040000289723 | \$360 |
+| 12/10 | [V.T.](../case-sheets/vt-1210.md) | Alexian WCC · Halihan | Grafix 16mm | 660040000289736 | \$360 |
+| 12/11 | [E.J.](../case-sheets/ej-1211.md) | Alexian WCC · Lucas | Grafix 16mm | 660040000289856 | \$360 |
+| 12/11 | [C.S.](../case-sheets/cs-1211.md) | Alexian WCC · Lucas | Grafix 3x3 | 660040000289854 | \$1,115.50 |
+| 12/11 | [G.H.](../case-sheets/gh-1211.md) | Alexian WCC · Lucas | Grafix 16mm | 660040000289855 | \$360 |
 
 <a name="needspo"></a>
-## 🟡 Waiting on a PO · 10 · \$26,906
+## 🟡 Waiting on a PO · 6 · \$24,710
 
 | Date | Pt | Account | Graft | Since the case | Alexian ID | Amount |
 | :-- | :-- | :-- | :-- | :-- | :-- | --: |
@@ -40,11 +44,7 @@ Case sheet and PO matched. Submit, then tap **Submitted** in Chi West (or tell C
 | 12/4 | [M.C.](../case-sheets/mc-1204.md) | Alexian Ambulatory · Lucas | Stravix 3x6 | 🟠 10 days |   | \$2,469 |
 | 12/4 | [E.J.](../case-sheets/ej-1204.md) | Alexian WCC · Lucas | Grafix 16mm | 🟠 10 days | 0003013245 | \$360 |
 | 12/8 | [D.K.](../case-sheets/dk-1208.md) | Alexian WCC · Lucas | Grafix 16mm | 🟠 6 days | 0003096605 | \$360 |
-| 12/10 | [V.T.](../case-sheets/vt-1210.md) | Alexian WCC · Halihan | Grafix 16mm | 🟠 4 days | 0003099658 | \$360 |
 | 12/11 | [M.C.](../case-sheets/mc-1211.md) | Alexian Ambulatory · Lucas | Stravix 3x6 | 🟠 3 days |   | \$2,469 |
-| 12/11 | [E.J.](../case-sheets/ej-1211.md) | Alexian WCC · Lucas | Grafix 16mm | 🟠 3 days | 0003013245 | \$360 |
-| 12/11 | [C.S.](../case-sheets/cs-1211.md) | Alexian WCC · Lucas | Grafix 3x3 | 🟠 3 days | 0003065321 | \$1,115.50 |
-| 12/11 | [G.H.](../case-sheets/gh-1211.md) | Alexian WCC · Lucas | Grafix 16mm | 🟠 3 days | 0003095154 | \$360 |
 | 12/11 | [J.H.](../case-sheets/jh-1211.md) | Good Sam · Luetkehans | Stravix 3x6 ×4, 2x4 ×4 | 🟠 3 days |   | \$17,402 |
 
 <a name="submitted"></a>
