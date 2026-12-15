@@ -2,9 +2,9 @@
 
 # OR
 
-**BIOT Chicago West** · 146 patients · updated Tue 12/15, 6:52 AM CT
+**BIOT Chicago West** · 146 patients · updated Tue 12/15, 9:38 AM CT
 
-| [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;16](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | <ins>**👥&nbsp;Patients**</ins> | [🎯&nbsp;Targets](../Prospects.md) |
+| [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;17](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | <ins>**👥&nbsp;Patients**</ins> | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 
 
@@ -80,7 +80,7 @@
 
 | Patient | Graft · next visit | Apps | Notes |
 | :-- | :-- | :-- | :-- |
-| **O.B.** | STRAVIX · Dr.&nbsp;Adam&nbsp;Bryniczka<br>**OR&nbsp;Tue&nbsp;12/15 · OR&nbsp;today** |   | RESCHEDULED (AJ 11/29, Barb's email 11/19): the canceled Fri 11/20 case is now Tue 12/15 7:30 AM at Advocate Sherman Hospital, Dr. Adam Bryniczka. Secondary repair of Achilles tendon and repair of fascial defect, left ankle. Needs STRAVIX PL; size not given. Scheduler: Barb, Northwest Podiatry Center-Streamwood, 630-830-2155. CANCELED (AJ 11/20): the Fri 11/20 7:30 AM case did not happen. Upcoming OR case Fri 11/20 7:30-8:30 AM at Advocate Sherman Hospital (Dr. Adam Bryniczka, STRAVIX), confirmed on AJ's Outlook 11/5. Patient and size not given. Sherman contract prices confirmed 11/2 - projected 3x6 upside / 2x4 downside. Still to confirm: how Sherman orders (PO vs bill & replace). Same time as Dr. Greg Bryniczka's St. Joseph Elgin case. |
+| **O.B.** | STRAVIX&nbsp;3x6 · Dr.&nbsp;Adam&nbsp;Bryniczka<br>**OR&nbsp;Tue&nbsp;12/15 · OR&nbsp;today** |   | DONE 12/15: grafted, Stravix PL 3x6 LYU-261236\_36003, filed on the December tab (case ob-1215), PO to come. RESCHEDULED (AJ 11/29, Barb's email 11/19): the canceled Fri 11/20 case is now Tue 12/15 7:30 AM at Advocate Sherman Hospital, Dr. Adam Bryniczka. Secondary repair of Achilles tendon and repair of fascial defect, left ankle. Needs STRAVIX PL; size not given. Scheduler: Barb, Northwest Podiatry Center-Streamwood, 630-830-2155. CANCELED (AJ 11/20): the Fri 11/20 7:30 AM case did not happen. Upcoming OR case Fri 11/20 7:30-8:30 AM at Advocate Sherman Hospital (Dr. Adam Bryniczka, STRAVIX), confirmed on AJ's Outlook 11/5. Patient and size not given. Sherman contract prices confirmed 11/2 - projected 3x6 upside / 2x4 downside. Still to confirm: how Sherman orders (PO vs bill & replace). Same time as Dr. Greg Bryniczka's St. Joseph Elgin case.<br>_12/15:_ This is a Stravix 3x6, price is |
 
 </details>
 

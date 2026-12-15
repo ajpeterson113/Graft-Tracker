@@ -2,24 +2,24 @@
 
 # P12 projection
 
-**BIOT Chicago West** · P12 · day 11 of 23 · updated Tue 12/15, 6:52 AM CT
+**BIOT Chicago West** · P12 · day 11 of 23 · updated Tue 12/15, 9:38 AM CT
 
-| [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;16](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | <ins>**📈&nbsp;Projection**</ins> | [📦&nbsp;Stock](../tracker/stock.md) | [👥&nbsp;Patients](../Patients.md) | [🎯&nbsp;Targets](../Prospects.md) |
+| [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;17](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | <ins>**📈&nbsp;Projection**</ins> | [📦&nbsp;Stock](../tracker/stock.md) | [👥&nbsp;Patients](../Patients.md) | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 
 
 |  | Upside | Downside |
 | :-- | --: | --: |
-| Sold so far (December tab) | \$109,624 | \$109,624 |
+| Sold so far (December tab) | \$112,280 | \$112,280 |
 | \+ Projected Grafix, net of WCC stock | \$19,073 | \$11,804 |
 | \+ Upcoming Stravix | \$10,063 | \$6,354 |
 | \+ Potential new starts | \$3,570 | \$760 |
 | \+ OASIS reorders (estimated) | \$5,348 | \$1,104 |
-| **P12 forecast** | **\$147,677** | **\$129,646** |
+| **P12 forecast** | **\$150,333** | **\$132,302** |
 | P12 target | \$118,694 | \$118,694 |
-| % of target | 124% | 109% |
-| Gap to target | ✅ over by \$28,983 | ✅ over by \$10,952 |
-| **Projected commission** | **\$14,768** | **\$12,965** |
+| % of target | 127% | 111% |
+| Gap to target | ✅ over by \$31,639 | ✅ over by \$13,608 |
+| **Projected commission** | **\$15,033** | **\$13,230** |
 
 
 **VERSAJET in P12: \$550** (1 In SFDC), 5.5% of the \$10,000 VERSAJET year target. It has its own target and is not in the numbers above.
@@ -42,16 +42,16 @@
 | [Alexian Ambulatory](#x) | \$9,876 | \$2,469 | \$1,553 | **\$12,345** | **\$11,429** |
 | [St. Alexius](#st-alexius) | \$6,491 | \$2,469 | \$1,553 | **\$8,960** | **\$8,044** |
 | [NW Suburban F&A](#nw-suburban-f-a) | \$1,912 | \$3,040 | \$1,140 | **\$4,952** | **\$3,052** |
+| [Sherman](#sherman) | \$3,507 | \$851 | \$851 | **\$4,358** | **\$4,358** |
 | [Romano Lombard](#romano-lombard) | \$3,420 | \$0 | \$0 | **\$3,420** | **\$3,420** |
 | [Hoffman Surgery Ctr](#hoffman-surgery-ctr) | — | \$2,469 | \$1,553 | **\$2,469** | **\$1,553** |
 | [Elmhurst](#elmhurst) | \$1,767 | \$0 | \$0 | **\$1,767** | **\$1,767** |
-| [Sherman](#sherman) | \$851 | \$851 | \$851 | **\$1,702** | **\$1,702** |
 | [Central DuPage](#central-dupage) | \$1,020 | \$0 | \$0 | **\$1,020** | **\$1,020** |
 | [Suburban F&A](#suburban-f-a) | \$190 | \$570 | \$190 | **\$760** | **\$380** |
 | GlenOaks | — | — | — | — | — |
 | Alexian Main OR | — | — | — | — | — |
 | Advocate Podiatry | — | — | — | — | — |
-| **Total** | **\$109,624** | **\$38,053** | **\$20,022** | **\$147,677** | **\$129,646** |
+| **Total** | **\$112,280** | **\$38,053** | **\$20,022** | **\$150,333** | **\$132,302** |
 
 
 ## Account by account
@@ -257,6 +257,19 @@ Sold so far: **\$1,912** · 5 cases
 
 </details>
 
+<a name="sherman"></a>
+<details><summary><b>Sherman</b> · upside &#36;4,358 · downside &#36;4,358</summary>
+
+Sold so far: **\$3,507** · 3 cases
+
+**Weekly and biweekly patients**
+
+| Who | Plan | Upside | Downside | Note |
+| :-- | :-- | --: | --: | :-- |
+| **C.L. · Dr. Perez** | 16mm · Weekly · 2 visits · from 12/22 | \$851 | \$851 | AJ 12/4: active at the Advocate Sherman Wound Care Center with Dr. Perez, Grafix 16mm every week; AJ does not go to the visits. |
+
+</details>
+
 <a name="romano-lombard"></a>
 <details><summary><b>Romano Lombard</b> · upside &#36;3,420 · downside &#36;3,420</summary>
 
@@ -286,19 +299,6 @@ Sold so far: **\$3,420** · 8 cases
 <details><summary><b>Elmhurst</b> · upside &#36;1,767 · downside &#36;1,767</summary>
 
 Sold so far: **\$1,767** · 1 case
-
-</details>
-
-<a name="sherman"></a>
-<details><summary><b>Sherman</b> · upside &#36;1,702 · downside &#36;1,702</summary>
-
-Sold so far: **\$851** · 2 cases
-
-**Weekly and biweekly patients**
-
-| Who | Plan | Upside | Downside | Note |
-| :-- | :-- | --: | --: | :-- |
-| **C.L. · Dr. Perez** | 16mm · Weekly · 2 visits · from 12/22 | \$851 | \$851 | AJ 12/4: active at the Advocate Sherman Wound Care Center with Dr. Perez, Grafix 16mm every week; AJ does not go to the visits. |
 
 </details>
 
