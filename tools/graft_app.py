@@ -233,11 +233,17 @@ def case_status(c):
 # the commission; no Romano row is submitted while the account is not set up).
 LOOK_DAYS = 30
 LOOK_ACCTS = ('Romano Orthopaedics - Lombard',)
-LOOK_WHY = {'romano': 'Romano Lombard', 'wait': 'Waiting on a PO over 30 days'}
+LOOK_WHY = {'romano': 'Romano Lombard', 'wait': 'Waiting on a PO over 30 days', 'billing': 'Billed incorrectly'}
+# Billed incorrectly (AJ 12/14): a row whose PO Match says "Billed incorrectly" sits in Needs a look whatever its
+# Submitted column says, an In SFDC row included (AJ: "bring the one already submitted ... and put in needs a look").
+# The row keeps its Submitted value on the tracker; only the pipeline box (and so the In SFDC figure the apps show) moves.
+BILLED_WRONG = 'billed incorrectly'
 
 
 def look_rule(c, today):
-    """'romano' / 'wait' when the rule moves this case into Needs a look, else ''."""
+    """'billing' / 'romano' / 'wait' when the rule moves this case into Needs a look, else ''."""
+    if str(c.get('match') or '').strip().lower() == BILLED_WRONG and not is_vj(c) and c.get('status') != 'stock':
+        return 'billing'
     if c.get('status') not in ('needspo', 'ready', 'check') or is_vj(c):
         return ''
     if c.get('acct') in LOOK_ACCTS:
