@@ -139,5 +139,158 @@
   "src": "checked 12/9",
   "note": "The Tues/Fri in the notes are Jessica Pool's days at the front desk (her card), not Dr. Pastore's clinic days. Her days are not on file.",
   "locs": []
+ },
+ "supreet-kaur-ghuman-dhaliwal-elgin": {
+  "at": "2026-12-15",
+  "src": "office hours on her own practice site; Vitals",
+  "note": "Office hours from her site. Tuesday is unclear: the site shows 2 to 4 PM under both Elgin and Chicago and Vitals lists Elgin closed on Tuesday, so call before a Tuesday drop-in. Closed Thursday.",
+  "locs": [
+   {
+    "n": "Prairie Foot & Ankle, Elgin",
+    "a": "2371 Bowes Rd Ste 400, Elgin",
+    "p": "224-227-6973",
+    "days": {
+     "1": "9-5",
+     "3": "10-7",
+     "5": "9-1"
+    }
+   },
+   {
+    "n": "Prairie Foot & Ankle, Chicago",
+    "a": "7447 W Talcott Ave Ste 406, Chicago",
+    "p": ""
+   }
+  ]
+ },
+ "gary-m-kazmer-elgin": {
+  "at": "2026-12-15",
+  "src": "Zocdoc openings 12/21 to 1/3 under the Elgin Randall address; offices from his FVO page",
+  "note": "Days not published. Zocdoc showed openings only on Mondays and Wednesdays under Elgin Randall (one two-week view); confirm with the desk. No days on file for Barrington.",
+  "locs": [
+   {
+    "n": "Fox Valley Orthopedics, Elgin Randall",
+    "a": "1710 N Randall Rd Ste 100, Elgin",
+    "p": "224-293-1170",
+    "days": {
+     "1": "",
+     "3": ""
+    }
+   },
+   {
+    "n": "Fox Valley Orthopedics, Barrington",
+    "a": "420 W Northwest Hwy Ste M, Barrington",
+    "p": ""
+   }
+  ]
+ },
+ "brett-a-albert-elgin": {
+  "at": "2026-12-15",
+  "src": "offices from his FVO page; Zocdoc openings 12/18 to 12/31",
+  "note": "Days not published. Zocdoc showed openings only on Tuesdays and one Friday, with no office named, so no weekday is tied to an office. Ask the desk, 630-584-1400.",
+  "locs": [
+   {
+    "n": "Fox Valley Orthopedics, Geneva South",
+    "a": "2525 Kaneville Rd, Geneva",
+    "p": "630-584-1400"
+   },
+   {
+    "n": "Fox Valley Orthopedics, Geneva North",
+    "a": "2535 Soderquist Ct, Geneva",
+    "p": ""
+   },
+   {
+    "n": "Fox Valley Orthopedics, Elgin Royal",
+    "a": "2350 Royal Blvd Ste 200, Elgin",
+    "p": ""
+   }
+  ]
+ },
+ "brett-a-albert-nm-cdh-delnor-expansion": {
+  "at": "2026-12-15",
+  "src": "offices from his FVO page; Zocdoc openings 12/18 to 12/31",
+  "note": "Days not published. Zocdoc showed openings only on Tuesdays and one Friday, with no office named, so no weekday is tied to an office. Ask the desk, 630-584-1400.",
+  "locs": [
+   {
+    "n": "Fox Valley Orthopedics, Geneva South",
+    "a": "2525 Kaneville Rd, Geneva",
+    "p": "630-584-1400"
+   },
+   {
+    "n": "Fox Valley Orthopedics, Geneva North",
+    "a": "2535 Soderquist Ct, Geneva",
+    "p": ""
+   },
+   {
+    "n": "Fox Valley Orthopedics, Elgin Royal",
+    "a": "2350 Royal Blvd Ste 200, Elgin",
+    "p": ""
+   }
+  ]
+ },
+ "eric-k-bartel-elgin": {
+  "at": "2026-12-15",
+  "src": "offices from the FVO page; Zocdoc",
+  "note": "Days not published. Zocdoc's only openings for 12/17 to 12/30 were on a Thursday, office not named: one data point. Ask the desk, 630-584-1400.",
+  "locs": [
+   {
+    "n": "Fox Valley Orthopedics, Geneva South",
+    "a": "2525 Kaneville Rd, Geneva",
+    "p": "630-584-1400"
+   },
+   {
+    "n": "Fox Valley Orthopedics, Geneva North",
+    "a": "2535 Soderquist Ct, Geneva",
+    "p": ""
+   },
+   {
+    "n": "Fox Valley Orthopedics, Yorkville",
+    "a": "1500 Sycamore Rd Ste 1, Yorkville",
+    "p": ""
+   }
+  ]
+ },
+ "eric-k-bartel-nm-cdh-delnor-expansion": {
+  "at": "2026-12-15",
+  "src": "offices from the FVO page; Zocdoc",
+  "note": "Days not published. Zocdoc's only openings for 12/17 to 12/30 were on a Thursday, office not named: one data point. Ask the desk, 630-584-1400.",
+  "locs": [
+   {
+    "n": "Fox Valley Orthopedics, Geneva South",
+    "a": "2525 Kaneville Rd, Geneva",
+    "p": "630-584-1400"
+   },
+   {
+    "n": "Fox Valley Orthopedics, Geneva North",
+    "a": "2535 Soderquist Ct, Geneva",
+    "p": ""
+   },
+   {
+    "n": "Fox Valley Orthopedics, Yorkville",
+    "a": "1500 Sycamore Rd Ste 1, Yorkville",
+    "p": ""
+   }
+  ]
+ },
+ "joanna-m-chura-elgin": {
+  "at": "2026-12-15",
+  "src": "offices from the FVO page; Zocdoc",
+  "note": "Days not published. Zocdoc's only openings for 12/17 to 12/30 were on a Thursday, office not named: one data point. Ask the desk, 630-584-1400.",
+  "locs": [
+   {
+    "n": "Fox Valley Orthopedics, Geneva South",
+    "a": "2525 Kaneville Rd, Geneva",
+    "p": "630-584-1400"
+   },
+   {
+    "n": "Fox Valley Orthopedics, Geneva North",
+    "a": "2535 Soderquist Ct, Geneva",
+    "p": ""
+   },
+   {
+    "n": "Fox Valley Orthopedics, Yorkville",
+    "a": "1500 Sycamore Rd Ste 1, Yorkville",
+    "p": ""
+   }
+  ]
  }
 }
