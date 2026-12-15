@@ -2,26 +2,11 @@
 
 # To do
 
-**BIOT Chicago West** · P12 · day 10 of 23 · updated Mon 12/14, 9:38 PM CT
+**BIOT Chicago West** · P12 · day 10 of 23 · updated Mon 12/14, 10:14 PM CT
 
-| [🏠&nbsp;Home](../README.md) | <ins>**✅&nbsp;To&nbsp;do&nbsp;·&nbsp;25**</ins> | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | [👥&nbsp;Patients](../Patients.md) | [🎯&nbsp;Targets](../Prospects.md) |
+| [🏠&nbsp;Home](../README.md) | <ins>**✅&nbsp;To&nbsp;do&nbsp;·&nbsp;18**</ins> | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | [👥&nbsp;Patients](../Patients.md) | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 
-
-<a name="ready"></a>
-## 🟢 Submit to SFDC · 7 · \$19,978
-
-Case sheet and PO matched. Submit, then tap **Submitted** in Chi West (or tell Claude).
-
-| Date | Pt | Account | Graft | PO | Amount |
-| :-- | :-- | :-- | :-- | :-- | --: |
-| 9/29 | [Y.L.](../case-sheets/yl-0929.md) | Suburban F&A · Grinberg | Grafix 16mm | YL092926 · 🔁 transfer log on the sheet | \$190 |
-| 12/8 | [M.S.](../case-sheets/ms-1208.md) | NW Suburban F&A · Goldkind | Grafix 16mm | MS120826 · 🔁 transfer log on the sheet | \$190 |
-| 12/10 | [V.T.](../case-sheets/vt-1210.md) | Alexian WCC · Halihan | Grafix 16mm | 660040000289736 | \$360 |
-| 12/11 | [E.J.](../case-sheets/ej-1211.md) | Alexian WCC · Lucas | Grafix 16mm | 660040000289856 | \$360 |
-| 12/11 | [C.S.](../case-sheets/cs-1211.md) | Alexian WCC · Lucas | Grafix 3x3 | 660040000289854 | \$1,115.50 |
-| 12/11 | [G.H.](../case-sheets/gh-1211.md) | Alexian WCC · Lucas | Grafix 16mm | 660040000289855 | \$360 |
-| 12/11 | [J.H.](../case-sheets/jh-1211.md) | Good Sam · Luetkehans | Stravix 3x6 ×4, 2x4 ×4 | PO006379780 | \$17,402 |
 
 <a name="needspo"></a>
 ## 🟡 Waiting on a PO · 5 · \$7,308
@@ -35,12 +20,13 @@ Case sheet and PO matched. Submit, then tap **Submitted** in Chi West (or tell C
 | 12/11 | [M.C.](../case-sheets/mc-1211.md) | Alexian Ambulatory · Lucas | Stravix 3x6 | 🟠 3 days |   | \$2,469 |
 
 <a name="submitted"></a>
-## 🔵 Submitted, not in SFDC yet · 21 · \$23,413
+## 🔵 Submitted, not in SFDC yet · 28 · \$43,390
 
 Upload an SFDC report in the app and Claude marks what shows up.
 
 | Date | Pt | Account | Graft | PO | Amount |
 | :-- | :-- | :-- | :-- | :-- | --: |
+| 9/29 | [Y.L.](../case-sheets/yl-0929.md) | Suburban F&A · Grinberg | Grafix 16mm | YL092926 | \$190 |
 | 11/13 | [G.H.](../case-sheets/gh-1113.md) | Alexian WCC · Lucas | Grafix 16mm | …287796 | \$360 |
 | 11/16 | [C.B.](../case-sheets/cb-1116.md) | Alexian WCC · Goldkind | Grafix 1.5x2 | …287798 | \$600 |
 | 11/17 | [D.S.](../case-sheets/ds-1117.md) | Alexian WCC · Joshi | Grafix 3x4 | …287863 | \$1,140 |
@@ -51,8 +37,14 @@ Upload an SFDC report in the app and Claude marks what shows up.
 | 12/2 | [J.S.](../case-sheets/js-1202.md) | Alexian WCC · Joshi | Grafix 16mm | …289019 | \$360 |
 | 12/4 | [G.H.](../case-sheets/gh-1204.md) | Alexian WCC · Lucas | Grafix 16mm | …289445 | \$360 |
 | 12/4 | [C.S.](../case-sheets/cs-1204.md) | Alexian WCC · Lucas | Grafix 3x3 | …289444 | \$1,115.50 |
+| 12/8 | [M.S.](../case-sheets/ms-1208.md) | NW Suburban F&A · Goldkind | Grafix 16mm | MS120826 | \$190 |
 | 12/8 | [O.O.](../case-sheets/oo-1208.md) | Alexian WCC · Vedantham | Grafix 16mm | …289493 | \$360 |
 | 12/9 | [J.S.](../case-sheets/js-1209.md) | Alexian WCC · Joshi | Grafix 16mm | …289723 | \$360 |
+| 12/10 | [V.T.](../case-sheets/vt-1210.md) | Alexian WCC · Halihan | Grafix 16mm | …289736 | \$360 |
+| 12/11 | [E.J.](../case-sheets/ej-1211.md) | Alexian WCC · Lucas | Grafix 16mm | …289856 | \$360 |
+| 12/11 | [C.S.](../case-sheets/cs-1211.md) | Alexian WCC · Lucas | Grafix 3x3 | …289854 | \$1,115.50 |
+| 12/11 | [G.H.](../case-sheets/gh-1211.md) | Alexian WCC · Lucas | Grafix 16mm | …289855 | \$360 |
+| 12/11 | [J.H.](../case-sheets/jh-1211.md) | Good Sam · Luetkehans | Stravix 3x6 ×4, 2x4 ×4 | PO006379780 | \$17,402 |
 | 12/14 | — | St. Joseph Elgin | Grafix 5x5 | 712064063 | \$2,420 |
 | 12/14 | — | St. Joseph Elgin | Grafix 5x5 | 712064063 | \$2,420 |
 | 12/14 | — | St. Joseph Elgin | Grafix 5x5 | 712064063 | \$2,420 |
