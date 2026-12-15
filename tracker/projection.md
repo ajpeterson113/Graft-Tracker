@@ -2,7 +2,7 @@
 
 # P12 projection
 
-**BIOT Chicago West** · P12 · day 10 of 23 · updated Mon 12/14, 10:32 PM CT
+**BIOT Chicago West** · P12 · day 10 of 23 · updated Mon 12/14, 10:39 PM CT
 
 | [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;16](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | <ins>**📈&nbsp;Projection**</ins> | [📦&nbsp;Stock](../tracker/stock.md) | [👥&nbsp;Patients](../Patients.md) | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
@@ -10,22 +10,22 @@
 
 |  | Upside | Downside |
 | :-- | --: | --: |
-| Sold so far (December tab) | \$108,852 | \$108,852 |
+| Sold so far (December tab) | \$109,624 | \$109,624 |
 | \+ Projected Grafix, net of WCC stock | \$17,442 | \$10,953 |
 | \+ Upcoming Stravix | \$10,063 | \$6,354 |
 | \+ Potential new starts | \$3,570 | \$760 |
-| \+ OASIS reorders (estimated) | \$6,120 | \$1,104 |
-| **P12 forecast** | **\$146,046** | **\$128,024** |
+| \+ OASIS reorders (estimated) | \$5,348 | \$1,104 |
+| **P12 forecast** | **\$146,046** | **\$128,795** |
 | P12 target | \$118,694 | \$118,694 |
-| % of target | 123% | 108% |
-| Gap to target | ✅ over by \$27,352 | ✅ over by \$9,330 |
-| **Projected commission** | **\$14,605** | **\$12,802** |
+| % of target | 123% | 109% |
+| Gap to target | ✅ over by \$27,352 | ✅ over by \$10,101 |
+| **Projected commission** | **\$14,605** | **\$12,880** |
 
 
 **VERSAJET in P12: \$550** (1 In SFDC), 5.5% of the \$10,000 VERSAJET year target. It has its own target and is not in the numbers above.
 
 
-**CENTRIO in P12, projected: \$1,920 (\$1,440)** · M.H. · Suburban F&A · Office Single Kit weekly from 12/10. With \$5,830 in SFDC that is 30.6% (28.7%) of the \$25,349 CENTRIO year target. It has its own target and is not in the numbers above.
+**CENTRIO in P12, projected: \$1,920 (\$1,920)** · M.H. · Suburban F&A · Office Single Kit weekly from 12/10. With \$5,830 in SFDC that is 30.6% (30.6%) of the \$25,349 CENTRIO year target. It has its own target and is not in the numbers above.
 
 
 <sub>Scheduled visits this week count until they're filed; once a visit is in December sales it isn't projected again. Upside = current plan; a patient never goes back up a size once they move down. Downside: sizes &gt;16mm with more than 4 applications drop one size from next week; 16mm with more than 4 applications have one last application; Dr. Bach patients start next week, every 2 weeks. Projected from 12/14.</sub>
@@ -41,7 +41,7 @@
 | [St. Joseph Elgin](#st-joseph-elgin) | \$29,694 | \$0 | \$0 | **\$29,694** | **\$29,694** |
 | [Alexian Ambulatory](#x) | \$9,876 | \$2,469 | \$1,553 | **\$12,345** | **\$11,429** |
 | [St. Alexius](#st-alexius) | \$6,491 | \$2,469 | \$1,553 | **\$8,960** | **\$8,044** |
-| [NW Suburban F&A](#nw-suburban-f-a) | \$1,140 | \$3,812 | \$1,140 | **\$4,952** | **\$2,280** |
+| [NW Suburban F&A](#nw-suburban-f-a) | \$1,912 | \$3,040 | \$1,140 | **\$4,952** | **\$3,052** |
 | [Romano Lombard](#romano-lombard) | \$3,420 | \$0 | \$0 | **\$3,420** | **\$3,420** |
 | [Hoffman Surgery Ctr](#hoffman-surgery-ctr) | — | \$2,469 | \$1,553 | **\$2,469** | **\$1,553** |
 | [Elmhurst](#elmhurst) | \$1,767 | \$0 | \$0 | **\$1,767** | **\$1,767** |
@@ -51,7 +51,7 @@
 | GlenOaks | — | — | — | — | — |
 | Alexian Main OR | — | — | — | — | — |
 | Advocate Podiatry | — | — | — | — | — |
-| **Total** | **\$108,852** | **\$37,194** | **\$19,171** | **\$146,046** | **\$128,024** |
+| **Total** | **\$109,624** | **\$36,422** | **\$19,171** | **\$146,046** | **\$128,795** |
 
 
 ## Account by account
@@ -226,9 +226,9 @@ Sold so far: **\$6,491** · 3 cases
 </details>
 
 <a name="nw-suburban-f-a"></a>
-<details><summary><b>NW Suburban F&amp;A</b> · upside &#36;4,952 · downside &#36;2,280</summary>
+<details><summary><b>NW Suburban F&amp;A</b> · upside &#36;4,952 · downside &#36;3,052</summary>
 
-Sold so far: **\$1,140** · 4 cases
+Sold so far: **\$1,912** · 5 cases
 
 **Weekly and biweekly patients**
 
@@ -251,7 +251,7 @@ Sold so far: **\$1,140** · 4 cases
 
 | Who | Plan | Upside | Downside | Note |
 | :-- | :-- | --: | --: | :-- |
-| **Dr. Adelstein / Dr. Hussain** | OASIS Ultra 3x3.5 · 1 up / 0 down box · C.C., G.K., R.E., L.W. (R.D., S.B. on hold) | \$772 | \$0 | NWSFA shelf count Fri 12/11 (the office's list for the week of 12/14, sent by AJ 12/11): 7 OASIS Ultra (tri-layer) 3x3.5 on hand; the count replaces the 11/28 estimate. |
+| **Dr. Adelstein / Dr. Hussain** | OASIS Ultra 3x3.5 · 0 up / 0 down boxes · C.C., G.K., R.E., L.W. (R.D., S.B. on hold) | — | — |   |
 | **Dr. Adelstein / Dr. Goldkind** | OASIS Wound 3x3.5 · 0 up / 0 down boxes · J.M. (P.M. and E.P. on hold, AJ 12/11; L.W. counted on Ultra 3x3.5; C.T. done) | — | — |   |
 | **Dr. Goldkind** | OASIS Ultra 3x7 · 0 up / 0 down boxes · Nobody now (M.Z. (L) done 12/4; F.A. on hold) | — | — |   |
 
@@ -355,7 +355,7 @@ Sold so far: **\$190** · 1 case
 | Less Good Sam WCC stock already sold | 9 | -\$27,331 | -\$22,194 |
 | Upcoming Stravix | 9 | \$10,063 | \$6,354 |
 | Potential new starts | 14 | \$3,570 | \$760 |
-| OASIS reorders (estimated) | 9 | \$6,120 | \$1,104 |
+| OASIS reorders (estimated) | 9 | \$5,348 | \$1,104 |
 
 
 <details><summary><b>OASIS patients</b> · 20 · reorders come from the OASIS lines above</summary>

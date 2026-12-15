@@ -2,7 +2,7 @@
 
 # To do
 
-**BIOT Chicago West** · P12 · day 10 of 23 · updated Mon 12/14, 10:32 PM CT
+**BIOT Chicago West** · P12 · day 10 of 23 · updated Mon 12/14, 10:39 PM CT
 
 | [🏠&nbsp;Home](../README.md) | <ins>**✅&nbsp;To&nbsp;do&nbsp;·&nbsp;16**</ins> | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | [👥&nbsp;Patients](../Patients.md) | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
@@ -20,7 +20,7 @@
 | 12/11 | [M.C.](../case-sheets/mc-1211.md) | Alexian Ambulatory · Lucas | Stravix 3x6 | 🟠 3 days |   | \$2,469 |
 
 <a name="submitted"></a>
-## 🔵 Submitted, not in SFDC yet · 29 · \$43,750
+## 🔵 Submitted, not in SFDC yet · 30 · \$44,522
 
 Upload an SFDC report in the app and Claude marks what shows up.
 
@@ -55,6 +55,7 @@ Upload an SFDC report in the app and Claude marks what shows up.
 | 12/14 | — | St. Joseph Elgin | Grafix 3x4 | 712064063 | \$1,210.50 |
 | 12/14 | — | St. Joseph Elgin | Grafix 3x3 | 712064064 | \$1,115.50 |
 | 12/14 | — | St. Joseph Elgin | Grafix 3x3 | 712064064 | \$1,115.50 |
+| 12/14 | — | NW Suburban F&A | OASIS Ultra 3x3.5 · 1 box of 5 | OasisUltra12/15 | \$771.75 |
 
 <a name="look"></a>
 ## 🔴 Needs a look · 11
