@@ -292,5 +292,73 @@
     "p": ""
    }
   ]
+ },
+ "ridhi-mehta-kratzmeyer-elgin": {
+  "at": "2026-12-15",
+  "src": "Zocdoc openings 12/17 to 12/30; NPPES",
+  "note": "Days not published. Zocdoc showed openings only on Mondays, Tuesdays and Thursdays (one two-week view, 12/25 a holiday); confirm with the desk.",
+  "locs": [
+   {
+    "n": "Weil Foot & Ankle Institute, Elgin",
+    "a": "750 Fletcher Dr Ste 300, Elgin",
+    "p": "847-741-3127",
+    "days": {
+     "1": "",
+     "2": "",
+     "4": ""
+    }
+   }
+  ]
+ },
+ "kevin-carlile-elgin": {
+  "at": "2026-12-15",
+  "src": "his OrthoIllinois page; Healow; Zocdoc",
+  "note": "Days not published. Ask the desk which days he is in Elgin, Algonquin and Rockford, 815-398-9491.",
+  "locs": [
+   {
+    "n": "OrthoIllinois, Elgin",
+    "a": "1550 N Randall Rd, Elgin",
+    "p": "815-398-9491"
+   },
+   {
+    "n": "OrthoIllinois, Algonquin",
+    "a": "650 S Randall Rd, Algonquin",
+    "p": "815-398-9491"
+   },
+   {
+    "n": "OrthoIllinois, Rockford",
+    "a": "324 Roxbury Rd, Rockford",
+    "p": "815-398-9491"
+   }
+  ]
+ },
+ "matthew-d-sorensen-elgin": {
+  "at": "2026-12-15",
+  "src": "his OrthoIllinois page; Vitals",
+  "note": "Days not published. Ask the desk which days he is in Elgin and in Algonquin.",
+  "locs": [
+   {
+    "n": "OrthoIllinois, Elgin",
+    "a": "1550 N Randall Rd, Elgin",
+    "p": "815-242-2324"
+   },
+   {
+    "n": "OrthoIllinois, Algonquin",
+    "a": "650 S Randall Rd, Algonquin",
+    "p": "815-242-2321"
+   }
+  ]
+ },
+ "trevor-s-page-elgin": {
+  "at": "2026-12-15",
+  "src": "NPPES, updated 6/8/2026",
+  "note": "Days not published. New in 2026; confirm with the desk that he is in Elgin and on which days, 815-398-9491.",
+  "locs": [
+   {
+    "n": "OrthoIllinois, Elgin",
+    "a": "1550 N Randall Rd, Elgin",
+    "p": "815-398-9491"
+   }
+  ]
  }
 }
