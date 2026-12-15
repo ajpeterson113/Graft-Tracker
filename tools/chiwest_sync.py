@@ -318,7 +318,8 @@ NEW_FIELDS = {'acct': 'account', 'prov': 'provider', 'freq': 'freq', 'notes': 'n
               'last': 'last', 'caseDate': 'caseDate', 'pa': 'pa'}
 
 
-# data/patients sits at the 256 KiB document limit (12/4: 262,427 bytes, refused). Log notes are Claude's filing notes,
+# data/patients sat at the 256 KiB document limit (12/4: 262,427 bytes, refused; split in two docs on 12/15, see
+# tools/patients_join.py, so no new limit like this one is needed for room). Log notes are Claude's filing notes,
 # shown behind a tap at most (AJ 12/2), so the page gets the first 120 characters; the records keep the full text.
 LOG_NOTE = 120
 
@@ -727,6 +728,19 @@ def main():
     docs = {'core': core, 'cases': cases, 'forecast': fc, 'stock': stock,
             'patients': build_patients(a.patients, today, *load_extra(a.pdb, a.overlay)), 'targets': build_targets(a.targets, a.outreach, a.plans)}
     docs['stock'] = stock_users(docs['stock'], docs['patients'], today)
+    # AJ 12/15: the patients file is split, not trimmed. data/patients had reached about 98% of the 256 KiB a document
+    # holds, so it is written as two docs: data/patients (open patients, visits, events) and data/patients2 (the
+    # patients archive: done / denied patients with their log and day notes). The page joins them when it loads, and
+    # the two parts are checked here to join back into exactly the doc built above before anything is written.
+    import patients_join
+    whole = json.loads(json.dumps(docs['patients']))
+    p_main, p_arch, p_rep = patients_join.split(whole)
+    p_bad = patients_join.differences(whole, patients_join.join(json.loads(json.dumps(p_main)), json.loads(json.dumps(p_arch))))
+    if p_bad or patients_join.join(p_main, p_arch) != whole:
+        for b in p_bad[:20]:
+            print('PATIENTS SPLIT FAILED: ' + b)
+        sys.exit('STOP: the two parts of the patients file do not join back into the whole file. Nothing was written; fix tools/patients_join.py.')
+    docs = {k: v for k0, v0 in docs.items() for k, v in ((('patients', p_main), ('patients2', p_arch)) if k0 == 'patients' else ((k0, v0),))}
     # AJ 12/3: every sales figure must add up before anything is published. A mismatch goes into core.checks (Chi West's
     # Home shows a red "Numbers to recheck" line) and this run exits 2 after writing its files, so it can't pass unnoticed.
     sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -760,15 +774,30 @@ def main():
             elif old is not None:
                 w['if_version'] = 'VERSION'
             writes.append(w)
+    # the two parts of the patients file always go together, in one batch, so the page never joins an old part to a new one
+    ids = {w['doc_id'] for w in writes}
+    if ('patients' in ids) != ('patients2' in ids):
+        k = 'patients2' if 'patients' in ids else 'patients'
+        w = {'op': 'set', 'collection': 'data', 'doc_id': k, 'file_path': os.path.abspath(os.path.join(a.out, 'data', k + '.json'))}
+        if vers and k in vers:
+            w['if_version'] = vers[k]
+        elif prev.get(k) is not None:
+            w['if_version'] = 'VERSION'
+        writes.append(w)
     # core last, so the app's "synced" time only moves once everything else is in
-    writes.sort(key=lambda w: w['doc_id'] == 'core')
+    writes.sort(key=lambda w: (w['doc_id'] == 'core', w['doc_id']))
     tot = 0; batch = []; batches = [batch]
     for w in writes:
         s = os.path.getsize(w['file_path'])
-        if batch and tot + s > 900000:
+        if batch and tot + s > 900000 and w['doc_id'] != 'patients2':
             batch = []; batches.append(batch); tot = 0
         batch.append(w); tot += s
     json.dump([b for b in batches if b], open(os.path.join(a.out, 'batches.json'), 'w'), indent=1)
+    json.dump(dict(whole, synced=stamp), open(os.path.join(a.out, 'patients_whole.json'), 'w'), separators=(',', ':'))
+    print(f"PATIENTS SPLIT OK: {len(whole['patients'])} patients = {len(p_main['patients'])} open in data/patients + {p_rep['closed']} closed "
+          f"(done / denied) in data/patients2, with {p_rep['log']} of {len(whole['log'])} log entries and {p_rep['notes']} of {len(whole['notes'])} day notes"
+          + (''.join('; also moved to keep room: ' + x for x in p_rep['extra'])) + f". The parts join back into the whole file, every field "
+          f"equal. data/patients is at {p_rep['main'] * 100 // 262144}% of the limit, data/patients2 at {p_rep['archive'] * 100 // 262144}%.")
     print(f'{len(writes)} doc(s) to write in {len([b for b in batches if b])} batch(es): {os.path.join(a.out, "batches.json")}')
     for b in bad:
         print('RECONCILE FAILED: ' + b)

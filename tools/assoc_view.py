@@ -18,7 +18,8 @@ CW_TARGETS_JSON / CW_RESEARCH_JSON are Chi West's data/targets and data/research
 no Targets tab, so always pass it when republishing.
 
 CW_PATIENTS_JSON is Chi West's data/patients doc: the chiwest_sync.py output (OUT/data/patients.json) or an
-ArtifactData export of Chi West's `data` collection. Then publish OUT_HTML to the Chi West Schedule artifact
+ArtifactData export of Chi West's `data` collection. Since 12/15 the patients file is two docs; the archive
+(patients2.json) is read from the same folder and joined in, and the script stops if it is missing. Then publish OUT_HTML to the Chi West Schedule artifact
 (https://claude.ai/artifact/5V9C5K8zikma7b7AUjAoFz; Artifact publish with its url, after an Artifact read of it in that
 session). The Chi West sync scheduled task does this after every refresh (its step C, AJ 11/5). The script stops without
 writing the page if a patient name would be in it.
@@ -26,6 +27,8 @@ writing the page if a patient name would be in it.
 import json, os, re, sys, datetime as dt
 
 HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, HERE)
+import patients_join  # the patients file is two docs since 12/15: data/patients + data/patients2 (the patients archive)
 TEMPLATE = os.path.join(HERE, 'assoc_view.html')
 
 SHORT = {'Alexian Brothers Wound Center': 'Alexian WCC', 'Advocate Good Samaritan Hospital': 'Good Sam',
@@ -74,8 +77,7 @@ def acct_key(a):
 
 
 def build(src):
-    d = json.load(open(src))
-    d = d.get('data', d)
+    d = patients_join.load(src)  # both parts, joined: patients2.json is read from the same folder
     today = dt.date.today()
     lo, hi = (today - dt.timedelta(days=63)).isoformat(), (today + dt.timedelta(days=42)).isoformat()  # 9 weeks back for each patient's history
     pts, index, src_rows = [], {}, []
@@ -228,8 +230,7 @@ def main():
     blob = json.dumps(data, separators=(',', ':'), ensure_ascii=False)
     assert '"name"' not in blob and '"note' not in blob
     # last check: no patient's full name, and no part of a patient's name in that patient's own row
-    src = json.load(open(sys.argv[1]))
-    src = src.get('data', src)
+    src = patients_join.load(sys.argv[1])
     for p, q in zip(src.get('patients') or [], data['patients']):
         n = str(p.get('name') or '').strip()
         if not n:

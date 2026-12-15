@@ -15,7 +15,7 @@ python3 -I tools/site/build_site.py --app OUT --patients CW --repo .
 | Option | What it is |
 | --- | --- |
 | `--app OUT` | The output folder of `graft_app.py build` (meta/snap.json, meta/forecast.json, meta/stock.json, months/*.json) |
-| `--patients CW` | Chi West's `patients` collection, exported with ArtifactData `list` and `out_dir=CW` (CW/patients/*.json). When that export is refused, pass Chi West's `data/patients.json` instead (the `data` collection exported with `out_dir`, or the `chiwest_sync.py` output). Same pages. |
+| `--patients CW` | Chi West's `patients` collection, exported with ArtifactData `list` and `out_dir=CW` (CW/patients/*.json). When that export is refused, pass Chi West's `data/patients.json` instead (the `data` collection exported with `out_dir`, or the `chiwest_sync.py` output). Same pages. Since 12/15 that file has a second part, `data/patients2.json` (the patients archive); keep it in the same folder, the script joins the two and stops if it is missing. |
 | `--xlsx FILE` | Optional. The master tracker, read for the Transfers tab (default: Graft_Tracker_BIOT_Chicago_West.xlsx in the repo) |
 | `--now 2026-10-12T22:45` | Optional. The Chicago date and time that counts as now (default: the clock) |
 
