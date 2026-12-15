@@ -826,8 +826,11 @@ class Patients:
 
     @staticmethod
     def from_chiwest(path):
-        d = json.load(open(path))
-        d = d.get('data', d)
+        # the patients file is two docs since 12/15 (data/patients + data/patients2, the patients archive): read both
+        import sys
+        sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
+        import patients_join
+        d = patients_join.load(path)
         key = lambda acct, ini: (acct or '') + '|' + re.sub(r'[^A-Z]', '', (ini or '').upper())
         logs, notes = {}, {}
         for e in d.get('log') or []:
