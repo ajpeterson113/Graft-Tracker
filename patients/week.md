@@ -2,7 +2,7 @@
 
 # This week
 
-**BIOT Chicago West** · 146 patients · updated Mon 12/14, 10:39 PM CT
+**BIOT Chicago West** · 146 patients · updated Tue 12/15, 6:52 AM CT
 
 | [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;16](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | <ins>**👥&nbsp;Patients**</ins> | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
@@ -18,13 +18,13 @@
 
 **This week · Dec 14–18** · 🟠 to verify · 🔴 no follow-up booked
 
-| [Mon 14 · today](#mon) | [Tue 15](#tue) | [Wed 16](#wed) | [Thu 17](#thu) | [Fri 18](#fri) |
+| [Mon 14](#mon) | [Tue 15 · today](#tue) | [Wed 16](#wed) | [Thu 17](#thu) | [Fri 18](#fri) |
 | :-: | :-: | :-: | :-: | :-: |
 | **5** | **7** | **8** | **13** 🔴 | **5** 🟠 |
 
 
 <a name="mon"></a>
-### Monday, Dec 14 · Today
+### Monday, Dec 14
 
 5 visits · 5 logged
 
@@ -38,7 +38,7 @@
 
 
 <a name="tue"></a>
-### Tuesday, Dec 15
+### Tuesday, Dec 15 · Today
 
 7 visits · **Grafts:** GRAFIX 16mm ×4 · GRAFIX 3x3 · GRAFIX 3x4 · STRAVIX · **Covering:** Caroline 3 · Pete 2
 
