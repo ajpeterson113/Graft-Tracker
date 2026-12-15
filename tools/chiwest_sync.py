@@ -497,13 +497,15 @@ def build_patients(xlsx, today, extra=None, events=None):
     return {'patients': pts, 'visits': visits, 'log': log, 'notes': notes, 'events': events or [], 'names': bool(extra)}
 
 
-# VERSAJET (AJ 11/9): AJ also sells VERSAJET, for now only at Alexian Brothers (Elk Grove Village). Targets are general,
+# VERSAJET (AJ 11/9; AJ 12/14: "CDH/Delnor are mine for VersaJet"): AJ also sells VERSAJET, at Alexian Brothers (Elk Grove
+# Village) and at Northwestern Medicine Central DuPage Hospital and Delnor Hospital. Targets are general,
 # vascular, podiatry, plastics and anyone else who debrides in the OR; it is also a way to get tissue in with the same
-# provider. 'yes' = tied to Alexian Brothers, 'check' = in the St. Alexius / Alexian area, Alexian privileges not confirmed.
+# provider. 'yes' = tied to Alexian Brothers, CDH or Delnor (the text names the hospital or its campus), 'check' = in the
+# St. Alexius / Alexian area, Alexian privileges not confirmed (the page words it "confirm Alexian", so the NM area has no 'check').
 # Same rule as vjOf() in the Targets app page; when another account opens up, change both.
 VJ_GROUPS = {'Podiatry / foot & ankle', 'Vascular surgery', 'Plastics / reconstruction', 'General / trauma / colorectal',
-             'Orthopedics (trauma / F&A)', 'Wound center clinician'}
-VJ_AT = re.compile(r'alexian|biesterfield|beisner|elk grove', re.I)
+             'Orthopedics (trauma / F&A)', 'Wound center clinician', 'Wound care / WCC'}
+VJ_AT = re.compile(r'alexian|biesterfield|beisner|elk grove|central dupage|\bcdh\b|delnor|25 n\.? winfield', re.I)
 
 
 def versajet(r, hosp):
@@ -511,6 +513,7 @@ def versajet(r, hosp):
         return ''
     where = ' '.join(str(r.get(k) or '') for k in ('Hospital affiliation (source)', 'Office(s)', 'Practice', 'Existing customer',
                                                    'Where to find / clinic days', 'Role / program'))
+    where = re.sub(r'central dupage foot', '', where, flags=re.I)  # a practice name, not the hospital
     if VJ_AT.search(where):
         return 'yes'
     return 'check' if 'Alexi' in f"{hosp} {r.get('Hospital') or ''}" else ''
