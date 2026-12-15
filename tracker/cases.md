@@ -2,7 +2,7 @@
 
 # Cases
 
-**BIOT Chicago West** · P12 · day 10 of 23 · updated Mon 12/14, 3:52 PM CT
+**BIOT Chicago West** · P12 · day 10 of 23 · updated Mon 12/14, 7:28 PM CT
 
 | [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;36](../tracker/todo.md) | <ins>**📋&nbsp;Cases**</ins> | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | [👥&nbsp;Patients](../Patients.md) | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
@@ -355,7 +355,7 @@ Grafts used at one account while consigned to another. Each has a typed transpor
 | 10/7 | F.M. | Stravix PL 3x6 | LYU-250611\_36005 | Advocate Condell Medical Center (Talia Stanis's consignment) (255116) | UChicago Medicine AdventHealth GlenOaks (199254) | Dr. McKanna | [log](../case-sheets/fm-1007-transport-log.jpg) · [case sheet](../case-sheets/fm-1007.md) |
 | 10/7 | F.M. | Stravix PL 3x6 | LYU-251530\_36001 | Advocate Sherman Hospital (consignment) (210494) | UChicago Medicine AdventHealth GlenOaks (199254) | Dr. McKanna | [log](../case-sheets/fm-1007-transport-log.jpg) · [case sheet](../case-sheets/fm-1007.md) |
 | 10/7 | M.W. | Grafix PL Prime 16mm disc | LYA-260007\_16005 | UChicago Medicine AdventHealth La Grange (Hunter Brenneman's consignment) (198740) | Romano Orthopaedics - Lombard | Dr. Rojas | [log](../case-sheets/mw-1007-transport-log.jpg) · [case sheet](../case-sheets/mw-1007.md) |
-| 9/29 | Y.L. | Grafix PL Prime 16mm disc | LYA-260138\_16034 | Alexian Brothers Wound Center (WCC shelf) (253985) | Suburban Foot and Ankle Center (Elmhurst office, 183 W 1st St) (310950) | Dr. Grinberg | [log](../case-sheets/yl-0929-transport-log.jpg) · [case sheet](../case-sheets/yl-0929.md) |
+| 9/29 | Y.L. | Grafix PL Prime 16mm disc | LYA-260138\_16034 | Alexian Brothers Wound Center (WCC shelf) (253985) | ELMHURST FOOT & ANKLE CENTER PC DBA SUBURBAN FOOT & ANKLE CENTER (183 W 1st St, Elmhurst, IL 60126) (310950) | Dr. Grinberg | [log](../case-sheets/yl-0929-transport-log.jpg) · [case sheet](../case-sheets/yl-0929.md) |
 | 9/28 | P.C. | Stravix PL 3x6 | LYU-251987\_36003 | Advocate South Suburban Hospital (Hunter Brenneman's consignment) (205993) | Elmhurst Hospital (187019) | Dr. McGann | [log](../case-sheets/pc-0928-transport-log.jpg) · [case sheet](../case-sheets/pc-0928.md) |
 | 9/23 | L.S. | Stravix PL 2x4 | LYU-250662\_24002 | Skokie Hospital (Talia Stanis's consignment) (186128) | Ascension Alexian Brothers (Ambulatory OR) (186035) | Dr. Russo | [log](../case-sheets/ls-0923-transport-log.jpg) · [case sheet](../case-sheets/ls-0923.md) |
 | 9/18 | S.A. | Stravix PL 3x6 | LYU-251987\_36004 | Advocate South Suburban Hospital (Hunter Brenneman's consignment) (205993) | UChicago Medicine AdventHealth GlenOaks (199254) | Dr. McKanna | [log](../case-sheets/sa-0918-transport-log.jpg) · [case sheet](../case-sheets/sa-0918.md) |

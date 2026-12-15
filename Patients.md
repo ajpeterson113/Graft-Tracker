@@ -2,13 +2,13 @@
 
 # Patients
 
-**BIOT Chicago West** · 146 patients · updated Mon 12/14, 3:52 PM CT
+**BIOT Chicago West** · 146 patients · updated Mon 12/14, 7:28 PM CT
 
 | [🏠&nbsp;Home](README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;36](tracker/todo.md) | [📋&nbsp;Cases](tracker/cases.md) | [📈&nbsp;Projection](tracker/projection.md) | [📦&nbsp;Stock](tracker/stock.md) | <ins>**👥&nbsp;Patients**</ins> | [🎯&nbsp;Targets](Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 
 
-| <ins>**👥&nbsp;All&nbsp;patients&nbsp;·&nbsp;146**</ins> | [📅&nbsp;This&nbsp;week](patients/week.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;18](patients/todo.md) |
+| <ins>**👥&nbsp;All&nbsp;patients&nbsp;·&nbsp;146**</ins> | [📅&nbsp;This&nbsp;week](patients/week.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;17](patients/todo.md) |
 |:-:|:-:|:-:|
 
 [Grafting 31](patients/grafting.md) · [Potential New Start 2](patients/potential-new-start.md) · [Pending 3](patients/pending.md) · [Potential IVR 0](patients/potential-ivr.md) · [On hold 16](patients/on-hold.md) · [OR 49](patients/or.md) · [Done 38](patients/done.md) · [Denied 7](patients/denied.md)
@@ -272,7 +272,7 @@ Click initials to show a name. Apps: 🟢 0–9 · 🟡 10–11 · 🔴 12+ (Ale
 
 | Patient | Graft · next visit | Apps | Notes |
 | :-- | :-- | :-- | :-- |
-| **Upcoming · Dr. Liao**<br>OR<br>🟠&nbsp;Verify | STRAVIX · Dr.&nbsp;Liao<br>**OR&nbsp;Wed&nbsp;12/16 · OR&nbsp;in&nbsp;2&nbsp;days** |   | 🟠 **Verify:** Time not given yet: Wed 12/16 (surgery center's email 11/24)<br>Upcoming OR case Wed 12/16 at Hoffman Estates Surgery Center (Dr. Liao, STRAVIX): pilonidal cystectomy with Stravix graft, from the surgery center's 11/24 email to Caroline (AJ cc'd; first sent as 12/7, corrected to 12/16). Added AJ 11/30. Time, patient and size not given. The scheduler asked Caroline if she is available; AJ 11/30: leave it not covered for now. The surgery center is bill only (AJ 11/30). Projected 3x6 upside / 2x4 downside at the center's rates (P12). |
+| **Upcoming · Dr. Liao**<br>OR | STRAVIX · Dr.&nbsp;Liao<br>**OR&nbsp;Wed&nbsp;12/16 · OR&nbsp;in&nbsp;2&nbsp;days** |   | Upcoming OR case Wed 12/16 at Hoffman Estates Surgery Center (Dr. Liao, STRAVIX): pilonidal cystectomy with Stravix graft, from the surgery center's 11/24 email to Caroline (AJ cc'd; first sent as 12/7, corrected to 12/16). Added AJ 11/30. Time, patient and size not given. The scheduler asked Caroline if she is available; AJ 11/30: leave it not covered for now. The surgery center is bill only (AJ 11/30). Projected 3x6 upside / 2x4 downside at the center's rates (P12). |
 
 </details>
 

@@ -2,7 +2,7 @@
 
 # To do
 
-**BIOT Chicago West** · P12 · day 10 of 23 · updated Mon 12/14, 3:52 PM CT
+**BIOT Chicago West** · P12 · day 10 of 23 · updated Mon 12/14, 7:28 PM CT
 
 | [🏠&nbsp;Home](../README.md) | <ins>**✅&nbsp;To&nbsp;do&nbsp;·&nbsp;36**</ins> | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | [👥&nbsp;Patients](../Patients.md) | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
@@ -103,6 +103,6 @@ Sale orders already billed. Add the case sheet after the visit so the lot/SN get
 > - **Stravix 2x4: 3 on the shelf (target 4)** · Restock not counted in the forecast · [St. Alexius OR](stock.md#stalexius)
 
 <a name="patients"></a>
-## 👥 Patients · 18
+## 👥 Patients · 17
 
-5 to verify · 10 with no follow-up booked · 3 IVRs to follow up → [Patient to-do](../patients/todo.md)
+4 to verify · 10 with no follow-up booked · 3 IVRs to follow up → [Patient to-do](../patients/todo.md)
