@@ -2,16 +2,16 @@
 
 # OR
 
-**BIOT Chicago West** · 146 patients · updated Tue 12/15, 5:14 PM CT
+**BIOT Chicago West** · 147 patients · updated Tue 12/15, 6:34 PM CT
 
 | [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;19](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | <ins>**👥&nbsp;Patients**</ins> | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 
 
-| [👥&nbsp;All&nbsp;patients&nbsp;·&nbsp;146](../Patients.md) | [📅&nbsp;This&nbsp;week](../patients/week.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;20](../patients/todo.md) |
+| [👥&nbsp;All&nbsp;patients&nbsp;·&nbsp;147](../Patients.md) | [📅&nbsp;This&nbsp;week](../patients/week.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;20](../patients/todo.md) |
 |:-:|:-:|:-:|
 
-[Grafting 29](../patients/grafting.md) · [Potential New Start 2](../patients/potential-new-start.md) · [Pending 3](../patients/pending.md) · [Potential IVR 0](../patients/potential-ivr.md) · [On hold 16](../patients/on-hold.md) · **OR 49** · [Done 40](../patients/done.md) · [Denied 7](../patients/denied.md)
+[Grafting 29](../patients/grafting.md) · [Potential New Start 2](../patients/potential-new-start.md) · [Pending 4](../patients/pending.md) · [Potential IVR 0](../patients/potential-ivr.md) · [On hold 16](../patients/on-hold.md) · **OR 49** · [Done 40](../patients/done.md) · [Denied 7](../patients/denied.md)
 
 <a href="https://github.com/ajpeterson113/Graft-Tracker/new/main/inbox/new-patients?filename=new-patient.md&value=Initials%3A%0AName%3A%0AAccount%3A%0ASurgeon%3A%0AStatus%3A+Pending%0AProduct%3A%0ASuggested+size%3A%0ANext+appointment+%28date+and+time%29%3A%0ANotes%3A%0A"><img src="../view/btn_new.png" width="139" alt="+ New patient"></a> <a href="https://github.com/ajpeterson113/Graft-Tracker/upload/main/inbox/associate-notes"><img src="../view/btn_notes.png" width="92" alt="+ Notes"></a>
 
@@ -147,7 +147,7 @@
 
 | Patient | Graft · next visit | Apps | Notes |
 | :-- | :-- | :-- | :-- |
-| **Upcoming · Dr. Liao** | STRAVIX · Dr.&nbsp;Liao<br>**OR&nbsp;Wed&nbsp;12/16 · OR&nbsp;tomorrow** |   | Upcoming OR case Wed 12/16 at Hoffman Estates Surgery Center (Dr. Liao, STRAVIX): pilonidal cystectomy with Stravix graft, from the surgery center's 11/24 email to Caroline (AJ cc'd; first sent as 12/7, corrected to 12/16). Added AJ 11/30. Time, patient and size not given. The scheduler asked Caroline if she is available; AJ 11/30: leave it not covered for now. The surgery center is bill only (AJ 11/30). Projected 3x6 upside / 2x4 downside at the center's rates (P12). |
+| **E.J.** | STRAVIX · Dr.&nbsp;Liao<br>**OR&nbsp;Wed&nbsp;12/16 · OR&nbsp;tomorrow** |   | Upcoming OR case Wed 12/16 at Hoffman Estates Surgery Center (Dr. Liao, STRAVIX): pilonidal cystectomy with Stravix graft, from the surgery center's 11/24 email to Caroline (AJ cc'd; first sent as 12/7, corrected to 12/16). Added AJ 11/30. Time, patient and size not given. The scheduler asked Caroline if she is available; AJ 11/30: leave it not covered for now. The surgery center is bill only (AJ 11/30). Projected 3x6 upside / 2x4 downside at the center's rates (P12). |
 
 </details>
 

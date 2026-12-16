@@ -2,7 +2,7 @@
 
 # P12 projection
 
-**BIOT Chicago West** · P12 · day 11 of 23 · updated Tue 12/15, 5:14 PM CT
+**BIOT Chicago West** · P12 · day 11 of 23 · updated Tue 12/15, 6:34 PM CT
 
 | [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;19](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | <ins>**📈&nbsp;Projection**</ins> | [📦&nbsp;Stock](../tracker/stock.md) | [👥&nbsp;Patients](../Patients.md) | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
@@ -10,15 +10,15 @@
 
 |  | Upside | Downside |
 | :-- | --: | --: |
-| Sold so far (December tab) | \$113,780 | \$113,780 |
+| Sold so far (December tab) | \$113,779 | \$113,779 |
 | \+ Projected Grafix, net of WCC stock | \$16,493 | \$9,249 |
 | \+ Upcoming Stravix | \$10,063 | \$6,354 |
 | \+ Potential new starts | \$3,570 | \$760 |
 | \+ OASIS reorders (estimated) | \$5,348 | \$1,104 |
-| **P12 forecast** | **\$149,253** | **\$131,246** |
+| **P12 forecast** | **\$149,252** | **\$131,246** |
 | P12 target | \$118,694 | \$118,694 |
 | % of target | 126% | 111% |
-| Gap to target | ✅ over by \$30,559 | ✅ over by \$12,552 |
+| Gap to target | ✅ over by \$30,558 | ✅ over by \$12,552 |
 | **Projected commission** | **\$14,925** | **\$13,125** |
 
 
@@ -36,7 +36,7 @@
 
 | Account | Sold | To come (up) | To come (down) | Upside | Downside |
 | :-- | --: | --: | --: | --: | --: |
-| [Good Sam](#good-sam) | \$34,581 | \$14,150 | \$2,972 | **\$48,731** | **\$37,552** |
+| [Good Sam](#good-sam) | \$34,580 | \$14,150 | \$2,972 | **\$48,731** | **\$37,552** |
 | [Alexian WCC](#alexian-wcc) | \$21,323 | \$9,455 | \$7,655 | **\$30,778** | **\$28,978** |
 | [St. Joseph Elgin](#st-joseph-elgin) | \$29,694 | \$0 | \$0 | **\$29,694** | **\$29,694** |
 | [Alexian Ambulatory](#x) | \$9,876 | \$2,469 | \$1,553 | **\$12,345** | **\$11,429** |
@@ -51,7 +51,7 @@
 | GlenOaks | — | — | — | — | — |
 | Alexian Main OR | — | — | — | — | — |
 | Advocate Podiatry | — | — | — | — | — |
-| **Total** | **\$113,780** | **\$35,473** | **\$17,467** | **\$149,253** | **\$131,246** |
+| **Total** | **\$113,779** | **\$35,473** | **\$17,467** | **\$149,252** | **\$131,246** |
 
 
 ## Account by account
@@ -59,7 +59,7 @@
 <a name="good-sam"></a>
 <details><summary><b>Good Sam</b> · upside &#36;48,731 · downside &#36;37,552</summary>
 
-Sold so far: **\$34,581** · 7 cases
+Sold so far: **\$34,580** · 7 cases
 
 **Weekly and biweekly patients**
 
@@ -291,7 +291,7 @@ Sold so far: **\$3,420** · 8 cases
 
 | Who | Plan | Upside | Downside | Note |
 | :-- | :-- | --: | --: | :-- |
-| **Dr. Liao** | Stravix 3x6 (assumed) · Wed 12/16 | \$2,469 | \$1,553 | Upcoming OR case Wed 12/16 at Hoffman Estates Surgery Center (Dr. Liao): pilonidal cystectomy with Stravix graft, from the surgery center's 11/24 email to Caroline (AJ cc'd; first sent as 12/7, corrected to 12/16). |
+| **E.J. · Dr. Liao** | Stravix 3x6 (assumed) · Wed 12/16 · E.J. | \$2,469 | \$1,553 | Upcoming OR case Wed 12/16 at Hoffman Estates Surgery Center (Dr. Liao): pilonidal cystectomy with Stravix graft, from the surgery center's 11/24 email to Caroline (AJ cc'd; first sent as 12/7, corrected to 12/16). |
 
 </details>
 

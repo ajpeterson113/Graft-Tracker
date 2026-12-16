@@ -2,16 +2,16 @@
 
 # Grafting
 
-**BIOT Chicago West** · 146 patients · updated Tue 12/15, 5:14 PM CT
+**BIOT Chicago West** · 147 patients · updated Tue 12/15, 6:34 PM CT
 
 | [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;19](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | <ins>**👥&nbsp;Patients**</ins> | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 
 
-| [👥&nbsp;All&nbsp;patients&nbsp;·&nbsp;146](../Patients.md) | [📅&nbsp;This&nbsp;week](../patients/week.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;20](../patients/todo.md) |
+| [👥&nbsp;All&nbsp;patients&nbsp;·&nbsp;147](../Patients.md) | [📅&nbsp;This&nbsp;week](../patients/week.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;20](../patients/todo.md) |
 |:-:|:-:|:-:|
 
-**Grafting 29** · [Potential New Start 2](../patients/potential-new-start.md) · [Pending 3](../patients/pending.md) · [Potential IVR 0](../patients/potential-ivr.md) · [On hold 16](../patients/on-hold.md) · [OR 49](../patients/or.md) · [Done 40](../patients/done.md) · [Denied 7](../patients/denied.md)
+**Grafting 29** · [Potential New Start 2](../patients/potential-new-start.md) · [Pending 4](../patients/pending.md) · [Potential IVR 0](../patients/potential-ivr.md) · [On hold 16](../patients/on-hold.md) · [OR 49](../patients/or.md) · [Done 40](../patients/done.md) · [Denied 7](../patients/denied.md)
 
 <a href="https://github.com/ajpeterson113/Graft-Tracker/new/main/inbox/new-patients?filename=new-patient.md&value=Initials%3A%0AName%3A%0AAccount%3A%0ASurgeon%3A%0AStatus%3A+Pending%0AProduct%3A%0ASuggested+size%3A%0ANext+appointment+%28date+and+time%29%3A%0ANotes%3A%0A"><img src="../view/btn_new.png" width="139" alt="+ New patient"></a> <a href="https://github.com/ajpeterson113/Graft-Tracker/upload/main/inbox/associate-notes"><img src="../view/btn_notes.png" width="92" alt="+ Notes"></a>
 
@@ -87,7 +87,7 @@
 
 | Patient | Graft · next visit | Apps | Notes |
 | :-- | :-- | :-- | :-- |
-| **C.L.**<br>🔴&nbsp;No&nbsp;follow-up | GRAFIX&nbsp;16mm · Weekly · Dr.&nbsp;Perez<br>**Next&nbsp;Tue&nbsp;12/15 · Wound&nbsp;Care&nbsp;Center** | 🟢 2 | 🔴 Next 12/15, no time<br>AJ does not attend these visits (AJ 12/4): no coverage needed, never on the coverage email. Advocate Sherman Wound Care Center, Dr. Perez, Grafix 16mm weekly on Tuesdays. The clinic orders one 16mm per visit on its own PO about a week ahead: PO006256490 for A1 12/1, PO006307706 for A2 12/8. Visit time not known. |
+| **C.L.**<br>🔴&nbsp;No&nbsp;follow-up | GRAFIX&nbsp;16mm · Weekly · Dr.&nbsp;Perez<br>**Next&nbsp;Tue&nbsp;12/22 · Wound&nbsp;Care&nbsp;Center** | 🟢 3 | 🔴 Verify: Assumed weekly (AJ 11/6): Tue 12/22<br>AJ does not attend these visits (AJ 12/4): no coverage needed, never on the coverage email. Advocate Sherman Wound Care Center, Dr. Perez, Grafix 16mm weekly on Tuesdays. The clinic orders one 16mm per visit on its own PO about a week ahead: PO006256490 for A1 12/1, PO006307706 for A2 12/8, PO006346146 for A3 12/15. Visit time not known. |
 
 </details>
 

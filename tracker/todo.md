@@ -2,7 +2,7 @@
 
 # To do
 
-**BIOT Chicago West** · P12 · day 11 of 23 · updated Tue 12/15, 5:14 PM CT
+**BIOT Chicago West** · P12 · day 11 of 23 · updated Tue 12/15, 6:34 PM CT
 
 | [🏠&nbsp;Home](../README.md) | <ins>**✅&nbsp;To&nbsp;do&nbsp;·&nbsp;19**</ins> | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | [👥&nbsp;Patients](../Patients.md) | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
@@ -31,7 +31,7 @@ Case sheet and PO matched. Submit, then tap **Submitted** in Chi West (or tell C
 | 12/15 | [O.B.](../case-sheets/ob-1215.md) | Sherman · Adam Bryniczka | Stravix 3x6 | — |   | \$2,655.50 |
 
 <a name="submitted"></a>
-## 🔵 Submitted, not in SFDC yet · 30 · \$44,522
+## 🔵 Submitted, not in SFDC yet · 20 · \$26,998
 
 Upload an SFDC report in the app and Claude marks what shows up.
 
@@ -57,16 +57,6 @@ Upload an SFDC report in the app and Claude marks what shows up.
 | 12/11 | [C.S.](../case-sheets/cs-1211.md) | Alexian WCC · Lucas | Grafix 3x3 | …289854 | \$1,115.50 |
 | 12/11 | [G.H.](../case-sheets/gh-1211.md) | Alexian WCC · Lucas | Grafix 16mm | …289855 | \$360 |
 | 12/11 | [J.H.](../case-sheets/jh-1211.md) | Good Sam · Luetkehans | Stravix 3x6 ×4, 2x4 ×4 | PO006379780 | \$17,402 |
-| 12/14 | — | St. Joseph Elgin | Grafix 5x5 | 712064063 | \$2,420 |
-| 12/14 | — | St. Joseph Elgin | Grafix 5x5 | 712064063 | \$2,420 |
-| 12/14 | — | St. Joseph Elgin | Grafix 5x5 | 712064063 | \$2,420 |
-| 12/14 | — | St. Joseph Elgin | Grafix 5x5 | 712064063 | \$2,420 |
-| 12/14 | — | St. Joseph Elgin | Grafix 5x5 | 712064063 | \$2,420 |
-| 12/14 | — | St. Joseph Elgin | Grafix 3x4 | 712064063 | \$1,210.50 |
-| 12/14 | — | St. Joseph Elgin | Grafix 3x4 | 712064063 | \$1,210.50 |
-| 12/14 | — | St. Joseph Elgin | Grafix 3x3 | 712064064 | \$1,115.50 |
-| 12/14 | — | St. Joseph Elgin | Grafix 3x3 | 712064064 | \$1,115.50 |
-| 12/14 | — | NW Suburban F&A | OASIS Ultra 3x3.5 · 1 box of 5 | OasisUltra12/15 | \$771.75 |
 
 <a name="look"></a>
 ## 🔴 Needs a look · 11
