@@ -2,9 +2,9 @@
 
 # Patients
 
-**BIOT Chicago West** · 147 patients · updated Wed 12/16, 10:53 AM CT
+**BIOT Chicago West** · 147 patients · updated Wed 12/16, 11:17 AM CT
 
-| [🏠&nbsp;Home](README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;18](tracker/todo.md) | [📋&nbsp;Cases](tracker/cases.md) | [📈&nbsp;Projection](tracker/projection.md) | [📦&nbsp;Stock](tracker/stock.md) | <ins>**👥&nbsp;Patients**</ins> | [🎯&nbsp;Targets](Prospects.md) |
+| [🏠&nbsp;Home](README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;19](tracker/todo.md) | [📋&nbsp;Cases](tracker/cases.md) | [📈&nbsp;Projection](tracker/projection.md) | [📦&nbsp;Stock](tracker/stock.md) | <ins>**👥&nbsp;Patients**</ins> | [🎯&nbsp;Targets](Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 
 
@@ -273,7 +273,7 @@ Click initials to show a name. Apps: 🟢 0–9 · 🟡 10–11 · 🔴 12+ (Ale
 
 | Patient | Graft · next visit | Apps | Notes |
 | :-- | :-- | :-- | :-- |
-| **E.J.**<br>OR | STRAVIX · Dr.&nbsp;Liao<br>**OR&nbsp;Wed&nbsp;12/16 · OR&nbsp;today** |   | Upcoming OR case Wed 12/16 at Hoffman Estates Surgery Center (Dr. Liao, STRAVIX): pilonidal cystectomy with Stravix graft, from the surgery center's 11/24 email to Caroline (AJ cc'd; first sent as 12/7, corrected to 12/16). Added AJ 11/30. Time, patient and size not given. The scheduler asked Caroline if she is available; AJ 11/30: leave it not covered for now. The surgery center is bill only (AJ 11/30). Projected 3x6 upside / 2x4 downside at the center's rates (P12). |
+| **E.J.**<br>OR | STRAVIX&nbsp;2x4 · Dr.&nbsp;Liao<br>**OR&nbsp;Wed&nbsp;12/16 · OR&nbsp;today** |   | DONE 12/16: grafted, Stravix PL 2x4 LYU-261340\_24001, filed on the December tab (case ej-1216), PO to come. Upcoming OR case Wed 12/16 at Hoffman Estates Surgery Center (Dr. Liao, STRAVIX): pilonidal cystectomy with Stravix graft, from the surgery center's 11/24 email to Caroline (AJ cc'd; first sent as 12/7, corrected to 12/16). Added AJ 11/30. Time, patient and size not given. The scheduler asked Caroline if she is available; AJ 11/30: leave it not covered for now. The surgery center is bill only (AJ 11/30). Projected 3x6 upside / 2x4 downside at the center's rates (P12). |
 
 </details>
 

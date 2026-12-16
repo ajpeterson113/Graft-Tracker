@@ -2,24 +2,24 @@
 
 # P12 projection
 
-**BIOT Chicago West** · P12 · day 12 of 23 · updated Wed 12/16, 10:53 AM CT
+**BIOT Chicago West** · P12 · day 12 of 23 · updated Wed 12/16, 11:17 AM CT
 
-| [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;18](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | <ins>**📈&nbsp;Projection**</ins> | [📦&nbsp;Stock](../tracker/stock.md) | [👥&nbsp;Patients](../Patients.md) | [🎯&nbsp;Targets](../Prospects.md) |
+| [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;19](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | <ins>**📈&nbsp;Projection**</ins> | [📦&nbsp;Stock](../tracker/stock.md) | [👥&nbsp;Patients](../Patients.md) | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 
 
 |  | Upside | Downside |
 | :-- | --: | --: |
-| Sold so far (December tab) | \$116,248 | \$116,248 |
+| Sold so far (December tab) | \$117,801 | \$117,801 |
 | \+ Projected Grafix, net of WCC stock | \$16,493 | \$9,249 |
-| \+ Upcoming Stravix | \$7,594 | \$4,801 |
+| \+ Upcoming Stravix | \$5,125 | \$3,248 |
 | \+ Potential new starts | \$3,570 | \$760 |
 | \+ OASIS reorders (estimated) | \$1,104 | \$1,104 |
-| **P12 forecast** | **\$145,009** | **\$132,162** |
+| **P12 forecast** | **\$144,093** | **\$132,162** |
 | P12 target | \$118,694 | \$118,694 |
-| % of target | 122% | 111% |
-| Gap to target | ✅ over by \$26,315 | ✅ over by \$13,468 |
-| **Projected commission** | **\$14,501** | **\$13,216** |
+| % of target | 121% | 111% |
+| Gap to target | ✅ over by \$25,399 | ✅ over by \$13,468 |
+| **Projected commission** | **\$14,409** | **\$13,216** |
 
 
 **VERSAJET in P12: \$550** (1 In SFDC), 5.5% of the \$10,000 VERSAJET year target. It has its own target and is not in the numbers above.
@@ -44,14 +44,14 @@
 | [NW Suburban F&A](#nw-suburban-f-a) | \$1,912 | \$3,040 | \$1,140 | **\$4,952** | **\$3,052** |
 | [Sherman](#sherman) | \$3,507 | \$851 | \$851 | **\$4,358** | **\$4,358** |
 | [Romano Lombard](#romano-lombard) | \$3,420 | \$0 | \$0 | **\$3,420** | **\$3,420** |
-| [Hoffman Surgery Ctr](#hoffman-surgery-ctr) | — | \$2,469 | \$1,553 | **\$2,469** | **\$1,553** |
 | [Elmhurst](#elmhurst) | \$1,767 | \$0 | \$0 | **\$1,767** | **\$1,767** |
+| [Hoffman Surgery Ctr](#hoffman-surgery-ctr) | \$1,553 | \$0 | \$0 | **\$1,553** | **\$1,553** |
 | [Central DuPage](#central-dupage) | \$1,020 | \$0 | \$0 | **\$1,020** | **\$1,020** |
 | [Suburban F&A](#suburban-f-a) | \$190 | \$570 | \$190 | **\$760** | **\$380** |
 | GlenOaks | — | — | — | — | — |
 | Alexian Main OR | — | — | — | — | — |
 | Advocate Podiatry | — | — | — | — | — |
-| **Total** | **\$116,248** | **\$28,761** | **\$15,914** | **\$145,009** | **\$132,162** |
+| **Total** | **\$117,801** | **\$26,292** | **\$14,361** | **\$144,093** | **\$132,162** |
 
 
 ## Account by account
@@ -284,21 +284,23 @@ Sold so far: **\$3,420** · 8 cases
 
 </details>
 
+<a name="elmhurst"></a>
+<details><summary><b>Elmhurst</b> · upside &#36;1,767 · downside &#36;1,767</summary>
+
+Sold so far: **\$1,767** · 1 case
+
+</details>
+
 <a name="hoffman-surgery-ctr"></a>
-<details><summary><b>Hoffman Surgery Ctr</b> · upside &#36;2,469 · downside &#36;1,553</summary>
+<details><summary><b>Hoffman Surgery Ctr</b> · upside &#36;1,553 · downside &#36;1,553</summary>
+
+Sold so far: **\$1,553** · 1 case
 
 **Upcoming Stravix**
 
 | Who | Plan | Upside | Downside | Note |
 | :-- | :-- | --: | --: | :-- |
-| **E.J. · Dr. Liao** | Stravix 3x6 (assumed) · Wed 12/16 · E.J. | \$2,469 | \$1,553 | Upcoming OR case Wed 12/16 at Hoffman Estates Surgery Center (Dr. Liao): pilonidal cystectomy with Stravix graft, from the surgery center's 11/24 email to Caroline (AJ cc'd; first sent as 12/7, corrected to 12/16). |
-
-</details>
-
-<a name="elmhurst"></a>
-<details><summary><b>Elmhurst</b> · upside &#36;1,767 · downside &#36;1,767</summary>
-
-Sold so far: **\$1,767** · 1 case
+| **E.J. · Dr. Liao** | Stravix 3x6 (assumed) · Wed 12/16 · E.J. | — | — |   |
 
 </details>
 
@@ -353,7 +355,7 @@ Sold so far: **\$190** · 1 case
 | :-- | --: | --: | --: |
 | Weekly and biweekly patients | 40 | \$41,078 | \$29,692 |
 | Less Good Sam WCC stock already sold | 9 | -\$24,585 | -\$20,443 |
-| Upcoming Stravix | 9 | \$7,594 | \$4,801 |
+| Upcoming Stravix | 9 | \$5,125 | \$3,248 |
 | Potential new starts | 14 | \$3,570 | \$760 |
 | OASIS reorders (estimated) | 9 | \$1,104 | \$1,104 |
 
