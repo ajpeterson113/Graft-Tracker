@@ -1434,7 +1434,7 @@ def page_todo(tr, pt, counts, sub):
                 return ["Account not set up in SFDC yet · can't submit PO " + T(c.get('po') or '')]
             if 'billing' not in f and c.get('look') == 'wait':   # AJ 12/11
                 return ['Waiting on a PO over 30 days']
-            if 'billing' not in f and c.get('look') == 'romano':   # AJ 12/11: every Romano Lombard case
+            if 'billing' not in f and c.get('look') == 'romano':   # an account in LOOK_ACCTS (none since AJ 12/16)
                 return ['Romano Lombard · no PO yet']
             return ['Billing issue: see notes' if 'billing' in f else (f"PO match: {T(c.get('match'))}" if 'uncertain' in f else
                     ('PO received, no graft matched yet' if 'pono' in f else 'Status unclear, open to check'))]
