@@ -2,13 +2,13 @@
 
 # Patient to-do
 
-**BIOT Chicago West** · 147 patients · updated Wed 12/16, 12:06 PM CT
+**BIOT Chicago West** · 147 patients · updated Wed 12/16, 2:34 PM CT
 
-| [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;19](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | <ins>**👥&nbsp;Patients**</ins> | [🎯&nbsp;Targets](../Prospects.md) |
+| [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;20](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | <ins>**👥&nbsp;Patients**</ins> | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 
 
-| [👥&nbsp;All&nbsp;patients&nbsp;·&nbsp;147](../Patients.md) | [📅&nbsp;This&nbsp;week](../patients/week.md) | <ins>**✅&nbsp;To&nbsp;do&nbsp;·&nbsp;21**</ins> |
+| [👥&nbsp;All&nbsp;patients&nbsp;·&nbsp;147](../Patients.md) | [📅&nbsp;This&nbsp;week](../patients/week.md) | <ins>**✅&nbsp;To&nbsp;do&nbsp;·&nbsp;23**</ins> |
 |:-:|:-:|:-:|
 
 [Grafting 29](../patients/grafting.md) · [Potential New Start 2](../patients/potential-new-start.md) · [Pending 4](../patients/pending.md) · [Potential IVR 0](../patients/potential-ivr.md) · [On hold 16](../patients/on-hold.md) · [OR 49](../patients/or.md) · [Done 40](../patients/done.md) · [Denied 7](../patients/denied.md)
@@ -17,15 +17,17 @@
 
 <a name="verify"></a>
 
-## 🟠 Verify · 5
+## 🟠 Verify · 7
 
 | Patient | Clinic | Graft | Check |
 | :-- | :-- | :-- | :-- |
 | **C.P.** | Alexian WCC · Joshi | GRAFIX 1.5x2 | Not confirmed with the office yet: Mon 12/21 1:45 PM |
 | **D.S.** | Alexian WCC · Joshi | GRAFIX 3x4 | Not confirmed with the office yet: Tue 12/22 9:30 AM |
+| **J.S.** | Alexian WCC · Joshi | GRAFIX 16mm | Not confirmed with the office yet: Wed 12/23 1:45 PM |
 | **C.S.** | Alexian WCC · Lucas | GRAFIX 3x3 | Not confirmed with the office yet: Fri 12/18 12:30 PM |
 | **E.J.** | Alexian WCC · Lucas | GRAFIX 16mm | Not confirmed with the office yet: Fri 12/18 1:40 PM |
 | **G.H.** | Alexian WCC · Lucas | GRAFIX 16mm | Not confirmed with the office yet: Fri 12/18 12:50 PM |
+| **E.N.** | Alexian WCC · Turayhi | OASIS Wound 3x3.5 | Not confirmed with the office yet: Wed 12/23 9:00 AM |
 
 <a name="nofu"></a>
 

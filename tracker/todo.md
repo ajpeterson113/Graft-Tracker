@@ -2,14 +2,23 @@
 
 # To do
 
-**BIOT Chicago West** · P12 · day 12 of 23 · updated Wed 12/16, 12:06 PM CT
+**BIOT Chicago West** · P12 · day 12 of 23 · updated Wed 12/16, 2:34 PM CT
 
-| [🏠&nbsp;Home](../README.md) | <ins>**✅&nbsp;To&nbsp;do&nbsp;·&nbsp;19**</ins> | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | [👥&nbsp;Patients](../Patients.md) | [🎯&nbsp;Targets](../Prospects.md) |
+| [🏠&nbsp;Home](../README.md) | <ins>**✅&nbsp;To&nbsp;do&nbsp;·&nbsp;20**</ins> | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | [👥&nbsp;Patients](../Patients.md) | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 
 
+<a name="ready"></a>
+## 🟢 Submit to SFDC · 1 · \$1,767
+
+Case sheet and PO matched. Submit, then tap **Submitted** in Chi West (or tell Claude).
+
+| Date | Pt | Account | Graft | PO | Amount |
+| :-- | :-- | :-- | :-- | :-- | --: |
+| 11/10 | [T.P.](../case-sheets/tp-1110.md) | Elmhurst · Farhan | Stravix 2x4 | P2386758 | \$1,767 |
+
 <a name="needspo"></a>
-## 🟡 Waiting on a PO · 8 · \$13,986
+## 🟡 Waiting on a PO · 9 · \$14,346
 
 | Date | Pt | Account | Graft | Since the case | Alexian ID | Amount |
 | :-- | :-- | :-- | :-- | :-- | :-- | --: |
@@ -21,6 +30,7 @@
 | 12/15 | [O.B.](../case-sheets/ob-1215.md) | Sherman · Adam Bryniczka | Stravix 3x6 | 🟠 1 day |   | \$2,655.50 |
 | 12/16 | [I.A.](../case-sheets/ia-1216.md) | St. Alexius · Adam Bryniczka | Stravix 3x6 | — |   | \$2,469 |
 | 12/16 | [E.J.](../case-sheets/ej-1216.md) | Hoffman Surgery Ctr · Liao | Stravix 2x4 | — |   | \$1,553.10 |
+| 12/16 | [J.S.](../case-sheets/js-1216.md) | Alexian WCC · Joshi | Grafix 16mm | — | 0003097500 | \$360 |
 
 <a name="submitted"></a>
 ## 🔵 Submitted, not in SFDC yet · 22 · \$28,498
@@ -53,7 +63,7 @@ Upload an SFDC report in the app and Claude marks what shows up.
 | 12/15 | [D.K.](../case-sheets/dk-1215.md) | Alexian WCC · Lucas | Grafix 16mm | …290123 | \$360 |
 
 <a name="look"></a>
-## 🔴 Needs a look · 11
+## 🔴 Needs a look · 10
 
 | Date | Pt | Account | Graft | Why |
 | :-- | :-- | :-- | :-- | :-- |
@@ -62,7 +72,6 @@ Upload an SFDC report in the app and Claude marks what shows up.
 | 10/9 | [R.C.](../case-sheets/rc-1009-3x4.md) | Central DuPage · Luetkehans | Grafix 3x4 | Waiting on a PO over 30 days |
 | 10/14 | [M.W.](../case-sheets/mw-1014.md) | Romano Lombard · Rojas | Grafix 16mm | Romano Lombard · no PO yet |
 | 11/4 | [S.G.](../case-sheets/sg-1104.md) | Romano Lombard · Rojas | Grafix 3x3 | Account not set up in SFDC yet · can't submit PO SG110426 |
-| 11/10 | [T.P.](../case-sheets/tp-1110.md) | Elmhurst · Farhan | Stravix 2x4 | Waiting on a PO over 30 days |
 | 11/11 | [S.G.](../case-sheets/sg-1111.md) | Romano Lombard · Rojas | Grafix 3x3 | Romano Lombard · no PO yet |
 | 11/18 | [S.G.](../case-sheets/sg-1118.md) | Romano Lombard · Rojas | Grafix 2x3 | Romano Lombard · no PO yet |
 | 11/25 | [S.G.](../case-sheets/sg-1125.md) | Romano Lombard · Rojas | Grafix 1.5x2 | Romano Lombard · no PO yet |
@@ -81,16 +90,17 @@ Sale orders already billed. Add the case sheet after the visit so the lot/SN get
 | 12/17 | M.A. | NW Suburban F&A · Goldkind | Grafix 16mm | MA121726 | Coming up Thu 12/17 |
 
 <a name="stock"></a>
-## 📦 Stock · 3
+## 📦 Stock · 4
 
 > [!CAUTION]
 > - **Grafix 3x4: 2 expire 12/18/26** · 1 patient(s) on it · \$5,700 of consignment · [Alexian WCC](stock.md#alexian)
 
 > [!WARNING]
-> - **Grafix 16mm: 2 on hand (target 5–15)** · Order 13 now · runs out week of 12/14 · [Alexian WCC](stock.md#alexian)
+> - **Grafix 16mm: 1 on hand (target 5–15)** · Order 14 now · runs out week of 12/14 · [Alexian WCC](stock.md#alexian)
+> - **OASIS Wound 3x3.5: 0 sheets** · Order 1 box now · runs out week of 12/14 · [Alexian WCC](stock.md#alexian)
 > - **Stravix 2x4: 3 on the shelf (target 4)** · Restock not counted in the forecast · [St. Alexius OR](stock.md#stalexius)
 
 <a name="patients"></a>
-## 👥 Patients · 21
+## 👥 Patients · 23
 
-5 to verify · 13 with no follow-up booked · 3 IVRs to follow up → [Patient to-do](../patients/todo.md)
+7 to verify · 13 with no follow-up booked · 3 IVRs to follow up → [Patient to-do](../patients/todo.md)
