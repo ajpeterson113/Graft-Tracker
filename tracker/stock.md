@@ -2,7 +2,7 @@
 
 # Stock
 
-**BIOT Chicago West** · P12 · day 12 of 23 · updated Wed 12/16, 4:19 PM CT
+**BIOT Chicago West** · P12 · day 12 of 23 · updated Wed 12/16, 4:30 PM CT
 
 | [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;20](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | <ins>**📦&nbsp;Stock**</ins> | [👥&nbsp;Patients](../Patients.md) | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
@@ -25,7 +25,6 @@
 
 > [!WARNING]
 > - **Grafix 16mm: 1 on hand (target 5–15)** · Order 14 now · runs out week of 12/14
-> - **OASIS Wound 3x3.5: 0 sheets** · Order 1 box now · runs out week of 12/14
 
 | Size | On hand | Status | Use and dates |
 | :-- | --: | :-- | :-- |
@@ -35,8 +34,8 @@
 | **3x3**<br>Grafix | **5**<br>target&nbsp;5⁠–⁠10 | 🟢 OK | 1/wk · 5.0 wks left · out week of 1/18 · next exp 11/25/27 |
 | **3x4**<br>Grafix | **5**<br>target&nbsp;5⁠–⁠10 | 🔴 2 expire before use | 1/wk · 5.0 wks left · out week of 1/18 · next exp 12/18/26<br><sub>12/15: LYA-250008\_34013 used on D.S., 5 left; 2 of them (LYA-250008\_34002, LYA-250012\_34013) expire 12/18/26.</sub> |
 | **5x5**<br>Grafix | **9**<br>target&nbsp;5⁠–⁠10 | No patients on it | next exp 11/3/27 |
-| **3x3.5**<br>OASIS&nbsp;Wound | **0** sheets | 🟠 Out: reorder now · order 1 box | 1/wk · 0.0 wks left · box of 10 · out week of 12/14<br><sub>Box price from the 8/31 Alexian Ambulatory order</sub> |
-| **3x7**<br>OASIS&nbsp;Wound | **4** sheets | No patients on it | box of 10<br><sub>12/16: 3 more sheets of the 12/1 box used on D.V. (A10 Wed 12/16), so 4 of its 10 sheets are counted.</sub> |
+| **3x3.5**<br>OASIS&nbsp;Wound | **0** sheets | On order | 1/wk · 10.0 wks left · box of 10 · out week of 2/22 · +10 incoming<br><sub>On order: 10 sheets (1 box) ordered 12/16 on PO 660040000290254; the count was 0 (E.N. needs 1 on Wed 12/23).</sub> |
+| **3x7**<br>OASIS&nbsp;Wound | **4** sheets | On order | box of 10 · +10 incoming<br><sub>On order: 10 sheets (1 box) ordered 12/16 on PO 660040000290254; 4 sheets of the 12/1 box are on the OASIS box list below.</sub> |
 | **3x3.5**<br>OASIS&nbsp;Burn | **2** sheets | No patients on it | box of 5 · next exp 4/3/28 |
 | **3x7**<br>OASIS&nbsp;Burn | **2** sheets | No patients on it | box of 5 · next exp 8/18/27<br><sub>Box price from the 9/17 Alexian Ambulatory order</sub> |
 | **5x7 meshed**<br>OASIS&nbsp;Burn | **1** sheet | No patients on it | box of 5 · next exp 7/11/27 |
@@ -97,7 +96,7 @@
 | OASIS Wound | 3x7 | LB1754906 | 0 of 10 sheets | 9/24/28 |   |
 | OASIS Wound | 3x7 | LB1745837 | 0 of 10 sheets | 8/1/28 |   |
 | OASIS Burn | 3x7 | LB1704636 | 2 of 5 sheets | 8/18/27 |   |
-| OASIS Wound | 3x7 | Shipped 10/29 (consignment) | 0 of 10 sheets |   |   |
+| OASIS Wound | 3x7 | 12/1 box (lot to come) | 4 of 10 sheets |   |   |
 
 </details>
 
@@ -145,7 +144,7 @@
 | **LB1754906** | 8213-1000-37 | OASIS Wound 3x7 | 0 | — |   |
 | **LB1745837** | 8213-1000-37 | OASIS Wound 3x7 | 0 | — |   |
 | **LB1704636** | 8213-3000-18 | OASIS Burn 3x7 | 2 | 245 |   |
-| **Shipped 10/29 (consignment)** | 8213-1000-37 | OASIS Wound 3x7 | 0 | — |   |
+| **12/1 box (lot to come)** | 8213-1000-37 | OASIS Wound 3x7 | 4 | — |   |
 
 </details>
 
