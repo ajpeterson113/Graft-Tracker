@@ -227,12 +227,15 @@ def case_status(c):
     return 'check'
 
 
-# Needs a look (AJ 12/11): "Put cases that I've been waiting on a PO for over 30 days into the needs a look category.
-# Also put all of Romano Lombard cases into needs a look." Only the pipeline box changes: the row, its price and the
-# tab total (Booked) stay as they are. Submitted / In SFDC rows are never moved (that would change the gauge and
-# the commission; no Romano row is submitted while the account is not set up).
+# Needs a look (AJ 12/11): "Put cases that I've been waiting on a PO for over 30 days into the needs a look category."
+# Only the pipeline box changes: the row, its price and the tab total (Booked) stay as they are. Submitted / In SFDC
+# rows are never moved (that would change the gauge and the commission).
+# Romano Lombard (AJ 12/16: "For Romano, move all grafts to waiting for PO"): his 12/11 "put all of Romano Lombard
+# cases into needs a look" is taken back. A Romano case with no PO sits in Waiting on a PO however long it has waited
+# (WAIT_ACCTS: the 30 days do not apply there). LOOK_ACCTS is empty now; an account goes back in it only on his say-so.
 LOOK_DAYS = 30
-LOOK_ACCTS = ('Romano Orthopaedics - Lombard',)
+LOOK_ACCTS = ()
+WAIT_ACCTS = ('Romano Orthopaedics - Lombard',)
 LOOK_WHY = {'romano': 'Romano Lombard', 'wait': 'Waiting on a PO over 30 days', 'billing': 'Billed incorrectly'}
 # Billed incorrectly (AJ 12/14): a row whose PO Match says "Billed incorrectly" sits in Needs a look whatever its
 # Submitted column says, an In SFDC row included (AJ: "bring the one already submitted ... and put in needs a look").
@@ -248,7 +251,7 @@ def look_rule(c, today):
         return ''
     if c.get('acct') in LOOK_ACCTS:
         return 'romano'
-    if c.get('status') == 'needspo' and c.get('date'):
+    if c.get('status') == 'needspo' and c.get('date') and c.get('acct') not in WAIT_ACCTS:
         try:
             if (dt.date.fromisoformat(today) - dt.date.fromisoformat(str(c['date'])[:10])).days > LOOK_DAYS:
                 return 'wait'
@@ -1064,7 +1067,7 @@ def cmd_build(xlsx, cs_dir, out, opts):
     wb_v, wb_f, months = load_tracker(xlsx, cs_dir if have_repo else '', year)
     check_calculated(wb_v, wb_f, months, xlsx)
     months = [m for m in months if m['cases'] or m['hdr']['sales']]
-    for m in months:   # Needs a look (AJ 12/11): waiting on a PO over 30 days, and every Romano Lombard case
+    for m in months:   # Needs a look (AJ 12/11): waiting on a PO over 30 days (not at Romano Lombard, AJ 12/16)
         for c in m['cases']:
             why = look_rule(c, today)
             if why:

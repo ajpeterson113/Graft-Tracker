@@ -50,8 +50,9 @@ def checks(core, cases, forecast):
     same('Booked against the five pipeline boxes', S.get('total'), boxes)
     same('In SFDC on the tab against the In SFDC cases', S.get('inSfdc'), tot(by.get('insfdc', [])))
     same('Not yet in SFDC (pending) against Booked less In SFDC', S.get('pending'), n(S.get('total')) - n(S.get('inSfdc')))
-    # a case with money still outstanding is in Waiting on a PO, or in Needs a look when it has waited over 30 days or
-    # is a Romano Lombard case (AJ 12/11); either way the tab's outstanding total is those cases, nothing more or less
+    # a case with money still outstanding is in Waiting on a PO, or in Needs a look when it has waited over 30 days
+    # (AJ 12/11; Romano Lombard cases stay in Waiting on a PO, AJ 12/16); either way the tab's outstanding total is
+    # those cases, nothing more or less
     out = [c for c in rows if c.get('status') == 'needspo' or (c.get('status') == 'check' and c.get('look') and n(c.get('outstanding')) > 0)]
     same('Waiting on a PO (outstanding) against the cases with no PO yet', S.get('outstanding'), tot(out))
     for c in rows:
