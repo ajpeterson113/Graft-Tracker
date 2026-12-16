@@ -2,23 +2,24 @@
 
 # To do
 
-**BIOT Chicago West** · P12 · day 12 of 23 · updated Wed 12/16, 3:12 PM CT
+**BIOT Chicago West** · P12 · day 12 of 23 · updated Wed 12/16, 4:19 PM CT
 
 | [🏠&nbsp;Home](../README.md) | <ins>**✅&nbsp;To&nbsp;do&nbsp;·&nbsp;20**</ins> | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | [👥&nbsp;Patients](../Patients.md) | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 
 
 <a name="ready"></a>
-## 🟢 Submit to SFDC · 1 · \$1,767
+## 🟢 Submit to SFDC · 2 · \$2,127
 
 Case sheet and PO matched. Submit, then tap **Submitted** in Chi West (or tell Claude).
 
 | Date | Pt | Account | Graft | PO | Amount |
 | :-- | :-- | :-- | :-- | :-- | --: |
 | 11/10 | [T.P.](../case-sheets/tp-1110.md) | Elmhurst · Farhan | Stravix 2x4 | P2386758 | \$1,767 |
+| 12/16 | [J.S.](../case-sheets/js-1216.md) | Alexian WCC · Joshi | Grafix 16mm | 660040000290255 | \$360 |
 
 <a name="needspo"></a>
-## 🟡 Waiting on a PO · 15 · \$16,721
+## 🟡 Waiting on a PO · 14 · \$16,361
 
 | Date | Pt | Account | Graft | Since the case | Alexian ID | Amount |
 | :-- | :-- | :-- | :-- | :-- | :-- | --: |
@@ -36,7 +37,6 @@ Case sheet and PO matched. Submit, then tap **Submitted** in Chi West (or tell C
 | 12/15 | [O.B.](../case-sheets/ob-1215.md) | Sherman · Adam Bryniczka | Stravix 3x6 | 🟠 1 day |   | \$2,655.50 |
 | 12/16 | [I.A.](../case-sheets/ia-1216.md) | St. Alexius · Adam Bryniczka | Stravix 3x6 | — |   | \$2,469 |
 | 12/16 | [E.J.](../case-sheets/ej-1216.md) | Hoffman Surgery Ctr · Liao | Stravix 2x4 | — |   | \$1,553.10 |
-| 12/16 | [J.S.](../case-sheets/js-1216.md) | Alexian WCC · Joshi | Grafix 16mm | — | 0003097500 | \$360 |
 
 <a name="submitted"></a>
 ## 🔵 Submitted, not in SFDC yet · 22 · \$28,498
