@@ -2,7 +2,7 @@
 
 # P12 projection
 
-**BIOT Chicago West** · P12 · day 12 of 23 · updated Wed 12/16, 4:30 PM CT
+**BIOT Chicago West** · P12 · day 12 of 23 · updated Wed 12/16, 5:54 PM CT
 
 | [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;20](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | <ins>**📈&nbsp;Projection**</ins> | [📦&nbsp;Stock](../tracker/stock.md) | [👥&nbsp;Patients](../Patients.md) | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
@@ -127,7 +127,7 @@ Sold so far: **\$24,993** · 40 cases
 | **C.P. · Dr. Joshi** | 1.5x2 · Weekly · 3 visits | \$1,800 | \$1,080 | Not grafted Mon 12/7 (AJ, Chi West), so weekly Mondays from 12/14 (not confirmed with the office yet). |
 | **O.O. · Dr. Vedantham** | Done: A8 Tue 12/8 12:50 PM (16mm LYA-260373\_16013, December row 71, waiting on the PO) is in December sales; marked Done by AJ in Chi West 12/8, nothing more projected \|… | — | — |   |
 | **D.S. · Dr. Joshi** | 12/15: A8 Tue 12/15 3x4 (AJ's Chi West tap; December row 97, waiting on the PO), so it is in current sales. | — | — |   |
-| **D.K. · Dr. Lucas** | DONE (AJ 12/15, Chi West): grafted Tue 12/15 (A8, 16mm LYA-260411\_16016; December row 98, waiting on the PO), so it is in current sales; AJ set the status to Done with t… | — | — |   |
+| **D.K. · Dr. Lucas** | BACK ON THE SCHEDULE (AJ 12/16: not sure yet, keep for now): next Tue 12/22 11:30 AM, not confirmed. | — | — |   |
 | **G.H. · Dr. Lucas** | 16mm · Weekly · 2 visits · from 12/18 | \$720 | \$360 | A6 Fri 12/11 12:50 PM 16mm LYA-260380\_16002 filed 12/11 from AJ's case sheet with his Grafted tap (December row 80, waiting on the PO), so 6 applications done; next Fri 12/18 12:50 PM (assumed weekly). |
 | **C.B. · Dr. Goldkind** | DONE (AJ 12/7, Chi West): healed, not grafted Mon 12/7; total applications 4, so nothing projected (units/visit set to 0). | — | — |   |
 | **E.J. · Dr. Lucas** | 16mm · Weekly · 2 visits · from 12/18 | \$720 | \$720 | A3 Fri 12/11 1:40 PM 16mm LYA-260411\_16015 filed 12/11 from AJ's case sheet (December row 78, waiting on the PO), so 3 applications done; next Fri 12/18 1:40 PM (not confirmed with the office). |

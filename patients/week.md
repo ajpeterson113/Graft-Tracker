@@ -2,16 +2,16 @@
 
 # This week
 
-**BIOT Chicago West** · 147 patients · updated Wed 12/16, 4:30 PM CT
+**BIOT Chicago West** · 147 patients · updated Wed 12/16, 5:54 PM CT
 
 | [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;20](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | <ins>**👥&nbsp;Patients**</ins> | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 
 
-| [👥&nbsp;All&nbsp;patients&nbsp;·&nbsp;147](../Patients.md) | <ins>**📅&nbsp;This&nbsp;week**</ins> | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;24](../patients/todo.md) |
+| [👥&nbsp;All&nbsp;patients&nbsp;·&nbsp;147](../Patients.md) | <ins>**📅&nbsp;This&nbsp;week**</ins> | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;25](../patients/todo.md) |
 |:-:|:-:|:-:|
 
-[Grafting 29](../patients/grafting.md) · [Potential New Start 2](../patients/potential-new-start.md) · [Pending 4](../patients/pending.md) · [Potential IVR 0](../patients/potential-ivr.md) · [On hold 16](../patients/on-hold.md) · [OR 49](../patients/or.md) · [Done 40](../patients/done.md) · [Denied 7](../patients/denied.md)
+[Grafting 30](../patients/grafting.md) · [Potential New Start 2](../patients/potential-new-start.md) · [Pending 4](../patients/pending.md) · [Potential IVR 0](../patients/potential-ivr.md) · [On hold 16](../patients/on-hold.md) · [OR 49](../patients/or.md) · [Done 39](../patients/done.md) · [Denied 7](../patients/denied.md)
 
 <a href="https://github.com/ajpeterson113/Graft-Tracker/new/main/inbox/new-patients?filename=new-patient.md&value=Initials%3A%0AName%3A%0AAccount%3A%0ASurgeon%3A%0AStatus%3A+Pending%0AProduct%3A%0ASuggested+size%3A%0ANext+appointment+%28date+and+time%29%3A%0ANotes%3A%0A"><img src="../view/btn_new.png" width="139" alt="+ New patient"></a> <a href="https://github.com/ajpeterson113/Graft-Tracker/upload/main/inbox/associate-notes"><img src="../view/btn_notes.png" width="92" alt="+ Notes"></a>
 
@@ -49,7 +49,7 @@
 | **9:30&nbsp;AM** | **D.S.** | **A8** · GRAFIX 3x4 | Alexian&nbsp;WCC<br>Dr.&nbsp;Joshi | ✅ Grafted A8 · Grafted tap in Chi West 12/15. GRAFIX 3x4 LYA-250008\_34013 (AJ's case sheet photo with the tap; the sheet's date reads 12/17). Bill-only PO to come |
 | **9:40&nbsp;AM** | **J.L.** | **Done** · GRAFIX 16mm | Alexian&nbsp;WCC<br>Dr.&nbsp;Lucas | ➖&nbsp;Not&nbsp;grafted&nbsp;·&nbsp;Healed |
 | **10:00&nbsp;AM** | **M.S.** | **A2** · GRAFIX 16mm | NW&nbsp;Suburban&nbsp;F&A · HE<br>Dr.&nbsp;Goldkind | ✅ Grafted A2 · Grafted tap in Chi West 12/15. Sale order MS121526 (already filed). Lot/SN to come with the case sheet or sticker |
-| **11:30&nbsp;AM** | **D.K.** | **A8 · Done** · GRAFIX 16mm | Alexian&nbsp;WCC<br>Dr.&nbsp;Lucas | ✅ Grafted A8 · Grafted tap in Chi West 12/15. GRAFIX 16mm LYA-260411\_16016 (AJ's case sheet photo with the tap). Bill-only PO to come |
+| **11:30&nbsp;AM** | **D.K.** | **A8** · GRAFIX 16mm | Alexian&nbsp;WCC<br>Dr.&nbsp;Lucas | ✅ Grafted A8 · Grafted tap in Chi West 12/15. GRAFIX 16mm LYA-260411\_16016 (AJ's case sheet photo with the tap). Bill-only PO to come |
 | — | **C.L.** | **A3** · GRAFIX 16mm | Sherman<br>Dr.&nbsp;Perez | ✅ Grafted A3 · Not sure how patient is doing, make note to follow up. (AJ's Grafted tap in Chi West 12/15; 16mm from PO006346146, sale order, December row 72.) |
 
 
@@ -136,7 +136,7 @@
 **Covering this week:** Caroline 3 · Pete 4
 
 
-<details><summary><b>Next week</b> · 14 visits booked so far</summary>
+<details><summary><b>Next week</b> · 15 visits booked so far</summary>
 
 <a name="next-mon"></a>
 ### Monday, Dec 21
@@ -155,13 +155,14 @@
 <a name="next-tue"></a>
 ### Tuesday, Dec 22
 
-4 visits · **Grafts:** GRAFIX 16mm ×2 · GRAFIX 3x3 · GRAFIX 3x4
+5 visits · **Grafts:** GRAFIX 16mm ×3 · GRAFIX 3x3 · GRAFIX 3x4
 
 | Time | Patient | Visit | Clinic | Status |
 | :-- | :-- | :-- | :-- | :-- |
 | **9:15&nbsp;AM** | **P.H.** | **A11** · GRAFIX 3x3 | St.&nbsp;Joseph&nbsp;Elgin · Elgin<br>Veronica&nbsp;Pappas |   |
 | **9:30&nbsp;AM** | **D.S.** | **A9** · GRAFIX 3x4 | Alexian&nbsp;WCC<br>Dr.&nbsp;Joshi · MA&nbsp;Mallory | 🟠 Verify: Not confirmed with the office yet: Tue 12/22 9:30 AM |
 | **10:00&nbsp;AM** | **M.S.** | **A3** · GRAFIX 16mm | NW&nbsp;Suburban&nbsp;F&A · HE<br>Dr.&nbsp;Goldkind |   |
+| **11:30&nbsp;AM** | **D.K.** | **A9** · GRAFIX 16mm | Alexian&nbsp;WCC<br>Dr.&nbsp;Lucas · MA&nbsp;Maria | 🟠 Verify: Not confirmed with the office yet: Tue 12/22 11:30 AM |
 | — | **C.L.** | **A4** · GRAFIX 16mm | Sherman · Wound&nbsp;Care&nbsp;Center<br>Dr.&nbsp;Perez | 🔴&nbsp;No&nbsp;time |
 
 <a name="next-wed"></a>
