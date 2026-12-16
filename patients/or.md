@@ -2,13 +2,13 @@
 
 # OR
 
-**BIOT Chicago West** · 147 patients · updated Wed 12/16, 6:52 AM CT
+**BIOT Chicago West** · 147 patients · updated Wed 12/16, 10:53 AM CT
 
-| [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;17](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | <ins>**👥&nbsp;Patients**</ins> | [🎯&nbsp;Targets](../Prospects.md) |
+| [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;18](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | <ins>**👥&nbsp;Patients**</ins> | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 
 
-| [👥&nbsp;All&nbsp;patients&nbsp;·&nbsp;147](../Patients.md) | [📅&nbsp;This&nbsp;week](../patients/week.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;20](../patients/todo.md) |
+| [👥&nbsp;All&nbsp;patients&nbsp;·&nbsp;147](../Patients.md) | [📅&nbsp;This&nbsp;week](../patients/week.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;21](../patients/todo.md) |
 |:-:|:-:|:-:|
 
 [Grafting 29](../patients/grafting.md) · [Potential New Start 2](../patients/potential-new-start.md) · [Pending 4](../patients/pending.md) · [Potential IVR 0](../patients/potential-ivr.md) · [On hold 16](../patients/on-hold.md) · **OR 49** · [Done 40](../patients/done.md) · [Denied 7](../patients/denied.md)
@@ -89,7 +89,7 @@
 
 | Patient | Graft · next visit | Apps | Notes |
 | :-- | :-- | :-- | :-- |
-| **I.A.** | STRAVIX · Dr.&nbsp;Adam&nbsp;Bryniczka<br>**OR&nbsp;Wed&nbsp;12/16 · OR&nbsp;today** |   | Upcoming OR case Wed 12/16 8:00 AM at St. Alexius, Hoffman Estates (Dr. Adam Bryniczka, STRAVIX PL): left Achilles tendon repair, excision of retrocalcaneal exostosis, fascial defect repair. Equipment request email from Barb at Northwest Podiatry Center-Streamwood (630-830-2155), sent by AJ 12/1; she asked for an email confirmation. Size not given. Bill & replace from the OR shelf. Projected 3x6 upside / 2x4 downside (P12). |
+| **I.A.** | STRAVIX&nbsp;3x6 · Dr.&nbsp;Adam&nbsp;Bryniczka<br>**OR&nbsp;Wed&nbsp;12/16 · OR&nbsp;today** |   | DONE 12/16: grafted, Stravix PL 3x6 LYU-260755\_36002, filed on the December tab (case ia-1216), PO to come. Upcoming OR case Wed 12/16 8:00 AM at St. Alexius, Hoffman Estates (Dr. Adam Bryniczka, STRAVIX PL): left Achilles tendon repair, excision of retrocalcaneal exostosis, fascial defect repair. Equipment request email from Barb at Northwest Podiatry Center-Streamwood (630-830-2155), sent by AJ 12/1; she asked for an email confirmation. Size not given. Bill & replace from the OR shelf. Projected 3x6 upside / 2x4 downside (P12). |
 | **G.D.** | STRAVIX&nbsp;3x6 · Dr.&nbsp;Adam&nbsp;Bryniczka<br>**OR&nbsp;Wed&nbsp;11/18 · 4&nbsp;wks&nbsp;post-op** |   | Upcoming OR case Wed 11/18 10:30-11:30 AM at Saint Alexius Medical Center (Dr. Adam Bryniczka, STRAVIX), confirmed on AJ's Outlook 11/5. Bill & replace from the OR shelf; patient and size not given. Projected 3x6 upside / 2x4 downside. |
 | **T.A.** | STRAVIX&nbsp;3x6 · Dr.&nbsp;Greg&nbsp;Bryniczka<br>**OR&nbsp;Wed&nbsp;11/18 · 4&nbsp;wks&nbsp;post-op** |   | Upcoming OR case Wed 11/18 8:00 AM at Ascension Saint Alexius (Dr. Greg Bryniczka), from AJ's Outlook calendar 11/2. STRAVIX assumed (bill & replace from the OR shelf); patient and size not given. Projected 3x6 upside / 2x4 downside. |
 | **T.B.** | STRAVIX&nbsp;3x6 · Dr.&nbsp;Singh<br>**OR&nbsp;Fri&nbsp;11/6 · 5&nbsp;wks&nbsp;5&nbsp;d&nbsp;post-op** |   | OR case Fri 11/6 at St. Alexius (left side), bill & replace (AJ 11/12): 3 x STRAVIX 3x6 LYU-251434\_36001, \_36002, \_36004 (exp 7/7/27) from the St. Alexius OR shelf; 3 replacements ship to the shelf on the PO. PO to come. |

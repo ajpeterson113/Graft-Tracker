@@ -2,24 +2,24 @@
 
 # P12 projection
 
-**BIOT Chicago West** · P12 · day 12 of 23 · updated Wed 12/16, 6:52 AM CT
+**BIOT Chicago West** · P12 · day 12 of 23 · updated Wed 12/16, 10:53 AM CT
 
-| [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;17](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | <ins>**📈&nbsp;Projection**</ins> | [📦&nbsp;Stock](../tracker/stock.md) | [👥&nbsp;Patients](../Patients.md) | [🎯&nbsp;Targets](../Prospects.md) |
+| [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;18](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | <ins>**📈&nbsp;Projection**</ins> | [📦&nbsp;Stock](../tracker/stock.md) | [👥&nbsp;Patients](../Patients.md) | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 
 
 |  | Upside | Downside |
 | :-- | --: | --: |
-| Sold so far (December tab) | \$113,779 | \$113,779 |
+| Sold so far (December tab) | \$116,248 | \$116,248 |
 | \+ Projected Grafix, net of WCC stock | \$16,493 | \$9,249 |
-| \+ Upcoming Stravix | \$10,063 | \$6,354 |
+| \+ Upcoming Stravix | \$7,594 | \$4,801 |
 | \+ Potential new starts | \$3,570 | \$760 |
-| \+ OASIS reorders (estimated) | \$5,348 | \$1,104 |
-| **P12 forecast** | **\$149,252** | **\$131,246** |
+| \+ OASIS reorders (estimated) | \$1,104 | \$1,104 |
+| **P12 forecast** | **\$145,009** | **\$132,162** |
 | P12 target | \$118,694 | \$118,694 |
-| % of target | 126% | 111% |
-| Gap to target | ✅ over by \$30,558 | ✅ over by \$12,552 |
-| **Projected commission** | **\$14,925** | **\$13,125** |
+| % of target | 122% | 111% |
+| Gap to target | ✅ over by \$26,315 | ✅ over by \$13,468 |
+| **Projected commission** | **\$14,501** | **\$13,216** |
 
 
 **VERSAJET in P12: \$550** (1 In SFDC), 5.5% of the \$10,000 VERSAJET year target. It has its own target and is not in the numbers above.
@@ -36,11 +36,11 @@
 
 | Account | Sold | To come (up) | To come (down) | Upside | Downside |
 | :-- | --: | --: | --: | --: | --: |
-| [Good Sam](#good-sam) | \$34,580 | \$14,150 | \$2,972 | **\$48,731** | **\$37,552** |
+| [Good Sam](#good-sam) | \$34,580 | \$9,907 | \$2,972 | **\$44,487** | **\$37,552** |
 | [Alexian WCC](#alexian-wcc) | \$21,323 | \$9,455 | \$7,655 | **\$30,778** | **\$28,978** |
 | [St. Joseph Elgin](#st-joseph-elgin) | \$29,694 | \$0 | \$0 | **\$29,694** | **\$29,694** |
 | [Alexian Ambulatory](#x) | \$9,876 | \$2,469 | \$1,553 | **\$12,345** | **\$11,429** |
-| [St. Alexius](#st-alexius) | \$6,491 | \$2,469 | \$1,553 | **\$8,960** | **\$8,044** |
+| [St. Alexius](#st-alexius) | \$8,960 | \$0 | \$0 | **\$8,960** | **\$8,960** |
 | [NW Suburban F&A](#nw-suburban-f-a) | \$1,912 | \$3,040 | \$1,140 | **\$4,952** | **\$3,052** |
 | [Sherman](#sherman) | \$3,507 | \$851 | \$851 | **\$4,358** | **\$4,358** |
 | [Romano Lombard](#romano-lombard) | \$3,420 | \$0 | \$0 | **\$3,420** | **\$3,420** |
@@ -51,13 +51,13 @@
 | GlenOaks | — | — | — | — | — |
 | Alexian Main OR | — | — | — | — | — |
 | Advocate Podiatry | — | — | — | — | — |
-| **Total** | **\$113,779** | **\$35,473** | **\$17,467** | **\$149,252** | **\$131,246** |
+| **Total** | **\$116,248** | **\$28,761** | **\$15,914** | **\$145,009** | **\$132,162** |
 
 
 ## Account by account
 
 <a name="good-sam"></a>
-<details><summary><b>Good Sam</b> · upside &#36;48,731 · downside &#36;37,552</summary>
+<details><summary><b>Good Sam</b> · upside &#36;44,487 · downside &#36;37,552</summary>
 
 Sold so far: **\$34,580** · 7 cases
 
@@ -104,7 +104,7 @@ Sold so far: **\$34,580** · 7 cases
 | Who | Plan | Upside | Downside | Note |
 | :-- | :-- | --: | --: | :-- |
 | **Dr. Patni** | OASIS Wound 3x3.5 · 0 up / 0 down boxes · L.J. (I.S. healed 10/13) | — | — |   |
-| **Dr. Bach** | OASIS Ultra 7x10 meshed · 1 up / 0 down box · L.J. | \$4,244 | \$0 | Delivered 12/5 (assumed, AJ 12/4: on the shelf the day after the order), count 1 -&gt; 6: 5 ordered 12/4 on PO006331623 (one box of 5; AJ 12/4: 5 sheets (he first said 6, then corrected it); December sales row 67, \$4,243.7… |
+| **Dr. Bach** | OASIS Ultra 7x10 meshed · 0 up / 0 down boxes · L.J. | — | — |   |
 
 </details>
 
@@ -212,16 +212,16 @@ Sold so far: **\$9,876** · 4 cases
 </details>
 
 <a name="st-alexius"></a>
-<details><summary><b>St. Alexius</b> · upside &#36;8,960 · downside &#36;8,044</summary>
+<details><summary><b>St. Alexius</b> · upside &#36;8,960 · downside &#36;8,960</summary>
 
-Sold so far: **\$6,491** · 3 cases
+Sold so far: **\$8,960** · 4 cases
 
 **Upcoming Stravix**
 
 | Who | Plan | Upside | Downside | Note |
 | :-- | :-- | --: | --: | :-- |
 | **Restock · OR stock** | Stravix 2x4 | — | — |   |
-| **I.A. · Dr. Adam Bryniczka** | Stravix 3x6 (assumed) · Wed 12/16 · I.A. | \$2,469 | \$1,553 | Upcoming OR case Wed 12/16 8:00 AM at St. Alexius, Hoffman Estates (Dr. Adam Bryniczka), I.A.: left Achilles tendon repair, excision of retrocalcaneal exostosis, fascial defect repair; the office asked for Stravix PL (e… |
+| **I.A. · Dr. Adam Bryniczka** | Stravix 3x6 (assumed) · Wed 12/16 · I.A. | — | — |   |
 
 </details>
 
@@ -353,9 +353,9 @@ Sold so far: **\$190** · 1 case
 | :-- | --: | --: | --: |
 | Weekly and biweekly patients | 40 | \$41,078 | \$29,692 |
 | Less Good Sam WCC stock already sold | 9 | -\$24,585 | -\$20,443 |
-| Upcoming Stravix | 9 | \$10,063 | \$6,354 |
+| Upcoming Stravix | 9 | \$7,594 | \$4,801 |
 | Potential new starts | 14 | \$3,570 | \$760 |
-| OASIS reorders (estimated) | 9 | \$5,348 | \$1,104 |
+| OASIS reorders (estimated) | 9 | \$1,104 | \$1,104 |
 
 
 <details><summary><b>OASIS patients</b> · 20 · reorders come from the OASIS lines above</summary>

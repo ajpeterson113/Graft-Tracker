@@ -2,9 +2,9 @@
 
 # Stock
 
-**BIOT Chicago West** · P12 · day 12 of 23 · updated Wed 12/16, 6:52 AM CT
+**BIOT Chicago West** · P12 · day 12 of 23 · updated Wed 12/16, 10:53 AM CT
 
-| [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;17](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | <ins>**📦&nbsp;Stock**</ins> | [👥&nbsp;Patients](../Patients.md) | [🎯&nbsp;Targets](../Prospects.md) |
+| [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;18](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | <ins>**📦&nbsp;Stock**</ins> | [👥&nbsp;Patients](../Patients.md) | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 
 
@@ -255,7 +255,7 @@ OASIS is counted in sheets and bought by the box, so update Sheets left when you
 | **2x3**<br>Grafix | **2** | — | 0 projected use through 12/31 · PO006130658 (10/29) + PO006371306 (12/11)<br><sub>Delivered 12/12 (assumed, AJ 12/4: on the shelf the day after the order), count 1 -&gt; 2: 1 invoiced 12/11 on PO006371306 (AJ's SFDC dashboard photos 12/14; in D…</sub> |
 | **1.5x2**<br>Grafix | **0** | — | 5 projected use through 12/31 · PO006130658 (10/29) + PO006180799 (11/6) + PO006220787 (11/16) + PO006300784 (12/1) + PO006331623 (12/4)<br><sub>12/10 (corrected 12/15): L.D. used the 1.5x2 on Thu 12/10 (A31, Chi West tap) that had not come off this count, 1 -&gt; 0, so no shelf stock left to cover the 1.5…</sub> |
 | **3x3.5**<br>OASIS&nbsp;Wound | **0** sheets | — | box of 10<br><sub>AJ 12/3: the 1 OASIS Wound 3x3.5 is off the Good Sam WCC stock count (not on the shelf in his 10:38 AM photos; AJ said to remove it).</sub> |
-| **7x10 meshed**<br>OASIS&nbsp;Ultra | **6** sheets | Order 1 box (upside) | 2/wk · box of 5<br><sub>Delivered 12/5 (assumed, AJ 12/4: on the shelf the day after the order), count 1 -&gt; 6: 5 ordered 12/4 on PO006331623 (one box of 5; AJ 12/4: 5 sheets (he first…</sub> |
+| **7x10 meshed**<br>OASIS&nbsp;Ultra | **6** sheets | — | 2/wk · box of 5<br><sub>L.J. no-show Wed 12/9 and again Wed 12/16 (AJ's taps), so none of the 6 sheets were used: 6 on hand against 2 a visit on Wed 12/23 and 12/30 (4 sheets), 2 left…</sub> |
 
 <details><summary><b>About this shelf</b></summary>
 
@@ -286,7 +286,7 @@ Clinic shelf. Bought on St. Joseph Elgin sale orders; an order counts on the she
 
 ## St. Alexius OR
 
-**Bill & replace** · counted 11/12/26 · 24 grafts
+**Bill & replace** · counted 11/12/26 · 23 grafts
 
 > [!WARNING]
 > - **Stravix 2x4: 3 on the shelf (target 4)** · Restock not counted in the forecast
@@ -294,10 +294,10 @@ Clinic shelf. Bought on St. Joseph Elgin sale orders; an order counts on the she
 | Size | On hand | Status | Use and dates |
 | :-- | --: | :-- | :-- |
 | **5x5**<br>Grafix | **12**<br>target&nbsp;8 | — | next exp 6/18/27<br><sub>12 on the shelf (photo 11/12): 8 bill & replace (LYA-260412\_55005-55012, exp 5/20/28, the M.P. 10/29 replacements on PO 660080000213959) + 4 pulls, still count…</sub> |
-| **3x6**<br>Stravix | **9**<br>target&nbsp;8 | — | next exp 6/16/27<br><sub>9 on the shelf (AJ 12/4: an order is on the shelf the day after it is placed): the 4 from the 11/12 photo less the 11/18 cases (2 bill & replace LYU-260766\_360…</sub> |
+| **3x6**<br>Stravix | **8**<br>target&nbsp;8 | — | next exp 6/16/27<br><sub>8 on the shelf: LYU-260755\_36002 used 12/16 (I.A., Dr. Adam Bryniczka; bill & replace, PO to come; its replacement is not ordered yet, so not counted).</sub> |
 | **2x4**<br>Stravix | 🟠 **3**<br>target&nbsp;4 | — | next exp 3/16/28<br><sub>3 on the shelf (photo 11/12): LYU-260718\_24001, LYU-260719\_24002 (exp 3/16/28) + LYU-260924\_24005 (exp 4/10/28, the M.P. 10/29 replacement on PO 66008000021395…</sub> |
 
-<details><summary><b>Units on the shelf</b> · 24</summary>
+<details><summary><b>Units on the shelf</b> · 23</summary>
 
 | Product | Size | Lot / SN | Expiry | Est. use | Status | Flag |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
@@ -324,11 +324,10 @@ Clinic shelf. Bought on St. Joseph Elgin sale orders; an order counts on the she
 | Stravix | 3x6 | LYU-251323\_36002 | 6/16/27 |   | On shelf |   |
 | Stravix | 3x6 | LYU-251434\_36003 | 7/7/27 |   | On shelf |   |
 | Stravix | 3x6 | LYU-260766\_36002 | 3/16/28 |   | On shelf |   |
-| Stravix | 3x6 | LYU-260755\_36002 | 3/16/28 |   | On shelf |   |
 
 </details>
 
-<details><summary><b>Used since the count</b> · 17</summary>
+<details><summary><b>Used since the count</b> · 18</summary>
 
 | Lot / SN | Graft | Status |
 | :-- | :-- | :-- |
@@ -346,6 +345,7 @@ Clinic shelf. Bought on St. Joseph Elgin sale orders; an order counts on the she
 | LYA-260018\_55010 | Grafix 5x5 | Used 10/29 (M.P., Dr. Singh) · bill & replace, replacement due |
 | LYA-260018\_55011 | Grafix 5x5 | Used 10/29 (M.P., Dr. Singh) · bill & replace, replacement due |
 | LYU-251818\_24004 | Stravix 2x4 | Used 10/29 (M.P., Dr. Singh) · bill & replace, replacement due |
+| LYU-260755\_36002 | Stravix 3x6 | Used 12/16 (I.A., Dr. Adam Bryniczka) · bill & replace, PO to come, replacement due |
 | LYU-260755\_36004 | Stravix 3x6 | Used 11/18 (G.D., Dr. Adam Bryniczka) · bill & replace PO 660080000215969 (11/30), replacement due |
 | LYU-260668\_36006 | Stravix 3x6 | Used 11/18 (T.A., Dr. Greg Bryniczka) · bill & replace PO 660080000215969 (11/30), replacement due |
 | LYA-260346\_55010 | Grafix 5x5 | Used 10/29 (M.P., Dr. Singh) · bill & replace, replacement due · not on the 10/22 count (stocked since) |
