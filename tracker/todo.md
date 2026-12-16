@@ -2,7 +2,7 @@
 
 # To do
 
-**BIOT Chicago West** · P12 · day 11 of 23 · updated Tue 12/15, 7:34 PM CT
+**BIOT Chicago West** · P12 · day 12 of 23 · updated Wed 12/16, 6:52 AM CT
 
 | [🏠&nbsp;Home](../README.md) | <ins>**✅&nbsp;To&nbsp;do&nbsp;·&nbsp;17**</ins> | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | [👥&nbsp;Patients](../Patients.md) | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
@@ -13,12 +13,12 @@
 
 | Date | Pt | Account | Graft | Since the case | Alexian ID | Amount |
 | :-- | :-- | :-- | :-- | :-- | :-- | --: |
-| 11/20 | [J.R.](../case-sheets/jr-1120.md) | St. Joseph Elgin · Bryniczka | Stravix 2x4 | 🔴 25 days |   | \$1,650 |
-| 12/4 | [M.C.](../case-sheets/mc-1204.md) | Alexian Ambulatory · Lucas | Stravix 3x6 | 🟠 11 days |   | \$2,469 |
-| 12/4 | [E.J.](../case-sheets/ej-1204.md) | Alexian WCC · Lucas | Grafix 16mm | 🟠 11 days | 0003013245 | \$360 |
-| 12/8 | [D.K.](../case-sheets/dk-1208.md) | Alexian WCC · Lucas | Grafix 16mm | 🟠 7 days | 0003096605 | \$360 |
-| 12/11 | [M.C.](../case-sheets/mc-1211.md) | Alexian Ambulatory · Lucas | Stravix 3x6 | 🟠 4 days |   | \$2,469 |
-| 12/15 | [O.B.](../case-sheets/ob-1215.md) | Sherman · Adam Bryniczka | Stravix 3x6 | — |   | \$2,655.50 |
+| 11/20 | [J.R.](../case-sheets/jr-1120.md) | St. Joseph Elgin · Bryniczka | Stravix 2x4 | 🔴 26 days |   | \$1,650 |
+| 12/4 | [M.C.](../case-sheets/mc-1204.md) | Alexian Ambulatory · Lucas | Stravix 3x6 | 🟠 12 days |   | \$2,469 |
+| 12/4 | [E.J.](../case-sheets/ej-1204.md) | Alexian WCC · Lucas | Grafix 16mm | 🟠 12 days | 0003013245 | \$360 |
+| 12/8 | [D.K.](../case-sheets/dk-1208.md) | Alexian WCC · Lucas | Grafix 16mm | 🟠 8 days | 0003096605 | \$360 |
+| 12/11 | [M.C.](../case-sheets/mc-1211.md) | Alexian Ambulatory · Lucas | Stravix 3x6 | 🟠 5 days |   | \$2,469 |
+| 12/15 | [O.B.](../case-sheets/ob-1215.md) | Sherman · Adam Bryniczka | Stravix 3x6 | 🟠 1 day |   | \$2,655.50 |
 
 <a name="submitted"></a>
 ## 🔵 Submitted, not in SFDC yet · 22 · \$28,498
@@ -75,7 +75,7 @@ Sale orders already billed. Add the case sheet after the visit so the lot/SN get
 | Date | Pt | Account | Graft | PO | Visit |
 | :-- | :-- | :-- | :-- | :-- | :-- |
 | 12/15 | M.S. | NW Suburban F&A · Goldkind | Grafix 16mm | MS121526 | Seen Tue 12/15 |
-| 12/16 | D.R. | NW Suburban F&A · Goldkind | Grafix 2x3 | DR121626 | Coming up Wed 12/16 |
+| 12/16 | D.R. | NW Suburban F&A · Goldkind | Grafix 2x3 | DR121626 | Seen Wed 12/16 |
 | 12/17 | M.A. | NW Suburban F&A · Goldkind | Grafix 16mm | MA121726 | Coming up Thu 12/17 |
 
 <a name="stock"></a>
