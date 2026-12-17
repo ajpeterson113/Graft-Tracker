@@ -2,13 +2,13 @@
 
 # This week
 
-**BIOT Chicago West** · 147 patients · updated Wed 12/16, 5:54 PM CT
+**BIOT Chicago West** · 147 patients · updated Thu 12/17, 6:52 AM CT
 
 | [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;20](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | <ins>**👥&nbsp;Patients**</ins> | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 
 
-| [👥&nbsp;All&nbsp;patients&nbsp;·&nbsp;147](../Patients.md) | <ins>**📅&nbsp;This&nbsp;week**</ins> | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;25](../patients/todo.md) |
+| [👥&nbsp;All&nbsp;patients&nbsp;·&nbsp;147](../Patients.md) | <ins>**📅&nbsp;This&nbsp;week**</ins> | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;26](../patients/todo.md) |
 |:-:|:-:|:-:|
 
 [Grafting 30](../patients/grafting.md) · [Potential New Start 2](../patients/potential-new-start.md) · [Pending 4](../patients/pending.md) · [Potential IVR 0](../patients/potential-ivr.md) · [On hold 16](../patients/on-hold.md) · [OR 49](../patients/or.md) · [Done 39](../patients/done.md) · [Denied 7](../patients/denied.md)
@@ -18,9 +18,9 @@
 
 **This week · Dec 14–18** · 🟠 to verify · 🔴 no follow-up booked
 
-| [Mon 14](#mon) | [Tue 15](#tue) | [Wed 16 · today](#wed) | [Thu 17](#thu) | [Fri 18](#fri) |
+| [Mon 14](#mon) | [Tue 15](#tue) | [Wed 16](#wed) | [Thu 17 · today](#thu) | [Fri 18](#fri) |
 | :-: | :-: | :-: | :-: | :-: |
-| **5** | **7** | **9** | **13** 🔴 | **5** 🟠 |
+| **5** | **7** | **8** 🔴 | **13** 🔴 | **5** 🟠 |
 
 
 <a name="mon"></a>
@@ -54,9 +54,9 @@
 
 
 <a name="wed"></a>
-### Wednesday, Dec 16 · Today
+### Wednesday, Dec 16
 
-9 visits · 7 logged · **Grafts:** GRAFIX 16mm · GRAFIX 2x3
+8 visits · 7 logged · **Grafts:** GRAFIX 16mm
 
 | Time | Patient | Visit | Clinic | Status |
 | :-- | :-- | :-- | :-- | :-- |
@@ -68,11 +68,18 @@
 | **12:00&nbsp;PM** | **J.M.** | **A5** · OASIS Wound 3x3.5 | NW&nbsp;Suburban&nbsp;F&A · EG<br>Dr.&nbsp;Adelstein | ✅ Grafted A5 · Grafted tap in Chi West 12/16. OASIS Wound 3x3.5 from the clinic box (no PO, no new sale) |
 | **1:15&nbsp;PM** | **D.V.** | **A10 · Done** · OASIS Wound 3x7 (3 sheets) | Alexian&nbsp;WCC<br>Dr.&nbsp;Hussain | ✅ Grafted A10 · Grafted tap in Chi West 12/16 (AJ set A10 and Done). OASIS Wound 3x7 x3 from the WCC shelf (no PO, no new sale) |
 | **1:45&nbsp;PM** | **J.S.** | **A3** · GRAFIX 16mm | Alexian&nbsp;WCC<br>Dr.&nbsp;Joshi | ✅ Grafted A3 · Grafted tap in Chi West 12/16. GRAFIX 16mm LYA-260411\_16017 (AJ's case sheet photo with the tap). Bill-only PO to come |
-| **6:00&nbsp;PM** | **D.R.** | **A6** · GRAFIX 2x3 | NW&nbsp;Suburban&nbsp;F&A · HE<br>Dr.&nbsp;Goldkind |   |
+
+
+🔴 **No follow-up · usually seen Wednesdays** · 1
+
+
+| Patient | Clinic | Graft | Surgeon | Why |
+| :-- | :-- | :-- | :-- | :-- |
+| **D.R.** | NW Suburban F&A | GRAFIX 2x3 | Goldkind | Verify: Not logged 12/16; assumed Wed 12/23 6:00 PM |
 
 
 <a name="thu"></a>
-### Thursday, Dec 17
+### Thursday, Dec 17 · Today
 
 13 visits · **Grafts:** GRAFIX 16mm ×6 · GRAFIX 1.5x2 ×2 · OASIS Wound 3x3.5 ×2 · CENTRIO · GRAFIX 2x 5x5 + 3x4 · GRAFIX 5x5 · OASIS Ultra 3x3.5 · **Covering:** Caroline 3 · Pete 3
 
@@ -123,20 +130,20 @@
 | **Good Sam** | – | – | 1 | 5 | – | 6 | GRAFIX 16mm ×3 · GRAFIX 1.5x2 ×2 · GRAFIX 5x5 ×1 |
 | **Alexian WCC** | 1 | 3 | 3 | 1 | 3 | 11 | GRAFIX 16mm ×5 · OASIS Wound 3x7 ×3 · GRAFIX 3x3 ×1 · GRAFIX 3x4 ×1 · OASIS Wound 3x3.5 ×1 |
 | **Alexian Ambulatory** | – | – | – | 1 | 1 | 2 | OASIS Wound 3x3.5 ×1 · STRAVIX 3x6 ×1 |
-| **NW Suburban F&A** | 4 | 1 | 2 | 2 | – | 9 | OASIS Ultra 3x3.5 ×3 · GRAFIX 16mm ×2 · GRAFIX 2x3 ×1 · GRAFIX 3x4 ×1 · OASIS Wound 3x3.5 ×1 |
+| **NW Suburban F&A** | 4 | 1 | 1 | 2 | – | 8 | OASIS Ultra 3x3.5 ×3 · GRAFIX 16mm ×2 · GRAFIX 3x4 ×1 · OASIS Wound 3x3.5 ×1 |
 | **St. Joseph Elgin** | – | 1 | – | 2 | 1 | 4 | GRAFIX 2x 5x5 + 3x4 ×1 · GRAFIX 3x3 ×1 · OASIS Wound 3x3.5 ×1 · OASIS Wound Matrix 3x3.5 ×1 |
 | **Sherman** | – | 2 | – | – | – | 2 | GRAFIX 16mm ×1 · STRAVIX 3x6 ×1 |
 | **St. Alexius** | – | – | 1 | – | – | 1 | STRAVIX 3x6 ×1 |
 | **Suburban F&A** | – | – | – | 2 | – | 2 | CENTRIO ×1 · GRAFIX 16mm ×1 |
 | **Romano Lombard** | – | – | 1 | – | – | 1 | GRAFIX 16mm ×1 |
 | **Hoffman Surgery Ctr** | – | – | 1 | – | – | 1 | STRAVIX 2x4 ×1 |
-| **All clinics** | **5** | **7** | **9** | **13** | **5** | **39** | GRAFIX 16mm ×13 · OASIS Wound 3x3.5 ×4 · OASIS Ultra 3x3.5 ×3 · OASIS Wound 3x7 ×3 · STRAVIX 3x6 ×3 · GRAFIX 1.5x2 ×2 · GRAFIX 3x3 ×2 · GRAFIX 3x4 ×2 · CENTRIO ×1 · GRAFIX 2x 5x5 + 3x4 ×1 · GRAFIX 2x3 ×1 · GRAFIX 5x5 ×1 · OASIS Wound Matrix 3x3.5 ×1 · STRAVIX 2x4 ×1 |
+| **All clinics** | **5** | **7** | **8** | **13** | **5** | **38** | GRAFIX 16mm ×13 · OASIS Wound 3x3.5 ×4 · OASIS Ultra 3x3.5 ×3 · OASIS Wound 3x7 ×3 · STRAVIX 3x6 ×3 · GRAFIX 1.5x2 ×2 · GRAFIX 3x3 ×2 · GRAFIX 3x4 ×2 · CENTRIO ×1 · GRAFIX 2x 5x5 + 3x4 ×1 · GRAFIX 5x5 ×1 · OASIS Wound Matrix 3x3.5 ×1 · STRAVIX 2x4 ×1 |
 
 
 **Covering this week:** Caroline 3 · Pete 4
 
 
-<details><summary><b>Next week</b> · 15 visits booked so far</summary>
+<details><summary><b>Next week</b> · 16 visits booked so far</summary>
 
 <a name="next-mon"></a>
 ### Monday, Dec 21
@@ -168,7 +175,7 @@
 <a name="next-wed"></a>
 ### Wednesday, Dec 23
 
-4 visits · **Grafts:** OASIS Ultra 7x10 ×2 · OASIS Wound 3x3.5 ×2 · GRAFIX 16mm
+5 visits · **Grafts:** OASIS Ultra 7x10 ×2 · OASIS Wound 3x3.5 ×2 · GRAFIX 16mm · GRAFIX 2x3
 
 | Time | Patient | Visit | Clinic | Status |
 | :-- | :-- | :-- | :-- | :-- |
@@ -176,5 +183,6 @@
 | **9:00&nbsp;AM** | **E.N.** | **A6** · OASIS Wound 3x3.5 | Alexian&nbsp;WCC<br>Dr.&nbsp;Turayhi · MA&nbsp;Joe | 🟠 Verify: Not confirmed with the office yet: Wed 12/23 9:00 AM |
 | **12:00&nbsp;PM** | **J.M.** | **A6** · OASIS Wound 3x3.5 | NW&nbsp;Suburban&nbsp;F&A · EG<br>Dr.&nbsp;Adelstein |   |
 | **1:45&nbsp;PM** | **J.S.** | **A4** · GRAFIX 16mm | Alexian&nbsp;WCC<br>Dr.&nbsp;Joshi · MA&nbsp;Donna | 🟠 Verify: Not confirmed with the office yet: Wed 12/23 1:45 PM |
+| **6:00&nbsp;PM** | **D.R.** | **A6** · GRAFIX 2x3 | NW&nbsp;Suburban&nbsp;F&A · HE<br>Dr.&nbsp;Goldkind |   |
 
 </details>
