@@ -25,6 +25,7 @@ import datetime as dt
 import glob
 import json
 import os
+import re
 import sys
 
 import openpyxl
@@ -121,11 +122,40 @@ def load(pdb):
     for f in sorted(glob.glob(os.path.join(pdb, 'patients', '*.json'))):
         p = json.load(open(f, encoding='utf-8'))
         p.setdefault('id', os.path.basename(f)[:-5])
-        p.pop('name', None)  # initials only in this workbook
         pts.append(p)
     if not pts:
         sys.exit(f'no patients under {pdb}/patients')
-    return pts
+    return strip_names(pts)
+
+
+def strip_names(pts):
+    """Initials only in this workbook (the repo is public): drop each record's name, and replace a name typed into a
+    note with the initials. A full name is replaced on every record; a single word of a patient's own name only on that
+    patient's record, and never right after "Dr.", so a provider with the same surname stays."""
+    words, full = {}, []
+    for p in pts:
+        n = re.sub(r'\(.*?\)|,?\s*\bdob\b.*$', '', str(p.pop('name', None) or ''), flags=re.I)
+        w = re.findall(r"[A-Za-z][A-Za-z'\-]+", n)
+        rep = p.get('initials') or 'the patient'
+        words[p['id']] = [(re.compile(r'(?<!Dr\. )(?<!Dr )(?<![A-Za-z])' + re.escape(x) + r'(?![A-Za-z])'), rep)
+                          for x in w if len(x) >= 4 and x[0].isupper()]
+        if len(w) > 1:
+            full += [(re.compile(r'(?<![A-Za-z])' + sep.join(map(re.escape, o)) + r'(?![A-Za-z])', re.I), rep)
+                     for o, sep in ((w, r'\s+'), ([w[-1], *w[:-1]], r',?\s+'))]
+
+    def clean_all(v, rules):
+        if isinstance(v, str):
+            for rx, rep in rules:
+                v = rx.sub(rep, v)
+            return v
+        if isinstance(v, list):
+            return [clean_all(x, rules) for x in v]
+        if isinstance(v, dict):
+            return {k: clean_all(x, rules) for k, x in v.items()}
+        return v
+
+    keep = ('id', 'account', 'provider', 'initials', 'product')
+    return [{k: v if k in keep else clean_all(v, full + words[p['id']]) for k, v in p.items()} for p in pts]
 
 
 def sort_key(p):
