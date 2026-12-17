@@ -2,16 +2,16 @@
 
 # Patient to-do
 
-**BIOT Chicago West** · 147 patients · updated Thu 12/17, 9:17 AM CT
+**BIOT Chicago West** · 147 patients · updated Thu 12/17, 10:52 AM CT
 
 | [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;20](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | <ins>**👥&nbsp;Patients**</ins> | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 
 
-| [👥&nbsp;All&nbsp;patients&nbsp;·&nbsp;147](../Patients.md) | [📅&nbsp;This&nbsp;week](../patients/week.md) | <ins>**✅&nbsp;To&nbsp;do&nbsp;·&nbsp;26**</ins> |
+| [👥&nbsp;All&nbsp;patients&nbsp;·&nbsp;147](../Patients.md) | [📅&nbsp;This&nbsp;week](../patients/week.md) | <ins>**✅&nbsp;To&nbsp;do&nbsp;·&nbsp;25**</ins> |
 |:-:|:-:|:-:|
 
-[Grafting 30](../patients/grafting.md) · [Potential New Start 2](../patients/potential-new-start.md) · [Pending 4](../patients/pending.md) · [Potential IVR 0](../patients/potential-ivr.md) · [On hold 16](../patients/on-hold.md) · [OR 49](../patients/or.md) · [Done 39](../patients/done.md) · [Denied 7](../patients/denied.md)
+[Grafting 30](../patients/grafting.md) · [Potential New Start 2](../patients/potential-new-start.md) · [Pending 4](../patients/pending.md) · [Potential IVR 0](../patients/potential-ivr.md) · [On hold 15](../patients/on-hold.md) · [OR 49](../patients/or.md) · [Done 40](../patients/done.md) · [Denied 7](../patients/denied.md)
 
 <a href="https://github.com/ajpeterson113/Graft-Tracker/new/main/inbox/new-patients?filename=new-patient.md&value=Initials%3A%0AName%3A%0AAccount%3A%0ASurgeon%3A%0AStatus%3A+Pending%0AProduct%3A%0ASuggested+size%3A%0ANext+appointment+%28date+and+time%29%3A%0ANotes%3A%0A"><img src="../view/btn_new.png" width="139" alt="+ New patient"></a> <a href="https://github.com/ajpeterson113/Graft-Tracker/upload/main/inbox/associate-notes"><img src="../view/btn_notes.png" width="92" alt="+ Notes"></a>
 
@@ -32,14 +32,13 @@
 
 <a name="nofu"></a>
 
-## 🔴 No Follow-Up · 15
+## 🔴 No Follow-Up · 14
 
 | Patient | Clinic | Graft | Why |
 | :-- | :-- | :-- | :-- |
-| **L.J.** | Good Sam · Bach | OASIS Ultra 7x10 (x2) | Verify: Assumed weekly (AJ 11/6): Wed 12/23 9:00 AM · usually Wed |
+| **C.B.** | Good Sam · Ayesh | GRAFIX 16mm | Verify: Assumed every 2 weeks (AJ 11/6): Thu 12/31 9:30 AM · usually Thu |
+| **K.P.** | Good Sam · Ayesh | GRAFIX 3x4 | Verify: Assumed every 2 weeks (AJ 11/6): Thu 12/31 10:15 AM · usually Thu |
 | **D.F.** | Good Sam · Luetkehans | GRAFIX 5x5 | Verify: Assumed weekly (AJ 11/6): Thu 11/12 1:00 PM · usually Thu |
-| **L.D.** | Good Sam · Luetkehans | GRAFIX 1.5x2 | Verify: Assumed weekly (AJ 11/6): Thu 12/17 2:45 PM · usually Thu |
-| **P.J.** | Good Sam · Luetkehans | GRAFIX (2) 16mm | Verify: Assumed weekly (AJ 11/6): Thu 12/17 3:00 PM · usually Thu |
 | **M.C.** | Alexian Ambulatory · Lucas | STRAVIX 3x6 | Verify: Assumed weekly (AJ 11/6): Fri 12/18 9:45 AM · usually Fri |
 | **C.C.** | NW Suburban F&A · Adelstein | OASIS Ultra 3x3.5 | Verify: Assumed weekly (AJ 11/6): Mon 12/21 10:30 AM · usually Mon |
 | **G.K.** | NW Suburban F&A · Adelstein | OASIS Ultra 3x3.5 | Verify: Assumed weekly (AJ 11/6): Mon 12/21 11:30 AM · usually Mon |
@@ -74,11 +73,10 @@
 
 <a name="hold"></a>
 
-## 🟡 On hold · 16
+## 🟡 On hold · 15
 
 | Patient | Clinic | Notes |
 | :-- | :-- | :-- |
-| **W.K.** | Good Sam · Ayesh | Next Thu 11/5 9:45 AM per AJ 10/18 (Dr. Ayesh moved to 11/5). |
 | **C.H.** | Good Sam · Bach | ON HOLD 10/6: not on Dr. Bach's 10/7 schedule and no follow-up booked. 100% approved for GRAFIX (was set to start 5x5 on 10/7). |
 | **D.F.** | Good Sam · Luetkehans | AJ 12/3: the log goes from A4 (10/22) to A6 (11/5) and nothing on file shows an A5: no visit is logged for 10/15 or 10/29 (on hold that w… |
 | **J.B.** | Alexian WCC · Adelstein | Started: A1 Thu 10/29 8:00 AM, Dr. Adelstein: Grafix 2x3 LYA-250516\_23003 from the WCC shelf (case sheet in the app; filed in the tracker… |
