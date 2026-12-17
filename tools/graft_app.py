@@ -233,6 +233,7 @@ def case_status(c):
 # Romano Lombard (AJ 12/16: "For Romano, move all grafts to waiting for PO"): his 12/11 "put all of Romano Lombard
 # cases into needs a look" is taken back. A Romano case with no PO sits in Waiting on a PO however long it has waited
 # (WAIT_ACCTS: the 30 days do not apply there). LOOK_ACCTS is empty now; an account goes back in it only on his say-so.
+# AJ 12/17: a WAIT_ACCTS row whose PO is already in (PO Match "Account not set up") sits in Waiting on a PO too (`hold`).
 LOOK_DAYS = 30
 LOOK_ACCTS = ()
 WAIT_ACCTS = ('Romano Orthopaedics - Lombard',)
@@ -1072,6 +1073,10 @@ def cmd_build(xlsx, cs_dir, out, opts):
             why = look_rule(c, today)
             if why:
                 c['look'], c['status'] = why, 'check'
+            elif c.get('acct') in WAIT_ACCTS and c.get('status') in ('check', 'ready') and not is_vj(c):
+                # AJ 12/17 (decision card, "Move them too"): every Romano Lombard graft that is not submitted sits in
+                # Waiting on a PO, the ones whose PO is already in included (the account is not set up in SFDC yet)
+                c['hold'], c['status'] = 'acct', 'needspo'
     known = {}
     for m in months:
         for c in m['cases']:
