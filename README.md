@@ -2,9 +2,9 @@
 
 # Graft Tracker
 
-**BIOT Chicago West** · P12 · day 13 of 23 · updated Thu 12/17, 10:52 AM CT
+**BIOT Chicago West** · P12 · day 13 of 23 · updated Thu 12/17, 3:53 PM CT
 
-| <ins>**🏠&nbsp;Home**</ins> | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;20](tracker/todo.md) | [📋&nbsp;Cases](tracker/cases.md) | [📈&nbsp;Projection](tracker/projection.md) | [📦&nbsp;Stock](tracker/stock.md) | [👥&nbsp;Patients](Patients.md) | [🎯&nbsp;Targets](Prospects.md) |
+| <ins>**🏠&nbsp;Home**</ins> | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;21](tracker/todo.md) | [📋&nbsp;Cases](tracker/cases.md) | [📈&nbsp;Projection](tracker/projection.md) | [📦&nbsp;Stock](tracker/stock.md) | [👥&nbsp;Patients](Patients.md) | [🎯&nbsp;Targets](Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 
 
@@ -12,7 +12,7 @@
   <source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="view/home-narrow-dark.png">
   <source media="(max-width: 700px)" srcset="view/home-narrow.png">
   <source media="(prefers-color-scheme: dark)" srcset="view/home-dark.png">
-  <img alt="P12: &#36;100,319 in SFDC + submitted, 85% of the &#36;118,694 target (&#36;121,471 booked). Forecast &#36;135,484 downside to &#36;143,090 upside. Shipping day 13 of 23." src="view/home.png" width="880">
+  <img alt="P12: &#36;100,319 in SFDC + submitted, 85% of the &#36;118,694 target (&#36;121,831 booked). Forecast &#36;135,484 downside to &#36;143,090 upside. Shipping day 13 of 23." src="view/home.png" width="880">
 </picture>
 
 <details><summary><b>Commission so far: &#36;7,022.32</b> · 7% on &#36;100,319 in SFDC + submitted</summary>
@@ -33,10 +33,10 @@
 <table>
 <tr>
 <td width="50%"><a href="tracker/todo.md#ready"><b>🟢 Ready to submit</b></a><br><b>2</b> · &#36;2,127 to SFDC</td>
-<td width="50%"><a href="tracker/todo.md#needspo"><b>🟡 Waiting on a PO</b></a><br><b>16</b> · &#36;17,406 outstanding</td>
+<td width="50%"><a href="tracker/todo.md#needspo"><b>🟡 Waiting on a PO</b></a><br><b>17</b> · &#36;17,766 outstanding</td>
 </tr>
 <tr>
-<td width="50%"><a href="tracker/todo.md"><b>🔵 Not in SFDC yet</b></a><br><b>&#36;52,961</b> · 44 December entries</td>
+<td width="50%"><a href="tracker/todo.md"><b>🔵 Not in SFDC yet</b></a><br><b>&#36;53,321</b> · 45 December entries</td>
 <td width="50%"><a href="tracker/stock.md"><b>🟠 Stock alerts</b></a><br><b>3</b> · Alexian WCC, St. Alexius OR</td>
 </tr>
 </table>
@@ -49,7 +49,7 @@
 | **5** visits | **7** visits | **8** visits 🔴 | **13** visits 🔴 | **5** visits 🟠 |
 
 
-Covering: Caroline 3 · Pete 4 · 🟠 to verify · 🔴 no follow-up booked · [Open the schedule →](patients/week.md)
+Covering: Caroline 2 · Pete 2 · 🟠 to verify · 🔴 no follow-up booked · [Open the schedule →](patients/week.md)
 
 
 ### P12 forecast
@@ -57,7 +57,7 @@ Covering: Caroline 3 · Pete 4 · 🟠 to verify · 🔴 no follow-up booked · 
 | Account | Sold | Upside | Downside |
 | :-- | --: | --: | --: |
 | Good Sam | \$34,580 | **\$41,278** | \$38,667 |
-| Alexian WCC | \$24,993 | **\$32,984** | \$31,184 |
+| Alexian WCC | \$25,353 | **\$32,984** | \$31,184 |
 | St. Joseph Elgin | \$29,694 | **\$29,694** | \$29,694 |
 | Alexian Ambulatory | \$9,876 | **\$12,345** | \$11,429 |
 | St. Alexius | \$8,960 | **\$8,960** | \$8,960 |
@@ -71,7 +71,7 @@ Covering: Caroline 3 · Pete 4 · 🟠 to verify · 🔴 no follow-up booked · 
 | GlenOaks | — | — | — |
 | Alexian Main OR | — | — | — |
 | Advocate Podiatry | — | — | — |
-| **Total** | **\$121,471** | **\$143,090** | **\$135,484** |
+| **Total** | **\$121,831** | **\$143,090** | **\$135,484** |
 
 
 Scheduled visits this week count until they're filed; once a visit is in December sales it isn't projected again. [Full projection →](tracker/projection.md)
@@ -79,7 +79,7 @@ Scheduled visits this week count until they're filed; once a visit is in Decembe
 
 ### 2026 full year
 
-**98%** of \$1,237,893 · \$19,351 to go — \$1,165,581 in SFDC (12/15) + \$52,961 in this tracker, not in SFDC yet. Through P12: \$1.24M upside / \$1.23M downside (100% / 100%).
+**98%** of \$1,237,893 · \$18,991 to go — \$1,165,581 in SFDC (12/15) + \$53,321 in this tracker, not in SFDC yet. Through P12: \$1.24M upside / \$1.23M downside (100% / 100%).
 
 
 <details><summary><b>By month (SFDC)</b></summary>
@@ -117,7 +117,7 @@ Scheduled visits this week count until they're filed; once a visit is in Decembe
 
 |  | File | Updated |
 | :-: | :-- | :-- |
-| ⬇ | [Graft tracker (Excel)](https://github.com/ajpeterson113/Graft-Tracker/raw/main/Graft_Tracker_BIOT_Chicago_West.xlsx) | Graft\_Tracker\_BIOT\_Chicago\_West\_2026-12-17.xlsx · Thu 12/17, 10:51 AM CT |
+| ⬇ | [Graft tracker (Excel)](https://github.com/ajpeterson113/Graft-Tracker/raw/main/Graft_Tracker_BIOT_Chicago_West.xlsx) | Graft\_Tracker\_BIOT\_Chicago\_West\_2026-12-17.xlsx · Thu 12/17, 3:52 PM CT |
 | ⬇ | [Patient list (Excel)](https://github.com/ajpeterson113/Graft-Tracker/raw/main/Chi_West_Patient_List.xlsx) | from Chi West |
 | ⬇ | [Target workbook (Excel)](https://github.com/ajpeterson113/Graft-Tracker/raw/main/Chi_West_Surgeon_Targets.xlsx) | surgeon targets |
 

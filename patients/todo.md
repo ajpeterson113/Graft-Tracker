@@ -2,13 +2,13 @@
 
 # Patient to-do
 
-**BIOT Chicago West** · 147 patients · updated Thu 12/17, 10:52 AM CT
+**BIOT Chicago West** · 147 patients · updated Thu 12/17, 3:53 PM CT
 
-| [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;20](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | <ins>**👥&nbsp;Patients**</ins> | [🎯&nbsp;Targets](../Prospects.md) |
+| [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;21](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | <ins>**👥&nbsp;Patients**</ins> | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 
 
-| [👥&nbsp;All&nbsp;patients&nbsp;·&nbsp;147](../Patients.md) | [📅&nbsp;This&nbsp;week](../patients/week.md) | <ins>**✅&nbsp;To&nbsp;do&nbsp;·&nbsp;25**</ins> |
+| [👥&nbsp;All&nbsp;patients&nbsp;·&nbsp;147](../Patients.md) | [📅&nbsp;This&nbsp;week](../patients/week.md) | <ins>**✅&nbsp;To&nbsp;do&nbsp;·&nbsp;29**</ins> |
 |:-:|:-:|:-:|
 
 [Grafting 30](../patients/grafting.md) · [Potential New Start 2](../patients/potential-new-start.md) · [Pending 4](../patients/pending.md) · [Potential IVR 0](../patients/potential-ivr.md) · [On hold 15](../patients/on-hold.md) · [OR 49](../patients/or.md) · [Done 40](../patients/done.md) · [Denied 7](../patients/denied.md)
@@ -17,10 +17,11 @@
 
 <a name="verify"></a>
 
-## 🟠 Verify · 8
+## 🟠 Verify · 9
 
 | Patient | Clinic | Graft | Check |
 | :-- | :-- | :-- | :-- |
+| **V.T.** | Alexian WCC · Halihan | GRAFIX 16mm | Not confirmed with the office yet: Thu 12/24 2:00 PM |
 | **C.P.** | Alexian WCC · Joshi | GRAFIX 1.5x2 | Not confirmed with the office yet: Mon 12/21 1:45 PM |
 | **D.S.** | Alexian WCC · Joshi | GRAFIX 3x4 | Not confirmed with the office yet: Tue 12/22 9:30 AM |
 | **J.S.** | Alexian WCC · Joshi | GRAFIX 16mm | Not confirmed with the office yet: Wed 12/23 1:45 PM |
@@ -32,7 +33,7 @@
 
 <a name="nofu"></a>
 
-## 🔴 No Follow-Up · 14
+## 🔴 No Follow-Up · 17
 
 | Patient | Clinic | Graft | Why |
 | :-- | :-- | :-- | :-- |
@@ -40,12 +41,15 @@
 | **K.P.** | Good Sam · Ayesh | GRAFIX 3x4 | Verify: Assumed every 2 weeks (AJ 11/6): Thu 12/31 10:15 AM · usually Thu |
 | **D.F.** | Good Sam · Luetkehans | GRAFIX 5x5 | Verify: Assumed weekly (AJ 11/6): Thu 11/12 1:00 PM · usually Thu |
 | **M.C.** | Alexian Ambulatory · Lucas | STRAVIX 3x6 | Verify: Assumed weekly (AJ 11/6): Fri 12/18 9:45 AM · usually Fri |
+| **H.P.** | Alexian Ambulatory · Ramani | OASIS Wound 3x3.5 | Verify: Assumed weekly (AJ 11/6): Thu 12/24 1:30 PM · usually Thu |
 | **C.C.** | NW Suburban F&A · Adelstein | OASIS Ultra 3x3.5 | Verify: Assumed weekly (AJ 11/6): Mon 12/21 10:30 AM · usually Mon |
 | **G.K.** | NW Suburban F&A · Adelstein | OASIS Ultra 3x3.5 | Verify: Assumed weekly (AJ 11/6): Mon 12/21 11:30 AM · usually Mon |
 | **J.M.** | NW Suburban F&A · Adelstein | OASIS Wound 3x3.5 | Verify: Assumed weekly (AJ 11/6): Wed 12/23 12:00 PM · usually Wed |
 | **D.R.** | NW Suburban F&A · Goldkind | GRAFIX 2x3 | Verify: Not logged 12/16; assumed Wed 12/23 6:00 PM · usually Wed |
+| **M.A.** | NW Suburban F&A · Goldkind | GRAFIX 16mm | Verify: Assumed weekly (AJ 11/6): Thu 12/24 1:45 PM · usually Thu |
 | **M.S.** | NW Suburban F&A · Goldkind | GRAFIX 16mm | Verify: Assumed weekly (AJ 11/6): Tue 12/22 10:00 AM · usually Tue |
 | **J.D.** | NW Suburban F&A · Hussain | GRAFIX 2x3 | Verify: Assumed weekly (AJ 11/6): Mon 12/21 10:45 AM · usually Mon |
+| **J.D.** | St. Joseph Elgin · Bhagat | GRAFIX 2x 5x5 + 3x4 | Verify: Assumed weekly (AJ 11/6): Thu 12/24 2:30 PM · usually Thu |
 | **D.N.** | St. Joseph Elgin · Veronica Pappas | OASIS Wound Matrix 3x3.5 | Verify: Assumed weekly (AJ 11/6): Fri 12/18 1:00 PM · usually Fri |
 | **P.H.** | St. Joseph Elgin · Veronica Pappas | GRAFIX 3x3 | Verify: Assumed weekly (AJ 11/6): Tue 12/22 9:15 AM · usually Tue |
 | **C.L.** | Sherman · Perez | GRAFIX 16mm | Verify: Assumed weekly (AJ 11/6): Tue 12/22 · usually Tue |
