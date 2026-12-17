@@ -53,7 +53,13 @@ def checks(core, cases, forecast):
     # a case with money still outstanding is in Waiting on a PO, or in Needs a look when it has waited over 30 days
     # (AJ 12/11; Romano Lombard cases stay in Waiting on a PO, AJ 12/16); either way the tab's outstanding total is
     # those cases, nothing more or less
-    out = [c for c in rows if c.get('status') == 'needspo' or (c.get('status') == 'check' and c.get('look') and n(c.get('outstanding')) > 0)]
+    # a Romano Lombard row whose PO is already in is shown in Waiting on a PO as well (`hold`, AJ 12/17): the tab has
+    # nothing outstanding for it, so it is left out of this sum
+    out = [c for c in rows if (c.get('status') == 'needspo' and not (c.get('hold') and n(c.get('outstanding')) == 0))
+           or (c.get('status') == 'check' and c.get('look') and n(c.get('outstanding')) > 0)]
+    for c in rows:
+        if c.get('hold') and c.get('status') != 'needspo':
+            bad.append(f"{c.get('id')} is held in Waiting on a PO ({c.get('hold')}) but sits in {c.get('status')}")
     same('Waiting on a PO (outstanding) against the cases with no PO yet', S.get('outstanding'), tot(out))
     for c in rows:
         if c.get('look') and c.get('status') != 'check':
