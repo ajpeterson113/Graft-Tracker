@@ -2,7 +2,7 @@
 
 # This week
 
-**BIOT Chicago West** · 147 patients · updated Thu 12/17, 3:53 PM CT
+**BIOT Chicago West** · 147 patients · updated Thu 12/17, 7:52 PM CT
 
 | [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;21](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | <ins>**👥&nbsp;Patients**</ins> | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
@@ -81,7 +81,7 @@
 <a name="thu"></a>
 ### Thursday, Dec 17 · Today
 
-13 visits · 6 logged · **Grafts:** GRAFIX 16mm ×4 · CENTRIO · GRAFIX 1.5x2 · OASIS Ultra 3x3.5 · OASIS Wound 3x3.5 · **Covering:** Caroline 2 · Pete 1
+13 visits · 7 logged · **Grafts:** GRAFIX 16mm ×4 · GRAFIX 1.5x2 · OASIS Ultra 3x3.5 · OASIS Wound 3x3.5 · **Covering:** Caroline 2 · Pete 1
 
 | Time | Patient | Visit | Clinic | Status |
 | :-- | :-- | :-- | :-- | :-- |
@@ -96,7 +96,7 @@
 | **2:30&nbsp;PM** | **J.D.** | GRAFIX 2x 5x5 + 3x4 | St.&nbsp;Joseph&nbsp;Elgin<br>Dr.&nbsp;Bhagat | ➖&nbsp;Not&nbsp;grafted&nbsp;·&nbsp;Other:&nbsp;Got&nbsp;bigger |
 | **2:45&nbsp;PM** | **L.D.** | **A32** · GRAFIX 1.5x2 | Good&nbsp;Sam<br>Dr.&nbsp;Luetkehans | 👤&nbsp;Caroline&nbsp;covering |
 | **3:00&nbsp;PM** | **P.J.** | **A12** · GRAFIX (2) 16mm | Good&nbsp;Sam<br>Dr.&nbsp;Luetkehans | 👤&nbsp;Caroline&nbsp;covering |
-| **4:30&nbsp;PM** | **M.H.** | **A2** · CENTRIO | Suburban&nbsp;F&A<br>Dr.&nbsp;Shah |   |
+| **4:30&nbsp;PM** | **M.H.** | **A2** · CENTRIO | Suburban&nbsp;F&A<br>Dr.&nbsp;Shah | ✅ Grafted A2 · Grafted tap in Chi West 12/17. CENTRIO kit sticker REF 66020190 LOT 1AC (exp 6/30/27), applied 5:00 PM. PO MH121726, sale order already booked (AJ 12/14), no new sale. |
 | **5:15&nbsp;PM** | **M.L.** | **A1 · New start** · GRAFIX 16mm | Suburban&nbsp;F&A<br>Dr.&nbsp;Shah |   |
 
 
@@ -143,7 +143,7 @@
 **Covering this week:** Caroline 2 · Pete 2
 
 
-<details><summary><b>Next week</b> · 20 visits booked so far</summary>
+<details><summary><b>Next week</b> · 21 visits booked so far</summary>
 
 <a name="next-mon"></a>
 ### Monday, Dec 21
@@ -188,7 +188,7 @@
 <a name="next-thu"></a>
 ### Thursday, Dec 24
 
-4 visits · **Grafts:** GRAFIX 16mm ×2 · GRAFIX 2x 5x5 + 3x4 · OASIS Wound 3x3.5
+5 visits · **Grafts:** GRAFIX 16mm ×2 · CENTRIO · GRAFIX 2x 5x5 + 3x4 · OASIS Wound 3x3.5
 
 | Time | Patient | Visit | Clinic | Status |
 | :-- | :-- | :-- | :-- | :-- |
@@ -196,9 +196,10 @@
 | **1:45&nbsp;PM** | **M.A.** | **A9** · GRAFIX 16mm | NW&nbsp;Suburban&nbsp;F&A · EG<br>Dr.&nbsp;Goldkind |   |
 | **2:00&nbsp;PM** | **V.T.** | **A3** · GRAFIX 16mm | Alexian&nbsp;WCC<br>Dr.&nbsp;Halihan | 🟠 Verify: Not confirmed with the office yet: Thu 12/24 2:00 PM |
 | **2:30&nbsp;PM** | **J.D.** | **A2** · GRAFIX 2x 5x5 + 3x4 | St.&nbsp;Joseph&nbsp;Elgin<br>Dr.&nbsp;Bhagat |   |
+| **4:30&nbsp;PM** | **M.H.** | **A3** · CENTRIO | Suburban&nbsp;F&A<br>Dr.&nbsp;Shah |   |
 
 
-🔴 **No follow-up · usually seen Thursdays** · 4
+🔴 **No follow-up · usually seen Thursdays** · 3
 
 
 | Patient | Clinic | Graft | Surgeon | Why |
@@ -206,6 +207,5 @@
 | **C.B.** | Good Sam | GRAFIX 16mm | Ayesh | Verify: Assumed every 2 weeks (AJ 11/6): Thu 12/31 9:30 AM |
 | **K.P.** | Good Sam | GRAFIX 3x4 | Ayesh | Verify: Assumed every 2 weeks (AJ 11/6): Thu 12/31 10:15 AM |
 | **D.F.** | Good Sam | GRAFIX 5x5 | Luetkehans | Verify: Assumed weekly (AJ 11/6): Thu 11/12 1:00 PM |
-| **M.H.** | Suburban F&A | CENTRIO | Shah | Verify: Assumed weekly (AJ 11/6): Thu 12/17 4:30 PM |
 
 </details>

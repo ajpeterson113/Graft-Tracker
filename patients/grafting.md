@@ -2,7 +2,7 @@
 
 # Grafting
 
-**BIOT Chicago West** · 147 patients · updated Thu 12/17, 3:53 PM CT
+**BIOT Chicago West** · 147 patients · updated Thu 12/17, 7:52 PM CT
 
 | [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;21](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | <ins>**👥&nbsp;Patients**</ins> | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
@@ -97,6 +97,6 @@
 
 | Patient | Graft · next visit | Apps | Notes |
 | :-- | :-- | :-- | :-- |
-| **M.H.**<br>🔴&nbsp;No&nbsp;follow-up | CENTRIO · Weekly · Dr.&nbsp;Shah<br>**Next&nbsp;Thu&nbsp;12/17&nbsp;4:30&nbsp;PM** | 🟢 1 | 🔴 Verify: Assumed weekly (AJ 11/6): Thu 12/17 4:30 PM<br>Approved for CENTRIO. Potential new start Thu 12/10 4:30 PM (AJ 12/4). One application a week, CENTRIO Office Single Kit each time (AJ 12/4). CENTRIO is its own bucket: never in the tissue projections; projected against the CENTRIO target only. |
+| **M.H.**<br>🔴&nbsp;No&nbsp;follow-up | CENTRIO · Weekly · Dr.&nbsp;Shah<br>**Next&nbsp;Thu&nbsp;12/24&nbsp;4:30&nbsp;PM** | 🟢 2 | 🔴 Verify: Assumed weekly (AJ 11/6): Thu 12/24 4:30 PM<br>Approved for CENTRIO. Potential new start Thu 12/10 4:30 PM (AJ 12/4). One application a week, CENTRIO Office Single Kit each time (AJ 12/4). CENTRIO is its own bucket: never in the tissue projections; projected against the CENTRIO target only. |
 
 </details>
