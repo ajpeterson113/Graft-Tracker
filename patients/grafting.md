@@ -2,13 +2,13 @@
 
 # Grafting
 
-**BIOT Chicago West** · 147 patients · updated Fri 12/18, 12:30 PM CT
+**BIOT Chicago West** · 147 patients · updated Fri 12/18, 1:28 PM CT
 
-| [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;20](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | <ins>**👥&nbsp;Patients**</ins> | [🎯&nbsp;Targets](../Prospects.md) |
+| [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;21](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | <ins>**👥&nbsp;Patients**</ins> | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 
 
-| [👥&nbsp;All&nbsp;patients&nbsp;·&nbsp;147](../Patients.md) | [📅&nbsp;This&nbsp;week](../patients/week.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;23](../patients/todo.md) |
+| [👥&nbsp;All&nbsp;patients&nbsp;·&nbsp;147](../Patients.md) | [📅&nbsp;This&nbsp;week](../patients/week.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;24](../patients/todo.md) |
 |:-:|:-:|:-:|
 
 **Grafting 30** · [Potential New Start 2](../patients/potential-new-start.md) · [Pending 4](../patients/pending.md) · [Potential IVR 0](../patients/potential-ivr.md) · [On hold 15](../patients/on-hold.md) · [OR 49](../patients/or.md) · [Done 40](../patients/done.md) · [Denied 7](../patients/denied.md)
@@ -33,7 +33,6 @@
 
 | Patient | Graft · next visit | Apps | Notes |
 | :-- | :-- | :-- | :-- |
-| **C.S.** | GRAFIX&nbsp;3x3 · Weekly · Dr.&nbsp;Lucas<br>**Next&nbsp;Fri&nbsp;12/18&nbsp;12:30&nbsp;PM** | 🟢 2 of 8 | Potential new start (AJ 12/1): approved, binder filled out. First visit Fri 12/4 12:30 PM with Dr. Lucas, Grafix 3x3. |
 | **G.H.** | GRAFIX&nbsp;16mm · Dr.&nbsp;Lucas<br>**Next&nbsp;Fri&nbsp;12/18&nbsp;12:50&nbsp;PM** | 🟢 6 of 8 |   |
 | **E.J.** | GRAFIX&nbsp;16mm · Weekly · Dr.&nbsp;Lucas<br>**Next&nbsp;Fri&nbsp;12/18&nbsp;1:40&nbsp;PM** | 🟢 3 of 8 | New start Fri 11/27 (AJ 11/27): A1 Grafix 16mm with Dr. Lucas, covered by Ron Sangha. Next Fri 12/4 1:40 PM (Ron's text 11/27). |
 | **C.P.**<br>🟠&nbsp;Verify | GRAFIX&nbsp;1.5x2 · Weekly · Dr.&nbsp;Joshi<br>**Next&nbsp;Mon&nbsp;12/21&nbsp;1:45&nbsp;PM** | 🟢 5 of 8 | 🟠 **Verify:** Not confirmed with the office yet: Mon 12/21 1:45 PM<br>A4 Mon 11/16, Dr. Joshi (Caroline covered): GRAFIX 1.5x2, LYA-250733\_15011 from the WCC shelf (case sheet from AJ 11/24; PO 660040000287797; November row 64). A3 Mon 11/9 1:15 PM, Dr. Joshi: GRAFIX 1.5x2 LYA-250668\_15009 from the WCC shelf (AJ's case sheet photo in Chi West 11/9; November row 37; bill-only PO to come). A2 Mon 11/2 1:15 PM, Dr. Joshi: GRAFIX 1.5x2 LYA-260068\_15005 from the WCC shelf (case sheet uploaded 11/2; filed in the tracker 11/2, November row 17; bill-only PO to come). A1 Mon 10/26: 1.5x2 LYA-260068\_15002 (PO 660040000286148, in SFDC). Weekly; next Mon 11/9 1:15 PM. Alexian WCC stops at 8. |
@@ -42,6 +41,7 @@
 | **E.N.**<br>🟠&nbsp;Verify | OASIS&nbsp;Wound&nbsp;3x3.5 · Weekly · Dr.&nbsp;Turayhi<br>**Next&nbsp;Wed&nbsp;12/23&nbsp;9:00&nbsp;AM** | 🟢 5 of 8 | 🟠 **Verify:** Not confirmed with the office yet: Wed 12/23 9:00 AM<br>Next assumed Wed 10/28 9:15 AM (same time as the Wed 10/21 visit; AJ 10/25) — verify with the office. Suggest oasis |
 | **J.S.**<br>🟠&nbsp;Verify | GRAFIX&nbsp;16mm · Weekly · Dr.&nbsp;Joshi<br>**Next&nbsp;Wed&nbsp;12/23&nbsp;1:45&nbsp;PM** | 🟢 3 of 8 | 🟠 **Verify:** Not confirmed with the office yet: Wed 12/23 1:45 PM<br>Potential new start (AJ 12/1): approved, binder filled out. First visit Wed 12/2 1:45 PM with Dr. Joshi, Grafix 16mm. |
 | **V.T.**<br>🟠&nbsp;Verify | GRAFIX&nbsp;16mm · Dr.&nbsp;Halihan<br>**Next&nbsp;Thu&nbsp;12/24&nbsp;2:00&nbsp;PM** | 🟢 2 of 8 | 🟠 **Verify:** Not confirmed with the office yet: Thu 12/24 2:00 PM |
+| **C.S.**<br>🟠&nbsp;Verify | GRAFIX&nbsp;3x3 · Weekly · Dr.&nbsp;Lucas<br>**Next&nbsp;Fri&nbsp;12/25&nbsp;12:30&nbsp;PM** | 🟢 3 of 8 | 🟠 **Verify:** Not confirmed with the office yet: Fri 12/25 12:30 PM (Christmas Day)<br>Potential new start (AJ 12/1): approved, binder filled out. First visit Fri 12/4 12:30 PM with Dr. Lucas, Grafix 3x3. |
 
 </details>
 

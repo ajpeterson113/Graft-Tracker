@@ -2,24 +2,26 @@
 
 # To do
 
-**BIOT Chicago West** · P12 · day 14 of 23 · updated Fri 12/18, 12:30 PM CT
+**BIOT Chicago West** · P12 · day 14 of 23 · updated Fri 12/18, 1:28 PM CT
 
-| [🏠&nbsp;Home](../README.md) | <ins>**✅&nbsp;To&nbsp;do&nbsp;·&nbsp;20**</ins> | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | [👥&nbsp;Patients](../Patients.md) | [🎯&nbsp;Targets](../Prospects.md) |
+| [🏠&nbsp;Home](../README.md) | <ins>**✅&nbsp;To&nbsp;do&nbsp;·&nbsp;21**</ins> | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | [👥&nbsp;Patients](../Patients.md) | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 
 
 <a name="ready"></a>
-## 🟢 Submit to SFDC · 2 · \$2,127
+## 🟢 Submit to SFDC · 4 · \$7,065
 
 Case sheet and PO matched. Submit, then tap **Submitted** in Chi West (or tell Claude).
 
 | Date | Pt | Account | Graft | PO | Amount |
 | :-- | :-- | :-- | :-- | :-- | --: |
 | 11/10 | [T.P.](../case-sheets/tp-1110.md) | Elmhurst · Farhan | Stravix 2x4 | P2386758 | \$1,767 |
+| 12/4 | [M.C.](../case-sheets/mc-1204.md) | Alexian Ambulatory · Lucas | Stravix 3x6 | 660040000290491 | \$2,469 |
+| 12/11 | [M.C.](../case-sheets/mc-1211.md) | Alexian Ambulatory · Lucas | Stravix 3x6 | 660040000290492 | \$2,469 |
 | 12/16 | [J.S.](../case-sheets/js-1216.md) | Alexian WCC · Joshi | Grafix 16mm | 660040000290255 | \$360 |
 
 <a name="needspo"></a>
-## 🟡 Waiting on a PO · 16 · \$15,297
+## 🟡 Waiting on a PO · 15 · \$11,474
 
 | Date | Pt | Account | Graft | Since the case | Alexian ID | Amount |
 | :-- | :-- | :-- | :-- | :-- | :-- | --: |
@@ -31,14 +33,13 @@ Case sheet and PO matched. Submit, then tap **Submitted** in Chi West (or tell C
 | 11/20 | [J.R.](../case-sheets/jr-1120.md) | St. Joseph Elgin · Bryniczka | Stravix 2x4 | 🔴 28 days |   | \$1,650 |
 | 11/25 | [S.G.](../case-sheets/sg-1125.md) | Romano Lombard · Rojas | Grafix 1.5x2 | 🔴 23 days |   | \$285 |
 | 12/2 | [S.G.](../case-sheets/sg-1202.md) | Romano Lombard · Rojas | Grafix 1.5x2 | 🔴 16 days |   | \$285 |
-| 12/4 | [M.C.](../case-sheets/mc-1204.md) | Alexian Ambulatory · Lucas | Stravix 3x6 | 🟠 14 days |   | \$2,469 |
 | 12/4 | [E.J.](../case-sheets/ej-1204.md) | Alexian WCC · Lucas | Grafix 16mm | 🟠 14 days | 0003013245 | \$360 |
 | 12/8 | [D.K.](../case-sheets/dk-1208.md) | Alexian WCC · Lucas | Grafix 16mm | 🟠 10 days | 0003096605 | \$360 |
 | 12/9 | [S.G.](../case-sheets/sg-1209.md) | Romano Lombard · Rojas | Grafix 16mm | 🟠 9 days |   | \$190 |
-| 12/11 | [M.C.](../case-sheets/mc-1211.md) | Alexian Ambulatory · Lucas | Stravix 3x6 | 🟠 7 days |   | \$2,469 |
 | 12/15 | [O.B.](../case-sheets/ob-1215.md) | Sherman · Adam Bryniczka | Stravix 3x6 | 🟠 3 days |   | \$2,655.50 |
 | 12/16 | [E.J.](../case-sheets/ej-1216.md) | Hoffman Surgery Ctr · Liao | Stravix 2x4 | 🟠 2 days |   | \$1,553.10 |
 | 12/17 | [V.T.](../case-sheets/vt-1217.md) | Alexian WCC · Halihan | Grafix 16mm | 🟠 1 day | 0003099658 | \$360 |
+| 12/18 | C.S. | Alexian WCC · Lucas | Grafix 3x3 | — | 0003065321 | \$1,115.50 |
 
 <a name="submitted"></a>
 ## 🔵 Submitted, not in SFDC yet · 25 · \$34,278
@@ -84,7 +85,7 @@ Upload an SFDC report in the app and Claude marks what shows up.
 | 11/4 | [S.G.](../case-sheets/sg-1104.md) | Romano Lombard · Rojas | Grafix 3x3 | Account not set up in SFDC yet · can't submit PO SG110426 |
 
 <a name="sheets"></a>
-## ⏳ Case sheets to come · 3
+## ⏳ Case sheets to come · 4
 
 Sale orders already billed. Add the case sheet after the visit so the lot/SN gets filed.
 
@@ -93,6 +94,7 @@ Sale orders already billed. Add the case sheet after the visit so the lot/SN get
 | 12/15 | M.S. | NW Suburban F&A · Goldkind | Grafix 16mm | MS121526 | Seen Tue 12/15 |
 | 12/16 | D.R. | NW Suburban F&A · Goldkind | Grafix 2x3 | DR121626 | Seen Wed 12/16 |
 | 12/17 | M.A. | NW Suburban F&A · Goldkind | Grafix 16mm | MA121726 | Seen Thu 12/17 |
+| 12/18 | C.S. | Alexian WCC · Lucas | Grafix 3x3 |   | Seen Fri 12/18 |
 
 <a name="stock"></a>
 ## 📦 Stock · 2
@@ -104,6 +106,6 @@ Sale orders already billed. Add the case sheet after the visit so the lot/SN get
 > - **Stravix 2x4: 3 on the shelf (target 4)** · Restock not counted in the forecast · [St. Alexius OR](stock.md#stalexius)
 
 <a name="patients"></a>
-## 👥 Patients · 23
+## 👥 Patients · 24
 
-6 to verify · 14 with no follow-up booked · 3 IVRs to follow up → [Patient to-do](../patients/todo.md)
+7 to verify · 14 with no follow-up booked · 3 IVRs to follow up → [Patient to-do](../patients/todo.md)
