@@ -2,7 +2,7 @@
 
 # P12 projection
 
-**BIOT Chicago West** · P12 · day 14 of 23 · updated Fri 12/18, 10:52 AM CT
+**BIOT Chicago West** · P12 · day 14 of 23 · updated Fri 12/18, 12:30 PM CT
 
 | [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;20](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | <ins>**📈&nbsp;Projection**</ins> | [📦&nbsp;Stock](../tracker/stock.md) | [👥&nbsp;Patients](../Patients.md) | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
@@ -13,13 +13,13 @@
 | Sold so far (December tab) | \$121,831 | \$121,831 |
 | \+ Projected Grafix, net of WCC stock | \$11,784 | \$10,070 |
 | \+ Upcoming Stravix | \$2,656 | \$1,695 |
-| \+ Potential new starts | \$3,380 | \$570 |
+| \+ Potential new starts | \$2,810 | \$570 |
 | \+ OASIS reorders (estimated) | \$0 | \$0 |
-| **P12 forecast** | **\$139,651** | **\$134,166** |
+| **P12 forecast** | **\$139,081** | **\$134,166** |
 | P12 target | \$118,694 | \$118,694 |
-| % of target | 118% | 113% |
-| Gap to target | ✅ over by \$20,957 | ✅ over by \$15,472 |
-| **Projected commission** | **\$13,965** | **\$13,417** |
+| % of target | 117% | 113% |
+| Gap to target | ✅ over by \$20,387 | ✅ over by \$15,472 |
+| **Projected commission** | **\$13,908** | **\$13,417** |
 
 
 **VERSAJET in P12: \$550** (1 In SFDC), 5.5% of the \$10,000 VERSAJET year target. It has its own target and is not in the numbers above.
@@ -41,7 +41,7 @@
 | [St. Joseph Elgin](#st-joseph-elgin) | \$29,694 | \$0 | \$0 | **\$29,694** | **\$29,694** |
 | [Alexian Ambulatory](#x) | \$9,876 | \$0 | \$0 | **\$9,876** | **\$9,876** |
 | [St. Alexius](#st-alexius) | \$8,960 | \$0 | \$0 | **\$8,960** | **\$8,960** |
-| [NW Suburban F&A](#nw-suburban-f-a) | \$1,912 | \$3,040 | \$1,140 | **\$4,952** | **\$3,052** |
+| [NW Suburban F&A](#nw-suburban-f-a) | \$1,912 | \$2,470 | \$1,140 | **\$4,382** | **\$3,052** |
 | [Sherman](#sherman) | \$3,507 | \$851 | \$851 | **\$4,358** | **\$4,358** |
 | [Romano Lombard](#romano-lombard) | \$3,420 | \$0 | \$0 | **\$3,420** | **\$3,420** |
 | [Elmhurst](#elmhurst) | \$1,767 | \$0 | \$0 | **\$1,767** | **\$1,767** |
@@ -51,7 +51,7 @@
 | GlenOaks | — | — | — | — | — |
 | Alexian Main OR | — | — | — | — | — |
 | Advocate Podiatry | — | — | — | — | — |
-| **Total** | **\$121,831** | **\$17,820** | **\$12,335** | **\$139,651** | **\$134,166** |
+| **Total** | **\$121,831** | **\$17,250** | **\$12,335** | **\$139,081** | **\$134,166** |
 
 
 ## Account by account
@@ -226,7 +226,7 @@ Sold so far: **\$8,960** · 4 cases
 </details>
 
 <a name="nw-suburban-f-a"></a>
-<details><summary><b>NW Suburban F&amp;A</b> · upside &#36;4,952 · downside &#36;3,052</summary>
+<details><summary><b>NW Suburban F&amp;A</b> · upside &#36;4,382 · downside &#36;3,052</summary>
 
 Sold so far: **\$1,912** · 5 cases
 
@@ -234,9 +234,9 @@ Sold so far: **\$1,912** · 5 cases
 
 | Who | Plan | Upside | Downside | Note |
 | :-- | :-- | --: | --: | :-- |
-| **M.A. · Dr. Goldkind** | 16mm · Weekly · 2 visits · from 12/24 | \$380 | \$190 | A8 Thu 12/17 (Grafted tap in Chi West 12/17) on sale order MA121726, no new sale, so 8 applications done; next Thu 12/24 1:45 PM (assumed weekly, not confirmed). |
+| **M.A. · Dr. Goldkind** | 16mm · Weekly · 2 visits · from 12/22 | \$380 | \$190 | NWSFA list for the week of 12/21 (AJ 12/18): next Tue 12/22 11:45 AM (HE), so the start moves from 12/24 to 12/22; no sale order (MA122226) on file yet. |
 | **P.S. · Dr. Goldkind** | DONE (AJ 11/9, Chi West): healed Mon 11/9, total applications 4, so nothing projected (units/visit set to 0). | — | — |   |
-| **M.S. · Dr. Goldkind** | 16mm · Weekly · 2 visits · from 12/22 | \$380 | \$380 | 12/15: A2 Tue 12/15 16mm (AJ's Chi West tap) is sale order MS121526, already in December sales (row 81); weekly from Tue 12/22 10:00 AM (assumed weekly). |
+| **M.S. · Dr. Goldkind** | 16mm · Weekly · 2 visits · from 12/21 | \$380 | \$380 | NWSFA list for the week of 12/21 (AJ 12/18): next Mon 12/21 11:30 AM (EG), so the start moves from 12/22 to 12/21; no sale order (MS122126) on file yet. |
 
 **Potential new starts**
 
@@ -244,7 +244,7 @@ Sold so far: **\$1,912** · 5 cases
 | :-- | :-- | --: | --: | :-- |
 | **L.W. · Dr. Adelstein** | A9 Thu 12/17 2:15 PM (AJ's Chi West tap): OASIS Ultra 3x3.5 from the clinic's box, no new sale; next Thu 12/24 2:15 PM (assumed weekly). | — | — |   |
 | **R.E. · Dr. Hussain** | Approved in the Patients app 11/2: IVRs received 11/2 (GRAFIX case 06579363, OASIS Wound case 06579505; Wellpoint Federal / BCBS Illinois), determinations pending; next … | — | — |   |
-| **D.R. · Dr. Goldkind** | 2x3 · Weekly · 2 visits · from 12/23 | \$1,140 | \$0 | AJ 12/11: next week's graft is already sold on sale order DR121626 (December tab, booked), so the projection starts 12/23. |
+| **D.R. · Dr. Goldkind** | 2x3 · Weekly · 1 visit · from 12/30 | \$570 | \$0 | NWSFA list for the week of 12/21 (AJ 12/18): the office lists the next visit as Wed 12/30 7:00 PM (HE), nothing the week of 12/21, so the start moves from 12/23 to 12/30 (one visit left in P12 instead of two). |
 | **J.D. · Dr. Hussain** | 2x3 · Weekly · 2 visits · from 12/21 | \$1,140 | \$570 | AJ 12/14: "We are moving to a 2x3 GRAFIX size for next week": Grafix 2x3 from Mon 12/21 (was 3x4 from the clinic shelf, A6 Mon 12/14), \$570 (NWSFA rate, \$95/cm2), a sale order per visit like D.R.'s, so the visits from 1… |
 
 **OASIS reorders (estimated)**
@@ -356,7 +356,7 @@ Sold so far: **\$190** · 1 case
 | Weekly and biweekly patients | 40 | \$27,752 | \$21,975 |
 | Less Good Sam WCC stock already sold | 9 | -\$15,968 | -\$11,906 |
 | Upcoming Stravix | 9 | \$2,656 | \$1,695 |
-| Potential new starts | 14 | \$3,380 | \$570 |
+| Potential new starts | 14 | \$2,810 | \$570 |
 | OASIS reorders (estimated) | 9 | \$0 | \$0 |
 
 
@@ -390,4 +390,4 @@ Sold so far: **\$190** · 1 case
 
 <sub>Good Sam WCC stock on hand and St. Joe Elgin clinic stock, already sold (Good Sam: AJ's shelf count of Thu 12/3 10:38 AM; Elgin: AJ's shelf photo of Thu 12/3, plus the 2 x 3x3 ordered 12/3 on PO 712063889. Also on the Elgin shelf with no projected use: 2 x 1.5x2 (LYA-260147\_15007, LYA-260193\_15005), 1 x 16mm (LYA-250895\_16022) and 2 boxes of OASIS Wound Matrix): covers the first projected P12 visits of the patients on those shelves, so nothing is counted twice. Units in stock (J) are the last known counts and need a fresh Good Sam shelf count for P12.</sub>
 
-<sub>OASIS reorders (estimated, by the box) for P12 (11/26 - 12/31, five visit weeks): NWSFA from the 12/11 shelf count; Alexian WCC comes from the Stock tab; Good Sam from the last shelf photo (11/5) and the boxes since. Other accounts still wait for stock levels</sub>
+<sub>OASIS reorders (estimated, by the box) for P12 (11/26 - 12/31, five visit weeks): NWSFA from the 12/18 shelf count; Alexian WCC comes from the Stock tab; Good Sam from the last shelf photo (11/5) and the boxes since. Other accounts still wait for stock levels</sub>
