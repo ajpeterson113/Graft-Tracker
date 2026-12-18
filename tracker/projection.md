@@ -2,7 +2,7 @@
 
 # P12 projection
 
-**BIOT Chicago West** · P12 · day 14 of 23 · updated Fri 12/18, 6:53 AM CT
+**BIOT Chicago West** · P12 · day 14 of 23 · updated Fri 12/18, 10:52 AM CT
 
 | [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;20](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | <ins>**📈&nbsp;Projection**</ins> | [📦&nbsp;Stock](../tracker/stock.md) | [👥&nbsp;Patients](../Patients.md) | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
@@ -12,14 +12,14 @@
 | :-- | --: | --: |
 | Sold so far (December tab) | \$121,831 | \$121,831 |
 | \+ Projected Grafix, net of WCC stock | \$11,784 | \$10,070 |
-| \+ Upcoming Stravix | \$5,125 | \$3,248 |
+| \+ Upcoming Stravix | \$2,656 | \$1,695 |
 | \+ Potential new starts | \$3,380 | \$570 |
 | \+ OASIS reorders (estimated) | \$0 | \$0 |
-| **P12 forecast** | **\$142,120** | **\$135,719** |
+| **P12 forecast** | **\$139,651** | **\$134,166** |
 | P12 target | \$118,694 | \$118,694 |
-| % of target | 120% | 114% |
-| Gap to target | ✅ over by \$23,426 | ✅ over by \$17,025 |
-| **Projected commission** | **\$14,212** | **\$13,572** |
+| % of target | 118% | 113% |
+| Gap to target | ✅ over by \$20,957 | ✅ over by \$15,472 |
+| **Projected commission** | **\$13,965** | **\$13,417** |
 
 
 **VERSAJET in P12: \$550** (1 In SFDC), 5.5% of the \$10,000 VERSAJET year target. It has its own target and is not in the numbers above.
@@ -39,7 +39,7 @@
 | [Good Sam](#good-sam) | \$34,580 | \$5,918 | \$4,513 | **\$40,498** | **\$39,093** |
 | [Alexian WCC](#alexian-wcc) | \$25,353 | \$7,631 | \$5,831 | **\$32,984** | **\$31,184** |
 | [St. Joseph Elgin](#st-joseph-elgin) | \$29,694 | \$0 | \$0 | **\$29,694** | **\$29,694** |
-| [Alexian Ambulatory](#x) | \$9,876 | \$2,469 | \$1,553 | **\$12,345** | **\$11,429** |
+| [Alexian Ambulatory](#x) | \$9,876 | \$0 | \$0 | **\$9,876** | **\$9,876** |
 | [St. Alexius](#st-alexius) | \$8,960 | \$0 | \$0 | **\$8,960** | **\$8,960** |
 | [NW Suburban F&A](#nw-suburban-f-a) | \$1,912 | \$3,040 | \$1,140 | **\$4,952** | **\$3,052** |
 | [Sherman](#sherman) | \$3,507 | \$851 | \$851 | **\$4,358** | **\$4,358** |
@@ -51,7 +51,7 @@
 | GlenOaks | — | — | — | — | — |
 | Alexian Main OR | — | — | — | — | — |
 | Advocate Podiatry | — | — | — | — | — |
-| **Total** | **\$121,831** | **\$20,289** | **\$13,888** | **\$142,120** | **\$135,719** |
+| **Total** | **\$121,831** | **\$17,820** | **\$12,335** | **\$139,651** | **\$134,166** |
 
 
 ## Account by account
@@ -193,7 +193,7 @@ Sold so far: **\$29,694** · 18 cases
 </details>
 
 <a name="x"></a>
-<details><summary><b>Alexian Ambulatory</b> · upside &#36;12,345 · downside &#36;11,429</summary>
+<details><summary><b>Alexian Ambulatory</b> · upside &#36;9,876 · downside &#36;9,876</summary>
 
 Sold so far: **\$9,876** · 4 cases
 
@@ -201,7 +201,7 @@ Sold so far: **\$9,876** · 4 cases
 
 | Who | Plan | Upside | Downside | Note |
 | :-- | :-- | --: | --: | :-- |
-| **M.C. · Dr. Lucas** | Stravix 3x6 · Fri 12/11 · M.C. | \$2,469 | \$1,553 | 12/11: the Fri 12/11 3x6 is filed on the December tab (row 76, A16, \$2,469, PO to come), so 12/11 is out of J and P; left: upside a 3x6 on Fri 12/18, downside a 2x4 on Fri 12/18. |
+| **M.C. · Dr. Lucas** | Stravix 3x6 · Fri 12/11 · M.C. | — | — |   |
 
 **Potential new starts**
 
@@ -355,7 +355,7 @@ Sold so far: **\$190** · 1 case
 | :-- | --: | --: | --: |
 | Weekly and biweekly patients | 40 | \$27,752 | \$21,975 |
 | Less Good Sam WCC stock already sold | 9 | -\$15,968 | -\$11,906 |
-| Upcoming Stravix | 9 | \$5,125 | \$3,248 |
+| Upcoming Stravix | 9 | \$2,656 | \$1,695 |
 | Potential new starts | 14 | \$3,380 | \$570 |
 | OASIS reorders (estimated) | 9 | \$0 | \$0 |
 
@@ -369,7 +369,7 @@ Sold so far: **\$190** · 1 case
 | **J.B.** | Alexian WCC | Adelstein | OASIS Burn 3x7 | Done (for now) | A3 | Done for now (AJ 11/2); not grafted 10/22 or 10/29. |
 | **D.S.** | Alexian WCC | Lucas | OASIS Wound 3x3.5 | Done | A8 | Done (AJ, Chi West 11/6). |
 | **M.I.** | Alexian WCC | Russo | OASIS Wound 3x3.5 | Done | A2 | Done (moved in the app 10/11) |
-| **M.C.** | Alexian Ambulatory | Lucas | Stravix 3x6 | Grafting (Stravix since 11/13) | A16 | A16 Fri 12/11 Stravix 3x6 LYU-260984\_36002 (\$2,469, December row 76, PO to come). |
+| **M.C.** | Alexian Ambulatory | Lucas | Stravix 3x6 | Grafting (Stravix since 11/13) | A16 | Not grafted Fri 12/18, rescheduled (AJ, Chi West); still 16 applications. |
 | **C.C.** | NW Suburban F&A | Adelstein | OASIS Ultra 3x3.5 | Grafting | A12 | A12 Mon 10/19 11:30 AM (HE). |
 | **J.M.** | NW Suburban F&A | Adelstein | OASIS Wound 3x3.5 | Grafting | A4 | A4 Wed 12/9 12:30 PM (EG), Grafted tap in Chi West 12/9; next Wed 12/16 12:30 PM (assumed weekly). |
 | **F.A.** | NW Suburban F&A | Adelstein | OASIS Ultra 3x7 | Grafting | A12 | Tue 10/20 11:30 AM (HE) held, not grafted — office running a new IVR (10/16). |

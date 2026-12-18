@@ -2,13 +2,13 @@
 
 # Patients
 
-**BIOT Chicago West** · 147 patients · updated Fri 12/18, 6:53 AM CT
+**BIOT Chicago West** · 147 patients · updated Fri 12/18, 10:52 AM CT
 
 | [🏠&nbsp;Home](README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;20](tracker/todo.md) | [📋&nbsp;Cases](tracker/cases.md) | [📈&nbsp;Projection](tracker/projection.md) | [📦&nbsp;Stock](tracker/stock.md) | <ins>**👥&nbsp;Patients**</ins> | [🎯&nbsp;Targets](Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 
 
-| <ins>**👥&nbsp;All&nbsp;patients&nbsp;·&nbsp;147**</ins> | [📅&nbsp;This&nbsp;week](patients/week.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;28](patients/todo.md) |
+| <ins>**👥&nbsp;All&nbsp;patients&nbsp;·&nbsp;147**</ins> | [📅&nbsp;This&nbsp;week](patients/week.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;29](patients/todo.md) |
 |:-:|:-:|:-:|
 
 [Grafting 30](patients/grafting.md) · [Potential New Start 2](patients/potential-new-start.md) · [Pending 4](patients/pending.md) · [Potential IVR 0](patients/potential-ivr.md) · [On hold 15](patients/on-hold.md) · [OR 49](patients/or.md) · [Done 40](patients/done.md) · [Denied 7](patients/denied.md)
@@ -115,8 +115,8 @@ Click initials to show a name. Apps: 🟢 0–9 · 🟡 10–11 · 🔴 12+ (Ale
 
 | Patient | Graft · next visit | Apps | Notes |
 | :-- | :-- | :-- | :-- |
-| **M.C.**<br>Grafting | STRAVIX&nbsp;3x6 · Weekly · Dr.&nbsp;Lucas<br>**Next&nbsp;Fri&nbsp;12/18&nbsp;9:45&nbsp;AM** | 🔴 16 | Weekly OASIS Wound patient (A11 Fri 10/30: two OASIS Wound 3x3.5, the 3x7 wasn't delivered in time). OR case Fri 11/6 9:45 AM at Alexian Ambulatory with Dr. Lucas in place of his OASIS visit: Stravix PL 2x4 LYU-251827\_24004 + Stravix PL 3x6 LYU-251697\_36005 from the Alexian Ambulatory shelf + VERSAJET Exact assembly 45°, 14 mm; filed to the tracker 11/6 (November row 30), bill-only PO to come (FIN 3004469). One record for both (AJ 11/6). Next: Stravix follow up Fri 11/13 9:45 AM at Alexian Ambulatory (AJ 11/6). |
 | **H.P.**<br>Grafting<br>🔴&nbsp;No&nbsp;follow-up | OASIS&nbsp;Wound&nbsp;3x3.5 · Weekly · Dr.&nbsp;Ramani<br>**Next&nbsp;Thu&nbsp;12/24&nbsp;1:30&nbsp;PM** | 🟢 3 | 🔴 Verify: Assumed weekly (AJ 11/6): Thu 12/24 1:30 PM<br>A1 Thu 10/22 1:30 PM: OASIS Wound 3x3.5, lot LB1751182 (case sheet filed to the tracker 10/22, October row 76). Billed as the whole box of 10; PO to come. 9 sheets left in the box for this patient. Weekly; next Thu 10/29 1:30 PM. |
+| **M.C.**<br>Grafting<br>🔴&nbsp;No&nbsp;follow-up | STRAVIX&nbsp;3x6 · Weekly · Dr.&nbsp;Lucas<br>**Next&nbsp;Fri&nbsp;12/25&nbsp;9:45&nbsp;AM** | 🔴 16 | 🔴 Verify: Rescheduled 12/18, new day not given; assumed Fri 12/25 9:45 AM (Christmas Day)<br>Weekly OASIS Wound patient (A11 Fri 10/30: two OASIS Wound 3x3.5, the 3x7 wasn't delivered in time). OR case Fri 11/6 9:45 AM at Alexian Ambulatory with Dr. Lucas in place of his OASIS visit: Stravix PL 2x4 LYU-251827\_24004 + Stravix PL 3x6 LYU-251697\_36005 from the Alexian Ambulatory shelf + VERSAJET Exact assembly 45°, 14 mm; filed to the tracker 11/6 (November row 30), bill-only PO to come (FIN 3004469). One record for both (AJ 11/6). Next: Stravix follow up Fri 11/13 9:45 AM at Alexian Ambulatory (AJ 11/6). |
 | **K.B.**<br>OR | STRAVIX&nbsp;3x6&nbsp;+&nbsp;GRAFIX&nbsp;5x5&nbsp;(x3) · Dr.&nbsp;Singh<br>**OR&nbsp;Wed&nbsp;10/21 · 8&nbsp;wks&nbsp;2&nbsp;d&nbsp;post-op** |   | OR case Wed 10/21 at Alexian Ambulatory (Dr. Singh): STRAVIX 3x6 (LYU-251697\_36002) + 3 x GRAFIX 5x5 (LYA-250895\_55007, \_55008, \_55009), from Alexian Ambulatory's own consignment. Case sheet photo 10/21 filed to the tracker 10/21; PO (bill only) to come. |
 
 </details>
