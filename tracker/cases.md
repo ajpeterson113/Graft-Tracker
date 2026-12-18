@@ -2,9 +2,9 @@
 
 # Cases
 
-**BIOT Chicago West** · P12 · day 14 of 23 · updated Fri 12/18, 1:28 PM CT
+**BIOT Chicago West** · P12 · day 14 of 23 · updated Fri 12/18, 3:38 PM CT
 
-| [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;21](../tracker/todo.md) | <ins>**📋&nbsp;Cases**</ins> | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | [👥&nbsp;Patients](../Patients.md) | [🎯&nbsp;Targets](../Prospects.md) |
+| [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;22](../tracker/todo.md) | <ins>**📋&nbsp;Cases**</ins> | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | [👥&nbsp;Patients](../Patients.md) | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 
 
@@ -13,11 +13,12 @@
 <a name="2026-12"></a>
 ## P12 · December
 
-**96 entries · \$122,947** · 🟢 4 Ready · 🟡 15 Needs PO · 🔵 25 Submitted · 🔴 2 Check · 🟤 1 Clinic stock · ⚪ 49 In SFDC
+**97 entries · \$124,642** · 🟢 4 Ready · 🟡 16 Needs PO · 🔵 25 Submitted · 🔴 2 Check · 🟤 1 Clinic stock · ⚪ 49 In SFDC
 
 | Date | Case | Amount | Status |
 | :-- | :-- | --: | :-- |
 | **12/18** | **C.S.** · Alexian WCC · Lucas<br>Grafix 3x3 · no PO yet<details><summary><sub>Notes</sub></summary>App #3, Fri 12/18 12:30 PM, Dr. Lucas (AJ's Grafted tap in Chi West 12/18, 1:16 PM): Grafix 3x3, \$1,115.50 (Alexian 3x3 rate). No photo came with the tap, so the lot / SN and the case sheet are to come; the unit is not taken off the Alexian WCC shelf list until the lot is known. A1 12/4, A2 12/11. Bill-only PO to come (Alexian ID 0003065321).</details> | \$1,115.50 | 🟡&nbsp;Needs&nbsp;PO<br>⏳&nbsp;Lot/SN&nbsp;to&nbsp;come |
+|   | [**G.H.**](../case-sheets/gh-1218.md) 📄 · Good Sam · Luetkehans<br>Stravix 2x4 · no PO yet · LYU-260753\_24002<details><summary><sub>Notes</sub></summary>OR case Fri 12/18 at Good Sam OR (Dr. Luetkehans), G.H.: Stravix PL 2x4 LYU-260753\_24002 (exp 3/16/28) from the Good Sam OR consignment shelf (on the 12/14 shelf count), implanted (AJ's medical recall sheet photo 12/18; patient label covered on the copy). \$1,695 (Good Sam 2x4 rate). Bill only: PO + implant record, PO to come. Not a scheduled or projected case; a different patient from the Alexian WCC G.H. (Dr. Lucas). Case sheet page: case-sheets/gh-1218.</details> | \$1,695 | 🟡&nbsp;Needs&nbsp;PO |
 | **12/17** | [**V.T.**](../case-sheets/vt-1217.md) 📄 · Alexian WCC · Halihan<br>Grafix 16mm · no PO yet · LYA-260411\_16019<details><summary><sub>Notes</sub></summary>App #2 (new wound; count restarted 12/10), Thu 12/17 2:00 PM, Dr. Halihan, Pete covering (AJ's Grafted tap in Chi West 12/17): Grafix PL Prime 16mm LYA-260411\_16019 (exp 5/20/28) from the Alexian WCC shelf (restock ordered 12/7), \$360 (Alexian 16mm rate; case sheet \$360). AJ's own case sheet photo with the tap. Bill-only PO to come (Alexian ID 0003099658). Case sheet page: case-sheets/vt-1217.</details> | \$360 | 🟡&nbsp;Needs&nbsp;PO |
 |   | **M.A.** · NW Suburban F&A · Goldkind<br>Grafix 16mm · PO MA121726<details><summary><sub>Notes</sub></summary>App #8, Thu 12/17 1:45 PM (Elk Grove), Dr. Goldkind, Pete covering: grafted (AJ's Grafted tap in Chi West 12/17), 1 x Grafix 16mm on this sale order, no new sale. Lot/SN to come with the case sheet or stickers. \| Sale order (AJ 12/11: "I sent in the GRAFIX to NWSFA for next week, use the same PO format and mark as submitted not in SFDC yet"): MA121726 for M.A.'s Thu 12/17 1:45 PM (Elk Grove) visit, application #8, Dr. Goldkind: 1 x Grafix 16mm, \$190.00 (NWSFA price). Ordered by AJ Fri 12/11, a P12 sale. Posts to SFDC on its own, nothing to submit: Submitted (pending SFDC). PO name follows the office's format (initials + visit date) and was not seen on a document; lot/SN to come with the shipment or the case sheet. AJ will rename the PO if the appointment date changes. In SFDC per AJ's SFDC BioTissue Dashboard photos of 12/14 (data updated 1:36 PM): invoice 0959033357, transaction date 12/11/26, \$190, serial shown LYA-260425\_16004 (not typed in the Lot / SN columns until the case sheet or stickers confirm it).</details> | \$190 | ⚪&nbsp;In&nbsp;SFDC<br>⏳&nbsp;Lot/SN&nbsp;to&nbsp;come |
 | **12/16** | [**J.S.**](../case-sheets/js-1216.md) 📄 · Alexian WCC · Joshi<br>Grafix 16mm · PO 660040000290255 · LYA-260411\_16017<details><summary><sub>Notes</sub></summary>App #3, Wed 12/16 1:45 PM, Dr. Joshi (AJ's Grafted tap in Chi West 12/16): Grafix PL Prime 16mm LYA-260411\_16017 (exp 5/20/28) from the Alexian WCC shelf (restock ordered 12/7), \$360 (Alexian 16mm rate; case sheet \$360). AJ's own case sheet photo with the tap. Bill-only PO in (Alexian ID 0003097500). Case sheet page: case-sheets/js-1216. PO 660040000290255 (Ascension bill only, dated 12/16; patient ID 0003097500, DOS 12/16, Dr. Poonam Joshi, PS13016 16mm \$360.00; Attn Holly Swan): matched by patient ID and date of service. PO PDF from AJ 12/16, ready to submit.</details> | \$360 | 🟢&nbsp;Ready |

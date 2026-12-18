@@ -2,16 +2,16 @@
 
 # Grafting
 
-**BIOT Chicago West** · 147 patients · updated Fri 12/18, 1:28 PM CT
+**BIOT Chicago West** · 148 patients · updated Fri 12/18, 3:38 PM CT
 
-| [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;21](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | <ins>**👥&nbsp;Patients**</ins> | [🎯&nbsp;Targets](../Prospects.md) |
+| [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;22](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | <ins>**👥&nbsp;Patients**</ins> | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 
 
-| [👥&nbsp;All&nbsp;patients&nbsp;·&nbsp;147](../Patients.md) | [📅&nbsp;This&nbsp;week](../patients/week.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;24](../patients/todo.md) |
+| [👥&nbsp;All&nbsp;patients&nbsp;·&nbsp;148](../Patients.md) | [📅&nbsp;This&nbsp;week](../patients/week.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;26](../patients/todo.md) |
 |:-:|:-:|:-:|
 
-**Grafting 30** · [Potential New Start 2](../patients/potential-new-start.md) · [Pending 4](../patients/pending.md) · [Potential IVR 0](../patients/potential-ivr.md) · [On hold 15](../patients/on-hold.md) · [OR 49](../patients/or.md) · [Done 40](../patients/done.md) · [Denied 7](../patients/denied.md)
+**Grafting 29** · [Potential New Start 2](../patients/potential-new-start.md) · [Pending 4](../patients/pending.md) · [Potential IVR 0](../patients/potential-ivr.md) · [On hold 15](../patients/on-hold.md) · [OR 50](../patients/or.md) · [Done 41](../patients/done.md) · [Denied 7](../patients/denied.md)
 
 <a href="https://github.com/ajpeterson113/Graft-Tracker/new/main/inbox/new-patients?filename=new-patient.md&value=Initials%3A%0AName%3A%0AAccount%3A%0ASurgeon%3A%0AStatus%3A+Pending%0AProduct%3A%0ASuggested+size%3A%0ANext+appointment+%28date+and+time%29%3A%0ANotes%3A%0A"><img src="../view/btn_new.png" width="139" alt="+ New patient"></a> <a href="https://github.com/ajpeterson113/Graft-Tracker/upload/main/inbox/associate-notes"><img src="../view/btn_notes.png" width="92" alt="+ Notes"></a>
 
@@ -29,12 +29,10 @@
 </details>
 
 <a name="alexian-wcc"></a>
-<details open><summary><b>Alexian WCC</b> · 9</summary>
+<details open><summary><b>Alexian WCC</b> · 8</summary>
 
 | Patient | Graft · next visit | Apps | Notes |
 | :-- | :-- | :-- | :-- |
-| **G.H.** | GRAFIX&nbsp;16mm · Dr.&nbsp;Lucas<br>**Next&nbsp;Fri&nbsp;12/18&nbsp;12:50&nbsp;PM** | 🟢 6 of 8 |   |
-| **E.J.** | GRAFIX&nbsp;16mm · Weekly · Dr.&nbsp;Lucas<br>**Next&nbsp;Fri&nbsp;12/18&nbsp;1:40&nbsp;PM** | 🟢 3 of 8 | New start Fri 11/27 (AJ 11/27): A1 Grafix 16mm with Dr. Lucas, covered by Ron Sangha. Next Fri 12/4 1:40 PM (Ron's text 11/27). |
 | **C.P.**<br>🟠&nbsp;Verify | GRAFIX&nbsp;1.5x2 · Weekly · Dr.&nbsp;Joshi<br>**Next&nbsp;Mon&nbsp;12/21&nbsp;1:45&nbsp;PM** | 🟢 5 of 8 | 🟠 **Verify:** Not confirmed with the office yet: Mon 12/21 1:45 PM<br>A4 Mon 11/16, Dr. Joshi (Caroline covered): GRAFIX 1.5x2, LYA-250733\_15011 from the WCC shelf (case sheet from AJ 11/24; PO 660040000287797; November row 64). A3 Mon 11/9 1:15 PM, Dr. Joshi: GRAFIX 1.5x2 LYA-250668\_15009 from the WCC shelf (AJ's case sheet photo in Chi West 11/9; November row 37; bill-only PO to come). A2 Mon 11/2 1:15 PM, Dr. Joshi: GRAFIX 1.5x2 LYA-260068\_15005 from the WCC shelf (case sheet uploaded 11/2; filed in the tracker 11/2, November row 17; bill-only PO to come). A1 Mon 10/26: 1.5x2 LYA-260068\_15002 (PO 660040000286148, in SFDC). Weekly; next Mon 11/9 1:15 PM. Alexian WCC stops at 8. |
 | **D.S.**<br>🟠&nbsp;Verify | GRAFIX&nbsp;3x4 · Weekly · Dr.&nbsp;Joshi<br>**Next&nbsp;Tue&nbsp;12/22&nbsp;9:30&nbsp;AM** | 🔴 8 of 8 | 🟠 **Verify:** Not confirmed with the office yet: Tue 12/22 9:30 AM<br>A2 Tue 10/27 9:15 AM: Grafix 5x5 LYA-250866\_55013 from the WCC shelf (case sheet photo 10/27, PO to come). A1 Tue 10/20: 5x5 LYA-250866\_55009. Weekly. |
 | **D.K.**<br>🟠&nbsp;Verify | GRAFIX&nbsp;16mm · Weekly · Dr.&nbsp;Lucas<br>**Next&nbsp;Tue&nbsp;12/22&nbsp;11:30&nbsp;AM** | 🔴 8 of 8 | 🟠 **Verify:** Not confirmed with the office yet: Tue 12/22 11:30 AM<br>Switched to Lucas care A2 Thu 10/29 1:15 PM, Dr. Halihan: Grafix 16mm LYA-260220\_16005 from the WCC shelf (case sheet in the app; filed in the tracker 10/29, October row 102). PO 660040000286413 (10/29, bill only) — ready to submit. A1 Thu 10/22 1:15 PM: 16mm LYA-260221\_16012 (PO 660040000285936, in SFDC). Weekly; next assumed Thu 11/5 1:15 PM — verify with the office. Alexian WCC stops at 8.<br>_12/16:_ AJ 12/16: at A8, not sure yet if continuing; keep on the schedule for now. |
@@ -42,6 +40,7 @@
 | **J.S.**<br>🟠&nbsp;Verify | GRAFIX&nbsp;16mm · Weekly · Dr.&nbsp;Joshi<br>**Next&nbsp;Wed&nbsp;12/23&nbsp;1:45&nbsp;PM** | 🟢 3 of 8 | 🟠 **Verify:** Not confirmed with the office yet: Wed 12/23 1:45 PM<br>Potential new start (AJ 12/1): approved, binder filled out. First visit Wed 12/2 1:45 PM with Dr. Joshi, Grafix 16mm. |
 | **V.T.**<br>🟠&nbsp;Verify | GRAFIX&nbsp;16mm · Dr.&nbsp;Halihan<br>**Next&nbsp;Thu&nbsp;12/24&nbsp;2:00&nbsp;PM** | 🟢 2 of 8 | 🟠 **Verify:** Not confirmed with the office yet: Thu 12/24 2:00 PM |
 | **C.S.**<br>🟠&nbsp;Verify | GRAFIX&nbsp;3x3 · Weekly · Dr.&nbsp;Lucas<br>**Next&nbsp;Fri&nbsp;12/25&nbsp;12:30&nbsp;PM** | 🟢 3 of 8 | 🟠 **Verify:** Not confirmed with the office yet: Fri 12/25 12:30 PM (Christmas Day)<br>Potential new start (AJ 12/1): approved, binder filled out. First visit Fri 12/4 12:30 PM with Dr. Lucas, Grafix 3x3. |
+| **E.J.**<br>🟠&nbsp;Verify | GRAFIX&nbsp;16mm · Weekly · Dr.&nbsp;Lucas<br>**Next&nbsp;Fri&nbsp;12/25&nbsp;1:40&nbsp;PM** | 🟢 3 of 8 | 🟠 **Verify:** Not confirmed with the office yet: Fri 12/25 1:40 PM (Christmas Day)<br>New start Fri 11/27 (AJ 11/27): A1 Grafix 16mm with Dr. Lucas, covered by Ron Sangha. Next Fri 12/4 1:40 PM (Ron's text 11/27). |
 
 </details>
 
@@ -77,9 +76,9 @@
 
 | Patient | Graft · next visit | Apps | Notes |
 | :-- | :-- | :-- | :-- |
-| **D.N.** | OASIS&nbsp;Wound&nbsp;Matrix&nbsp;3x3.5 · Weekly · Veronica&nbsp;Pappas<br>**Next&nbsp;Fri&nbsp;12/18&nbsp;1:00&nbsp;PM · Pete&nbsp;covering** | 🟢 8 | Confirmed Fri 11/6 1:00 PM (St. Joe's text, AJ 11/4; calendar had 10:00 AM). A1 10/9 confirmed (AJ 10/12): one OASIS Wound 3x3.5. Covered 100% (Aetna Better Health, IVR #06237039 revised). Clinic only has OASIS Wound 3x3.5. R thigh wound 11.5 x 2.7 x 0.3 cm.<br>[📄 IVR](../ivr/sj-dn.md) |
 | **P.H.**<br>🔴&nbsp;No&nbsp;follow-up | GRAFIX&nbsp;3x3 · Weekly · Veronica&nbsp;Pappas<br>**Next&nbsp;Tue&nbsp;12/22&nbsp;9:15&nbsp;AM · Elgin** | 🟡 10 | 🔴 Verify: Assumed weekly (AJ 11/6): Tue 12/22 9:15 AM<br>Approved 100% (10/8). A1 10/13: one Grafix 3x3 from the clinic's own stock (bought on an earlier PO, no new sale); 1 x 3x3 left on their shelf, which covers 10/20. One Grafix 3x3 a week going forward (AJ 10/14); the clinic orders on PO. IVR ran 10/5. |
 | **J.D.**<br>🔴&nbsp;No&nbsp;follow-up | GRAFIX&nbsp;2x&nbsp;5x5&nbsp;+&nbsp;3x4 · Weekly · Dr.&nbsp;Bhagat<br>**Next&nbsp;Thu&nbsp;12/24&nbsp;2:30&nbsp;PM** | 🟢 1 | 🔴 Verify: Assumed weekly (AJ 11/6): Thu 12/24 2:30 PM<br>Seen Thu 12/3 2:30 PM with no graft; GRAFIX starts the week of 12/7 (AJ 12/2). PA approved 12/3/26 to 3/2/27 (AJ 12/2). Grafting both wounds, weekly. Starting sizes: two 5x5, one 3x4, one 2x3. Earlier: Confirmed Thu 11/5 2:30 PM (moved from 3:00; St. Joe's text, AJ 11/4): Humana IVR with Dr. Bhagat. Ran on 9/9/26, needs additional clinicals, needs referral |
+| **D.N.**<br>🔴&nbsp;No&nbsp;follow-up | OASIS&nbsp;Wound&nbsp;Matrix&nbsp;3x3.5 · Weekly · Veronica&nbsp;Pappas<br>**Next&nbsp;Fri&nbsp;12/25&nbsp;1:00&nbsp;PM** | 🟢 9 | 🔴 Verify: Assumed weekly (AJ 11/6): Fri 12/25 1:00 PM (Christmas Day)<br>Confirmed Fri 11/6 1:00 PM (St. Joe's text, AJ 11/4; calendar had 10:00 AM). A1 10/9 confirmed (AJ 10/12): one OASIS Wound 3x3.5. Covered 100% (Aetna Better Health, IVR #06237039 revised). Clinic only has OASIS Wound 3x3.5. R thigh wound 11.5 x 2.7 x 0.3 cm.<br>[📄 IVR](../ivr/sj-dn.md) |
 
 </details>
 

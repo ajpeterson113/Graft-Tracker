@@ -2,9 +2,9 @@
 
 # Stock
 
-**BIOT Chicago West** · P12 · day 14 of 23 · updated Fri 12/18, 1:28 PM CT
+**BIOT Chicago West** · P12 · day 14 of 23 · updated Fri 12/18, 3:38 PM CT
 
-| [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;21](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | <ins>**📦&nbsp;Stock**</ins> | [👥&nbsp;Patients](../Patients.md) | [🎯&nbsp;Targets](../Prospects.md) |
+| [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;22](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | <ins>**📦&nbsp;Stock**</ins> | [👥&nbsp;Patients](../Patients.md) | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 
 
@@ -25,7 +25,7 @@
 
 | Size | On hand | Status | Use and dates |
 | :-- | --: | :-- | :-- |
-| **16mm**<br>Grafix | **5**<br>target&nbsp;5⁠–⁠15 | On order | 6/wk · 1.7 wks left · out week of 12/21 · +5 incoming<br><sub>On order: 5 ordered 12/17, arriving Mon 12/21 (AJ 12/17 evening: "I just sent another 5 16mm to Alexian to be delivered Monday"); his delivery day is used, not…</sub> |
+| **16mm**<br>Grafix | **5**<br>target&nbsp;5⁠–⁠15 | On order | 5/wk · 2.0 wks left · out week of 12/28 · +5 incoming<br><sub>On order: 5 ordered 12/17, arriving Mon 12/21 (AJ 12/17 evening: "I just sent another 5 16mm to Alexian to be delivered Monday"); his delivery day is used, not…</sub> |
 | **1.5x2**<br>Grafix | **9**<br>target&nbsp;5⁠–⁠10 | 🟢 OK | 1/wk · 9.0 wks left · out week of 2/15 · next exp 1/13/28<br><sub>12/2 shelf count (AJ's photos): 9 on the shelf; 7 came in with the 12/1 restock (LYA-260214 x5, LYA-260222 x2, exp 3/3/28).</sub> |
 | **2x3**<br>Grafix | **10**<br>target&nbsp;5⁠–⁠10 | No patients on it | next exp 11/3/27<br><sub>12/2 shelf count (AJ's photos): 10 on the shelf; 5 came in with the 12/1 restock (LYA-260121 x4, LYA-260123 x1, exp 1/13/28).</sub> |
 | **3x3**<br>Grafix | **5**<br>target&nbsp;5⁠–⁠10 | 🟢 OK | 1/wk · 5.0 wks left · out week of 1/18 · next exp 11/25/27<br><sub>12/18: 1 unit used on C.S. (A3, AJ's Grafted tap) with no photo, so its lot / SN is not known and it is still in the count: the shelf really holds 1 fewer than…</sub> |
@@ -97,7 +97,7 @@
 
 </details>
 
-<details><summary><b>Patients using this shelf</b> · 13 active</summary>
+<details><summary><b>Patients using this shelf</b> · 12 active</summary>
 
 | Pt | Surgeon | Graft | Status | Use / wk | Note |
 | :-- | :-- | :-- | :-- | :-- | :-- |
@@ -125,9 +125,9 @@
 | **E.N.** | Turayhi | OASIS Wound 3x3.5 | Active | 1 | A5 Wed 12/16 9:00 AM, 1 sheet 3x3.5 (Grafted tap 12/16); next Wed 12/23 9:00 AM (not confirmed with the office yet). A4 Wed 12/9. Was: A2 Wed 11/11 9:15 AM: OASIS Wound 3x3.5 lot LB1741499 (sticker in Chi West 11/11). Started: A1 Wed 11/4 9:15 AM (Patients app). Weekly; next Wed 11/18 9:15 AM (assumed weekly) |
 | **V.T.** | Halihan | Grafix 16mm | Active | 1 | A2 Thu 12/17 2:00 PM, 16mm LYA-260411\_16019 (case sheet vt-1217, Grafted tap 12/17); next Thu 12/24 2:00 PM (not confirmed with the office yet). Was: A1 (new wound) Thu 12/10 1:30 PM, 16mm LYA-260377\_16011 (case sheet vt-1210, Grafted tap 12/10). Was: AJ 12/4: insurance rerun, potential new start again (approved); next visit Thu 12/10 1:30 PM. \| Size follows the last graft (AJ 12/3): 16mm at A2 11/19 (was 1.5x2). Done (AJ, Chi West 12/3: healed). A2 Thu 11/19, 16mm LYA-260294\_16017 (case sheet vt-1119, sent 12/3). A1 Thu 11/12 1:50 PM, 1.5x2 LYA-260108\_15004 from the shelf (new start; AJ set Active and size 1.5x2 in Chi West 11/12). Weekly; next assumed Thu 11/19 (not confirmed with the office yet). |
 | **G.M.** | Goldkind | OASIS Wound 3x3.5 | Approved | — | PA approved 10/27/26–2/15/27 (BCBS Illinois): OASIS Wound 3x3.5, one a visit, weekly once booked; no visit booked yet. (New 10/20) |
-| **G.H.** | Lucas | Grafix 16mm | Active | 1 | A6 Fri 12/11 12:50 PM, 16mm LYA-260380\_16002 (case sheet gh-1211, Grafted tap 12/11). Was: A5 Fri 12/4 12:40 PM, 16mm LYA-260373\_16015 (case sheet gh-1204, Grafted tap 12/4). Was: A4 Fri 11/27, 16mm LYA-260344\_16010 from the WCC shelf (case sheet gh-1127, sent 12/1). A3 Fri 11/20 12:40 PM, 16mm LYA-260256\_16012 from the WCC shelf (case sheet gh-1120). A2 Fri 11/13 12:40 PM, 16mm LYA-260294\_16021 from the WCC shelf (case sheet gh-1113). A1 Fri 11/6 12:40 PM, 16mm LYA-260256\_16008 from the WCC shelf (case sheet in Chi West 11/6). Weekly 16mm |
+| **G.H.** | Lucas | Grafix 16mm | Done | — | Done (AJ, Chi West 12/18): healed, not grafted Fri 12/18. 6 applications. \| A6 Fri 12/11 12:50 PM, 16mm LYA-260380\_16002 (case sheet gh-1211, Grafted tap 12/11). Was: A5 Fri 12/4 12:40 PM, 16mm LYA-260373\_16015 (case sheet gh-1204, Grafted tap 12/4). Was: A4 Fri 11/27, 16mm LYA-260344\_16010 from the WCC shelf (case sheet gh-1127, sent 12/1). A3 Fri 11/20 12:40 PM, 16mm LYA-260256\_16012 from the WCC shelf (case sheet gh-1120). A2 Fri 11/13 12:40 PM, 16mm LYA-260294\_16021 from the WCC shelf (case sheet gh-1113). A1 Fri 11/6 12:40 PM, 16mm LYA-260256\_16008 from the WCC shelf (case sheet in Chi West 11/6). Weekly 16mm |
 | **C.B.** | Goldkind | Grafix 16mm | Done | — | Done (AJ, Chi West 12/7): healed, not grafted Mon 12/7 after 4 applications. \| Size follows the last graft (AJ 12/3): 16mm since A3 11/23 (was 2x3). A4 Mon 11/30 1:45 PM, 16mm LYA-260344\_16011 (case sheet cb-1130; Caroline covered; patient size still 2x3 in the Patients app). A3 Mon 11/23 2:00 PM, 16mm LYA-260306\_16030 (case sheet cb-1123; patient size still 2x3 in the Patients app). A2 Mon 11/16, 1.5x2 LYA-260108\_15005 (case sheet cb-1116, sent 12/3). A1 Mon 11/9 2:15 PM, 2x3 LYA-250558\_23005 from the WCC shelf (case sheet in Chi West 11/9). Weekly 2x3; next Mon 11/16 (not confirmed with the office yet) |
-| **E.J.** | Lucas | Grafix 16mm | Active | 1 | A3 Fri 12/11 1:40 PM, 16mm LYA-260411\_16015 (case sheet ej-1211). Was: A2 Fri 12/4 1:40 PM, 16mm LYA-260373\_16014 (case sheet ej-1204, Grafted tap 12/4). Was: New start Fri 11/27 (AJ 11/27): A1 Grafix 16mm with Dr. Lucas (December tab, P12), covered by Ron Sangha; next Fri 12/4 1:40 PM. Alexian cap 8. |
+| **E.J.** | Lucas | Grafix 16mm | Active | 1 | Not grafted Fri 12/18 (no reason given); next Fri 12/25 1:40 PM (Christmas Day, not confirmed with the office yet). \| A3 Fri 12/11 1:40 PM, 16mm LYA-260411\_16015 (case sheet ej-1211). Was: A2 Fri 12/4 1:40 PM, 16mm LYA-260373\_16014 (case sheet ej-1204, Grafted tap 12/4). Was: New start Fri 11/27 (AJ 11/27): A1 Grafix 16mm with Dr. Lucas (December tab, P12), covered by Ron Sangha; next Fri 12/4 1:40 PM. Alexian cap 8. |
 | **J.S.** | Joshi | Grafix 16mm | Active | 1 | A3 Wed 12/16 1:45 PM, 16mm LYA-260411\_16017 (case sheet js-1216, Grafted tap 12/16). Was: A2 Wed 12/9 1:15 PM, 16mm LYA-260373\_16011 (case sheet js-1209, Grafted tap 12/9; Dr. Hussain on the sheet). Was: A1 Wed 12/2 1:45 PM, 16mm LYA-260373\_16016 (case sheet js-1202, sent 12/3). Was: Approved new start (AJ 12/1): binder filled out; first visit Wed 12/2 1:45 PM |
 | **C.S.** | Lucas | Grafix 3x3 | Active | 1 | A3 Fri 12/18 12:30 PM, 3x3 (Grafted tap 12/18, lot / SN to come). Was: A2 Fri 12/11 12:30 PM, 3x3 LYA-250742\_33003 (case sheet cs-1211, Grafted tap 12/11). Was: A1 Fri 12/4 12:30 PM, 3x3 LYA-250533\_33004 (case sheet cs-1204, Grafted tap 12/4). Was: Approved new start (AJ 12/1): binder filled out; first visit Fri 12/4 12:30 PM |
 | **S.M.** | Goldkind | Grafix 16mm | Starting | 1 | Not grafted Mon 12/7; first visit moved to Mon 12/21 1:30 PM (AJ 12/7). \| Approved new start (AJ 12/1): binder filled out; first visit Mon 12/7 1:30 PM |
@@ -360,16 +360,16 @@ Bill & replace stock on the OR shelf at Ascension Saint Alexius. Each unit used 
 
 ## Good Sam OR
 
-**Consigned** · counted 12/14/26 · 18 grafts
+**Consigned** · counted 12/14/26 · 17 grafts
 
 | Size | On hand | Status | Use and dates |
 | :-- | --: | :-- | :-- |
 | **5x5**<br>Grafix | **2** | — | next exp 11/3/27 |
 | **5x5 (cryo)**<br>Grafix | **2** | — |   |
-| **2x4**<br>Stravix | **8** | — | next exp 2/16/28 |
+| **2x4**<br>Stravix | **7** | — | next exp 2/16/28 |
 | **3x6**<br>Stravix | **6** | — | next exp 4/10/28 |
 
-<details><summary><b>Units on the shelf</b> · 18</summary>
+<details><summary><b>Units on the shelf</b> · 17</summary>
 
 | Product | Size | Lot / SN | Expiry | Est. use | Status | Flag |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
@@ -378,7 +378,6 @@ Bill & replace stock on the OR shelf at Ascension Saint Alexius. Each unit used 
 | Grafix | 5x5 (cryo) | TBD | — |   | In freezer (cryo): not on the PL shelf count |   |
 | Grafix | 5x5 (cryo) | TBD | — |   | In freezer (cryo): not on the PL shelf count |   |
 | Stravix | 2x4 | LYU-260474\_24002 | 2/16/28 |   | On shelf |   |
-| Stravix | 2x4 | LYU-260753\_24002 | 3/16/28 |   | On shelf |   |
 | Stravix | 2x4 | LYU-261214\_24001 | 6/15/28 |   | On shelf |   |
 | Stravix | 2x4 | LYU-261326\_24002 | 6/15/28 |   | On shelf |   |
 | Stravix | 2x4 | LYU-261326\_24001 | 6/15/28 |   | On shelf |   |
@@ -394,7 +393,7 @@ Bill & replace stock on the OR shelf at Ascension Saint Alexius. Each unit used 
 
 </details>
 
-<details><summary><b>Used since the count</b> · 20</summary>
+<details><summary><b>Used since the count</b> · 21</summary>
 
 | Lot / SN | Graft | Status |
 | :-- | :-- | :-- |
@@ -406,6 +405,7 @@ Bill & replace stock on the OR shelf at Ascension Saint Alexius. Each unit used 
 | LYA-260341\_55006 | Grafix 5x5 | Used 12/5 (J.D., Dr. Ayesh) |
 | LYA-260341\_55005 | Grafix 5x5 | Transferred 12/14 (to another rep's account, AJ) |
 | LYU-260753\_24001 | Stravix 2x4 | Used 11/13 (S.W., Dr. Ayesh) |
+| LYU-260753\_24002 | Stravix 2x4 | Used 12/18 (G.H., Dr. Luetkehans) |
 | LYU-260692\_36003 | Stravix 3x6 | Used 10/28 (R.C., Dr. Luetkehans) |
 | LYU-260692\_36004 | Stravix 3x6 | Used 10/28 (R.C., Dr. Luetkehans) |
 | LYU-260692\_36005 | Stravix 3x6 | Used 11/18 (Dr. Luetkehans) |
