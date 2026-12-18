@@ -2,13 +2,13 @@
 
 # Pending
 
-**BIOT Chicago West** · 147 patients · updated Thu 12/17, 8:02 PM CT
+**BIOT Chicago West** · 147 patients · updated Fri 12/18, 6:53 AM CT
 
 | [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;20](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | <ins>**👥&nbsp;Patients**</ins> | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 
 
-| [👥&nbsp;All&nbsp;patients&nbsp;·&nbsp;147](../Patients.md) | [📅&nbsp;This&nbsp;week](../patients/week.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;29](../patients/todo.md) |
+| [👥&nbsp;All&nbsp;patients&nbsp;·&nbsp;147](../Patients.md) | [📅&nbsp;This&nbsp;week](../patients/week.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;28](../patients/todo.md) |
 |:-:|:-:|:-:|
 
 [Grafting 30](../patients/grafting.md) · [Potential New Start 2](../patients/potential-new-start.md) · **Pending 4** · [Potential IVR 0](../patients/potential-ivr.md) · [On hold 15](../patients/on-hold.md) · [OR 49](../patients/or.md) · [Done 40](../patients/done.md) · [Denied 7](../patients/denied.md)

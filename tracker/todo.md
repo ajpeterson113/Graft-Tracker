@@ -2,7 +2,7 @@
 
 # To do
 
-**BIOT Chicago West** · P12 · day 13 of 23 · updated Thu 12/17, 8:02 PM CT
+**BIOT Chicago West** · P12 · day 14 of 23 · updated Fri 12/18, 6:53 AM CT
 
 | [🏠&nbsp;Home](../README.md) | <ins>**✅&nbsp;To&nbsp;do&nbsp;·&nbsp;20**</ins> | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | [👥&nbsp;Patients](../Patients.md) | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
@@ -23,22 +23,22 @@ Case sheet and PO matched. Submit, then tap **Submitted** in Chi West (or tell C
 
 | Date | Pt | Account | Graft | Since the case | Alexian ID | Amount |
 | :-- | :-- | :-- | :-- | :-- | :-- | --: |
-| 10/7 | [M.W.](../case-sheets/mw-1007.md) | Romano Lombard · Rojas | Grafix 16mm | 🔴 71 days |   | \$190 |
-| 10/14 | [M.W.](../case-sheets/mw-1014.md) | Romano Lombard · Rojas | Grafix 16mm | 🔴 64 days |   | \$190 |
-| 11/4 | [S.G.](../case-sheets/sg-1104.md) | Romano Lombard · Rojas | Grafix 3x3 | 🔴 43 days |   | \$855 |
-| 11/11 | [S.G.](../case-sheets/sg-1111.md) | Romano Lombard · Rojas | Grafix 3x3 | 🔴 36 days |   | \$855 |
-| 11/18 | [S.G.](../case-sheets/sg-1118.md) | Romano Lombard · Rojas | Grafix 2x3 | 🔴 29 days |   | \$570 |
-| 11/20 | [J.R.](../case-sheets/jr-1120.md) | St. Joseph Elgin · Bryniczka | Stravix 2x4 | 🔴 27 days |   | \$1,650 |
-| 11/25 | [S.G.](../case-sheets/sg-1125.md) | Romano Lombard · Rojas | Grafix 1.5x2 | 🔴 22 days |   | \$285 |
-| 12/2 | [S.G.](../case-sheets/sg-1202.md) | Romano Lombard · Rojas | Grafix 1.5x2 | 🔴 15 days |   | \$285 |
-| 12/4 | [M.C.](../case-sheets/mc-1204.md) | Alexian Ambulatory · Lucas | Stravix 3x6 | 🟠 13 days |   | \$2,469 |
-| 12/4 | [E.J.](../case-sheets/ej-1204.md) | Alexian WCC · Lucas | Grafix 16mm | 🟠 13 days | 0003013245 | \$360 |
-| 12/8 | [D.K.](../case-sheets/dk-1208.md) | Alexian WCC · Lucas | Grafix 16mm | 🟠 9 days | 0003096605 | \$360 |
-| 12/9 | [S.G.](../case-sheets/sg-1209.md) | Romano Lombard · Rojas | Grafix 16mm | 🟠 8 days |   | \$190 |
-| 12/11 | [M.C.](../case-sheets/mc-1211.md) | Alexian Ambulatory · Lucas | Stravix 3x6 | 🟠 6 days |   | \$2,469 |
-| 12/15 | [O.B.](../case-sheets/ob-1215.md) | Sherman · Adam Bryniczka | Stravix 3x6 | 🟠 2 days |   | \$2,655.50 |
-| 12/16 | [E.J.](../case-sheets/ej-1216.md) | Hoffman Surgery Ctr · Liao | Stravix 2x4 | 🟠 1 day |   | \$1,553.10 |
-| 12/17 | [V.T.](../case-sheets/vt-1217.md) | Alexian WCC · Halihan | Grafix 16mm | — | 0003099658 | \$360 |
+| 10/7 | [M.W.](../case-sheets/mw-1007.md) | Romano Lombard · Rojas | Grafix 16mm | 🔴 72 days |   | \$190 |
+| 10/14 | [M.W.](../case-sheets/mw-1014.md) | Romano Lombard · Rojas | Grafix 16mm | 🔴 65 days |   | \$190 |
+| 11/4 | [S.G.](../case-sheets/sg-1104.md) | Romano Lombard · Rojas | Grafix 3x3 | 🔴 44 days |   | \$855 |
+| 11/11 | [S.G.](../case-sheets/sg-1111.md) | Romano Lombard · Rojas | Grafix 3x3 | 🔴 37 days |   | \$855 |
+| 11/18 | [S.G.](../case-sheets/sg-1118.md) | Romano Lombard · Rojas | Grafix 2x3 | 🔴 30 days |   | \$570 |
+| 11/20 | [J.R.](../case-sheets/jr-1120.md) | St. Joseph Elgin · Bryniczka | Stravix 2x4 | 🔴 28 days |   | \$1,650 |
+| 11/25 | [S.G.](../case-sheets/sg-1125.md) | Romano Lombard · Rojas | Grafix 1.5x2 | 🔴 23 days |   | \$285 |
+| 12/2 | [S.G.](../case-sheets/sg-1202.md) | Romano Lombard · Rojas | Grafix 1.5x2 | 🔴 16 days |   | \$285 |
+| 12/4 | [M.C.](../case-sheets/mc-1204.md) | Alexian Ambulatory · Lucas | Stravix 3x6 | 🟠 14 days |   | \$2,469 |
+| 12/4 | [E.J.](../case-sheets/ej-1204.md) | Alexian WCC · Lucas | Grafix 16mm | 🟠 14 days | 0003013245 | \$360 |
+| 12/8 | [D.K.](../case-sheets/dk-1208.md) | Alexian WCC · Lucas | Grafix 16mm | 🟠 10 days | 0003096605 | \$360 |
+| 12/9 | [S.G.](../case-sheets/sg-1209.md) | Romano Lombard · Rojas | Grafix 16mm | 🟠 9 days |   | \$190 |
+| 12/11 | [M.C.](../case-sheets/mc-1211.md) | Alexian Ambulatory · Lucas | Stravix 3x6 | 🟠 7 days |   | \$2,469 |
+| 12/15 | [O.B.](../case-sheets/ob-1215.md) | Sherman · Adam Bryniczka | Stravix 3x6 | 🟠 3 days |   | \$2,655.50 |
+| 12/16 | [E.J.](../case-sheets/ej-1216.md) | Hoffman Surgery Ctr · Liao | Stravix 2x4 | 🟠 2 days |   | \$1,553.10 |
+| 12/17 | [V.T.](../case-sheets/vt-1217.md) | Alexian WCC · Halihan | Grafix 16mm | 🟠 1 day | 0003099658 | \$360 |
 
 <a name="submitted"></a>
 ## 🔵 Submitted, not in SFDC yet · 25 · \$34,278
@@ -104,6 +104,6 @@ Sale orders already billed. Add the case sheet after the visit so the lot/SN get
 > - **Stravix 2x4: 3 on the shelf (target 4)** · Restock not counted in the forecast · [St. Alexius OR](stock.md#stalexius)
 
 <a name="patients"></a>
-## 👥 Patients · 29
+## 👥 Patients · 28
 
-9 to verify · 17 with no follow-up booked · 3 IVRs to follow up → [Patient to-do](../patients/todo.md)
+6 to verify · 19 with no follow-up booked · 3 IVRs to follow up → [Patient to-do](../patients/todo.md)

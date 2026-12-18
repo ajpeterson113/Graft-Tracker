@@ -2,13 +2,13 @@
 
 # Patient to-do
 
-**BIOT Chicago West** · 147 patients · updated Thu 12/17, 8:02 PM CT
+**BIOT Chicago West** · 147 patients · updated Fri 12/18, 6:53 AM CT
 
 | [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;20](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | <ins>**👥&nbsp;Patients**</ins> | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 
 
-| [👥&nbsp;All&nbsp;patients&nbsp;·&nbsp;147](../Patients.md) | [📅&nbsp;This&nbsp;week](../patients/week.md) | <ins>**✅&nbsp;To&nbsp;do&nbsp;·&nbsp;29**</ins> |
+| [👥&nbsp;All&nbsp;patients&nbsp;·&nbsp;147](../Patients.md) | [📅&nbsp;This&nbsp;week](../patients/week.md) | <ins>**✅&nbsp;To&nbsp;do&nbsp;·&nbsp;28**</ins> |
 |:-:|:-:|:-:|
 
 [Grafting 30](../patients/grafting.md) · [Potential New Start 2](../patients/potential-new-start.md) · [Pending 4](../patients/pending.md) · [Potential IVR 0](../patients/potential-ivr.md) · [On hold 15](../patients/on-hold.md) · [OR 49](../patients/or.md) · [Done 40](../patients/done.md) · [Denied 7](../patients/denied.md)
@@ -17,7 +17,7 @@
 
 <a name="verify"></a>
 
-## 🟠 Verify · 9
+## 🟠 Verify · 6
 
 | Patient | Clinic | Graft | Check |
 | :-- | :-- | :-- | :-- |
@@ -25,35 +25,34 @@
 | **C.P.** | Alexian WCC · Joshi | GRAFIX 1.5x2 | Not confirmed with the office yet: Mon 12/21 1:45 PM |
 | **D.S.** | Alexian WCC · Joshi | GRAFIX 3x4 | Not confirmed with the office yet: Tue 12/22 9:30 AM |
 | **J.S.** | Alexian WCC · Joshi | GRAFIX 16mm | Not confirmed with the office yet: Wed 12/23 1:45 PM |
-| **C.S.** | Alexian WCC · Lucas | GRAFIX 3x3 | Not confirmed with the office yet: Fri 12/18 12:30 PM |
 | **D.K.** | Alexian WCC · Lucas | GRAFIX 16mm | Not confirmed with the office yet: Tue 12/22 11:30 AM |
-| **E.J.** | Alexian WCC · Lucas | GRAFIX 16mm | Not confirmed with the office yet: Fri 12/18 1:40 PM |
-| **G.H.** | Alexian WCC · Lucas | GRAFIX 16mm | Not confirmed with the office yet: Fri 12/18 12:50 PM |
 | **E.N.** | Alexian WCC · Turayhi | OASIS Wound 3x3.5 | Not confirmed with the office yet: Wed 12/23 9:00 AM |
 
 <a name="nofu"></a>
 
-## 🔴 No Follow-Up · 17
+## 🔴 No Follow-Up · 19
 
 | Patient | Clinic | Graft | Why |
 | :-- | :-- | :-- | :-- |
 | **C.B.** | Good Sam · Ayesh | GRAFIX 16mm | Verify: Assumed every 2 weeks (AJ 11/6): Thu 12/31 9:30 AM · usually Thu |
 | **K.P.** | Good Sam · Ayesh | GRAFIX 3x4 | Verify: Assumed every 2 weeks (AJ 11/6): Thu 12/31 10:15 AM · usually Thu |
 | **D.F.** | Good Sam · Luetkehans | GRAFIX 5x5 | Verify: Assumed weekly (AJ 11/6): Thu 11/12 1:00 PM · usually Thu |
-| **M.C.** | Alexian Ambulatory · Lucas | STRAVIX 3x6 | Verify: Assumed weekly (AJ 11/6): Fri 12/18 9:45 AM · usually Fri |
+| **L.D.** | Good Sam · Luetkehans | GRAFIX 1.5x2 | Verify: Assumed weekly (AJ 11/6): Thu 12/24 2:45 PM · usually Thu |
+| **P.J.** | Good Sam · Luetkehans | GRAFIX (2) 16mm | Verify: Assumed weekly (AJ 11/6): Thu 12/24 3:00 PM · usually Thu |
 | **H.P.** | Alexian Ambulatory · Ramani | OASIS Wound 3x3.5 | Verify: Assumed weekly (AJ 11/6): Thu 12/24 1:30 PM · usually Thu |
 | **C.C.** | NW Suburban F&A · Adelstein | OASIS Ultra 3x3.5 | Verify: Assumed weekly (AJ 11/6): Mon 12/21 10:30 AM · usually Mon |
 | **G.K.** | NW Suburban F&A · Adelstein | OASIS Ultra 3x3.5 | Verify: Assumed weekly (AJ 11/6): Mon 12/21 11:30 AM · usually Mon |
 | **J.M.** | NW Suburban F&A · Adelstein | OASIS Wound 3x3.5 | Verify: Assumed weekly (AJ 11/6): Wed 12/23 12:00 PM · usually Wed |
+| **L.W.** | NW Suburban F&A · Adelstein | OASIS Ultra 3x3.5 | Verify: Assumed weekly (AJ 11/6): Thu 12/24 2:15 PM · usually Thu |
 | **D.R.** | NW Suburban F&A · Goldkind | GRAFIX 2x3 | Verify: Not logged 12/16; assumed Wed 12/23 6:00 PM · usually Wed |
 | **M.A.** | NW Suburban F&A · Goldkind | GRAFIX 16mm | Verify: Assumed weekly (AJ 11/6): Thu 12/24 1:45 PM · usually Thu |
 | **M.S.** | NW Suburban F&A · Goldkind | GRAFIX 16mm | Verify: Assumed weekly (AJ 11/6): Tue 12/22 10:00 AM · usually Tue |
 | **J.D.** | NW Suburban F&A · Hussain | GRAFIX 2x3 | Verify: Assumed weekly (AJ 11/6): Mon 12/21 10:45 AM · usually Mon |
 | **J.D.** | St. Joseph Elgin · Bhagat | GRAFIX 2x 5x5 + 3x4 | Verify: Assumed weekly (AJ 11/6): Thu 12/24 2:30 PM · usually Thu |
-| **D.N.** | St. Joseph Elgin · Veronica Pappas | OASIS Wound Matrix 3x3.5 | Verify: Assumed weekly (AJ 11/6): Fri 12/18 1:00 PM · usually Fri |
 | **P.H.** | St. Joseph Elgin · Veronica Pappas | GRAFIX 3x3 | Verify: Assumed weekly (AJ 11/6): Tue 12/22 9:15 AM · usually Tue |
 | **C.L.** | Sherman · Perez | GRAFIX 16mm | Verify: Assumed weekly (AJ 11/6): Tue 12/22 · usually Tue |
 | **M.H.** | Suburban F&A · Shah | CENTRIO | Verify: Assumed weekly (AJ 11/6): Thu 12/24 4:30 PM · usually Thu |
+| **M.L.** | Suburban F&A · Shah | GRAFIX 16mm | Verify: Assumed weekly (AJ 11/6): Thu 12/24 5:15 PM · usually Thu |
 
 <a name="ns"></a>
 
@@ -62,7 +61,7 @@
 | Patient | Clinic | Graft | Start |
 | :-- | :-- | :-- | :-- |
 | **S.M.** | Alexian WCC · Goldkind | GRAFIX 16mm suggested | A1 Mon 12/21 1:30 PM |
-| **M.L.** | Suburban F&A · Shah | GRAFIX 16mm suggested | A1 Thu 12/17 5:15 PM |
+| **M.L.** | Suburban F&A · Shah | GRAFIX 16mm suggested | A1 Thu 12/24 5:15 PM |
 
 <a name="pending"></a>
 
@@ -70,10 +69,10 @@
 
 | Patient | Clinic | IVR | Coverage / notes |
 | :-- | :-- | :-- | :-- |
-| **K.B.** | Good Sam · Ayesh | 🔴 Added 10/6 · 72 days ago · follow up | Denied for GRAFIX (Aetna); rerunning for OASIS · Denied for GRAFIX with Aetna at the Wellness Center. Dr. Ayesh is having K.B. come to the WCC to get coverage for OASIS (rerun). Emailed … |
-| **M.S.** | Sherman · Francis | 🔴 Added 12/3 · 14 days ago · follow up | Pending - Blue Cross Community Health Plan (PA pending) · Pending (AJ 12/3): GRAFIX with Dr. Elizabeth Francis at the Advocate Sherman Wound Care Center, Blue Cross Community Health Plan. Prior a… |
-| **C.W.** | Advocate Podiatry · Ayesh | 🔴 Added 12/3 · 14 days ago · follow up | Pending - BCBS Illinois (PA pending) · Pending (AJ 12/3): GRAFIX with Dr. Ayesh at Advocate Podiatry, BCBS Illinois. Advocate Podiatry is its own account, separate from Good Sa… |
-| **W.G.** | Sherman · Francis | IVR sent 12/15 · 2 days ago | Pending - Blue Cross Community Health Plan (IVR missing insurance info) · Pending (AJ 12/15): new IVR for GRAFIX with Dr. Elizabeth Francis at the Advocate Sherman Wound Care Center, Blue Cross Community Health … |
+| **K.B.** | Good Sam · Ayesh | 🔴 Added 10/6 · 73 days ago · follow up | Denied for GRAFIX (Aetna); rerunning for OASIS · Denied for GRAFIX with Aetna at the Wellness Center. Dr. Ayesh is having K.B. come to the WCC to get coverage for OASIS (rerun). Emailed … |
+| **M.S.** | Sherman · Francis | 🔴 Added 12/3 · 15 days ago · follow up | Pending - Blue Cross Community Health Plan (PA pending) · Pending (AJ 12/3): GRAFIX with Dr. Elizabeth Francis at the Advocate Sherman Wound Care Center, Blue Cross Community Health Plan. Prior a… |
+| **C.W.** | Advocate Podiatry · Ayesh | 🔴 Added 12/3 · 15 days ago · follow up | Pending - BCBS Illinois (PA pending) · Pending (AJ 12/3): GRAFIX with Dr. Ayesh at Advocate Podiatry, BCBS Illinois. Advocate Podiatry is its own account, separate from Good Sa… |
+| **W.G.** | Sherman · Francis | IVR sent 12/15 · 3 days ago | Pending - Blue Cross Community Health Plan (IVR missing insurance info) · Pending (AJ 12/15): new IVR for GRAFIX with Dr. Elizabeth Francis at the Advocate Sherman Wound Care Center, Blue Cross Community Health … |
 
 <a name="hold"></a>
 
