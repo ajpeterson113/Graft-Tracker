@@ -2,9 +2,9 @@
 
 # To do
 
-**BIOT Chicago West** · P12 · day 13 of 23 · updated Thu 12/17, 7:52 PM CT
+**BIOT Chicago West** · P12 · day 13 of 23 · updated Thu 12/17, 8:00 PM CT
 
-| [🏠&nbsp;Home](../README.md) | <ins>**✅&nbsp;To&nbsp;do&nbsp;·&nbsp;21**</ins> | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | [👥&nbsp;Patients](../Patients.md) | [🎯&nbsp;Targets](../Prospects.md) |
+| [🏠&nbsp;Home](../README.md) | <ins>**✅&nbsp;To&nbsp;do&nbsp;·&nbsp;20**</ins> | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | [👥&nbsp;Patients](../Patients.md) | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 
 
@@ -19,7 +19,7 @@ Case sheet and PO matched. Submit, then tap **Submitted** in Chi West (or tell C
 | 12/16 | [J.S.](../case-sheets/js-1216.md) | Alexian WCC · Joshi | Grafix 16mm | 660040000290255 | \$360 |
 
 <a name="needspo"></a>
-## 🟡 Waiting on a PO · 17 · \$17,766
+## 🟡 Waiting on a PO · 16 · \$15,297
 
 | Date | Pt | Account | Graft | Since the case | Alexian ID | Amount |
 | :-- | :-- | :-- | :-- | :-- | :-- | --: |
@@ -37,12 +37,11 @@ Case sheet and PO matched. Submit, then tap **Submitted** in Chi West (or tell C
 | 12/9 | [S.G.](../case-sheets/sg-1209.md) | Romano Lombard · Rojas | Grafix 16mm | 🟠 8 days |   | \$190 |
 | 12/11 | [M.C.](../case-sheets/mc-1211.md) | Alexian Ambulatory · Lucas | Stravix 3x6 | 🟠 6 days |   | \$2,469 |
 | 12/15 | [O.B.](../case-sheets/ob-1215.md) | Sherman · Adam Bryniczka | Stravix 3x6 | 🟠 2 days |   | \$2,655.50 |
-| 12/16 | [I.A.](../case-sheets/ia-1216.md) | St. Alexius · Adam Bryniczka | Stravix 3x6 | 🟠 1 day |   | \$2,469 |
 | 12/16 | [E.J.](../case-sheets/ej-1216.md) | Hoffman Surgery Ctr · Liao | Stravix 2x4 | 🟠 1 day |   | \$1,553.10 |
 | 12/17 | [V.T.](../case-sheets/vt-1217.md) | Alexian WCC · Halihan | Grafix 16mm | — | 0003099658 | \$360 |
 
 <a name="submitted"></a>
-## 🔵 Submitted, not in SFDC yet · 24 · \$31,809
+## 🔵 Submitted, not in SFDC yet · 25 · \$34,278
 
 Upload an SFDC report in the app and Claude marks what shows up.
 
@@ -70,6 +69,7 @@ Upload an SFDC report in the app and Claude marks what shows up.
 | 12/11 | [J.H.](../case-sheets/jh-1211.md) | Good Sam · Luetkehans | Stravix 3x6 ×4, 2x4 ×4 | PO006379780 | \$17,402 |
 | 12/15 | [D.S.](../case-sheets/ds-1215.md) | Alexian WCC · Joshi | Grafix 3x4 | …290122 | \$1,140 |
 | 12/15 | [D.K.](../case-sheets/dk-1215.md) | Alexian WCC · Lucas | Grafix 16mm | …290123 | \$360 |
+| 12/16 | [I.A.](../case-sheets/ia-1216.md) | St. Alexius · Adam Bryniczka | Stravix 3x6 | …217209 | \$2,469 |
 | 12/16 | — | Alexian WCC | OASIS Wound 3x3.5 · 10 sheets = 1 box | …290254 | \$1,104 |
 | 12/16 | — | Alexian WCC | OASIS Wound 3x7 · 10 sheets = 1 box | …290254 | \$2,206.20 |
 
@@ -95,13 +95,12 @@ Sale orders already billed. Add the case sheet after the visit so the lot/SN get
 | 12/17 | M.A. | NW Suburban F&A · Goldkind | Grafix 16mm | MA121726 | Seen Thu 12/17 |
 
 <a name="stock"></a>
-## 📦 Stock · 3
+## 📦 Stock · 2
 
 > [!CAUTION]
 > - **Grafix 3x4: 2 expire 12/18/26** · 1 patient(s) on it · \$5,700 of consignment · [Alexian WCC](stock.md#alexian)
 
 > [!WARNING]
-> - **Grafix 16mm: 0 on hand (target 5–15)** · Order 15 now · runs out week of 12/14 · [Alexian WCC](stock.md#alexian)
 > - **Stravix 2x4: 3 on the shelf (target 4)** · Restock not counted in the forecast · [St. Alexius OR](stock.md#stalexius)
 
 <a name="patients"></a>

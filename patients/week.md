@@ -2,9 +2,9 @@
 
 # This week
 
-**BIOT Chicago West** · 147 patients · updated Thu 12/17, 7:52 PM CT
+**BIOT Chicago West** · 147 patients · updated Thu 12/17, 8:00 PM CT
 
-| [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;21](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | <ins>**👥&nbsp;Patients**</ins> | [🎯&nbsp;Targets](../Prospects.md) |
+| [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;20](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | <ins>**👥&nbsp;Patients**</ins> | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 
 
@@ -60,7 +60,7 @@
 
 | Time | Patient | Visit | Clinic | Status |
 | :-- | :-- | :-- | :-- | :-- |
-| **8:00&nbsp;AM** | **I.A.** | **OR** · STRAVIX 3x6 | St.&nbsp;Alexius<br>Dr.&nbsp;Adam&nbsp;Bryniczka | ✅ Grafted · OR case: Stravix PL 3x6 LYU-260755\_36002 (St. Alexius OR shelf, bill & replace). Implant record uploaded in Chi West 12/16; PO to come |
+| **8:00&nbsp;AM** | **I.A.** | **OR** · STRAVIX 3x6 | St.&nbsp;Alexius<br>Dr.&nbsp;Adam&nbsp;Bryniczka | ✅ Grafted · OR case: Stravix PL 3x6 LYU-260755\_36002 (St. Alexius OR shelf, bill & replace). Implant record uploaded in Chi West 12/16; PO 660080000217209 (12/17) |
 | **9:00&nbsp;AM** | **L.J.** | OASIS Ultra 7x10 (x2) | Good&nbsp;Sam<br>Dr.&nbsp;Bach | ➖&nbsp;Not&nbsp;grafted&nbsp;·&nbsp;No-show |
 | **9:00&nbsp;AM** | **E.N.** | **A5** · OASIS Wound 3x3.5 | Alexian&nbsp;WCC<br>Dr.&nbsp;Turayhi | ✅ Grafted A5 · Grafted tap in Chi West 12/16. OASIS Wound 3x3.5 from the WCC shelf (no PO, no new sale) |
 | **10:00&nbsp;AM** | **E.J.** | **OR** · STRAVIX 2x4 | Hoffman&nbsp;Surgery&nbsp;Ctr<br>Dr.&nbsp;Liao | ✅ Grafted · OR case: Stravix PL 2x4 LYU-261340\_24001. Case sheet uploaded in Chi West 12/16; PO to come |
