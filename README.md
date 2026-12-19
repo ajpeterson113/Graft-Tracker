@@ -2,7 +2,7 @@
 
 # Graft Tracker
 
-**BIOT Chicago West** · P12 · day 14 of 23 · updated Fri 12/18, 3:38 PM CT
+**BIOT Chicago West** · P12 · day 14 of 23 · updated Sat 12/19, 6:51 AM CT
 
 | <ins>**🏠&nbsp;Home**</ins> | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;22](tracker/todo.md) | [📋&nbsp;Cases](tracker/cases.md) | [📈&nbsp;Projection](tracker/projection.md) | [📦&nbsp;Stock](tracker/stock.md) | [👥&nbsp;Patients](Patients.md) | [🎯&nbsp;Targets](Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
@@ -42,11 +42,11 @@
 </table>
 
 
-### This week · Dec 14–18
+### Next week · Dec 21–25
 
-| [Mon 12/14](patients/week.md#mon) | [Tue 12/15](patients/week.md#tue) | [Wed 12/16](patients/week.md#wed) | [Thu 12/17](patients/week.md#thu) | [Fri 12/18 · today](patients/week.md#fri) |
+| [Mon 12/21](patients/week.md#mon) | [Tue 12/22](patients/week.md#tue) | [Wed 12/23](patients/week.md#wed) | [Thu 12/24](patients/week.md#thu) | [Fri 12/25](patients/week.md#fri) |
 | :-: | :-: | :-: | :-: | :-: |
-| **5** visits | **7** visits | **8** visits 🔴 | **12** visits 🔴 | **6** visits |
+| **7** visits 🟠 | **5** visits 🟠 | **5** visits 🟠 🔴 | **8** visits 🟠 🔴 | **4** visits 🟠 |
 
 
 🟠 to verify · 🔴 no follow-up booked · [Open the schedule →](patients/week.md)
@@ -117,7 +117,7 @@ Scheduled visits this week count until they're filed; once a visit is in Decembe
 
 |  | File | Updated |
 | :-: | :-- | :-- |
-| ⬇ | [Graft tracker (Excel)](https://github.com/ajpeterson113/Graft-Tracker/raw/main/Graft_Tracker_BIOT_Chicago_West.xlsx) | Graft\_Tracker\_BIOT\_Chicago\_West\_2026-12-18.xlsx · Fri 12/18, 3:37 PM CT |
+| ⬇ | [Graft tracker (Excel)](https://github.com/ajpeterson113/Graft-Tracker/raw/main/Graft_Tracker_BIOT_Chicago_West.xlsx) | Graft\_Tracker\_BIOT\_Chicago\_West\_2026-12-19.xlsx · Sat 12/19, 6:50 AM CT |
 | ⬇ | [Patient list (Excel)](https://github.com/ajpeterson113/Graft-Tracker/raw/main/Chi_West_Patient_List.xlsx) | from Chi West |
 | ⬇ | [Target workbook (Excel)](https://github.com/ajpeterson113/Graft-Tracker/raw/main/Chi_West_Surgeon_Targets.xlsx) | surgeon targets |
 
