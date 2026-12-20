@@ -2,7 +2,7 @@
 
 # Patient to-do
 
-**BIOT Chicago West** · 148 patients · updated Sun 12/20, 2:27 AM CT
+**BIOT Chicago West** · 148 patients · updated Sun 12/20, 2:37 AM CT
 
 | [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;22](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | <ins>**👥&nbsp;Patients**</ins> | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
@@ -69,7 +69,7 @@
 | **K.B.** | Good Sam · Ayesh | 🔴 Added 10/6 · 75 days ago · follow up | Denied for GRAFIX (Aetna); rerunning for OASIS · Denied for GRAFIX with Aetna at the Wellness Center. Dr. Ayesh is having K.B. come to the WCC to get coverage for OASIS (rerun). Emailed … |
 | **M.S.** | Sherman · Francis | 🔴 Added 12/3 · 17 days ago · follow up | Pending - Blue Cross Community Health Plan (PA pending) · Pending (AJ 12/3): GRAFIX with Dr. Elizabeth Francis at the Advocate Sherman Wound Care Center, Blue Cross Community Health Plan. Prior a… |
 | **C.W.** | Advocate Podiatry · Ayesh | 🔴 Added 12/3 · 17 days ago · follow up | Pending - BCBS Illinois (PA pending) · Pending (AJ 12/3): GRAFIX with Dr. Ayesh at Advocate Podiatry, BCBS Illinois. Advocate Podiatry is its own account, separate from Good Sa… |
-| **W.G.** | Sherman · Francis | IVR sent 12/15 · 5 days ago | Pending - Blue Cross Community Health Plan (IVR missing insurance info) · Pending (AJ 12/15): new IVR for GRAFIX with Dr. Elizabeth Francis at the Advocate Sherman Wound Care Center, Blue Cross Community Health … |
+| **W.G.** | Sherman · Francis | IVR sent 12/15 · 5 days ago | Pending - Blue Cross Community Health Plan (prior auth started 12/18) · Prior auth started about 12/18 with Blue Cross Community Health Plan - BCBSIL (S+N case 06951583), still pending (AJ 12/20). Pending (AJ … |
 
 <a name="hold"></a>
 

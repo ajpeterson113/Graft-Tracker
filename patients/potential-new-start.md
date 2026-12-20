@@ -2,7 +2,7 @@
 
 # Potential New Start
 
-**BIOT Chicago West** · 148 patients · updated Sun 12/20, 2:27 AM CT
+**BIOT Chicago West** · 148 patients · updated Sun 12/20, 2:37 AM CT
 
 | [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;22](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | <ins>**👥&nbsp;Patients**</ins> | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|

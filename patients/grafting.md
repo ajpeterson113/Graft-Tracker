@@ -2,7 +2,7 @@
 
 # Grafting
 
-**BIOT Chicago West** · 148 patients · updated Sun 12/20, 2:27 AM CT
+**BIOT Chicago West** · 148 patients · updated Sun 12/20, 2:37 AM CT
 
 | [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;22](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | <ins>**👥&nbsp;Patients**</ins> | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
@@ -87,7 +87,7 @@
 
 | Patient | Graft · next visit | Apps | Notes |
 | :-- | :-- | :-- | :-- |
-| **C.L.**<br>🔴&nbsp;No&nbsp;follow-up | GRAFIX&nbsp;16mm · Weekly · Dr.&nbsp;Perez<br>**Next&nbsp;Tue&nbsp;12/22 · Wound&nbsp;Care&nbsp;Center** | 🟢 3 | 🔴 Verify: Assumed weekly (AJ 11/6): Tue 12/22<br>AJ does not attend these visits (AJ 12/4): no coverage needed, never on the coverage email. Advocate Sherman Wound Care Center, Dr. Perez, Grafix 16mm weekly on Tuesdays. The clinic orders one 16mm per visit on its own PO about a week ahead: PO006256490 for A1 12/1, PO006307706 for A2 12/8, PO006346146 for A3 12/15. Visit time not known. |
+| **C.L.**<br>🔴&nbsp;No&nbsp;follow-up | GRAFIX&nbsp;16mm · Weekly · Dr.&nbsp;Perez<br>**Next&nbsp;Tue&nbsp;12/22 · Wound&nbsp;Care&nbsp;Center** | 🟢 3 | 🔴 Verify: Assumed weekly (AJ 11/6): Tue 12/22<br>IVR case 06724343: covered, Medicare (NGS) primary + BCBS FEP secondary, no patient responsibility (AJ 12/20). AJ does not attend these visits (AJ 12/4): no coverage needed, never on the coverage email. Advocate Sherman Wound Care Center, Dr. Perez, Grafix 16mm weekly on Tuesdays. The clinic orders one 16mm per visit on its own PO about a week ahead: PO006256490 for A1 12/1, PO006307706 for A2 12/8, PO006346146 for A3 12/15. Visit time not known.<br>_12/20:_ IVR case 06724343 (S+N Chatter screenshots from AJ 12/20): GRAFIX PL PRIME Q4133, Dr. Perez, Advocate Sherman WCC. Sub status Covered. Primary NGS: covered if medical necessity is met, deductible met, Medicare pays 80%. Secondary BCBS FEP follows Medicare guidelines and covers the remaining deductible and 20% coinsurance: no patient responsibility. |
 
 </details>
 

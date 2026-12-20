@@ -2,7 +2,7 @@
 
 # Pending
 
-**BIOT Chicago West** · 148 patients · updated Sun 12/20, 2:27 AM CT
+**BIOT Chicago West** · 148 patients · updated Sun 12/20, 2:37 AM CT
 
 | [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;22](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | <ins>**👥&nbsp;Patients**</ins> | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
@@ -30,7 +30,7 @@
 | Patient | Graft · next visit | Apps | Notes |
 | :-- | :-- | :-- | :-- |
 | **M.S.** | GRAFIX · Dr.&nbsp;Francis |   | Pending (AJ 12/3): GRAFIX with Dr. Elizabeth Francis at the Advocate Sherman Wound Care Center, Blue Cross Community Health Plan. Prior auth pending; S+N followed up with the payer 12/3 (case 06848214). No size or visit yet. Not the M.S. at NWSFA. |
-| **W.G.** | GRAFIX · Dr.&nbsp;Francis |   | Pending (AJ 12/15): new IVR for GRAFIX with Dr. Elizabeth Francis at the Advocate Sherman Wound Care Center, Blue Cross Community Health Plan - BCBSIL (S+N case 06951583). Missing info: insurance card copy or 3-letter policy prefix. AJ to email Lindsay 12/16. No size or visit yet.<br>_12/15:_ Logged as pending from the S+N Chatter notice AJ sent 12/15. IVR is missing insurance clarification: copy of the insurance card or the 3-letter policy prefix. AJ to email Lindsay 12/16. |
+| **W.G.** | GRAFIX · Dr.&nbsp;Francis |   | Prior auth started about 12/18 with Blue Cross Community Health Plan - BCBSIL (S+N case 06951583), still pending (AJ 12/20). Pending (AJ 12/15): new IVR for GRAFIX with Dr. Elizabeth Francis at the Advocate Sherman Wound Care Center, Blue Cross Community Health Plan - BCBSIL (S+N case 06951583). Missing info: insurance card copy or 3-letter policy prefix. AJ to email Lindsay 12/16. No size or visit yet.<br>_12/20:_ S+N Chatter screenshot from AJ 12/20 (posted about 12/18): prior authorization started for case 06951583, GRAFIX PL PRIME Q4133, Blue Cross Community Health Plan - BCBSIL, clinicals received, turnaround 5 days. Still pending. |
 
 </details>
 
