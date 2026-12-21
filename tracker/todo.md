@@ -2,9 +2,9 @@
 
 # To do
 
-**BIOT Chicago West** · P12 · day 15 of 23 · updated Mon 12/21, 6:53 AM CT
+**BIOT Chicago West** · P12 · day 15 of 23 · updated Mon 12/21, 2:13 PM CT
 
-| [🏠&nbsp;Home](../README.md) | <ins>**✅&nbsp;To&nbsp;do&nbsp;·&nbsp;22**</ins> | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | [👥&nbsp;Patients](../Patients.md) | [🎯&nbsp;Targets](../Prospects.md) |
+| [🏠&nbsp;Home](../README.md) | <ins>**✅&nbsp;To&nbsp;do&nbsp;·&nbsp;23**</ins> | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | [👥&nbsp;Patients](../Patients.md) | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 
 
@@ -21,7 +21,7 @@ Case sheet and PO matched. Submit, then tap **Submitted** in Chi West (or tell C
 | 12/16 | [J.S.](../case-sheets/js-1216.md) | Alexian WCC · Joshi | Grafix 16mm | 660040000290255 | \$360 |
 
 <a name="needspo"></a>
-## 🟡 Waiting on a PO · 15 · \$11,519
+## 🟡 Waiting on a PO · 16 · \$18,525
 
 | Date | Pt | Account | Graft | Since the case | Alexian ID | Amount |
 | :-- | :-- | :-- | :-- | :-- | :-- | --: |
@@ -40,6 +40,7 @@ Case sheet and PO matched. Submit, then tap **Submitted** in Chi West (or tell C
 | 12/17 | [V.T.](../case-sheets/vt-1217.md) | Alexian WCC · Halihan | Grafix 16mm | 🟠 4 days | 0003099658 | \$360 |
 | 12/18 | C.S. | Alexian WCC · Lucas | Grafix 3x3 | 🟠 3 days | 0003065321 | \$1,115.50 |
 | 12/18 | [G.H.](../case-sheets/gh-1218.md) | Good Sam · Luetkehans | Stravix 2x4 | 🟠 3 days |   | \$1,695 |
+| 12/19 | [S.B.](../case-sheets/sb-1219.md) | Good Sam · Luetkehans | Stravix 3x6 ×2, 2x4 ×1 | 🟠 2 days |   | \$7,006 |
 
 <a name="submitted"></a>
 ## 🔵 Submitted, not in SFDC yet · 25 · \$34,278
@@ -107,6 +108,6 @@ Sale orders already billed. Add the case sheet after the visit so the lot/SN get
 > - **Stravix 2x4: 3 on the shelf (target 4)** · Restock not counted in the forecast · [St. Alexius OR](stock.md#stalexius)
 
 <a name="patients"></a>
-## 👥 Patients · 23
+## 👥 Patients · 19
 
-7 to verify · 13 with no follow-up booked · 3 IVRs to follow up → [Patient to-do](../patients/todo.md)
+7 to verify · 12 with no follow-up booked → [Patient to-do](../patients/todo.md)

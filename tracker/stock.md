@@ -2,9 +2,9 @@
 
 # Stock
 
-**BIOT Chicago West** · P12 · day 15 of 23 · updated Mon 12/21, 6:53 AM CT
+**BIOT Chicago West** · P12 · day 15 of 23 · updated Mon 12/21, 2:13 PM CT
 
-| [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;22](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | <ins>**📦&nbsp;Stock**</ins> | [👥&nbsp;Patients](../Patients.md) | [🎯&nbsp;Targets](../Prospects.md) |
+| [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;23](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | <ins>**📦&nbsp;Stock**</ins> | [👥&nbsp;Patients](../Patients.md) | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 
 
@@ -360,16 +360,16 @@ Bill & replace stock on the OR shelf at Ascension Saint Alexius. Each unit used 
 
 ## Good Sam OR
 
-**Consigned** · counted 12/14/26 · 17 grafts
+**Consigned** · counted 12/14/26 · 14 grafts
 
 | Size | On hand | Status | Use and dates |
 | :-- | --: | :-- | :-- |
 | **5x5**<br>Grafix | **2** | — | next exp 11/3/27 |
 | **5x5 (cryo)**<br>Grafix | **2** | — |   |
-| **2x4**<br>Stravix | **7** | — | next exp 2/16/28 |
-| **3x6**<br>Stravix | **6** | — | next exp 4/10/28 |
+| **2x4**<br>Stravix | **6** | — | next exp 2/16/28 |
+| **3x6**<br>Stravix | **4** | — | next exp 4/10/28 |
 
-<details><summary><b>Units on the shelf</b> · 17</summary>
+<details><summary><b>Units on the shelf</b> · 14</summary>
 
 | Product | Size | Lot / SN | Expiry | Est. use | Status | Flag |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
@@ -382,18 +382,15 @@ Bill & replace stock on the OR shelf at Ascension Saint Alexius. Each unit used 
 | Stravix | 2x4 | LYU-261326\_24002 | 6/15/28 |   | On shelf |   |
 | Stravix | 2x4 | LYU-261326\_24001 | 6/15/28 |   | On shelf |   |
 | Stravix | 2x4 | LYU-261324\_24001 | 6/15/28 |   | On shelf |   |
-| Stravix | 2x4 | LYU-261324\_24002 | 6/15/28 |   | On shelf |   |
 | Stravix | 2x4 | LYU-261330\_24001 | 6/15/28 |   | On shelf |   |
 | Stravix | 3x6 | LYU-260834\_36004 | 4/10/28 |   | On shelf |   |
 | Stravix | 3x6 | LYU-261236\_36004 | 6/15/28 |   | On shelf |   |
 | Stravix | 3x6 | LYU-261237\_36001 | 6/15/28 |   | On shelf |   |
-| Stravix | 3x6 | LYU-261237\_36002 | 6/15/28 |   | On shelf |   |
 | Stravix | 3x6 | LYU-261272\_36001 | 6/15/28 |   | On shelf |   |
-| Stravix | 3x6 | LYU-261255\_36004 | 6/15/28 |   | On shelf |   |
 
 </details>
 
-<details><summary><b>Used since the count</b> · 21</summary>
+<details><summary><b>Used since the count</b> · 24</summary>
 
 | Lot / SN | Graft | Status |
 | :-- | :-- | :-- |
@@ -418,6 +415,9 @@ Bill & replace stock on the OR shelf at Ascension Saint Alexius. Each unit used 
 | LYU-261038\_24002 | Stravix 2x4 | Used 12/11 (J.H., Dr. Luetkehans) |
 | LYU-260982\_36004 | Stravix 3x6 | Used 12/11 (J.H., Dr. Luetkehans) |
 | LYU-261230\_24001 | Stravix 2x4 | Used 12/11 (J.H., Dr. Luetkehans) |
+| LYU-261237\_36002 | Stravix 3x6 | Used 12/19 (S.B., Dr. Luetkehans) |
+| LYU-261255\_36004 | Stravix 3x6 | Used 12/19 (S.B., Dr. Luetkehans) |
+| LYU-261324\_24002 | Stravix 2x4 | Used 12/19 (S.B., Dr. Luetkehans) |
 
 </details>
 

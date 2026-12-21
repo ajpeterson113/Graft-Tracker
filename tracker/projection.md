@@ -2,24 +2,24 @@
 
 # P12 projection
 
-**BIOT Chicago West** · P12 · day 15 of 23 · updated Mon 12/21, 6:53 AM CT
+**BIOT Chicago West** · P12 · day 15 of 23 · updated Mon 12/21, 2:13 PM CT
 
-| [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;22](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | <ins>**📈&nbsp;Projection**</ins> | [📦&nbsp;Stock](../tracker/stock.md) | [👥&nbsp;Patients](../Patients.md) | [🎯&nbsp;Targets](../Prospects.md) |
+| [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;23](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | <ins>**📈&nbsp;Projection**</ins> | [📦&nbsp;Stock](../tracker/stock.md) | [👥&nbsp;Patients](../Patients.md) | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 
 
 |  | Upside | Downside |
 | :-- | --: | --: |
-| Sold so far (December tab) | \$124,642 | \$124,642 |
+| Sold so far (December tab) | \$131,648 | \$131,648 |
 | \+ Projected Grafix, net of WCC stock | \$8,989 | \$7,874 |
 | \+ Upcoming Stravix | \$2,656 | \$1,695 |
 | \+ Potential new starts | \$2,810 | \$570 |
 | \+ OASIS reorders (estimated) | \$0 | \$0 |
-| **P12 forecast** | **\$139,096** | **\$134,781** |
+| **P12 forecast** | **\$146,102** | **\$141,787** |
 | P12 target | \$118,694 | \$118,694 |
-| % of target | 117% | 114% |
-| Gap to target | ✅ over by \$20,402 | ✅ over by \$16,087 |
-| **Projected commission** | **\$13,910** | **\$13,478** |
+| % of target | 123% | 119% |
+| Gap to target | ✅ over by \$27,408 | ✅ over by \$23,093 |
+| **Projected commission** | **\$14,610** | **\$14,179** |
 
 
 **VERSAJET in P12: \$550** (1 In SFDC), 5.5% of the \$10,000 VERSAJET year target. It has its own target and is not in the numbers above.
@@ -36,7 +36,7 @@
 
 | Account | Sold | To come (up) | To come (down) | Upside | Downside |
 | :-- | --: | --: | --: | --: | --: |
-| [Good Sam](#good-sam) | \$36,275 | \$5,918 | \$4,513 | **\$42,193** | **\$40,788** |
+| [Good Sam](#good-sam) | \$43,281 | \$5,918 | \$4,513 | **\$49,199** | **\$47,794** |
 | [Alexian WCC](#alexian-wcc) | \$26,468 | \$4,836 | \$3,636 | **\$31,304** | **\$30,104** |
 | [St. Joseph Elgin](#st-joseph-elgin) | \$29,694 | \$0 | \$0 | **\$29,694** | **\$29,694** |
 | [Alexian Ambulatory](#x) | \$9,876 | \$0 | \$0 | **\$9,876** | **\$9,876** |
@@ -51,15 +51,15 @@
 | GlenOaks | — | — | — | — | — |
 | Alexian Main OR | — | — | — | — | — |
 | Advocate Podiatry | — | — | — | — | — |
-| **Total** | **\$124,642** | **\$14,454** | **\$10,139** | **\$139,096** | **\$134,781** |
+| **Total** | **\$131,648** | **\$14,454** | **\$10,139** | **\$146,102** | **\$141,787** |
 
 
 ## Account by account
 
 <a name="good-sam"></a>
-<details><summary><b>Good Sam</b> · upside &#36;42,193 · downside &#36;40,788</summary>
+<details><summary><b>Good Sam</b> · upside &#36;49,199 · downside &#36;47,794</summary>
 
-Sold so far: **\$36,275** · 8 cases
+Sold so far: **\$43,281** · 9 cases
 
 **Weekly and biweekly patients**
 
