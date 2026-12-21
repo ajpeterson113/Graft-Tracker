@@ -2,7 +2,7 @@
 
 # Potential New Start
 
-**BIOT Chicago West** · 149 patients · updated Mon 12/21, 2:13 PM CT
+**BIOT Chicago West** · 149 patients · updated Mon 12/21, 4:46 PM CT
 
 | [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;23](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | <ins>**👥&nbsp;Patients**</ins> | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
@@ -20,7 +20,7 @@
 
 | Patient | Graft · next visit | Apps | Notes |
 | :-- | :-- | :-- | :-- |
-| **S.M.** | GRAFIX&nbsp;16mm&nbsp;suggested · Weekly · Dr.&nbsp;Goldkind<br>**Next&nbsp;Mon&nbsp;12/21&nbsp;1:30&nbsp;PM · Not&nbsp;covered** | 🟢 0 of 8 | Potential new start (AJ 12/1): approved, binder filled out. First visit Mon 12/7 1:30 PM with Dr. Goldkind, Grafix 16mm. |
+| **S.M.** | GRAFIX&nbsp;16mm&nbsp;suggested · Weekly · Dr.&nbsp;Goldkind<br>**Next&nbsp;Mon&nbsp;12/21&nbsp;1:30&nbsp;PM · Caroline&nbsp;covering** | 🟢 0 of 8 | Potential new start (AJ 12/1): approved, binder filled out. First visit Mon 12/7 1:30 PM with Dr. Goldkind, Grafix 16mm. |
 
 </details>
 
