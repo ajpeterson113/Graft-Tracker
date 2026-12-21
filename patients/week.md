@@ -2,13 +2,13 @@
 
 # This week
 
-**BIOT Chicago West** · 148 patients · updated Sun 12/20, 6:43 PM CT
+**BIOT Chicago West** · 148 patients · updated Mon 12/21, 6:53 AM CT
 
 | [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;22](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | <ins>**👥&nbsp;Patients**</ins> | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 
 
-| [👥&nbsp;All&nbsp;patients&nbsp;·&nbsp;148](../Patients.md) | <ins>**📅&nbsp;This&nbsp;week**</ins> | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;24](../patients/todo.md) |
+| [👥&nbsp;All&nbsp;patients&nbsp;·&nbsp;148](../Patients.md) | <ins>**📅&nbsp;This&nbsp;week**</ins> | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;23](../patients/todo.md) |
 |:-:|:-:|:-:|
 
 [Grafting 29](../patients/grafting.md) · [Potential New Start 2](../patients/potential-new-start.md) · [Pending 4](../patients/pending.md) · [Potential IVR 0](../patients/potential-ivr.md) · [On hold 15](../patients/on-hold.md) · [OR 50](../patients/or.md) · [Done 41](../patients/done.md) · [Denied 7](../patients/denied.md)
@@ -16,15 +16,15 @@
 <a href="https://github.com/ajpeterson113/Graft-Tracker/new/main/inbox/new-patients?filename=new-patient.md&value=Initials%3A%0AName%3A%0AAccount%3A%0ASurgeon%3A%0AStatus%3A+Pending%0AProduct%3A%0ASuggested+size%3A%0ANext+appointment+%28date+and+time%29%3A%0ANotes%3A%0A"><img src="../view/btn_new.png" width="139" alt="+ New patient"></a> <a href="https://github.com/ajpeterson113/Graft-Tracker/upload/main/inbox/associate-notes"><img src="../view/btn_notes.png" width="92" alt="+ Notes"></a>
 
 
-**Next week · Dec 21–25** · 🟠 to verify · 🔴 no follow-up booked
+**This week · Dec 21–25** · 🟠 to verify · 🔴 no follow-up booked
 
-| [Mon 21](#mon) | [Tue 22](#tue) | [Wed 23](#wed) | [Thu 24](#thu) | [Fri 25](#fri) |
+| [Mon 21 · today](#mon) | [Tue 22](#tue) | [Wed 23](#wed) | [Thu 24](#thu) | [Fri 25](#fri) |
 | :-: | :-: | :-: | :-: | :-: |
-| **7** | **5** 🟠 | **5** 🟠 🔴 | **8** 🟠 🔴 | **4** 🟠 |
+| **7** | **5** 🟠 | **5** 🟠 | **8** 🟠 🔴 | **4** 🟠 |
 
 
 <a name="mon"></a>
-### Monday, Dec 21
+### Monday, Dec 21 · Today
 
 7 visits · **Grafts:** OASIS Ultra 3x3.5 ×3 · GRAFIX 16mm ×2 · GRAFIX 1.5x2 · GRAFIX 2x3 · **Covering:** Not covered 7
 
@@ -65,14 +65,6 @@
 | **12:00&nbsp;PM** | **L.W.** | **A10** · OASIS Ultra 3x3.5 | NW&nbsp;Suburban&nbsp;F&A · EG<br>Dr.&nbsp;Adelstein | 👤&nbsp;Not&nbsp;covered |
 | **1:45&nbsp;PM** | **J.S.** | **A4** · GRAFIX 16mm | Alexian&nbsp;WCC<br>Dr.&nbsp;Joshi · MA&nbsp;Donna | 🟠 Verify: Not confirmed with the office yet: Wed 12/23 1:45 PM |
 | **1:45&nbsp;PM** | **J.M.** | **A6** · OASIS Wound 3x3.5 | NW&nbsp;Suburban&nbsp;F&A · EG<br>Dr.&nbsp;Adelstein | 👤&nbsp;Not&nbsp;covered |
-
-
-🔴 **No follow-up · usually seen Wednesdays** · 1
-
-
-| Patient | Clinic | Graft | Surgeon | Why |
-| :-- | :-- | :-- | :-- | :-- |
-| **D.R.** | NW Suburban F&A | GRAFIX 2x3 | Goldkind | Next 12/30, nothing booked next week |
 
 
 <a name="thu"></a>
