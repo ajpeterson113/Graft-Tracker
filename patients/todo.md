@@ -2,13 +2,13 @@
 
 # Patient to-do
 
-**BIOT Chicago West** · 148 patients · updated Sun 12/20, 2:48 AM CT
+**BIOT Chicago West** · 148 patients · updated Sun 12/20, 6:43 PM CT
 
 | [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;22](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | <ins>**👥&nbsp;Patients**</ins> | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 
 
-| [👥&nbsp;All&nbsp;patients&nbsp;·&nbsp;148](../Patients.md) | [📅&nbsp;This&nbsp;week](../patients/week.md) | <ins>**✅&nbsp;To&nbsp;do&nbsp;·&nbsp;25**</ins> |
+| [👥&nbsp;All&nbsp;patients&nbsp;·&nbsp;148](../Patients.md) | [📅&nbsp;This&nbsp;week](../patients/week.md) | <ins>**✅&nbsp;To&nbsp;do&nbsp;·&nbsp;24**</ins> |
 |:-:|:-:|:-:|
 
 [Grafting 29](../patients/grafting.md) · [Potential New Start 2](../patients/potential-new-start.md) · [Pending 4](../patients/pending.md) · [Potential IVR 0](../patients/potential-ivr.md) · [On hold 15](../patients/on-hold.md) · [OR 50](../patients/or.md) · [Done 41](../patients/done.md) · [Denied 7](../patients/denied.md)
@@ -17,12 +17,11 @@
 
 <a name="verify"></a>
 
-## 🟠 Verify · 8
+## 🟠 Verify · 7
 
 | Patient | Clinic | Graft | Check |
 | :-- | :-- | :-- | :-- |
 | **V.T.** | Alexian WCC · Halihan | GRAFIX 16mm | Not confirmed with the office yet: Thu 12/24 2:00 PM |
-| **C.P.** | Alexian WCC · Joshi | GRAFIX 1.5x2 | Not confirmed with the office yet: Mon 12/21 1:45 PM |
 | **D.S.** | Alexian WCC · Joshi | GRAFIX 3x4 | Not confirmed with the office yet: Tue 12/22 9:30 AM |
 | **J.S.** | Alexian WCC · Joshi | GRAFIX 16mm | Not confirmed with the office yet: Wed 12/23 1:45 PM |
 | **C.S.** | Alexian WCC · Lucas | GRAFIX 3x3 | Not confirmed with the office yet: Fri 12/25 12:30 PM (Christmas Day) |
@@ -47,7 +46,7 @@
 | **J.D.** | St. Joseph Elgin · Bhagat | GRAFIX 2x 5x5 + 3x4 | Verify: Assumed weekly (AJ 11/6): Thu 12/24 2:30 PM · usually Thu |
 | **D.N.** | St. Joseph Elgin · Veronica Pappas | OASIS Wound Matrix 3x3.5 | Verify: Assumed weekly (AJ 11/6): Fri 12/25 1:00 PM (Christmas Day) · usually Fri |
 | **P.H.** | St. Joseph Elgin · Veronica Pappas | GRAFIX 3x3 | Verify: Assumed weekly (AJ 11/6): Tue 12/22 9:15 AM · usually Tue |
-| **C.L.** | Sherman · Perez | GRAFIX 16mm | Verify: Assumed weekly (AJ 11/6): Tue 12/22 · usually Tue |
+| **C.L.** | Sherman · Perez | GRAFIX 16mm | Next 12/22, no time · usually Tue |
 | **M.H.** | Suburban F&A · Shah | CENTRIO | Verify: Assumed weekly (AJ 11/6): Thu 12/24 4:30 PM · usually Thu |
 | **M.L.** | Suburban F&A · Shah | GRAFIX 16mm | Verify: Assumed weekly (AJ 11/6): Thu 12/24 5:15 PM · usually Thu |
 
