@@ -2,9 +2,9 @@
 
 # Stock
 
-**BIOT Chicago West** · P12 · day 16 of 23 · updated Tue 12/22, 12:52 PM CT
+**BIOT Chicago West** · P12 · day 16 of 23 · updated Tue 12/22, 3:53 PM CT
 
-| [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;23](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | <ins>**📦&nbsp;Stock**</ins> | [👥&nbsp;Patients](../Patients.md) | [🎯&nbsp;Targets](../Prospects.md) |
+| [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;24](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | <ins>**📦&nbsp;Stock**</ins> | [👥&nbsp;Patients](../Patients.md) | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 
 
@@ -264,11 +264,11 @@ Wound care center shelf. Bought on Good Sam POs, so it counts as a sale when it 
 
 ## St. Joe Elgin
 
-**Clinic stock** · 15 grafts
+**Clinic stock** · 14 grafts
 
 | Size | On hand | Status | Use and dates |
 | :-- | --: | :-- | :-- |
-| **3x3**<br>Grafix | **2** | — | 2 projected use through 12/31 · 712063022 (10/16) + 712063227 (10/29) + 712063519 (11/10) + 712063889 (12/3) + 712064064 (12/14)<br><sub>12/15: P.H. used one 3x3 on Tue 12/15 (A10, Chi West tap), count 3 -&gt; 2, already sold (the count includes the 2 on PO 712064064, assumed delivered 12/15).</sub> |
+| **3x3**<br>Grafix | **1** | — | 1 projected use through 12/31 · 712063022 (10/16) + 712063227 (10/29) + 712063519 (11/10) + 712063889 (12/3) + 712064064 (12/14)<br><sub>12/22: P.H. used one 3x3 on Tue 12/22 (A11, Chi West tap), count 2 -&gt; 1, already sold; it covers P.H.'s 12/29 visit.</sub> |
 | **2x3**<br>Grafix | **4** | — | 0 projected use through 12/31 · 712063226 (10/29) + 712063518 (11/10) + 712063913 (12/4)<br><sub>AJ 12/11 (5:41 PM): "Yes they're at the clinic": the 2 x 2x3 on PO 712063913 (ordered 12/4, in December sales) are on the Elgin shelf, count 2 -&gt; 4, already so…</sub> |
 | **5x5**<br>Grafix | **6** | — | 4 projected use through 12/31 · 712063226 (10/29) + 712063910 (12/4) + 712064063 (12/14)<br><sub>Delivered 12/15 (assumed, AJ 12/4: on the shelf the day after the order), count 1 -&gt; 6: 5 ordered 12/14 on PO 712064063 (AJ's photo of the PO 12/14: 5 x Grafix…</sub> |
 | **3x4**<br>Grafix | **3** | — | 2 projected use through 12/31 · 712063910 (12/4) + 712064063 (12/14)<br><sub>Delivered 12/15 (assumed, AJ 12/4: on the shelf the day after the order), count 1 -&gt; 3: 2 ordered 12/14 on PO 712064063 (AJ's photo of the PO 12/14: 2 x Grafix…</sub> |

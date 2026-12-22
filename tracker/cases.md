@@ -2,9 +2,9 @@
 
 # Cases
 
-**BIOT Chicago West** · P12 · day 16 of 23 · updated Tue 12/22, 12:52 PM CT
+**BIOT Chicago West** · P12 · day 16 of 23 · updated Tue 12/22, 3:53 PM CT
 
-| [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;23](../tracker/todo.md) | <ins>**📋&nbsp;Cases**</ins> | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | [👥&nbsp;Patients](../Patients.md) | [🎯&nbsp;Targets](../Prospects.md) |
+| [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;24](../tracker/todo.md) | <ins>**📋&nbsp;Cases**</ins> | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | [👥&nbsp;Patients](../Patients.md) | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 
 
@@ -13,10 +13,11 @@
 <a name="2026-12"></a>
 ## P12 · December
 
-**98 entries · \$131,648** · 🟢 4 Ready · 🟡 16 Needs PO · 🔵 25 Submitted · 🔴 3 Check · 🟤 1 Clinic stock · ⚪ 49 In SFDC
+**99 entries · \$131,838** · 🟢 4 Ready · 🟡 17 Needs PO · 🔵 25 Submitted · 🔴 3 Check · 🟤 1 Clinic stock · ⚪ 49 In SFDC
 
 | Date | Case | Amount | Status |
 | :-- | :-- | --: | :-- |
+| **12/22** | **M.A.** · NW Suburban F&A · Goldkind<br>Grafix 16mm · no PO yet<details><summary><sub>Notes</sub></summary>App #9, Tue 12/22 11:45 AM (Hoffman Estates), Dr. Goldkind (AJ's Grafted tap in Chi West 12/22, 1:38 PM): Grafix 16mm, \$190 (NWSFA price). No sale order for this visit is on the tracker (MA122226 not filed yet), so the row waits on the PO; when AJ's sale order for 12/22 comes in, it is this visit's sale, not a second one. Lot/SN to come with the case sheet or stickers. A8 Thu 12/17 on MA121726.</details> | \$190 | 🟡&nbsp;Needs&nbsp;PO<br>⏳&nbsp;Lot/SN&nbsp;to&nbsp;come |
 | **12/19** | [**S.B.**](../case-sheets/sb-1219.md) 📄 · Good Sam · Luetkehans<br>Stravix 3x6 ×2, 2x4 ×1 · no PO yet · LYU-261255\_36004, LYU-261237\_36002, LYU-261324\_24002<details><summary><sub>Notes</sub></summary>OR case Sat 12/19 at Good Sam OR (Dr. Luetkehans), S.B. (AJ 12/21, box sticker photo: "12/19 Luetkehans"): 3-piece Stravix PL case. 2 x 3x6: LYU-261255\_36004, LYU-261237\_36002 (both exp 6/15/28), 2 x \$2,655.50 = \$5,311.00. 1 x 2x4: LYU-261324\_24002 (exp 6/15/28), \$1,695.00. Total \$7,006.00 (Good Sam 3x6 and 2x4 rates). All three units were on the Good Sam OR shelf in the 12/14 count. AJ 12/21 (decision card): three units, as filed; the handwritten "x2" on the box is not a fourth unit. Bill only: PO + implant record, PO to come. Not a scheduled or projected case. Case sheet page: case-sheets/sb-1219.</details> | \$7,006 | 🟡&nbsp;Needs&nbsp;PO |
 | **12/18** | **C.S.** · Alexian WCC · Lucas<br>Grafix 3x3 · no PO yet<details><summary><sub>Notes</sub></summary>App #3, Fri 12/18 12:30 PM, Dr. Lucas (AJ's Grafted tap in Chi West 12/18, 1:16 PM): Grafix 3x3, \$1,115.50 (Alexian 3x3 rate). No photo came with the tap, so the lot / SN and the case sheet are to come; the unit is not taken off the Alexian WCC shelf list until the lot is known. A1 12/4, A2 12/11. Bill-only PO to come (Alexian ID 0003065321).</details> | \$1,115.50 | 🟡&nbsp;Needs&nbsp;PO<br>⏳&nbsp;Lot/SN&nbsp;to&nbsp;come |
 |   | [**G.H.**](../case-sheets/gh-1218.md) 📄 · Good Sam · Luetkehans<br>Stravix 2x4 · no PO yet · LYU-260753\_24002<details><summary><sub>Notes</sub></summary>OR case Fri 12/18 at Good Sam OR (Dr. Luetkehans), G.H.: Stravix PL 2x4 LYU-260753\_24002 (exp 3/16/28) from the Good Sam OR consignment shelf (on the 12/14 shelf count), implanted (AJ's medical recall sheet photo 12/18; patient label covered on the copy). \$1,695 (Good Sam 2x4 rate). Bill only: PO + implant record, PO to come. Not a scheduled or projected case; a different patient from the Alexian WCC G.H. (Dr. Lucas). Case sheet page: case-sheets/gh-1218.</details> | \$1,695 | 🟡&nbsp;Needs&nbsp;PO |

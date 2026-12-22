@@ -2,9 +2,9 @@
 
 # To do
 
-**BIOT Chicago West** · P12 · day 16 of 23 · updated Tue 12/22, 12:52 PM CT
+**BIOT Chicago West** · P12 · day 16 of 23 · updated Tue 12/22, 3:53 PM CT
 
-| [🏠&nbsp;Home](../README.md) | <ins>**✅&nbsp;To&nbsp;do&nbsp;·&nbsp;23**</ins> | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | [👥&nbsp;Patients](../Patients.md) | [🎯&nbsp;Targets](../Prospects.md) |
+| [🏠&nbsp;Home](../README.md) | <ins>**✅&nbsp;To&nbsp;do&nbsp;·&nbsp;24**</ins> | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | [👥&nbsp;Patients](../Patients.md) | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 
 
@@ -21,7 +21,7 @@ Case sheet and PO matched. Submit, then tap **Submitted** in Chi West (or tell C
 | 12/16 | [J.S.](../case-sheets/js-1216.md) | Alexian WCC · Joshi | Grafix 16mm | 660040000290255 | \$360 |
 
 <a name="needspo"></a>
-## 🟡 Waiting on a PO · 16 · \$18,525
+## 🟡 Waiting on a PO · 17 · \$18,715
 
 | Date | Pt | Account | Graft | Since the case | Alexian ID | Amount |
 | :-- | :-- | :-- | :-- | :-- | :-- | --: |
@@ -41,6 +41,7 @@ Case sheet and PO matched. Submit, then tap **Submitted** in Chi West (or tell C
 | 12/18 | C.S. | Alexian WCC · Lucas | Grafix 3x3 | 🟠 4 days | 0003065321 | \$1,115.50 |
 | 12/18 | [G.H.](../case-sheets/gh-1218.md) | Good Sam · Luetkehans | Stravix 2x4 | 🟠 4 days |   | \$1,695 |
 | 12/19 | [S.B.](../case-sheets/sb-1219.md) | Good Sam · Luetkehans | Stravix 3x6 ×2, 2x4 ×1 | 🟠 3 days |   | \$7,006 |
+| 12/22 | M.A. | NW Suburban F&A · Goldkind | Grafix 16mm | — |   | \$190 |
 
 <a name="submitted"></a>
 ## 🔵 Submitted, not in SFDC yet · 25 · \$34,278
@@ -87,7 +88,7 @@ Upload an SFDC report in the app and Claude marks what shows up.
 | 11/20 | [J.R.](../case-sheets/jr-1120.md) | St. Joseph Elgin · Bryniczka | Stravix 2x4 | Waiting on a PO over 30 days |
 
 <a name="sheets"></a>
-## ⏳ Case sheets to come · 4
+## ⏳ Case sheets to come · 5
 
 Sale orders already billed. Add the case sheet after the visit so the lot/SN gets filed.
 
@@ -97,6 +98,7 @@ Sale orders already billed. Add the case sheet after the visit so the lot/SN get
 | 12/16 | D.R. | NW Suburban F&A · Goldkind | Grafix 2x3 | DR121626 | Seen Wed 12/16 |
 | 12/17 | M.A. | NW Suburban F&A · Goldkind | Grafix 16mm | MA121726 | Seen Thu 12/17 |
 | 12/18 | C.S. | Alexian WCC · Lucas | Grafix 3x3 |   | Seen Fri 12/18 |
+| 12/22 | M.A. | NW Suburban F&A · Goldkind | Grafix 16mm |   | Seen Tue 12/22 |
 
 <a name="stock"></a>
 ## 📦 Stock · 2
@@ -106,8 +108,3 @@ Sale orders already billed. Add the case sheet after the visit so the lot/SN get
 
 > [!WARNING]
 > - **Stravix 2x4: 3 on the shelf (target 4)** · Restock not counted in the forecast · [St. Alexius OR](stock.md#stalexius)
-
-<a name="patients"></a>
-## 👥 Patients · 25
-
-5 to verify · 17 with no follow-up booked · 3 IVRs to follow up → [Patient to-do](../patients/todo.md)
