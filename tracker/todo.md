@@ -2,7 +2,7 @@
 
 # To do
 
-**BIOT Chicago West** · P12 · day 16 of 23 · updated Tue 12/22, 3:53 PM CT
+**BIOT Chicago West** · P12 · day 16 of 23 · updated Tue 12/22, 4:37 PM CT
 
 | [🏠&nbsp;Home](../README.md) | <ins>**✅&nbsp;To&nbsp;do&nbsp;·&nbsp;24**</ins> | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | [👥&nbsp;Patients](../Patients.md) | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
@@ -21,7 +21,7 @@ Case sheet and PO matched. Submit, then tap **Submitted** in Chi West (or tell C
 | 12/16 | [J.S.](../case-sheets/js-1216.md) | Alexian WCC · Joshi | Grafix 16mm | 660040000290255 | \$360 |
 
 <a name="needspo"></a>
-## 🟡 Waiting on a PO · 17 · \$18,715
+## 🟡 Waiting on a PO · 17 · \$21,371
 
 | Date | Pt | Account | Graft | Since the case | Alexian ID | Amount |
 | :-- | :-- | :-- | :-- | :-- | :-- | --: |
@@ -40,7 +40,7 @@ Case sheet and PO matched. Submit, then tap **Submitted** in Chi West (or tell C
 | 12/17 | [V.T.](../case-sheets/vt-1217.md) | Alexian WCC · Halihan | Grafix 16mm | 🟠 5 days | 0003099658 | \$360 |
 | 12/18 | C.S. | Alexian WCC · Lucas | Grafix 3x3 | 🟠 4 days | 0003065321 | \$1,115.50 |
 | 12/18 | [G.H.](../case-sheets/gh-1218.md) | Good Sam · Luetkehans | Stravix 2x4 | 🟠 4 days |   | \$1,695 |
-| 12/19 | [S.B.](../case-sheets/sb-1219.md) | Good Sam · Luetkehans | Stravix 3x6 ×2, 2x4 ×1 | 🟠 3 days |   | \$7,006 |
+| 12/19 | [S.B.](../case-sheets/sb-1219.md) | Good Sam · Luetkehans | Stravix 3x6 ×3, 2x4 ×1 | 🟠 3 days |   | \$9,661.50 |
 | 12/22 | M.A. | NW Suburban F&A · Goldkind | Grafix 16mm | — |   | \$190 |
 
 <a name="submitted"></a>
