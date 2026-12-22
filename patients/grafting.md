@@ -2,7 +2,7 @@
 
 # Grafting
 
-**BIOT Chicago West** · 149 patients · updated Tue 12/22, 6:52 AM CT
+**BIOT Chicago West** · 149 patients · updated Tue 12/22, 12:52 PM CT
 
 | [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;23](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | <ins>**👥&nbsp;Patients**</ins> | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
@@ -21,10 +21,10 @@
 | Patient | Graft · next visit | Apps | Notes |
 | :-- | :-- | :-- | :-- |
 | **L.J.** | OASIS&nbsp;Ultra&nbsp;7x10&nbsp;(x2) · Dr.&nbsp;Bach<br>**Next&nbsp;Wed&nbsp;12/23&nbsp;9:15&nbsp;AM · Caroline&nbsp;covering** | 🟢 5 | Getting two OASIS Ultra 7x10 a visit (AJ 11/2), so the 5-sheet box arriving 11/3 covers about two visits. Held Wed 10/28; grafting again next week, Wed 11/4 9:45 AM (AJ 10/28). Good Sam to order 1 box OASIS Ultra 7x10 meshed on Fri 10/30 (in the P10 projections). A3 Wed 10/21: last 7x10 Ultra sheet + 2 OASIS Wound 3x3.5. A1 10/7: 2 sheets OASIS Ultra 7x10 from the box of 5 bought 10/2.<br>[📄 IVR](../ivr/gs-lj.md) |
-| **L.D.**<br>🔴&nbsp;No&nbsp;follow-up | GRAFIX&nbsp;1.5x2 · Weekly · Dr.&nbsp;Luetkehans<br>**Next&nbsp;Thu&nbsp;12/24&nbsp;2:45&nbsp;PM** | 🔴 32 | 🔴 Verify: Assumed weekly (AJ 11/6): Thu 12/24 2:45 PM<br>Done 10/8 after A23 (1.5x2): no more grafting recommended. |
 | **P.J.**<br>🔴&nbsp;No&nbsp;follow-up | GRAFIX&nbsp;(2)&nbsp;16mm · Weekly · Dr.&nbsp;Luetkehans<br>**Next&nbsp;Thu&nbsp;12/24&nbsp;3:00&nbsp;PM** | 🔴 12 | 🔴 Verify: Assumed weekly (AJ 11/6): Thu 12/24 3:00 PM<br>Next assumed Thu 11/5 2:00 PM (same time as the Thu 10/22 visit; on this week's schedule per AJ 11/1) — verify with the office. The assumed Thu 10/29 visit wasn't logged. A4 Thu 10/22: (2) 16mm from the Good Sam shelf (down from 3 a visit); shelf now 3 x 16mm. A3 10/8: (3) 16mm. Weekly. PA required. |
 | **C.B.**<br>🔴&nbsp;No&nbsp;follow-up | GRAFIX&nbsp;16mm · Every&nbsp;2&nbsp;weeks · Dr.&nbsp;Ayesh<br>**Next&nbsp;Thu&nbsp;12/31&nbsp;9:30&nbsp;AM** | 🟢 7 | 🔴 Verify: Assumed every 2 weeks (AJ 11/6): Thu 12/31 9:30 AM<br>Used another 3x4 on 11/19 for the 5th application Next Thu 11/5 10:45 AM per AJ 10/18 (Dr. Ayesh moved to 11/5). A4 Thu 10/15: GRAFIX 2x3 (AJ confirmed 10/11; the calendar entry said 3x4) |
 | **K.P.**<br>🔴&nbsp;No&nbsp;follow-up | GRAFIX&nbsp;3x4 · Every&nbsp;2&nbsp;weeks · Dr.&nbsp;Ayesh<br>**Next&nbsp;Thu&nbsp;12/31&nbsp;10:15&nbsp;AM** | 🟡 11 | 🔴 Verify: Assumed every 2 weeks (AJ 11/6): Thu 12/31 10:15 AM<br>12/3: grafted medial side only using 5x5 Next Thu 11/5 9:15 AM per AJ 10/18 (Dr. Ayesh moved to 11/5). |
+| **L.D.**<br>🔴&nbsp;No&nbsp;follow-up | GRAFIX&nbsp;1.5x2 · Weekly · Dr.&nbsp;Luetkehans<br>**Next&nbsp;Thu&nbsp;12/31&nbsp;2:45&nbsp;PM** | 🔴 33 | 🔴 Verify: Assumed weekly (AJ 11/6): Thu 12/31 2:45 PM<br>Done 10/8 after A23 (1.5x2): no more grafting recommended. |
 
 </details>
 

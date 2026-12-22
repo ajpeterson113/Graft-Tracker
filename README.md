@@ -2,7 +2,7 @@
 
 # Graft Tracker
 
-**BIOT Chicago West** · P12 · day 16 of 23 · updated Tue 12/22, 6:52 AM CT
+**BIOT Chicago West** · P12 · day 16 of 23 · updated Tue 12/22, 12:52 PM CT
 
 | <ins>**🏠&nbsp;Home**</ins> | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;23](tracker/todo.md) | [📋&nbsp;Cases](tracker/cases.md) | [📈&nbsp;Projection](tracker/projection.md) | [📦&nbsp;Stock](tracker/stock.md) | [👥&nbsp;Patients](Patients.md) | [🎯&nbsp;Targets](Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
@@ -46,7 +46,7 @@
 
 | [Mon 12/21](patients/week.md#mon) | [Tue 12/22 · today](patients/week.md#tue) | [Wed 12/23](patients/week.md#wed) | [Thu 12/24](patients/week.md#thu) | [Fri 12/25](patients/week.md#fri) |
 | :-: | :-: | :-: | :-: | :-: |
-| **0** visits 🔴 | **5** visits 🔴 | **5** visits | **8** visits 🟠 🔴 | **4** visits 🟠 |
+| **0** visits 🔴 | **6** visits 🔴 | **5** visits | **7** visits 🟠 🔴 | **4** visits 🟠 |
 
 
 Covering: Caroline 3 · Not covered 1 · Pete 3 · 🟠 to verify · 🔴 no follow-up booked · [Open the schedule →](patients/week.md)
@@ -117,7 +117,7 @@ Scheduled visits this week count until they're filed; once a visit is in Decembe
 
 |  | File | Updated |
 | :-: | :-- | :-- |
-| ⬇ | [Graft tracker (Excel)](https://github.com/ajpeterson113/Graft-Tracker/raw/main/Graft_Tracker_BIOT_Chicago_West.xlsx) | Graft\_Tracker\_BIOT\_Chicago\_West\_2026-12-22.xlsx · Tue 12/22, 6:51 AM CT |
+| ⬇ | [Graft tracker (Excel)](https://github.com/ajpeterson113/Graft-Tracker/raw/main/Graft_Tracker_BIOT_Chicago_West.xlsx) | Graft\_Tracker\_BIOT\_Chicago\_West\_2026-12-22.xlsx · Tue 12/22, 12:51 PM CT |
 | ⬇ | [Patient list (Excel)](https://github.com/ajpeterson113/Graft-Tracker/raw/main/Chi_West_Patient_List.xlsx) | from Chi West |
 | ⬇ | [Target workbook (Excel)](https://github.com/ajpeterson113/Graft-Tracker/raw/main/Chi_West_Surgeon_Targets.xlsx) | surgeon targets |
 
