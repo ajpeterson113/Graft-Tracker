@@ -2,7 +2,7 @@
 
 # P12 projection
 
-**BIOT Chicago West** · P12 · day 15 of 23 · updated Mon 12/21, 7:54 PM CT
+**BIOT Chicago West** · P12 · day 16 of 23 · updated Tue 12/22, 6:52 AM CT
 
 | [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;23](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | <ins>**📈&nbsp;Projection**</ins> | [📦&nbsp;Stock](../tracker/stock.md) | [👥&nbsp;Patients](../Patients.md) | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
@@ -165,7 +165,7 @@ Sold so far: **\$29,694** · 18 cases
 
 | Who | Plan | Upside | Downside | Note |
 | :-- | :-- | --: | --: | :-- |
-| **P.H. · Veronica Pappas** | 3x3 · Weekly · 2 visits · from 12/22 | \$2,231 | \$1,800 | 12/15: A10 Tue 12/15 3x3 from the Elgin shelf (AJ's Chi West tap, no new sale); next Tue 12/22 9:15 AM (assumed weekly), so projected weekly from 12/22. |
+| **P.H. · Veronica Pappas** | 3x3 · Weekly · 2 visits | \$2,231 | \$1,800 | 12/15: A10 Tue 12/15 3x3 from the Elgin shelf (AJ's Chi West tap, no new sale); next Tue 12/22 9:15 AM (assumed weekly), so projected weekly from 12/22. |
 | **M.B. · Veronica Pappas** | DONE (AJ 12/1, Chi West): not grafted Tue 12/1, wasn't progressing with Grafix, status Done, total applications 4, so nothing projected (units/visit set to 0). | — | — |   |
 | **J.D. · Dr. Bhagat** | 2× 5x5 · Weekly · 2 visits · from 12/24 + 3x4 · Weekly · 2 visits · from 12/24 | \$12,101 | \$9,680 | Not grafted Thu 12/17 (AJ, Chi West: "Got bigger"), nothing used from the shelf; next Thu 12/24 2:30 PM (assumed weekly, not confirmed), so projected from 12/24. |
 
@@ -234,7 +234,7 @@ Sold so far: **\$1,912** · 5 cases
 
 | Who | Plan | Upside | Downside | Note |
 | :-- | :-- | --: | --: | :-- |
-| **M.A. · Dr. Goldkind** | 16mm · Weekly · 2 visits · from 12/22 | \$380 | \$190 | NWSFA list for the week of 12/21 (AJ 12/18): next Tue 12/22 11:45 AM (HE), so the start moves from 12/24 to 12/22; no sale order (MA122226) on file yet. |
+| **M.A. · Dr. Goldkind** | 16mm · Weekly · 2 visits | \$380 | \$190 | NWSFA list for the week of 12/21 (AJ 12/18): next Tue 12/22 11:45 AM (HE), so the start moves from 12/24 to 12/22; no sale order (MA122226) on file yet. |
 | **P.S. · Dr. Goldkind** | DONE (AJ 11/9, Chi West): healed Mon 11/9, total applications 4, so nothing projected (units/visit set to 0). | — | — |   |
 | **M.S. · Dr. Goldkind** | 16mm · Weekly · 2 visits | \$380 | \$380 | NWSFA list for the week of 12/21 (AJ 12/18): next Mon 12/21 11:30 AM (EG), so the start moves from 12/22 to 12/21; no sale order (MS122126) on file yet. |
 
@@ -266,7 +266,7 @@ Sold so far: **\$3,507** · 3 cases
 
 | Who | Plan | Upside | Downside | Note |
 | :-- | :-- | --: | --: | :-- |
-| **C.L. · Dr. Perez** | 16mm · Weekly · 2 visits · from 12/22 | \$851 | \$851 | AJ 12/4: active at the Advocate Sherman Wound Care Center with Dr. Perez, Grafix 16mm every week; AJ does not go to the visits. |
+| **C.L. · Dr. Perez** | 16mm · Weekly · 2 visits | \$851 | \$851 | AJ 12/4: active at the Advocate Sherman Wound Care Center with Dr. Perez, Grafix 16mm every week; AJ does not go to the visits. |
 
 </details>
 

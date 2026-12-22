@@ -2,13 +2,13 @@
 
 # Denied
 
-**BIOT Chicago West** · 149 patients · updated Mon 12/21, 7:54 PM CT
+**BIOT Chicago West** · 149 patients · updated Tue 12/22, 6:52 AM CT
 
 | [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;23](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | <ins>**👥&nbsp;Patients**</ins> | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 
 
-| [👥&nbsp;All&nbsp;patients&nbsp;·&nbsp;149](../Patients.md) | [📅&nbsp;This&nbsp;week](../patients/week.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;15](../patients/todo.md) |
+| [👥&nbsp;All&nbsp;patients&nbsp;·&nbsp;149](../Patients.md) | [📅&nbsp;This&nbsp;week](../patients/week.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;25](../patients/todo.md) |
 |:-:|:-:|:-:|
 
 [Grafting 29](../patients/grafting.md) · [Potential New Start 2](../patients/potential-new-start.md) · [Pending 4](../patients/pending.md) · [Potential IVR 0](../patients/potential-ivr.md) · [On hold 15](../patients/on-hold.md) · [OR 51](../patients/or.md) · [Done 41](../patients/done.md) · **Denied 7**
@@ -20,7 +20,7 @@
 
 | Patient | Graft · next visit | Apps | Notes |
 | :-- | :-- | :-- | :-- |
-| **R.T.** | Dr.&nbsp;Raigaga | 🟢 0 | Mentioned taking this patient to the operating room |
+| **R.T.** | Dr.&nbsp;Raigaga |   | Mentioned taking this patient to the operating room |
 
 </details>
 
@@ -29,8 +29,8 @@
 
 | Patient | Graft · next visit | Apps | Notes |
 | :-- | :-- | :-- | :-- |
-| **X.S.** | GRAFIX · Weekly · Dr.&nbsp;Robinson<br>**Was&nbsp;due&nbsp;Thu&nbsp;10/8&nbsp;9:10&nbsp;AM** | 🟢 0 of 8 | Denied (moved in the app 10/11) |
-| **R.S.** | Oasis · Dr.&nbsp;Srivastava | 🟢 0 of 8 |   |
+| **X.S.** | GRAFIX · Weekly · Dr.&nbsp;Robinson<br>**Was&nbsp;due&nbsp;Thu&nbsp;10/8&nbsp;9:10&nbsp;AM** |   | Denied (moved in the app 10/11) |
+| **R.S.** | Oasis · Dr.&nbsp;Srivastava |   |   |
 
 </details>
 
@@ -39,9 +39,9 @@
 
 | Patient | Graft · next visit | Apps | Notes |
 | :-- | :-- | :-- | :-- |
-| **R.F.** | Dr.&nbsp;Perez | 🟢 0 |   |
-| **R.B.** | Dr.&nbsp;Perez | 🟢 0 |   |
-| **D.M.** | OASIS&nbsp;Wound · Elizabeth&nbsp;Francis | 🟢 0 |   |
+| **R.F.** | Dr.&nbsp;Perez |   |   |
+| **R.B.** | Dr.&nbsp;Perez |   |   |
+| **D.M.** | OASIS&nbsp;Wound · Elizabeth&nbsp;Francis |   |   |
 
 </details>
 
@@ -50,6 +50,6 @@
 
 | Patient | Graft · next visit | Apps | Notes |
 | :-- | :-- | :-- | :-- |
-| **Upcoming · Dr. McKanna** | STRAVIX · Dr.&nbsp;McKanna<br>**Was&nbsp;due&nbsp;Thu&nbsp;11/12&nbsp;7:30&nbsp;AM** | 🟢 0 | New OR case Thu 11/12 7:30 AM at GlenOaks (Dr. McKanna), from Yvette's text (GlenOaks surgery) to AJ 11/10: STRAVIX for his debridement, the second case after Wed 11/11 1:00 PM. AJ replied he'll make sure there is enough on the shelf for Thursday and will be there. Patient initials and sizes to come. Not in projections until a size is given. |
+| **Upcoming · Dr. McKanna** | STRAVIX · Dr.&nbsp;McKanna<br>**Was&nbsp;due&nbsp;Thu&nbsp;11/12&nbsp;7:30&nbsp;AM** |   | New OR case Thu 11/12 7:30 AM at GlenOaks (Dr. McKanna), from Yvette's text (GlenOaks surgery) to AJ 11/10: STRAVIX for his debridement, the second case after Wed 11/11 1:00 PM. AJ replied he'll make sure there is enough on the shelf for Thursday and will be there. Patient initials and sizes to come. Not in projections until a size is given. |
 
 </details>
