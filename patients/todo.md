@@ -2,13 +2,13 @@
 
 # Patient to-do
 
-**BIOT Chicago West** · 149 patients · updated Mon 12/21, 4:46 PM CT
+**BIOT Chicago West** · 149 patients · updated Mon 12/21, 7:54 PM CT
 
 | [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;23](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | <ins>**👥&nbsp;Patients**</ins> | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 
 
-| [👥&nbsp;All&nbsp;patients&nbsp;·&nbsp;149](../Patients.md) | [📅&nbsp;This&nbsp;week](../patients/week.md) | <ins>**✅&nbsp;To&nbsp;do&nbsp;·&nbsp;19**</ins> |
+| [👥&nbsp;All&nbsp;patients&nbsp;·&nbsp;149](../Patients.md) | [📅&nbsp;This&nbsp;week](../patients/week.md) | <ins>**✅&nbsp;To&nbsp;do&nbsp;·&nbsp;15**</ins> |
 |:-:|:-:|:-:|
 
 [Grafting 29](../patients/grafting.md) · [Potential New Start 2](../patients/potential-new-start.md) · [Pending 4](../patients/pending.md) · [Potential IVR 0](../patients/potential-ivr.md) · [On hold 15](../patients/on-hold.md) · [OR 51](../patients/or.md) · [Done 41](../patients/done.md) · [Denied 7](../patients/denied.md)
@@ -17,17 +17,13 @@
 
 <a name="verify"></a>
 
-## 🟠 Verify · 7
+## 🟠 Verify · 3
 
 | Patient | Clinic | Graft | Check |
 | :-- | :-- | :-- | :-- |
 | **V.T.** | Alexian WCC · Halihan | GRAFIX 16mm | Not confirmed with the office yet: Thu 12/24 2:00 PM |
-| **D.S.** | Alexian WCC · Joshi | GRAFIX 3x4 | Not confirmed with the office yet: Tue 12/22 9:30 AM |
-| **J.S.** | Alexian WCC · Joshi | GRAFIX 16mm | Not confirmed with the office yet: Wed 12/23 1:45 PM |
 | **C.S.** | Alexian WCC · Lucas | GRAFIX 3x3 | Not confirmed with the office yet: Fri 12/25 12:30 PM (Christmas Day) |
-| **D.K.** | Alexian WCC · Lucas | GRAFIX 16mm | Not confirmed with the office yet: Tue 12/22 11:30 AM |
 | **E.J.** | Alexian WCC · Lucas | GRAFIX 16mm | Not confirmed with the office yet: Fri 12/25 1:40 PM (Christmas Day) |
-| **E.N.** | Alexian WCC · Turayhi | OASIS Wound 3x3.5 | Not confirmed with the office yet: Wed 12/23 9:00 AM |
 
 <a name="nofu"></a>
 
