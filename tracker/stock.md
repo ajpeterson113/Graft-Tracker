@@ -2,7 +2,7 @@
 
 # Stock
 
-**BIOT Chicago West** · P12 · day 16 of 23 · updated Tue 12/22, 4:37 PM CT
+**BIOT Chicago West** · P12 · day 16 of 23 · updated Tue 12/22, 4:42 PM CT
 
 | [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;24](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | <ins>**📦&nbsp;Stock**</ins> | [👥&nbsp;Patients](../Patients.md) | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
@@ -414,7 +414,7 @@ Bill & replace stock on the OR shelf at Ascension Saint Alexius. Each unit used 
 | LYU-261038\_24002 | Stravix 2x4 | Used 12/11 (J.H., Dr. Luetkehans) |
 | LYU-260982\_36004 | Stravix 3x6 | Used 12/11 (J.H., Dr. Luetkehans) |
 | LYU-261230\_24001 | Stravix 2x4 | Used 12/11 (J.H., Dr. Luetkehans) |
-| LYU-261237\_36001 | Stravix 3x6 | Used 12/19 (S.B., Dr. Luetkehans; assumed, lot to confirm) |
+| LYU-261237\_36001 | Stravix 3x6 | Used 12/19 (S.B., Dr. Luetkehans) |
 | LYU-261237\_36002 | Stravix 3x6 | Used 12/19 (S.B., Dr. Luetkehans) |
 | LYU-261255\_36004 | Stravix 3x6 | Used 12/19 (S.B., Dr. Luetkehans) |
 | LYU-261324\_24002 | Stravix 2x4 | Used 12/19 (S.B., Dr. Luetkehans) |
