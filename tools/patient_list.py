@@ -134,6 +134,9 @@ def strip_names(pts):
     patient's record, and never right after "Dr.", so a provider with the same surname stays."""
     words, full = {}, []
     for p in pts:
+        i = str(p.get('initials') or '').strip()
+        if re.fullmatch(r'[A-Za-z]{4,}', i):  # a name typed in the initials field shows as its first letter only
+            p['initials'] = i[0].upper() + '.'
         n = re.sub(r'\(.*?\)|,?\s*\bdob\b.*$', '', str(p.pop('name', None) or ''), flags=re.I)
         w = re.findall(r"[A-Za-z][A-Za-z'\-]+", n)
         rep = p.get('initials') or 'the patient'

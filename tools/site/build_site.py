@@ -1008,6 +1008,10 @@ def set_scrub(pts):
     SCRUB.clear()
     if NAMES_OK:
         return
+    for p in pts:  # a name typed in the initials field (e.g. a surname) shows as its first letter only
+        i = str(p.get('initials') or '').strip()
+        if re.fullmatch(r'[A-Za-z]{4,}', i):
+            p['initials'] = i[0].upper() + '.'
     for p in pts:
         n = _clean_name(p.get('name'))
         if len(n) < 5 or ' ' not in n:
