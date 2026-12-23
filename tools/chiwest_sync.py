@@ -501,6 +501,13 @@ def build_patients(xlsx, today, extra=None, events=None):
             continue
         fut = sorted([v for v in visits if v['acct'] == acct and norm(v['ini']) == ini and v['date'] >= today
                       and not re.match(r'^(Grafted|Not grafted)', str(v.get('status') or ''))], key=lambda v: (v['date'], v['time'] or ''))
+        # a possible application (AJ 12/23) that `next` has moved past is not counted: it carries no A# and the
+        # next visit keeps the number it had, even on the day itself
+        nx = x.get('next') or ''
+        skip = [v for v in fut if v['date'] in (x.get('poss') or {}) and nx and v['date'] < nx]
+        for v in skip:
+            v['app'] = None
+        fut = [v for v in fut if v not in skip]
         for i, v in enumerate(fut):
             v['app'] = int(x['apps']) + 1 + i
     log.sort(key=lambda x: x['date'], reverse=True)
