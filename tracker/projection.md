@@ -2,7 +2,7 @@
 
 # P12 projection
 
-**BIOT Chicago West** · P12 · day 17 of 23 · updated Wed 12/23, 2:45 PM CT
+**BIOT Chicago West** · P12 · day 17 of 23 · updated Wed 12/23, 2:47 PM CT
 
 | [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;25](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | <ins>**📈&nbsp;Projection**</ins> | [📦&nbsp;Stock](../tracker/stock.md) | [👥&nbsp;Patients](../Patients.md) | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
@@ -234,9 +234,9 @@ Sold so far: **\$2,292** · 7 cases
 
 | Who | Plan | Upside | Downside | Note |
 | :-- | :-- | --: | --: | :-- |
-| **M.A. · Dr. Goldkind** | 16mm · Weekly · 1 visit · from 12/29 | \$190 | \$190 | 12/22: A9 Tue 12/22 11:45 AM 16mm (AJ's Chi West tap; December row 108, waiting on the PO, no sale order on file yet), so it is in current sales; next Tue 12/29 11:45 AM (assumed weekly), so projected from 12/29. |
+| **M.A. · Dr. Goldkind** | 16mm · Weekly · 1 visit · from 12/31 | \$190 | \$190 | 12/22: A9 Tue 12/22 11:45 AM 16mm (AJ's Chi West tap; December row 108, waiting on the PO, no sale order on file yet), so it is in current sales; next Tue 12/29 11:45 AM (assumed weekly), so projected from 12/29. |
 | **P.S. · Dr. Goldkind** | DONE (AJ 11/9, Chi West): healed Mon 11/9, total applications 4, so nothing projected (units/visit set to 0). | — | — |   |
-| **M.S. · Dr. Goldkind** | 16mm · Weekly · 1 visit | \$190 | \$190 | 12/23: A3 Mon 12/21 16mm (AJ's Chi West tap, logged 12/23) is in December sales (row 109), waiting on sale order MS122126; this week's visit is no longer projected. |
+| **M.S. · Dr. Goldkind** | 16mm · Weekly · 1 visit · from 12/31 | \$190 | \$190 | 12/23: A3 Mon 12/21 16mm (AJ's Chi West tap, logged 12/23) is in December sales (row 109), waiting on sale order MS122126; this week's visit is no longer projected. |
 
 **Potential new starts**
 
@@ -388,6 +388,6 @@ Sold so far: **\$190** · 1 case
 </details>
 
 
-<sub>OASIS reorders (estimated, by the box) for P12 (11/26 - 12/31, five visit weeks): NWSFA from the 12/18 shelf count; Alexian WCC comes from the Stock tab; Good Sam from the last shelf photo (11/5) and the boxes since. Other accounts still wait for stock levels</sub>
-
 <sub>Good Sam WCC stock on hand and St. Joe Elgin clinic stock, already sold (Good Sam: AJ's shelf count of Thu 12/3 10:38 AM; Elgin: AJ's shelf photo of Thu 12/3, plus the 2 x 3x3 ordered 12/3 on PO 712063889. Also on the Elgin shelf with no projected use: 2 x 1.5x2 (LYA-260147\_15007, LYA-260193\_15005), 1 x 16mm (LYA-250895\_16022) and 2 boxes of OASIS Wound Matrix): covers the first projected P12 visits of the patients on those shelves, so nothing is counted twice. Units in stock (J) are the last known counts and need a fresh Good Sam shelf count for P12.</sub>
+
+<sub>OASIS reorders (estimated, by the box) for P12 (11/26 - 12/31, five visit weeks): NWSFA from the 12/18 shelf count; Alexian WCC comes from the Stock tab; Good Sam from the last shelf photo (11/5) and the boxes since. Other accounts still wait for stock levels</sub>
