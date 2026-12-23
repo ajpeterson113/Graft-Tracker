@@ -378,6 +378,20 @@ def build(pts, out, today, to_order):
             nxt = (num(p.get('apps')) or 0) + 1 if p.get('status') in ('active', 'approved') else None
             fu.append((nd, p.get('nextTime') or '', p.get('nextLoc') or '', p, p.get('size') or '',
                        LABEL.get(p.get('status'), ''), nxt))
+        # AJ 12/23: a booked visit stays on the schedule until its result is in, even after `next` has moved on to
+        # the following week (a roll-forward, or the clinic's list for next week). The record keeps each such visit
+        # in `openVisits` [{date, time, loc}]; it shows as booked, no result ("Not logged"), until a log entry for
+        # that date exists. No date cutoff: it stays until it is confirmed.
+        ever = {d(e.get('date')) for e in p.get('log') or []}
+        seen = set()
+        for o in p.get('openVisits') or []:
+            od = d(o.get('date'))
+            if (not od or od in ever or od == nd or od in seen or od > today
+                    or p.get('status') in ('done', 'denied')):
+                continue
+            seen.add(od)
+            fu.append((od, o.get('time') or '', o.get('loc') or '', p, p.get('size') or '',
+                       LABEL.get(p.get('status'), ''), None))
     fu.sort(key=lambda x: (x[0], x[1], x[3].get('account') or '', x[3].get('initials') or ''))
     ws = wb.create_sheet('Follow-ups')
     ws.sheet_properties.tabColor = ORANGE[2:]
