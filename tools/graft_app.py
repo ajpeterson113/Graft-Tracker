@@ -234,9 +234,12 @@ def case_status(c):
 # cases into needs a look" is taken back. A Romano case with no PO sits in Waiting on a PO however long it has waited
 # (WAIT_ACCTS: the 30 days do not apply there). LOOK_ACCTS is empty now; an account goes back in it only on his say-so.
 # AJ 12/17: a WAIT_ACCTS row whose PO is already in (PO Match "Account not set up") sits in Waiting on a PO too (`hold`).
+# AJ 12/23 ("Also move all of Romano Ortho cases into needs a look"): the 12/16 and 12/17 moves are taken back. Every
+# Romano Lombard case that is not submitted sits in Needs a look again, a PO on file or not (LOOK_ACCTS), and no
+# account is held in Waiting on a PO by name (WAIT_ACCTS is empty, so `hold` is no longer set).
 LOOK_DAYS = 30
-LOOK_ACCTS = ()
-WAIT_ACCTS = ('Romano Orthopaedics - Lombard',)
+LOOK_ACCTS = ('Romano Orthopaedics - Lombard',)
+WAIT_ACCTS = ()
 LOOK_WHY = {'romano': 'Romano Lombard', 'wait': 'Waiting on a PO over 30 days', 'billing': 'Billed incorrectly'}
 # Billed incorrectly (AJ 12/14): a row whose PO Match says "Billed incorrectly" sits in Needs a look whatever its
 # Submitted column says, an In SFDC row included (AJ: "bring the one already submitted ... and put in needs a look").
