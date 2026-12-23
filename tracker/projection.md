@@ -2,7 +2,7 @@
 
 # P12 projection
 
-**BIOT Chicago West** · P12 · day 16 of 23 · updated Tue 12/22, 4:42 PM CT
+**BIOT Chicago West** · P12 · day 17 of 23 · updated Wed 12/23, 6:52 AM CT
 
 | [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;24](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | <ins>**📈&nbsp;Projection**</ins> | [📦&nbsp;Stock](../tracker/stock.md) | [👥&nbsp;Patients](../Patients.md) | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
@@ -131,7 +131,7 @@ Sold so far: **\$26,468** · 42 cases
 | **G.H. · Dr. Lucas** | DONE (AJ 12/18, Chi West): not grafted Fri 12/18, healed, status Done, 6 applications, so nothing more is projected (units/visit set to 0). | — | — |   |
 | **C.B. · Dr. Goldkind** | DONE (AJ 12/7, Chi West): healed, not grafted Mon 12/7; total applications 4, so nothing projected (units/visit set to 0). | — | — |   |
 | **E.J. · Dr. Lucas** | 16mm · Weekly · 1 visit · from 12/25 | \$360 | \$360 | Not grafted Fri 12/18 (AJ's Chi West tap, no reason given); still 3 applications; next Fri 12/25 1:40 PM (assumed weekly, Christmas Day, not confirmed with the office yet), so projected from 12/25. |
-| **J.S. · Dr. Joshi** | 16mm · Weekly · 2 visits · from 12/23 | \$720 | \$720 | A3 Wed 12/16 1:45 PM 16mm LYA-260411\_16017 filed 12/16 from AJ's case sheet with his Grafted tap (December row 101, PO 660040000290255), so 3 applications done; next Wed 12/23 1:45 PM (assumed weekly, not confirmed with… |
+| **J.S. · Dr. Joshi** | 16mm · Weekly · 2 visits | \$720 | \$720 | A3 Wed 12/16 1:45 PM 16mm LYA-260411\_16017 filed 12/16 from AJ's case sheet with his Grafted tap (December row 101, PO 660040000290255), so 3 applications done; next Wed 12/23 1:45 PM (assumed weekly, not confirmed with… |
 | **C.S. · Dr. Lucas** | 3x3 · Weekly · 1 visit · from 12/25 | \$1,116 | \$1,116 | A3 Fri 12/18 12:30 PM 3x3 filed 12/18 from AJ's Grafted tap (December row 105, lot / SN and PO to come), so 3 applications done; next Fri 12/25 12:30 PM (assumed weekly, Christmas Day, not confirmed with the office yet). |
 | **V.T. · Dr. Halihan** | 16mm · Weekly · 2 visits · from 12/24 | \$720 | \$720 | A2 Thu 12/17 2:00 PM 16mm LYA-260411\_16019 filed 12/17 from AJ's case sheet with his Grafted tap (December row 104, waiting on the PO), so 2 applications done; next Thu 12/24 2:00 PM (assumed weekly, not confirmed with … |
 

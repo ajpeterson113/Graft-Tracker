@@ -2,7 +2,7 @@
 
 # This week
 
-**BIOT Chicago West** · 11 patients · updated Tue 12/22, 4:42 PM CT
+**BIOT Chicago West** · 11 patients · updated Wed 12/23, 6:52 AM CT
 
 | [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;24](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | <ins>**👥&nbsp;Patients**</ins> | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
@@ -18,7 +18,7 @@
 
 **This week · Dec 21–25** · 🟠 to verify · 🔴 no follow-up booked
 
-| [Mon 21](#mon) | [Tue 22 · today](#tue) | [Wed 23](#wed) | [Thu 24](#thu) | [Fri 25](#fri) |
+| [Mon 21](#mon) | [Tue 22](#tue) | [Wed 23 · today](#wed) | [Thu 24](#thu) | [Fri 25](#fri) |
 | :-: | :-: | :-: | :-: | :-: |
 | **0** | **2** | **0** | **0** | **0** |
 
@@ -32,7 +32,7 @@ No visits booked for Mon 12/21.
 
 
 <a name="tue"></a>
-### Tuesday, Dec 22 · Today
+### Tuesday, Dec 22
 
 2 visits · 2 logged
 
@@ -43,7 +43,7 @@ No visits booked for Mon 12/21.
 
 
 <a name="wed"></a>
-### Wednesday, Dec 23
+### Wednesday, Dec 23 · Today
 
 0 visits
 
