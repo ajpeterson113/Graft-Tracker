@@ -2,13 +2,13 @@
 
 # Patient to-do
 
-**BIOT Chicago West** · 149 patients · updated Wed 12/23, 4:24 PM CT
+**BIOT Chicago West** · 149 patients · updated Wed 12/23, 4:26 PM CT
 
 | [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;25](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | <ins>**👥&nbsp;Patients**</ins> | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 
 
-| [👥&nbsp;All&nbsp;patients&nbsp;·&nbsp;149](../Patients.md) | [📅&nbsp;This&nbsp;week](../patients/week.md) | <ins>**✅&nbsp;To&nbsp;do&nbsp;·&nbsp;17**</ins> |
+| [👥&nbsp;All&nbsp;patients&nbsp;·&nbsp;149](../Patients.md) | [📅&nbsp;This&nbsp;week](../patients/week.md) | <ins>**✅&nbsp;To&nbsp;do&nbsp;·&nbsp;14**</ins> |
 |:-:|:-:|:-:|
 
 [Grafting 26](../patients/grafting.md) · [Potential New Start 2](../patients/potential-new-start.md) · [Pending 4](../patients/pending.md) · [Potential IVR 0](../patients/potential-ivr.md) · [On hold 16](../patients/on-hold.md) · [OR 51](../patients/or.md) · [Done 43](../patients/done.md) · [Denied 7](../patients/denied.md)
@@ -22,9 +22,9 @@
 | Patient | Clinic | Graft | Check |
 | :-- | :-- | :-- | :-- |
 | **S.M.** | Alexian WCC · Goldkind | GRAFIX 16mm | Not logged 12/21; not confirmed with the office yet: Mon 12/28 1:30 PM |
-| **C.P.** | Alexian WCC · Joshi | GRAFIX 1.5x2 | Not logged 12/21; not confirmed with the office yet: Mon 12/28 1:45 PM |
+| **C.P.** | Alexian WCC · Joshi | GRAFIX 1.5x2 | Not confirmed with the office yet: Mon 12/28 1:45 PM |
 | **D.S.** | Alexian WCC · Joshi | GRAFIX 3x4 | Not confirmed with the office yet: Tue 9:30 AM |
-| **D.K.** | Alexian WCC · Lucas | GRAFIX 16mm | Not logged 12/22; not confirmed with the office yet: Tue 12/29 11:30 AM |
+| **D.K.** | Alexian WCC · Lucas | GRAFIX 16mm | Not confirmed with the office yet: Tue 12/29 11:30 AM |
 | **E.N.** | Alexian WCC · Turayhi | OASIS Wound 3x3.5 | Not confirmed with the office yet: Wed 12/30 9:00 AM |
 
 <a name="nofu"></a>
@@ -53,14 +53,14 @@
 
 <a name="pending"></a>
 
-## 🟠 Pending IVRs · 4 · 4 to follow up
+## 🟠 Pending IVRs · 4 · 1 to follow up
 
 | Patient | Clinic | IVR | Coverage / notes |
 | :-- | :-- | :-- | :-- |
-| **K.B.** | Good Sam · Ayesh | 🔴 Added 10/6 · 78 days ago · follow up | Denied for GRAFIX (Aetna); rerunning for OASIS · Denied for GRAFIX with Aetna at the Wellness Center. Dr. Ayesh is having K.B. come to the WCC to get coverage for OASIS (rerun). Emailed … |
-| **M.S.** | Sherman · Francis | 🔴 Added 12/3 · 20 days ago · follow up | Pending - Blue Cross Community Health Plan (PA pending) · Pending (AJ 12/3): GRAFIX with Dr. Elizabeth Francis at the Advocate Sherman Wound Care Center, Blue Cross Community Health Plan. Prior a… |
 | **W.G.** | Sherman · Francis | 🔴 IVR sent 12/15 · 8 days ago · follow up | Pending - Blue Cross Community Health Plan (prior auth started 12/18) · Prior auth started about 12/18 with Blue Cross Community Health Plan - BCBSIL (S+N case 06951583), still pending (AJ 12/20). Pending (AJ … |
-| **C.W.** | Advocate Podiatry · Ayesh | 🔴 Added 12/3 · 20 days ago · follow up | Pending - BCBS Illinois (PA pending) · Pending (AJ 12/3): GRAFIX with Dr. Ayesh at Advocate Podiatry, BCBS Illinois. Advocate Podiatry is its own account, separate from Good Sa… |
+| **K.B.** | Good Sam · Ayesh | No IVR date | Denied for GRAFIX (Aetna); rerunning for OASIS · Denied for GRAFIX with Aetna at the Wellness Center. Dr. Ayesh is having K.B. come to the WCC to get coverage for OASIS (rerun). Emailed … |
+| **M.S.** | Sherman · Francis | No IVR date | Pending - Blue Cross Community Health Plan (PA pending) · Pending (AJ 12/3): GRAFIX with Dr. Elizabeth Francis at the Advocate Sherman Wound Care Center, Blue Cross Community Health Plan. Prior a… |
+| **C.W.** | Advocate Podiatry · Ayesh | No IVR date | Pending - BCBS Illinois (PA pending) · Pending (AJ 12/3): GRAFIX with Dr. Ayesh at Advocate Podiatry, BCBS Illinois. Advocate Podiatry is its own account, separate from Good Sa… |
 
 <a name="hold"></a>
 
