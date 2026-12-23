@@ -2,24 +2,24 @@
 
 # P12 projection
 
-**BIOT Chicago West** · P12 · day 17 of 23 · updated Wed 12/23, 3:54 PM CT
+**BIOT Chicago West** · P12 · day 17 of 23 · updated Wed 12/23, 4:06 PM CT
 
-| [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;25](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | <ins>**📈&nbsp;Projection**</ins> | [📦&nbsp;Stock](../tracker/stock.md) | [👥&nbsp;Patients](../Patients.md) | [🎯&nbsp;Targets](../Prospects.md) |
+| [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;27](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | <ins>**📈&nbsp;Projection**</ins> | [📦&nbsp;Stock](../tracker/stock.md) | [👥&nbsp;Patients](../Patients.md) | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 
 
 |  | Upside | Downside |
 | :-- | --: | --: |
-| Sold so far (December tab) | \$134,683 | \$134,683 |
-| \+ Projected Grafix, net of WCC stock | \$6,056 | \$5,982 |
+| Sold so far (December tab) | \$135,643 | \$135,643 |
+| \+ Projected Grafix, net of WCC stock | \$5,456 | \$5,622 |
 | \+ Upcoming Stravix | \$2,656 | \$1,695 |
 | \+ Potential new starts | \$2,810 | \$570 |
 | \+ OASIS reorders (estimated) | \$0 | \$0 |
-| **P12 forecast** | **\$146,204** | **\$142,930** |
+| **P12 forecast** | **\$146,564** | **\$143,530** |
 | P12 target | \$118,694 | \$118,694 |
-| % of target | 123% | 120% |
-| Gap to target | ✅ over by \$27,510 | ✅ over by \$24,236 |
-| **Projected commission** | **\$14,620** | **\$14,293** |
+| % of target | 123% | 121% |
+| Gap to target | ✅ over by \$27,870 | ✅ over by \$24,836 |
+| **Projected commission** | **\$14,656** | **\$14,353** |
 
 
 **VERSAJET in P12: \$550** (1 In SFDC), 5.5% of the \$10,000 VERSAJET year target. It has its own target and is not in the numbers above.
@@ -37,7 +37,7 @@
 | Account | Sold | To come (up) | To come (down) | Upside | Downside |
 | :-- | --: | --: | --: | --: | --: |
 | [Good Sam](#good-sam) | \$45,937 | \$4,216 | \$3,662 | **\$50,152** | **\$49,598** |
-| [Alexian WCC](#alexian-wcc) | \$26,468 | \$4,836 | \$3,636 | **\$31,304** | **\$30,104** |
+| [Alexian WCC](#alexian-wcc) | \$27,428 | \$4,236 | \$3,276 | **\$31,664** | **\$30,704** |
 | [St. Joseph Elgin](#st-joseph-elgin) | \$29,694 | \$0 | \$0 | **\$29,694** | **\$29,694** |
 | [Alexian Ambulatory](#x) | \$9,876 | \$0 | \$0 | **\$9,876** | **\$9,876** |
 | [St. Alexius](#st-alexius) | \$8,960 | \$0 | \$0 | **\$8,960** | **\$8,960** |
@@ -51,7 +51,7 @@
 | GlenOaks | — | — | — | — | — |
 | Alexian Main OR | — | — | — | — | — |
 | Advocate Podiatry | — | — | — | — | — |
-| **Total** | **\$134,683** | **\$11,521** | **\$8,247** | **\$146,204** | **\$142,930** |
+| **Total** | **\$135,643** | **\$10,921** | **\$7,887** | **\$146,564** | **\$143,530** |
 
 
 ## Account by account
@@ -109,9 +109,9 @@ Sold so far: **\$45,937** · 9 cases
 </details>
 
 <a name="alexian-wcc"></a>
-<details><summary><b>Alexian WCC</b> · upside &#36;31,304 · downside &#36;30,104</summary>
+<details><summary><b>Alexian WCC</b> · upside &#36;31,664 · downside &#36;30,704</summary>
 
-Sold so far: **\$26,468** · 42 cases
+Sold so far: **\$27,428** · 44 cases
 
 **Weekly and biweekly patients**
 
@@ -124,7 +124,7 @@ Sold so far: **\$26,468** · 42 cases
 | **A.N. · Dr. Joshi** | Done: healed Tue 10/27 (marked Done in the Patients app 11/3), no follow-up booked; nothing projected (upside or downside). | — | — |   |
 | **D.C. · Dr. Adelstein** | P11: marked done for now (AJ 11/2) and off the Thu 11/5 schedule, so nothing projected (units/visit 0, upside and downside). | — | — |   |
 | **A.P. · Dr. Hussain** | Done: A8 Thu 11/5 (16mm LYA-260221\_16005) is in November sales — the last one under the Alexian cap of 8; marked Done in Chi West 11/5, nothing more projected \| P11: A7 … | — | — |   |
-| **C.P. · Dr. Joshi** | 1.5x2 · Weekly · 2 visits | \$1,200 | \$720 | Not grafted Mon 12/7 (AJ, Chi West), so weekly Mondays from 12/14 (not confirmed with the office yet). |
+| **C.P. · Dr. Joshi** | 1.5x2 · Weekly · 1 visit · from 12/28 | \$600 | \$360 | Not grafted Mon 12/7 (AJ, Chi West), so weekly Mondays from 12/14 (not confirmed with the office yet). |
 | **O.O. · Dr. Vedantham** | Done: A8 Tue 12/8 12:50 PM (16mm LYA-260373\_16013, December row 71, waiting on the PO) is in December sales; marked Done by AJ in Chi West 12/8, nothing more projected \|… | — | — |   |
 | **D.S. · Dr. Joshi** | 12/22: not grafted Tue 12/22 (AJ's Chi West tap, no reason given); still 8 applications; next Tue 12/29 9:30 AM on the schedule (not confirmed with the office yet). | — | — |   |
 | **D.K. · Dr. Lucas** | BACK ON THE SCHEDULE (AJ 12/16: not sure yet, keep for now): next Tue 12/22 11:30 AM, not confirmed. | — | — |   |
@@ -353,7 +353,7 @@ Sold so far: **\$190** · 1 case
 
 | Type | Lines | Upside | Downside |
 | :-- | --: | --: | --: |
-| Weekly and biweekly patients | 40 | \$20,908 | \$16,988 |
+| Weekly and biweekly patients | 40 | \$20,308 | \$16,628 |
 | Less Good Sam WCC stock already sold | 9 | -\$14,853 | -\$11,006 |
 | Upcoming Stravix | 9 | \$2,656 | \$1,695 |
 | Potential new starts | 14 | \$2,810 | \$570 |
