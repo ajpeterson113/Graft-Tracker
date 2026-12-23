@@ -193,7 +193,7 @@ body::before{display:none}
 .swho .ab{font:600 clamp(.86rem,3.7vw,1rem) var(--f-disp);color:var(--mu)}
 .swho .spr{font:500 clamp(1rem,4.5vw,1.25rem) var(--f-disp)}
 .ssub{color:var(--mu);font-size:clamp(.9rem,4vw,1.08rem);overflow-wrap:anywhere}
-.sres{font-weight:600;font-size:clamp(.9rem,3.9vw,1.05rem)}.sres.ok{color:var(--good)}.sres.no{color:var(--mu)}
+.sres{font-weight:600;font-size:clamp(.9rem,3.9vw,1.05rem)}.sres.ok{color:var(--good)}.sres.no{color:var(--mu)}.sres.poss{color:var(--warn,#8A6100)}
 .stc{width:26px;height:26px;border-radius:50%;display:grid;place-items:center;font-weight:800;font-size:.9rem;margin-top:2px}
 .stc.ok{background:var(--good);color:#fff}.stc.no{background:var(--sunk);color:var(--mu);border:1px solid var(--rule)}
 .vrow.ev{background:var(--bl-soft);cursor:default}
@@ -253,6 +253,8 @@ const whoChip=c=>c==null?'':`<span class="who ${{AJ:'aj',Caroline:'caroline',Pet
    patient off the schedule altogether (its logged visits too; they stay in the patient's history), so this does too. */
 const dayVisits=d=>V.filter(v=>v.date===d&&whoOk(v)&&!['done','denied'].includes(P[v.p].status)).sort((a,b)=>(a.time||'99').localeCompare(b.time||'99'));
 const dayEvents=d=>S.who==='all'||S.who==='AJ'?E.filter(e=>e.date===d).sort((a,b)=>(a.time||'99').localeCompare(b.time||'99')):[];
+/* AJ 12/23: a visit nobody attended that he logged as a possible application; the account still has to confirm it */
+const possOf=v=>!v.res&&(P[v.p].poss||[]).includes(v.date);
 const labOf=v=>v.res?'':((P[v.p].labels||{})[v.date]||'');
 const appNo=v=>{const p=P[v.p];if(labOf(v))return null;if(v.app)return v.app;if(p.status==='or')return null;return v.date===p.next&&p.apps!=null&&!v.res?p.apps+1:null;};
 
@@ -260,7 +262,7 @@ const hm12=t=>{const m=/^(\d{1,2}):(\d{2})/.exec(t||'');return m?(((+m[1]+11)%12
 function visitRow(v,showAcct){const p=P[v.p],a=appNo(v),c=coverOf(v),lb=labOf(v),t=today();
   const hh=hm12(v.time),ap=v.time?(v.time<'12:00'?'AM':'PM'):'';
   const an=lb?'':p.status==='or'?'OR':a?'A'+a:'';const ok=v.res==='Grafted';
-  const res=v.res?`<div class="sres ${ok?'ok':'no'}">${ok?'Grafted'+(v.app?' A'+v.app:''):'Not grafted'}</div>`:v.date<t?'<div class="sres no">Not logged</div>':'';
+  const res=v.res?`<div class="sres ${ok?'ok':'no'}">${ok?'Grafted'+(v.app?' A'+v.app:''):'Not grafted'}</div>`:possOf(v)?'<div class="sres poss">Possible application \u00b7 to confirm with the office</div>':v.date<t?'<div class="sres no">Not logged</div>':'';
   const right=v.res?`<span class="stc ${ok?'ok':'no'}">${ok?'\u2713':'\u2013'}</span>`:`<div class="rt">${v.date>=t?whoChip(c):''}${v.date===p.next&&p.flag?`<span class="flag">${p.flag}</span>`:''}</div>`;
   return `<div class="vrow" data-p="${v.p}" role="button" tabindex="0" aria-label="${esc(p.ini)} history" style="--ac:var(--a${p.ac})"><span class="stm"><b>${hh}</b><small>${ap}</small></span>
     <div class="smn">${showAcct?`<div class="sac">${esc([p.acct,v.loc].filter(Boolean).join(' \u00b7 '))}</div>`:''}<div class="swho"><span class="ini">${esc(p.ini)}</span>${an?`<span class="ab">${an}</span>`:''}<span class="spr">${esc(lb||[p.product,p.size].filter(Boolean).join(' '))}</span></div><div class="ssub">${esc([p.prov,showAcct?'':v.loc].filter(Boolean).join(' \u00b7 '))}</div>${res}</div>${right}</div>`;}
@@ -335,7 +337,7 @@ function stepDay(n){let d=addDays(S.day,n);while([0,6].includes(D(d).getDay()))d
 function hist(i){const p=P[i];if(!p)return;const t=today();
   const vs=V.filter(v=>v.p===i).sort((a,b)=>a.date.localeCompare(b.date));
   const past=vs.filter(v=>v.res||v.date<t).reverse(),up=vs.filter(v=>!v.res&&v.date>=t);
-  const line=(v,fut)=>{const a=appNo(v);const r=v.res?`<span class="res ${v.res==='Grafted'?'ok':'no'}">${esc(v.res)}</span>`:fut?whoChip(coverOf(v)||(v.date===p.next?(p.cover||'AJ'):'AJ')):'<span class="mu">No result logged</span>';
+  const line=(v,fut)=>{const a=appNo(v);const r=v.res?`<span class="res ${v.res==='Grafted'?'ok':'no'}">${esc(v.res)}</span>`:fut&&!possOf(v)?whoChip(coverOf(v)||(v.date===p.next?(p.cover||'AJ'):'AJ')):possOf(v)?'<span class="mu">Possible \u00b7 to confirm</span>':'<span class="mu">No result logged</span>';
     return `<div class="hr"><span class="tnum">${DN[D(v.date).getDay()]} ${md(v.date)}</span><span class="tnum mu">${a?'A'+a:''}</span><span class="mu">${esc([fut&&v.time?ampm(v.time):'',fut&&labOf(v)?labOf(v):'',v.size||(fut?'':''),v.loc].filter(Boolean).join(' · '))}</span><span>${r}</span></div>`;};
   const grafted=vs.filter(v=>v.res==='Grafted').length;
   const o=document.createElement('div');o.id='hist';

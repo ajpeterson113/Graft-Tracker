@@ -95,6 +95,8 @@ def build(src):
             'next': p.get('next') or '', 'time': p.get('time') or '', 'loc': p.get('loc') or '',
             # AJ's label for a booked visit (e.g. "Stravix follow up"), shown instead of the A# (AJ 11/6)
             'labels': {k: str(v)[:60] for k, v in (p.get('labels') or {}).items() if k >= today.isoformat()},
+            # possible applications (AJ 12/23): the dates only, never his note (the page is open by link)
+            'poss': sorted(str(k)[:10] for k in (p.get('poss') or {})),
             'cover': p.get('cover') or '', # same flags as Chi West's schedule row (AJ 11/6): "Verify A#" (application count to check) and "Confirm Time" (time to confirm)
             'flag': ' · '.join((["Verify A#"] if str(p.get('verify') or '').startswith('App #') else [])
                                 + (["Confirm Time"] if p.get('fuVerify') or (p.get('verify') and not str(p.get('verify')).startswith('App #')) else [])),

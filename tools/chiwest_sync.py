@@ -340,6 +340,23 @@ def labels_of(d):
     return {str(k)[:10]: cut(str(t), 60) for k, t in v.items() if str(t or '').strip()} if isinstance(v, dict) else {}
 
 
+def poss_of(d):
+    """Possible applications (AJ 12/23: nobody was at the visit; ask the account to confirm), by visit date, from the
+    record's `possibleVisits` {date: {note, tap, at}}. A date that has a result in the log is settled and left out."""
+    v = d.get('possibleVisits') or d.get('poss') or {}
+    if not isinstance(v, dict):
+        return {}
+    logged = {str(e.get('date') or '')[:10] for e in d.get('log') or [] if isinstance(e, dict)}
+    out = {}
+    for k, t in v.items():
+        k = str(k)[:10]
+        if k in logged:
+            continue
+        t = t if isinstance(t, dict) else {'note': t if isinstance(t, str) else ''}
+        out[k] = {'n': cut(str(t.get('note') or t.get('n') or ''), 120), 'a': str(t.get('tap') or t.get('a') or '')}
+    return out
+
+
 def load_extra(pdb, overlay):
     """Names, coverage, next-visit location, verify flags and events, by patient id."""
     ex, events, raw = {}, [], {}
@@ -355,6 +372,7 @@ def load_extra(pdb, overlay):
             ex[pid].update({k: d.get(src) or '' for k, src in NEW_FIELDS.items()})
             ex[pid]['dnotes'] = dnotes_of(d)
             ex[pid]['labels'] = labels_of(d)
+            ex[pid]['poss'] = poss_of(d)
             ex[pid]['alx'] = str(d.get('alexianId') or '')  # Alexian patient ID, shown on the patient sheet (AJ 12/3)
         for eid, d in loadall(os.path.join(pdb, 'events')).items():
             d = d.get('data', d)
@@ -370,6 +388,7 @@ def load_extra(pdb, overlay):
             ex[d['id']].update({k: d.get(k) or d.get(src) or '' for k, src in NEW_FIELDS.items()})
             ex[d['id']]['dnotes'] = dnotes_of(d)
             ex[d['id']]['labels'] = labels_of(d)
+            ex[d['id']]['poss'] = poss_of(d)
             ex[d['id']]['alx'] = str(d.get('alexianId') or d.get('alx') or '')
         events = [{'id': e.get('id'), 'title': e.get('title') or 'Event', 'kind': e.get('kind') or 'Other', 'place': e.get('place') or '', 'date': e.get('date') or '',
                    'time': e.get('time') or '', 'end': e.get('end') or '', 'note': cut(e.get('note'), 200)} for e in o.get('events', [])]
@@ -404,7 +423,8 @@ def build_patients(xlsx, today, extra=None, events=None):
                     'last': iso(r.get('Last Graft')), 'caseDate': iso(r.get('Case Date')), 'next': nd, 'time': nt, 'loc': x.get('nextLoc') or '',
                     'verify': x.get('verify') or '', 'fuVerify': x.get('fuVerify') or '', 'notes': cut(r.get('Notes'), 420),
                     'ivrDate': x.get('ivrDate') or '', 'paExp': x.get('paExp') or '', 'dnotes': x.get('dnotes') or [],
-                    'labels': x.get('labels') or {}, **({'alx': x['alx']} if x.get('alx') else {})})
+                    'labels': x.get('labels') or {}, **({'alx': x['alx']} if x.get('alx') else {}),
+                    **({'poss': x['poss']} if x.get('poss') else {})})
         # the Patients app is the source of truth: a field AJ edited there (or through a Chi West tap) wins over the patient
         # list Excel, which only changes when the morning update rebuilds it (AJ 11/6: what he changes shows and stays)
         for k, lim in (('prov', 0), ('freq', 0), ('coverage', 140), ('pa', 0), ('caseDate', 0), ('last', 0), ('notes', 420)):
@@ -426,7 +446,8 @@ def build_patients(xlsx, today, extra=None, events=None):
                     'time': x.get('nextTime') or '', 'loc': x.get('nextLoc') or '', 'verify': x.get('verify') or '',
                     'fuVerify': x.get('fuVerify') or '', 'notes': cut(x.get('notes'), 420),
                     'ivrDate': x.get('ivrDate') or '', 'paExp': x.get('paExp') or '', 'dnotes': x.get('dnotes') or [],
-                    'labels': x.get('labels') or {}, **({'alx': x['alx']} if x.get('alx') else {})})
+                    'labels': x.get('labels') or {}, **({'alx': x['alx']} if x.get('alx') else {}),
+                    **({'poss': x['poss']} if x.get('poss') else {})})
     t0 = (dt.date.fromisoformat(today) - dt.timedelta(days=63)).isoformat()
     acct_of = {p['id']: p['acct'] for p in pts}
     ini_of = {p['id']: p['ini'] for p in pts}
