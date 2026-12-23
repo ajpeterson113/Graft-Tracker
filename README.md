@@ -2,7 +2,7 @@
 
 # Graft Tracker
 
-**BIOT Chicago West** · P12 · day 17 of 23 · updated Wed 12/23, 2:47 PM CT
+**BIOT Chicago West** · P12 · day 17 of 23 · updated Wed 12/23, 3:54 PM CT
 
 | <ins>**🏠&nbsp;Home**</ins> | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;25](tracker/todo.md) | [📋&nbsp;Cases](tracker/cases.md) | [📈&nbsp;Projection](tracker/projection.md) | [📦&nbsp;Stock](tracker/stock.md) | [👥&nbsp;Patients](Patients.md) | [🎯&nbsp;Targets](Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
@@ -12,7 +12,7 @@
   <source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="view/home-narrow-dark.png">
   <source media="(max-width: 700px)" srcset="view/home-narrow.png">
   <source media="(prefers-color-scheme: dark)" srcset="view/home-dark.png">
-  <img alt="P12: &#36;102,788 in SFDC + submitted, 87% of the &#36;118,694 target (&#36;134,683 booked). Forecast &#36;143,781 downside to &#36;147,906 upside. Shipping day 17 of 23." src="view/home.png" width="880">
+  <img alt="P12: &#36;102,788 in SFDC + submitted, 87% of the &#36;118,694 target (&#36;134,683 booked). Forecast &#36;142,930 downside to &#36;146,204 upside. Shipping day 17 of 23." src="view/home.png" width="880">
 </picture>
 
 <details><summary><b>Commission so far: &#36;7,195.15</b> · 7% on &#36;102,788 in SFDC + submitted</summary>
@@ -46,17 +46,17 @@
 
 | [Mon 12/21](patients/week.md#mon) | [Tue 12/22](patients/week.md#tue) | [Wed 12/23 · today](patients/week.md#wed) | [Thu 12/24](patients/week.md#thu) | [Fri 12/25](patients/week.md#fri) |
 | :-: | :-: | :-: | :-: | :-: |
-| **1** visit 🔴 | **5** visits | **5** visits | **5** visits 🟠 🔴 | **4** visits 🟠 |
+| **1** visit | **2** visits | **1** visit | **0** visits | **0** visits |
 
 
-Covering: Caroline 2 · 🟠 to verify · 🔴 no follow-up booked · [Open the schedule →](patients/week.md)
+🟠 to verify · 🔴 no follow-up booked · [Open the schedule →](patients/week.md)
 
 
 ### P12 forecast
 
 | Account | Sold | Upside | Downside |
 | :-- | --: | --: | --: |
-| Good Sam | \$45,937 | **\$51,854** | \$50,449 |
+| Good Sam | \$45,937 | **\$50,152** | \$49,598 |
 | Alexian WCC | \$26,468 | **\$31,304** | \$30,104 |
 | St. Joseph Elgin | \$29,694 | **\$29,694** | \$29,694 |
 | Alexian Ambulatory | \$9,876 | **\$9,876** | \$9,876 |
@@ -71,7 +71,7 @@ Covering: Caroline 2 · 🟠 to verify · 🔴 no follow-up booked · [Open the 
 | GlenOaks | — | — | — |
 | Alexian Main OR | — | — | — |
 | Advocate Podiatry | — | — | — |
-| **Total** | **\$134,683** | **\$147,906** | **\$143,781** |
+| **Total** | **\$134,683** | **\$146,204** | **\$142,930** |
 
 
 Scheduled visits this week count until they're filed; once a visit is in December sales it isn't projected again. [Full projection →](tracker/projection.md)
@@ -79,7 +79,7 @@ Scheduled visits this week count until they're filed; once a visit is in Decembe
 
 ### 2026 full year
 
-**100%** of \$1,237,893 · \$6,139 to go — \$1,165,581 in SFDC (12/15) + \$66,173 in this tracker, not in SFDC yet. Through P12: \$1.24M upside / \$1.24M downside (101% / 100%).
+**100%** of \$1,237,893 · \$6,139 to go — \$1,165,581 in SFDC (12/15) + \$66,173 in this tracker, not in SFDC yet. Through P12: \$1.24M upside / \$1.24M downside (100% / 100%).
 
 
 <details><summary><b>By month (SFDC)</b></summary>
@@ -117,7 +117,7 @@ Scheduled visits this week count until they're filed; once a visit is in Decembe
 
 |  | File | Updated |
 | :-: | :-- | :-- |
-| ⬇ | [Graft tracker (Excel)](https://github.com/ajpeterson113/Graft-Tracker/raw/main/Graft_Tracker_BIOT_Chicago_West.xlsx) | Graft\_Tracker\_BIOT\_Chicago\_West\_2026-12-23.xlsx · Wed 12/23, 2:47 PM CT |
+| ⬇ | [Graft tracker (Excel)](https://github.com/ajpeterson113/Graft-Tracker/raw/main/Graft_Tracker_BIOT_Chicago_West.xlsx) | Graft\_Tracker\_BIOT\_Chicago\_West\_2026-12-23.xlsx · Wed 12/23, 3:52 PM CT |
 | ⬇ | [Patient list (Excel)](https://github.com/ajpeterson113/Graft-Tracker/raw/main/Chi_West_Patient_List.xlsx) | from Chi West |
 | ⬇ | [Target workbook (Excel)](https://github.com/ajpeterson113/Graft-Tracker/raw/main/Chi_West_Surgeon_Targets.xlsx) | surgeon targets |
 
