@@ -2,13 +2,13 @@
 
 # On hold
 
-**BIOT Chicago West** · 149 patients · updated Wed 12/23, 10:53 AM CT
+**BIOT Chicago West** · 149 patients · updated Wed 12/23, 12:53 PM CT
 
-| [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;24](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | <ins>**👥&nbsp;Patients**</ins> | [🎯&nbsp;Targets](../Prospects.md) |
+| [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;25](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | <ins>**👥&nbsp;Patients**</ins> | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 
 
-| [👥&nbsp;All&nbsp;patients&nbsp;·&nbsp;149](../Patients.md) | [📅&nbsp;This&nbsp;week](../patients/week.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;28](../patients/todo.md) |
+| [👥&nbsp;All&nbsp;patients&nbsp;·&nbsp;149](../Patients.md) | [📅&nbsp;This&nbsp;week](../patients/week.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;24](../patients/todo.md) |
 |:-:|:-:|:-:|
 
 [Grafting 28](../patients/grafting.md) · [Potential New Start 2](../patients/potential-new-start.md) · [Pending 4](../patients/pending.md) · [Potential IVR 0](../patients/potential-ivr.md) · **On hold 15** · [OR 51](../patients/or.md) · [Done 42](../patients/done.md) · [Denied 7](../patients/denied.md)
@@ -21,7 +21,7 @@
 | Patient | Graft · next visit | Apps | Notes |
 | :-- | :-- | :-- | :-- |
 | **C.H.** | GRAFIX&nbsp;5x5 · Weekly · Dr.&nbsp;Bach | 🟢 0 | ON HOLD 10/6: not on Dr. Bach's 10/7 schedule and no follow-up booked. 100% approved for GRAFIX (was set to start 5x5 on 10/7). |
-| **D.F.**<br>🔴&nbsp;No&nbsp;follow-up | GRAFIX&nbsp;5x5 · Weekly · Dr.&nbsp;Luetkehans<br>**Was&nbsp;due&nbsp;Thu&nbsp;11/12&nbsp;1:00&nbsp;PM** | 🟢 6 | 🔴 Verify: Assumed weekly (AJ 11/6): Thu 11/12 1:00 PM<br>AJ 12/3: the log goes from A4 (10/22) to A6 (11/5) and nothing on file shows an A5: no visit is logged for 10/15 or 10/29 (on hold that week), and the number was set to 6 in the app on 11/5 before the Grafted tap (the calendar line said A7). Count left at 6; AJ said to note it and close it. Back on AJ's calendar Thu 11/5 2:00 PM (A7, GRAFIX 5x5 or 3x4; checked 11/2) — verify with the office. Was on hold 10/29. A4 Th… |
+| **D.F.**<br>🔴&nbsp;No&nbsp;follow-up | GRAFIX&nbsp;5x5 · Weekly · Dr.&nbsp;Luetkehans<br>**Was&nbsp;due&nbsp;Thu&nbsp;11/12&nbsp;1:00&nbsp;PM** | 🟢 6 | 🔴 Verify: Assumed weekly (AJ 11/6): Thu 11/12 1:00 PM<br>AJ 12/3: the log goes from A4 (10/22) to A6 (11/5) and nothing on file shows an A5: no visit is logged for 10/15 or 10/29 (on hold that week), and the number was set to 6 in the app on 11/5 before the Grafted tap (the calendar line said A7). Count left at 6; AJ said to note it and close it. Back on AJ's calendar Thu 11/5 2:00 PM (A7, GRAFIX 5x5 or 3x4; checked 11/2) — verify with the office. Was on hold 10/29. A4 Thu 10/22: 5x5 from the Good Sam shelf (stayed on 5x5, did not move down to 3x4). A3 10/8: 5x5 (Good Sam ordered it on PO006001505). Stravix on 9/10. |
 
 </details>
 
@@ -30,9 +30,9 @@
 
 | Patient | Graft · next visit | Apps | Notes |
 | :-- | :-- | :-- | :-- |
-| **J.B.** | GRAFIX&nbsp;1.5x2 · Weekly · Dr.&nbsp;Adelstein<br>**Was&nbsp;due&nbsp;Thu&nbsp;12/3&nbsp;8:30&nbsp;AM** | 🟢 4 of 8 | Started: A1 Thu 10/29 8:00 AM, Dr. Adelstein: Grafix 2x3 LYA-250516\_23003 from the WCC shelf (case sheet in the app; filed in the tracker 10/29, October row 101). PO 660040000286395 (10/29, bill only, patient ID 0002601103) — ready to submit. Weekly; next assumed Thu 11/5 8:00 AM — verify with the office. PA UM108247795 approved for Q4133 × 60 units, 15275 × 12 units and 15276 × 36 units, 10/26/2026–1/25/2027 (appro… |
-| **G.C.** | GRAFIX · Dr.&nbsp;Joshi<br>**Was&nbsp;due&nbsp;Wed&nbsp;11/4&nbsp;3:10&nbsp;PM** | 🟢 0 of 8 |   |
-| **J.C.** | GRAFIX&nbsp;16mm · Weekly · Dr.&nbsp;Joshi | 🟢 0 of 8 | On hold (moved in the app 10/11). Had positive margins on skin cancer lesion. Going to get Mohs surgery. Waiting on return. |
+| **J.B.** | GRAFIX&nbsp;1.5x2 · Weekly · Dr.&nbsp;Adelstein<br>**Was&nbsp;due&nbsp;Thu&nbsp;12/3&nbsp;8:30&nbsp;AM** | 🟢 4 of 8 | Started: A1 Thu 10/29 8:00 AM, Dr. Adelstein: Grafix 2x3 LYA-250516\_23003 from the WCC shelf (case sheet in the app; filed in the tracker 10/29, October row 101). PO 660040000286395 (10/29, bill only, patient ID 0002601103) — ready to submit. Weekly; next assumed Thu 11/5 8:00 AM — verify with the office. PA UM108247795 approved for Q4133 × 60 units, 15275 × 12 units and 15276 × 36 units, 10/26/2026–1/25/2027 (approval letter attached). Alexian WCC stops at 8. |
+| **J.C.** | GRAFIX&nbsp;16mm · Weekly · Dr.&nbsp;Joshi | 🟢 – of 8 | On hold (moved in the app 10/11). Had positive margins on skin cancer lesion. Going to get Mohs surgery. Waiting on return. |
+| **G.C.** | GRAFIX · Dr.&nbsp;Joshi<br>**Was&nbsp;due&nbsp;Wed&nbsp;11/4&nbsp;3:10&nbsp;PM** | 🟢 – of 8 |   |
 
 </details>
 
@@ -42,8 +42,8 @@
 | Patient | Graft · next visit | Apps | Notes |
 | :-- | :-- | :-- | :-- |
 | **F.A.** | OASIS&nbsp;Ultra&nbsp;3x7 · Dr.&nbsp;Adelstein<br>**Last&nbsp;graft&nbsp;10/13** | 🔴 12 | On hold per the NWSFA schedule wk of 11/2 (10/30 note) — verify status with Chris; office was running a new IVR 10/16. NWSFA schedule wk of 10/26: Tue 10/27 11:30 AM Dr. Adelstein (HE). NWSFA schedule wk of 10/19: Tue 10/20 11:30 AM Dr. Adelstein (HE) — office running IVR 10/16. A11 10/6 (A10 the week of 9/28, exact date not recorded) |
-| **P.M.** | OASIS&nbsp;Wound&nbsp;3x3.5 · Dr.&nbsp;Adelstein<br>**Last&nbsp;graft&nbsp;12/8** | 🔴 14 | On hold (AJ 12/11, his decision card): the NWSFA schedule wk of 12/14 lists this patient as on hold. Last graft A14 Tue 12/8. AJ 12/11: ask Amber about the claims. NWSFA schedule wk of 12/7 (AJ 12/4): Tue 12/8 9:00 AM Dr. A (HE). NWSFA schedule wk of 11/30 (AJ 11/29): Mon 11/30 11:45 AM Dr. A (HE). NWSFA schedule wk of 11/23 (AJ 11/22): Mon 11/23 10:15 AM Dr. H (HE). NWSFA schedule wk of 11/16 (AJ 11/15): Mon 11/16… |
-| **E.P.** | OASIS&nbsp;Wound&nbsp;3x3.5 · Dr.&nbsp;Goldkind<br>**Last&nbsp;graft&nbsp;12/9** | 🟡 11 | On hold (AJ 12/11, his decision card): the NWSFA schedule wk of 12/14 lists this patient as on hold. Last graft A11 Wed 12/9. AJ 12/11: ask Amber about the claims. NWSFA schedule wk of 12/7 (AJ 12/4): Wed 12/9 10:00 AM Dr. G (HE). NWSFA schedule wk of 11/30 (AJ 11/29): Wed 12/2 3:45 PM Dr. G (HE). NWSFA schedule wk of 11/23 (AJ 11/22): Wed 11/25 3:45 PM Dr. G (HE) (list says 3:45 am; read as PM). NWSFA schedule wk o… |
+| **P.M.** | OASIS&nbsp;Wound&nbsp;3x3.5 · Dr.&nbsp;Adelstein<br>**Last&nbsp;graft&nbsp;12/8** | 🔴 14 | On hold (AJ 12/11, his decision card): the NWSFA schedule wk of 12/14 lists this patient as on hold. Last graft A14 Tue 12/8. AJ 12/11: ask Amber about the claims. NWSFA schedule wk of 12/7 (AJ 12/4): Tue 12/8 9:00 AM Dr. A (HE). NWSFA schedule wk of 11/30 (AJ 11/29): Mon 11/30 11:45 AM Dr. A (HE). NWSFA schedule wk of 11/23 (AJ 11/22): Mon 11/23 10:15 AM Dr. H (HE). NWSFA schedule wk of 11/16 (AJ 11/15): Mon 11/16 9:45 AM Dr. Adelstein (HE). NWSFA schedule wk of 11/2: Mon 11/2 1:15 PM Dr. Adelstein (HE). NWSFA schedule wk of 10/26: Mon 10/26 10:15 AM Dr. Adelstein (HE). NWSFA schedule wk of 10/19: Mon 10/19 11:45 AM Dr. Adelstein (HE). A7 10/12 (NWSFA graft log: Graft #7, OASIS Wound Matrix 3x3.5 lot LB1744562; AJ confirmed A7). A6 was 9/28; cancelled 10/5 (AJ 10/12). |
+| **E.P.** | OASIS&nbsp;Wound&nbsp;3x3.5 · Dr.&nbsp;Goldkind<br>**Last&nbsp;graft&nbsp;12/9** | 🟡 11 | On hold (AJ 12/11, his decision card): the NWSFA schedule wk of 12/14 lists this patient as on hold. Last graft A11 Wed 12/9. AJ 12/11: ask Amber about the claims. NWSFA schedule wk of 12/7 (AJ 12/4): Wed 12/9 10:00 AM Dr. G (HE). NWSFA schedule wk of 11/30 (AJ 11/29): Wed 12/2 3:45 PM Dr. G (HE). NWSFA schedule wk of 11/23 (AJ 11/22): Wed 11/25 3:45 PM Dr. G (HE) (list says 3:45 am; read as PM). NWSFA schedule wk of 11/16 (AJ 11/15): Wed 11/18 2:45 PM Dr. Goldkind (HE). NWSFA schedule wk of 11/2: Wed 11/4 3:45 PM Dr. Goldkind (HE). NWSFA schedule wk of 10/26: Wed 10/28 3:45 PM Dr. Goldkind (HE). NWSFA schedule wk of 10/19: Wed 10/21 3:45 PM Dr. Goldkind (HE). A2 10/7 (1st 9/30, OASIS Wound 3x3.5). Applied to left foot amp site. IVR submitted 9/10; was in global from 7/1 surgery, clinicals requested 9/14. |
 | **J.R.** | GRAFIX&nbsp;16mm · Dr.&nbsp;Goldkind | 🟢 6 | Verify status with Chris (not on NWSFA schedule wk of 10/5, 10/12 or 10/19) |
 | **R.D.** | OASIS&nbsp;Ultra&nbsp;3x3.5 · Dr.&nbsp;Hussain | 🟡 10 | Verify status with Chris (not on NWSFA schedule wk of 10/5, 10/12 or 10/19) |
 | **J.C.** | Oasis&nbsp;Ultra&nbsp;7x20 · Dr.&nbsp;Hussain | 🔴 12 | Verify status with Chris (not on NWSFA schedule wk of 10/5, 10/12 or 10/19). Last 7/27/26 |

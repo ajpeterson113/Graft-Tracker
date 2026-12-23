@@ -2,13 +2,13 @@
 
 # Potential New Start
 
-**BIOT Chicago West** · 149 patients · updated Wed 12/23, 10:53 AM CT
+**BIOT Chicago West** · 149 patients · updated Wed 12/23, 12:53 PM CT
 
-| [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;24](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | <ins>**👥&nbsp;Patients**</ins> | [🎯&nbsp;Targets](../Prospects.md) |
+| [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;25](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | <ins>**👥&nbsp;Patients**</ins> | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 
 
-| [👥&nbsp;All&nbsp;patients&nbsp;·&nbsp;149](../Patients.md) | [📅&nbsp;This&nbsp;week](../patients/week.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;28](../patients/todo.md) |
+| [👥&nbsp;All&nbsp;patients&nbsp;·&nbsp;149](../Patients.md) | [📅&nbsp;This&nbsp;week](../patients/week.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;24](../patients/todo.md) |
 |:-:|:-:|:-:|
 
 [Grafting 28](../patients/grafting.md) · **Potential New Start 2** · [Pending 4](../patients/pending.md) · [Potential IVR 0](../patients/potential-ivr.md) · [On hold 15](../patients/on-hold.md) · [OR 51](../patients/or.md) · [Done 42](../patients/done.md) · [Denied 7](../patients/denied.md)
@@ -29,6 +29,6 @@
 
 | Patient | Graft · next visit | Apps | Notes |
 | :-- | :-- | :-- | :-- |
-| **M.L.**<br>🔴&nbsp;No&nbsp;follow-up | GRAFIX&nbsp;16mm&nbsp;suggested · Weekly · Dr.&nbsp;Shah<br>**Next&nbsp;Thu&nbsp;12/24&nbsp;5:15&nbsp;PM** | 🟢 0 | 🔴 Verify: Assumed weekly (AJ 11/6): Thu 12/24 5:15 PM |
+| **M.L.** | GRAFIX&nbsp;16mm&nbsp;suggested · Weekly · Dr.&nbsp;Shah<br>**Next&nbsp;Thu&nbsp;12/31&nbsp;5:15&nbsp;PM** | 🟢 0 |   |
 
 </details>

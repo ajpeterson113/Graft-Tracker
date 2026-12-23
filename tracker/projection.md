@@ -2,16 +2,16 @@
 
 # P12 projection
 
-**BIOT Chicago West** · P12 · day 17 of 23 · updated Wed 12/23, 10:53 AM CT
+**BIOT Chicago West** · P12 · day 17 of 23 · updated Wed 12/23, 12:53 PM CT
 
-| [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;24](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | <ins>**📈&nbsp;Projection**</ins> | [📦&nbsp;Stock](../tracker/stock.md) | [👥&nbsp;Patients](../Patients.md) | [🎯&nbsp;Targets](../Prospects.md) |
+| [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;25](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | <ins>**📈&nbsp;Projection**</ins> | [📦&nbsp;Stock](../tracker/stock.md) | [👥&nbsp;Patients](../Patients.md) | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 
 
 |  | Upside | Downside |
 | :-- | --: | --: |
-| Sold so far (December tab) | \$134,493 | \$134,493 |
-| \+ Projected Grafix, net of WCC stock | \$7,948 | \$7,023 |
+| Sold so far (December tab) | \$134,683 | \$134,683 |
+| \+ Projected Grafix, net of WCC stock | \$7,758 | \$6,833 |
 | \+ Upcoming Stravix | \$2,656 | \$1,695 |
 | \+ Potential new starts | \$2,810 | \$570 |
 | \+ OASIS reorders (estimated) | \$0 | \$0 |
@@ -41,7 +41,7 @@
 | [St. Joseph Elgin](#st-joseph-elgin) | \$29,694 | \$0 | \$0 | **\$29,694** | **\$29,694** |
 | [Alexian Ambulatory](#x) | \$9,876 | \$0 | \$0 | **\$9,876** | **\$9,876** |
 | [St. Alexius](#st-alexius) | \$8,960 | \$0 | \$0 | **\$8,960** | **\$8,960** |
-| [NW Suburban F&A](#nw-suburban-f-a) | \$2,102 | \$2,280 | \$1,140 | **\$4,382** | **\$3,242** |
+| [NW Suburban F&A](#nw-suburban-f-a) | \$2,292 | \$2,090 | \$950 | **\$4,382** | **\$3,242** |
 | [Sherman](#sherman) | \$3,507 | \$0 | \$0 | **\$3,507** | **\$3,507** |
 | [Romano Lombard](#romano-lombard) | \$3,420 | \$0 | \$0 | **\$3,420** | **\$3,420** |
 | [Elmhurst](#elmhurst) | \$1,767 | \$0 | \$0 | **\$1,767** | **\$1,767** |
@@ -51,7 +51,7 @@
 | GlenOaks | — | — | — | — | — |
 | Alexian Main OR | — | — | — | — | — |
 | Advocate Podiatry | — | — | — | — | — |
-| **Total** | **\$134,493** | **\$13,413** | **\$9,288** | **\$147,906** | **\$143,781** |
+| **Total** | **\$134,683** | **\$13,223** | **\$9,098** | **\$147,906** | **\$143,781** |
 
 
 ## Account by account
@@ -228,7 +228,7 @@ Sold so far: **\$8,960** · 4 cases
 <a name="nw-suburban-f-a"></a>
 <details><summary><b>NW Suburban F&amp;A</b> · upside &#36;4,382 · downside &#36;3,242</summary>
 
-Sold so far: **\$2,102** · 6 cases
+Sold so far: **\$2,292** · 7 cases
 
 **Weekly and biweekly patients**
 
@@ -236,7 +236,7 @@ Sold so far: **\$2,102** · 6 cases
 | :-- | :-- | --: | --: | :-- |
 | **M.A. · Dr. Goldkind** | 16mm · Weekly · 1 visit · from 12/29 | \$190 | \$190 | 12/22: A9 Tue 12/22 11:45 AM 16mm (AJ's Chi West tap; December row 108, waiting on the PO, no sale order on file yet), so it is in current sales; next Tue 12/29 11:45 AM (assumed weekly), so projected from 12/29. |
 | **P.S. · Dr. Goldkind** | DONE (AJ 11/9, Chi West): healed Mon 11/9, total applications 4, so nothing projected (units/visit set to 0). | — | — |   |
-| **M.S. · Dr. Goldkind** | 16mm · Weekly · 2 visits | \$380 | \$380 | NWSFA list for the week of 12/21 (AJ 12/18): next Mon 12/21 11:30 AM (EG), so the start moves from 12/22 to 12/21; no sale order (MS122126) on file yet. |
+| **M.S. · Dr. Goldkind** | 16mm · Weekly · 1 visit | \$190 | \$190 | 12/23: A3 Mon 12/21 16mm (AJ's Chi West tap, logged 12/23) is in December sales (row 109), waiting on sale order MS122126; this week's visit is no longer projected. |
 
 **Potential new starts**
 
@@ -353,7 +353,7 @@ Sold so far: **\$190** · 1 case
 
 | Type | Lines | Upside | Downside |
 | :-- | --: | --: | --: |
-| Weekly and biweekly patients | 40 | \$22,800 | \$18,029 |
+| Weekly and biweekly patients | 40 | \$22,610 | \$17,839 |
 | Less Good Sam WCC stock already sold | 9 | -\$14,853 | -\$11,006 |
 | Upcoming Stravix | 9 | \$2,656 | \$1,695 |
 | Potential new starts | 14 | \$2,810 | \$570 |
