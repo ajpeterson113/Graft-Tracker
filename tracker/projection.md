@@ -2,7 +2,7 @@
 
 # P12 projection
 
-**BIOT Chicago West** · P12 · day 17 of 23 · updated Wed 12/23, 5:33 PM CT
+**BIOT Chicago West** · P12 · day 18 of 23 · updated Thu 12/24, 6:52 AM CT
 
 | [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;25](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | <ins>**📈&nbsp;Projection**</ins> | [📦&nbsp;Stock](../tracker/stock.md) | [👥&nbsp;Patients](../Patients.md) | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
@@ -71,7 +71,7 @@ Sold so far: **\$47,768** · 10 cases
 | **C.B. · Dr. Ayesh** | 16mm · Biweekly · 1 visit · from 12/31 | \$426 | \$426 | A7 Thu 12/17 9:30 AM (AJ's Chi West tap): 16mm from the Good Sam shelf (no PO, no new sale). |
 | **P.J. · Dr. Luetkehans** | DONE 12/23 (AJ, Chi West): not grafted tap for Thu 12/24 with Done; nothing projected (units/visit 0). | — | — |   |
 | **D.F. · Dr. Luetkehans** | ON HOLD 11/12 (AJ, Chi West): not grafted Thu 11/12 and set On hold, so nothing projected (upside or downside) until she's back on the schedule. | — | — |   |
-| **L.D. · Dr. Luetkehans** | 1.5x2 · Weekly · 2 visits · from 12/24 | \$1,560 | \$851 | A32 Thu 12/17 2:45 PM (AJ's Chi West tap): 1.5x2, no PO, no new sale; next Thu 12/24 2:45 PM (assumed weekly), so projected from 12/24. |
+| **L.D. · Dr. Luetkehans** | 1.5x2 · Weekly · 2 visits | \$1,560 | \$851 | A32 Thu 12/17 2:45 PM (AJ's Chi West tap): 1.5x2, no PO, no new sale; next Thu 12/24 2:45 PM (assumed weekly), so projected from 12/24. |
 | **P.P. · Dr. Patni** | DONE (AJ 12/8, Chi West): healed, not grafted Tue 12/8; 3 applications, nothing projected (units/visit set to 0). | — | — |   |
 
 **Less Good Sam WCC stock already sold**
@@ -133,7 +133,7 @@ Sold so far: **\$27,428** · 44 cases
 | **E.J. · Dr. Lucas** | 16mm · Weekly · 1 visit · from 12/25 | \$360 | \$360 | Not grafted Fri 12/18 (AJ's Chi West tap, no reason given); still 3 applications; next Fri 12/25 1:40 PM (assumed weekly, Christmas Day, not confirmed with the office yet), so projected from 12/25. |
 | **J.S. · Dr. Joshi** | 16mm · Weekly · 2 visits | \$720 | \$720 | A3 Wed 12/16 1:45 PM 16mm LYA-260411\_16017 filed 12/16 from AJ's case sheet with his Grafted tap (December row 101, PO 660040000290255), so 3 applications done; next Wed 12/23 1:45 PM (assumed weekly, not confirmed with… |
 | **C.S. · Dr. Lucas** | 3x3 · Weekly · 1 visit · from 12/25 | \$1,116 | \$1,116 | A3 Fri 12/18 12:30 PM 3x3 filed 12/18 from AJ's Grafted tap (December row 105, LYA-260067\_33003, case sheet cs-1218, PO 660040000290746), so 3 applications done; next Fri 12/25 12:30 PM (assumed weekly, Christmas Day, n… |
-| **V.T. · Dr. Halihan** | 16mm · Weekly · 2 visits · from 12/24 | \$720 | \$720 | A2 Thu 12/17 2:00 PM 16mm LYA-260411\_16019 filed 12/17 from AJ's case sheet with his Grafted tap (December row 104, waiting on the PO), so 2 applications done; next Thu 12/24 2:00 PM (assumed weekly, not confirmed with … |
+| **V.T. · Dr. Halihan** | 16mm · Weekly · 2 visits | \$720 | \$720 | A2 Thu 12/17 2:00 PM 16mm LYA-260411\_16019 filed 12/17 from AJ's case sheet with his Grafted tap (December row 104, waiting on the PO), so 2 applications done; next Thu 12/24 2:00 PM (assumed weekly, not confirmed with … |
 
 **Potential new starts**
 
@@ -167,7 +167,7 @@ Sold so far: **\$29,694** · 18 cases
 | :-- | :-- | --: | --: | :-- |
 | **P.H. · Veronica Pappas** | 3x3 · Weekly · 1 visit · from 12/29 | \$1,116 | \$900 | 12/22: A11 Tue 12/22 3x3 from the Elgin shelf (AJ's Chi West tap, no new sale); next Tue 12/29 9:15 AM (assumed weekly), so projected weekly from 12/29. |
 | **M.B. · Veronica Pappas** | DONE (AJ 12/1, Chi West): not grafted Tue 12/1, wasn't progressing with Grafix, status Done, total applications 4, so nothing projected (units/visit set to 0). | — | — |   |
-| **J.D. · Dr. Bhagat** | 2× 5x5 · Weekly · 2 visits · from 12/24 + 3x4 · Weekly · 2 visits · from 12/24 | \$12,101 | \$9,680 | Not grafted Thu 12/17 (AJ, Chi West: "Got bigger"), nothing used from the shelf; next Thu 12/24 2:30 PM (assumed weekly, not confirmed), so projected from 12/24. |
+| **J.D. · Dr. Bhagat** | 2× 5x5 · Weekly · 2 visits + 3x4 · Weekly · 2 visits | \$12,101 | \$9,680 | Not grafted Thu 12/17 (AJ, Chi West: "Got bigger"), nothing used from the shelf; next Thu 12/24 2:30 PM (assumed weekly, not confirmed), so projected from 12/24. |
 
 **Less Good Sam WCC stock already sold**
 
@@ -333,7 +333,7 @@ Sold so far: **\$190** · 1 case
 
 | Who | Plan | Upside | Downside | Note |
 | :-- | :-- | --: | --: | :-- |
-| **M.L. · Dr. Shah** | 16mm · Weekly · 2 visits · from 12/24 | \$380 | \$0 | Not grafted Thu 12/17 (AJ, Chi West); first visit now Thu 12/24 5:15 PM (assumed weekly, not confirmed), so upside from 12/24 and downside two weeks later. |
+| **M.L. · Dr. Shah** | 16mm · Weekly · 2 visits | \$380 | \$0 | Not grafted Thu 12/17 (AJ, Chi West); first visit now Thu 12/24 5:15 PM (assumed weekly, not confirmed), so upside from 12/24 and downside two weeks later. |
 
 </details>
 
