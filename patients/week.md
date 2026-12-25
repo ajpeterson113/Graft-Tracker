@@ -2,7 +2,7 @@
 
 # This week
 
-**BIOT Chicago West** · 11 patients · updated Thu 12/24, 6:52 AM CT
+**BIOT Chicago West** · 11 patients · updated Fri 12/25, 6:52 AM CT
 
 | [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;25](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | <ins>**👥&nbsp;Patients**</ins> | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
@@ -18,7 +18,7 @@
 
 **This week · Dec 21–25** · 🟠 to verify · 🔴 no follow-up booked
 
-| [Mon 21](#mon) | [Tue 22](#tue) | [Wed 23](#wed) | [Thu 24 · today](#thu) | [Fri 25](#fri) |
+| [Mon 21](#mon) | [Tue 22](#tue) | [Wed 23](#wed) | [Thu 24](#thu) | [Fri 25 · today](#fri) |
 | :-: | :-: | :-: | :-: | :-: |
 | **1** | **2** | **1** | **1** | **0** |
 
@@ -55,7 +55,7 @@
 
 
 <a name="thu"></a>
-### Thursday, Dec 24 · Today
+### Thursday, Dec 24
 
 1 visit · 1 logged
 
@@ -65,7 +65,7 @@
 
 
 <a name="fri"></a>
-### Friday, Dec 25
+### Friday, Dec 25 · Today
 
 0 visits
 
