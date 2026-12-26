@@ -2,19 +2,91 @@
 
 # Patient to-do
 
-**BIOT Chicago West** · 11 patients · updated Fri 12/25, 6:52 AM CT
+**BIOT Chicago West** · 149 patients · updated Sat 12/26, 6:52 AM CT
 
 | [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;25](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | <ins>**👥&nbsp;Patients**</ins> | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 
 
-| [👥&nbsp;All&nbsp;patients&nbsp;·&nbsp;11](../Patients.md) | [📅&nbsp;This&nbsp;week](../patients/week.md) | <ins>**✅&nbsp;To&nbsp;do**</ins> |
+| [👥&nbsp;All&nbsp;patients&nbsp;·&nbsp;149](../Patients.md) | [📅&nbsp;This&nbsp;week](../patients/week.md) | <ins>**✅&nbsp;To&nbsp;do&nbsp;·&nbsp;20**</ins> |
 |:-:|:-:|:-:|
 
-[Grafting 0](../patients/grafting.md) · [Potential New Start 0](../patients/potential-new-start.md) · [Pending 0](../patients/pending.md) · [Potential IVR 0](../patients/potential-ivr.md) · [On hold 0](../patients/on-hold.md) · [OR 0](../patients/or.md) · [Done 0](../patients/done.md) · [Denied 0](../patients/denied.md)
+[Grafting 26](../patients/grafting.md) · [Potential New Start 2](../patients/potential-new-start.md) · [Pending 4](../patients/pending.md) · [Potential IVR 0](../patients/potential-ivr.md) · [On hold 16](../patients/on-hold.md) · [OR 51](../patients/or.md) · [Done 43](../patients/done.md) · [Denied 7](../patients/denied.md)
 
 <a href="https://github.com/ajpeterson113/Graft-Tracker/new/main/inbox/new-patients?filename=new-patient.md&value=Initials%3A%0AName%3A%0AAccount%3A%0ASurgeon%3A%0AStatus%3A+Pending%0AProduct%3A%0ASuggested+size%3A%0ANext+appointment+%28date+and+time%29%3A%0ANotes%3A%0A"><img src="../view/btn_new.png" width="139" alt="+ New patient"></a> <a href="https://github.com/ajpeterson113/Graft-Tracker/upload/main/inbox/associate-notes"><img src="../view/btn_notes.png" width="92" alt="+ Notes"></a>
 
+<a name="verify"></a>
 
-> [!TIP]
-> ✓ Nothing to verify, every follow-up is booked, and nothing is waiting to be filed.
+## 🟠 Verify · 9
+
+| Patient | Clinic | Graft | Check |
+| :-- | :-- | :-- | :-- |
+| **S.M.** | Alexian WCC · Goldkind | GRAFIX 16mm | Not logged 12/21; not confirmed with the office yet: Mon 12/28 1:30 PM |
+| **V.T.** | Alexian WCC · Halihan | GRAFIX 16mm | Not logged 12/24; not confirmed with the office yet: Thu 12/31 2:00 PM |
+| **C.P.** | Alexian WCC · Joshi | GRAFIX 1.5x2 | Not confirmed with the office yet: Mon 12/28 1:45 PM |
+| **D.S.** | Alexian WCC · Joshi | GRAFIX 3x4 | Not confirmed with the office yet: Tue 9:30 AM |
+| **J.S.** | Alexian WCC · Joshi | GRAFIX 16mm | Possible application 12/23, not confirmed; not confirmed with the office yet: Wed 1:45 PM |
+| **C.S.** | Alexian WCC · Lucas | GRAFIX 3x3 | Not logged 12/25; not confirmed with the office yet: Fri 1/1 12:30 PM |
+| **D.K.** | Alexian WCC · Lucas | GRAFIX 16mm | Not confirmed with the office yet: Tue 12/29 11:30 AM |
+| **E.J.** | Alexian WCC · Lucas | GRAFIX 16mm | Not logged 12/25; not confirmed with the office yet: Fri 1/1 1:40 PM |
+| **E.N.** | Alexian WCC · Turayhi | OASIS Wound 3x3.5 | Not confirmed with the office yet: Wed 12/30 9:00 AM |
+
+<a name="nofu"></a>
+
+## 🔴 No Follow-Up · 10
+
+| Patient | Clinic | Graft | Why |
+| :-- | :-- | :-- | :-- |
+| **C.B.** | Good Sam · Ayesh | GRAFIX 16mm | Verify: Assumed every 2 weeks (AJ 11/6): Thu 12/31 9:30 AM · usually Thu |
+| **K.P.** | Good Sam · Ayesh | GRAFIX 3x4 | Verify: Assumed every 2 weeks (AJ 11/6): Thu 12/31 10:15 AM · usually Thu |
+| **L.J.** | Good Sam · Bach | OASIS Ultra 7x10 (x2) | Verify: Assumed weekly (AJ 11/6): Wed 12/30 9:15 AM · usually Wed |
+| **D.F.** | Good Sam · Luetkehans | GRAFIX 5x5 | Verify: Assumed weekly (AJ 11/6): Thu 11/12 1:00 PM · usually Thu |
+| **L.D.** | Good Sam · Luetkehans | GRAFIX 1.5x2 | Verify: Assumed weekly (AJ 11/6): Thu 12/31 2:45 PM · usually Thu |
+| **M.C.** | Alexian Ambulatory · Lucas | STRAVIX 3x6 | Verify: Not logged 12/24; assumed Thu 12/31 9:45 AM · usually Fri |
+| **C.C.** | NW Suburban F&A · Adelstein | OASIS Ultra 3x3.5 | Verify: NWSFA list: patient cancelled Mon 12/28; assumed Mon 1/4 11:30 AM · usually Mon |
+| **J.D.** | St. Joseph Elgin · Bhagat | GRAFIX 2x 5x5 + 3x4 | Verify: Not logged 12/24; assumed Thu 12/31 2:30 PM · usually Thu |
+| **D.N.** | St. Joseph Elgin · Veronica Pappas | OASIS Wound Matrix 3x3.5 | Verify: Not logged 12/25; assumed Fri 1/1 1:00 PM · usually Fri |
+| **P.H.** | St. Joseph Elgin · Veronica Pappas | GRAFIX 3x3 | Verify: Assumed weekly (AJ 11/6): Tue 9:15 AM · usually Tue |
+
+<a name="ns"></a>
+
+## 🔵 Potential New Starts · 2
+
+| Patient | Clinic | Graft | Start |
+| :-- | :-- | :-- | :-- |
+| **S.M.** | Alexian WCC · Goldkind | GRAFIX 16mm suggested | A1 Mon 12/28 1:30 PM |
+| **M.L.** | Suburban F&A · Shah | GRAFIX 16mm suggested | A1 Thu 12/31 5:15 PM |
+
+<a name="pending"></a>
+
+## 🟠 Pending IVRs · 4 · 1 to follow up
+
+| Patient | Clinic | IVR | Coverage / notes |
+| :-- | :-- | :-- | :-- |
+| **W.G.** | Sherman · Francis | 🔴 IVR sent 12/15 · 11 days ago · follow up | Pending - Blue Cross Community Health Plan (prior auth started 12/18) · Prior auth started about 12/18 with Blue Cross Community Health Plan - BCBSIL (S+N case 06951583), still pending (AJ 12/20). Pending (AJ … |
+| **K.B.** | Good Sam · Ayesh | No IVR date | Denied for GRAFIX (Aetna); rerunning for OASIS · Denied for GRAFIX with Aetna at the Wellness Center. Dr. Ayesh is having K.B. come to the WCC to get coverage for OASIS (rerun). Emailed … |
+| **M.S.** | Sherman · Francis | No IVR date | Pending - Blue Cross Community Health Plan (PA pending) · Pending (AJ 12/3): GRAFIX with Dr. Elizabeth Francis at the Advocate Sherman Wound Care Center, Blue Cross Community Health Plan. Prior a… |
+| **C.W.** | Advocate Podiatry · Ayesh | No IVR date | Pending - BCBS Illinois (PA pending) · Pending (AJ 12/3): GRAFIX with Dr. Ayesh at Advocate Podiatry, BCBS Illinois. Advocate Podiatry is its own account, separate from Good Sa… |
+
+<a name="hold"></a>
+
+## 🟡 On hold · 16
+
+| Patient | Clinic | Notes |
+| :-- | :-- | :-- |
+| **C.H.** | Good Sam · Bach | ON HOLD 10/6: not on Dr. Bach's 10/7 schedule and no follow-up booked. 100% approved for GRAFIX (was set to start 5x5 on 10/7). |
+| **D.F.** | Good Sam · Luetkehans | AJ 12/3: the log goes from A4 (10/22) to A6 (11/5) and nothing on file shows an A5: no visit is logged for 10/15 or 10/29 (on hold that w… |
+| **J.B.** | Alexian WCC · Adelstein | Started: A1 Thu 10/29 8:00 AM, Dr. Adelstein: Grafix 2x3 LYA-250516\_23003 from the WCC shelf (case sheet in the app; filed in the tracker… |
+| **G.C.** | Alexian WCC · Joshi |   |
+| **J.C.** | Alexian WCC · Joshi | On hold (moved in the app 10/11). Had positive margins on skin cancer lesion. Going to get Mohs surgery. Waiting on return. |
+| **H.P.** | Alexian Ambulatory · Ramani | A1 Thu 10/22 1:30 PM: OASIS Wound 3x3.5, lot LB1751182 (case sheet filed to the tracker 10/22, October row 76). Billed as the whole box o… |
+| **F.A.** | NW Suburban F&A · Adelstein | On hold per the NWSFA schedule wk of 11/2 (10/30 note) — verify status with Chris; office was running a new IVR 10/16. NWSFA schedule wk … |
+| **P.M.** | NW Suburban F&A · Adelstein | On hold (AJ 12/11, his decision card): the NWSFA schedule wk of 12/14 lists this patient as on hold. Last graft A14 Tue 12/8. AJ 12/11: a… |
+| **E.P.** | NW Suburban F&A · Goldkind | On hold (AJ 12/11, his decision card): the NWSFA schedule wk of 12/14 lists this patient as on hold. Last graft A11 Wed 12/9. AJ 12/11: a… |
+| **J.R.** | NW Suburban F&A · Goldkind | Verify status with Chris (not on NWSFA schedule wk of 10/5, 10/12 or 10/19) |
+| **J.C.** | NW Suburban F&A · Hussain | Verify status with Chris (not on NWSFA schedule wk of 10/5, 10/12 or 10/19). Last 7/27/26 |
+| **J.S.** | NW Suburban F&A · Hussain | Verify status with Chris (not on NWSFA schedule wk of 10/5, 10/12 or 10/19) |
+| **R.D.** | NW Suburban F&A · Hussain | Verify status with Chris (not on NWSFA schedule wk of 10/5, 10/12 or 10/19) |
+| **S.B.** | NW Suburban F&A · Home Visit | Verify status with Chris (not on NWSFA schedule wk of 10/5, 10/12 or 10/19). Home visit patient |
+| **J.C.** | St. Joseph Elgin · Bhagat | Confirmed Thu 11/5 1:30 PM (St. Joe's text, AJ 11/4). A11 Thu 10/29 1:30 PM. A9 (10/1) was an eval OASIS Wound 3x3.5 |
+| **Y.L.** | Suburban F&A · Grinberg | ON HOLD: infection on the right foot 10/5 (sent to the ER). Dr. Grinberg texted 10/12: he saw her and she's alright; he's working on the … |

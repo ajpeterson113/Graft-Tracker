@@ -2,18 +2,43 @@
 
 # Pending
 
-**BIOT Chicago West** · 11 patients · updated Fri 12/25, 6:52 AM CT
+**BIOT Chicago West** · 149 patients · updated Sat 12/26, 6:52 AM CT
 
 | [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;25](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | <ins>**👥&nbsp;Patients**</ins> | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 
 
-| [👥&nbsp;All&nbsp;patients&nbsp;·&nbsp;11](../Patients.md) | [📅&nbsp;This&nbsp;week](../patients/week.md) | [✅&nbsp;To&nbsp;do](../patients/todo.md) |
+| [👥&nbsp;All&nbsp;patients&nbsp;·&nbsp;149](../Patients.md) | [📅&nbsp;This&nbsp;week](../patients/week.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;20](../patients/todo.md) |
 |:-:|:-:|:-:|
 
-[Grafting 0](../patients/grafting.md) · [Potential New Start 0](../patients/potential-new-start.md) · **Pending 0** · [Potential IVR 0](../patients/potential-ivr.md) · [On hold 0](../patients/on-hold.md) · [OR 0](../patients/or.md) · [Done 0](../patients/done.md) · [Denied 0](../patients/denied.md)
+[Grafting 26](../patients/grafting.md) · [Potential New Start 2](../patients/potential-new-start.md) · **Pending 4** · [Potential IVR 0](../patients/potential-ivr.md) · [On hold 16](../patients/on-hold.md) · [OR 51](../patients/or.md) · [Done 43](../patients/done.md) · [Denied 7](../patients/denied.md)
 
 <a href="https://github.com/ajpeterson113/Graft-Tracker/new/main/inbox/new-patients?filename=new-patient.md&value=Initials%3A%0AName%3A%0AAccount%3A%0ASurgeon%3A%0AStatus%3A+Pending%0AProduct%3A%0ASuggested+size%3A%0ANext+appointment+%28date+and+time%29%3A%0ANotes%3A%0A"><img src="../view/btn_new.png" width="139" alt="+ New patient"></a> <a href="https://github.com/ajpeterson113/Graft-Tracker/upload/main/inbox/associate-notes"><img src="../view/btn_notes.png" width="92" alt="+ Notes"></a>
 
+<a name="good-sam"></a>
+<details open><summary><b>Good Sam</b> · 1</summary>
 
-No patients in Pending right now.
+| Patient | Graft · next visit | Apps | Notes |
+| :-- | :-- | :-- | :-- |
+| **K.B.** | OASIS · Dr.&nbsp;Ayesh | 🟢 0 | Denied for GRAFIX with Aetna at the Wellness Center. Dr. Ayesh is having K.B. come to the WCC to get coverage for OASIS (rerun). Emailed Karen 10/6. |
+
+</details>
+
+<a name="sherman"></a>
+<details open><summary><b>Sherman</b> · 2</summary>
+
+| Patient | Graft · next visit | Apps | Notes |
+| :-- | :-- | :-- | :-- |
+| **M.S.** | GRAFIX · Dr.&nbsp;Francis | 🟢 0 | Pending (AJ 12/3): GRAFIX with Dr. Elizabeth Francis at the Advocate Sherman Wound Care Center, Blue Cross Community Health Plan. Prior auth pending; S+N followed up with the payer 12/3 (case 06848214). No size or visit yet. Not the M.S. at NWSFA. |
+| **W.G.** | GRAFIX · Dr.&nbsp;Francis | 🟢 0 | Prior auth started about 12/18 with Blue Cross Community Health Plan - BCBSIL (S+N case 06951583), still pending (AJ 12/20). Pending (AJ 12/15): new IVR for GRAFIX with Dr. Elizabeth Francis at the Advocate Sherman Wound Care Center, Blue Cross Community Health Plan - BCBSIL (S+N case 06951583). Missing info: insurance card copy or 3-letter policy prefix. AJ to email Lindsay 12/16. No size or visit yet.<br>_12/20:_ S+N Chatter screenshot from AJ 12/20 (posted about 12/18): prior authorization started for case 06951583, GRAFIX PL PRIME Q4133, Blue Cross Community Health Plan - BCBSIL, clinicals received, turnaround 5 days. Still pending. |
+
+</details>
+
+<a name="advocate-podiatry"></a>
+<details open><summary><b>Advocate Podiatry</b> · 1</summary>
+
+| Patient | Graft · next visit | Apps | Notes |
+| :-- | :-- | :-- | :-- |
+| **C.W.** | GRAFIX · Dr.&nbsp;Ayesh | 🟢 0 | Pending (AJ 12/3): GRAFIX with Dr. Ayesh at Advocate Podiatry, BCBS Illinois. Advocate Podiatry is its own account, separate from Good Sam (AJ 12/3; also called the Good Sam Wellness Center). Prior auth pending; S+N followed up with the payer 12/3 (case 06847813). No size or visit yet. A different patient from the C.W. at Good Sam (Dr. Malik's OR case). |
+
+</details>
