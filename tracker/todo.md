@@ -2,7 +2,7 @@
 
 # To do
 
-**BIOT Chicago West** · P12 · day 19 of 23 · updated Sat 12/26, 6:52 AM CT
+**BIOT Chicago West** · P12 · day 19 of 23 · updated Sun 12/27, 6:51 AM CT
 
 | [🏠&nbsp;Home](../README.md) | <ins>**✅&nbsp;To&nbsp;do&nbsp;·&nbsp;25**</ins> | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | [👥&nbsp;Patients](../Patients.md) | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
@@ -32,9 +32,9 @@ Case sheet and PO matched. Submit, then tap **Submitted** in Chi West (or tell C
 
 | Date | Pt | Account | Graft | Since the case | Alexian ID | Amount |
 | :-- | :-- | :-- | :-- | :-- | :-- | --: |
-| 12/4 | [E.J.](../case-sheets/ej-1204.md) | Alexian WCC · Lucas | Grafix 16mm | 🔴 22 days | 0003013245 | \$360 |
-| 12/8 | [D.K.](../case-sheets/dk-1208.md) | Alexian WCC · Lucas | Grafix 16mm | 🔴 18 days | 0003096605 | \$360 |
-| 12/15 | [O.B.](../case-sheets/ob-1215.md) | Sherman · Adam Bryniczka | Stravix 3x6 | 🟠 11 days |   | \$2,655.50 |
+| 12/4 | [E.J.](../case-sheets/ej-1204.md) | Alexian WCC · Lucas | Grafix 16mm | 🔴 23 days | 0003013245 | \$360 |
+| 12/8 | [D.K.](../case-sheets/dk-1208.md) | Alexian WCC · Lucas | Grafix 16mm | 🔴 19 days | 0003096605 | \$360 |
+| 12/15 | [O.B.](../case-sheets/ob-1215.md) | Sherman · Adam Bryniczka | Stravix 3x6 | 🟠 12 days |   | \$2,655.50 |
 
 <a name="submitted"></a>
 ## 🔵 Submitted, not in SFDC yet · 3 · \$1,330
