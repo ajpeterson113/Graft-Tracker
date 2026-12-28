@@ -2,9 +2,9 @@
 
 # To do
 
-**BIOT Chicago West** · P12 · day 20 of 23 · updated Mon 12/28, 2:12 PM CT
+**BIOT Chicago West** · P12 · day 20 of 23 · updated Mon 12/28, 2:36 PM CT
 
-| [🏠&nbsp;Home](../README.md) | <ins>**✅&nbsp;To&nbsp;do&nbsp;·&nbsp;25**</ins> | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | [👥&nbsp;Patients](../Patients.md) | [🎯&nbsp;Targets](../Prospects.md) |
+| [🏠&nbsp;Home](../README.md) | <ins>**✅&nbsp;To&nbsp;do&nbsp;·&nbsp;26**</ins> | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | [👥&nbsp;Patients](../Patients.md) | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 
 
@@ -28,13 +28,14 @@ Case sheet and PO matched. Submit, then tap **Submitted** in Chi West (or tell C
 | 12/22 | [D.K.](../case-sheets/dk-1222.md) | Alexian WCC · Lucas | Grafix 16mm | 660040000290743 | \$360 |
 
 <a name="needspo"></a>
-## 🟡 Waiting on a PO · 3 · \$3,376
+## 🟡 Waiting on a PO · 4 · \$5,845
 
 | Date | Pt | Account | Graft | Since the case | Alexian ID | Amount |
 | :-- | :-- | :-- | :-- | :-- | :-- | --: |
 | 12/4 | [E.J.](../case-sheets/ej-1204.md) | Alexian WCC · Lucas | Grafix 16mm | 🔴 24 days | 0003013245 | \$360 |
 | 12/8 | [D.K.](../case-sheets/dk-1208.md) | Alexian WCC · Lucas | Grafix 16mm | 🔴 20 days | 0003096605 | \$360 |
 | 12/15 | [O.B.](../case-sheets/ob-1215.md) | Sherman · Adam Bryniczka | Stravix 3x6 | 🟠 13 days |   | \$2,655.50 |
+| 12/24 | [M.C.](../case-sheets/mc-1224.md) | Alexian Ambulatory · Lucas | Stravix 3x6 | 🟠 4 days |   | \$2,469 |
 
 <a name="submitted"></a>
 ## 🔵 Submitted, not in SFDC yet · 3 · \$1,330
@@ -90,3 +91,8 @@ Sale orders already billed. Add the case sheet after the visit so the lot/SN get
 
 > [!WARNING]
 > - **Stravix 2x4: 3 on the shelf (target 4)** · Restock not counted in the forecast · [St. Alexius OR](stock.md#stalexius)
+
+<a name="patients"></a>
+## 👥 Patients · 18
+
+5 to verify · 9 with no follow-up booked · 4 IVRs to follow up → [Patient to-do](../patients/todo.md)
