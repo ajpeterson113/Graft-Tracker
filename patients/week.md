@@ -2,7 +2,7 @@
 
 # This week
 
-**BIOT Chicago West** · 11 patients · updated Mon 12/28, 6:51 AM CT
+**BIOT Chicago West** · 11 patients · updated Mon 12/28, 10:52 AM CT
 
 | [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;25](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | <ins>**👥&nbsp;Patients**</ins> | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
@@ -20,15 +20,17 @@
 
 | [Mon 28 · today](#mon) | [Tue 29](#tue) | [Wed 30](#wed) | [Thu 31](#thu) | [Fri 1](#fri) |
 | :-: | :-: | :-: | :-: | :-: |
-| **0** | **0** | **0** | **0** | **0** |
+| **1** | **0** | **0** | **0** | **0** |
 
 
 <a name="mon"></a>
 ### Monday, Dec 28 · Today
 
-0 visits
+1 visit · 1 logged
 
-No visits booked for Mon 12/28.
+| Time | Patient | Visit | Clinic | Status |
+| :-- | :-- | :-- | :-- | :-- |
+| **9:00&nbsp;AM** | **—** | — | HE | ➖ Not grafted · Grafted tap in Chi West 12/28. OASIS 3x3.5 from the clinic box (no PO, no new sale) |
 
 
 <a name="tue"></a>
@@ -61,3 +63,12 @@ No visits booked for Thu 12/31.
 0 visits
 
 No visits booked for Fri 1/1.
+
+<a name="glance"></a>
+
+### Week at a glance
+
+| Clinic | Mon 12/28 | Tue 12/29 | Wed 12/30 | Thu 12/31 | Fri 1/1 | Visits | Grafts |
+| :-- | :-: | :-: | :-: | :-: | :-: | :-: | :-- |
+| **Other** | 1 | – | – | – | – | 1 |   |
+| **All clinics** | **1** | **0** | **0** | **0** | **0** | **1** |   |
