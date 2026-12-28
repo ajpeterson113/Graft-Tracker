@@ -2,7 +2,7 @@
 
 # Stock
 
-**BIOT Chicago West** · P12 · day 19 of 23 · updated Sun 12/27, 6:51 PM CT
+**BIOT Chicago West** · P12 · day 20 of 23 · updated Mon 12/28, 6:51 AM CT
 
 | [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;25](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | <ins>**📦&nbsp;Stock**</ins> | [👥&nbsp;Patients](../Patients.md) | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
@@ -25,13 +25,13 @@
 
 | Size | On hand | Status | Use and dates |
 | :-- | --: | :-- | :-- |
-| **16mm**<br>Grafix | **10**<br>target&nbsp;5⁠–⁠15 | 🟢 OK | 5/wk · 2.0 wks left · out week of 1/4<br><sub>On order: 5 ordered 12/17, arriving Mon 12/21 (AJ 12/17 evening: "I just sent another 5 16mm to Alexian to be delivered Monday"); his delivery day is used, not…</sub> |
-| **1.5x2**<br>Grafix | **8**<br>target&nbsp;5⁠–⁠10 | 🟢 OK | 1/wk · 8.0 wks left · out week of 2/15 · next exp 1/13/28<br><sub>12/2 shelf count (AJ's photos): 9 on the shelf; 7 came in with the 12/1 restock (LYA-260214 x5, LYA-260222 x2, exp 3/3/28).</sub> |
+| **16mm**<br>Grafix | **10**<br>target&nbsp;5⁠–⁠15 | 🟢 OK | 5/wk · 2.0 wks left · out week of 1/11<br><sub>On order: 5 ordered 12/17, arriving Mon 12/21 (AJ 12/17 evening: "I just sent another 5 16mm to Alexian to be delivered Monday"); his delivery day is used, not…</sub> |
+| **1.5x2**<br>Grafix | **8**<br>target&nbsp;5⁠–⁠10 | 🟢 OK | 1/wk · 8.0 wks left · out week of 2/22 · next exp 1/13/28<br><sub>12/2 shelf count (AJ's photos): 9 on the shelf; 7 came in with the 12/1 restock (LYA-260214 x5, LYA-260222 x2, exp 3/3/28).</sub> |
 | **2x3**<br>Grafix | **10**<br>target&nbsp;5⁠–⁠10 | No patients on it | next exp 11/3/27<br><sub>12/2 shelf count (AJ's photos): 10 on the shelf; 5 came in with the 12/1 restock (LYA-260121 x4, LYA-260123 x1, exp 1/13/28).</sub> |
-| **3x3**<br>Grafix | **5**<br>target&nbsp;5⁠–⁠10 | 🟢 OK | 1/wk · 5.0 wks left · out week of 1/25 · next exp 11/25/27<br><sub>12/18: 1 unit used on C.S. (A3, AJ's Grafted tap) with no photo, so its lot / SN is not known and it is still in the count: the shelf really holds 1 fewer than…</sub> |
-| **3x4**<br>Grafix | **5**<br>target&nbsp;5⁠–⁠10 | 🔴 2 expire before use | 1/wk · 5.0 wks left · out week of 1/25 · next exp 12/18/26<br><sub>12/15: LYA-250008\_34013 used on D.S., 5 left; 2 of them (LYA-250008\_34002, LYA-250012\_34013) expire 12/18/26.</sub> |
+| **3x3**<br>Grafix | **5**<br>target&nbsp;5⁠–⁠10 | 🟢 OK | 1/wk · 5.0 wks left · out week of 2/1 · next exp 11/25/27<br><sub>12/18: 1 unit used on C.S. (A3, AJ's Grafted tap) with no photo, so its lot / SN is not known and it is still in the count: the shelf really holds 1 fewer than…</sub> |
+| **3x4**<br>Grafix | **5**<br>target&nbsp;5⁠–⁠10 | 🔴 2 expire before use | 1/wk · 5.0 wks left · out week of 2/1 · next exp 12/18/26<br><sub>12/15: LYA-250008\_34013 used on D.S., 5 left; 2 of them (LYA-250008\_34002, LYA-250012\_34013) expire 12/18/26.</sub> |
 | **5x5**<br>Grafix | **9**<br>target&nbsp;5⁠–⁠10 | No patients on it | next exp 11/3/27 |
-| **3x3.5**<br>OASIS&nbsp;Wound | **10** sheets | 🟢 OK | 1/wk · 10.0 wks left · box of 10 · out week of 3/1<br><sub>On order: 10 sheets (1 box) ordered 12/16 on PO 660040000290254; the count was 0 (E.N. needs 1 on Wed 12/23).</sub> |
+| **3x3.5**<br>OASIS&nbsp;Wound | **10** sheets | 🟢 OK | 1/wk · 10.0 wks left · box of 10 · out week of 3/8<br><sub>On order: 10 sheets (1 box) ordered 12/16 on PO 660040000290254; the count was 0 (E.N. needs 1 on Wed 12/23).</sub> |
 | **3x7**<br>OASIS&nbsp;Wound | **14** sheets | No patients on it | box of 10<br><sub>On order: 10 sheets (1 box) ordered 12/16 on PO 660040000290254; 4 sheets of the 12/1 box are on the OASIS box list below.</sub> |
 | **3x3.5**<br>OASIS&nbsp;Burn | **2** sheets | No patients on it | box of 5 · next exp 4/3/28 |
 | **3x7**<br>OASIS&nbsp;Burn | **2** sheets | No patients on it | box of 5 · next exp 8/18/27<br><sub>Box price from the 9/17 Alexian Ambulatory order</sub> |
@@ -41,14 +41,14 @@
 
 | Product | Size | Lot / SN | Expiry | Est. use | Status | Flag |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| Grafix | 1.5x2 | LYA-260159\_15018 | 1/13/28 | 1/3 | On shelf |   |
-| Grafix | 1.5x2 | LYA-260214\_15002 | 3/3/28 | 1/10 | On shelf |   |
-| Grafix | 1.5x2 | LYA-260214\_15007 | 3/3/28 | 1/17 | On shelf |   |
-| Grafix | 1.5x2 | LYA-260214\_15008 | 3/3/28 | 1/24 | On shelf |   |
-| Grafix | 1.5x2 | LYA-260214\_15009 | 3/3/28 | 1/31 | On shelf |   |
-| Grafix | 1.5x2 | LYA-260214\_15010 | 3/3/28 | 2/7 | On shelf |   |
-| Grafix | 1.5x2 | LYA-260222\_15004 | 3/3/28 | 2/14 | On shelf |   |
-| Grafix | 1.5x2 | LYA-260222\_15005 | 3/3/28 | 2/21 | On shelf |   |
+| Grafix | 1.5x2 | LYA-260159\_15018 | 1/13/28 | 1/4 | On shelf |   |
+| Grafix | 1.5x2 | LYA-260214\_15002 | 3/3/28 | 1/11 | On shelf |   |
+| Grafix | 1.5x2 | LYA-260214\_15007 | 3/3/28 | 1/18 | On shelf |   |
+| Grafix | 1.5x2 | LYA-260214\_15008 | 3/3/28 | 1/25 | On shelf |   |
+| Grafix | 1.5x2 | LYA-260214\_15009 | 3/3/28 | 2/1 | On shelf |   |
+| Grafix | 1.5x2 | LYA-260214\_15010 | 3/3/28 | 2/8 | On shelf |   |
+| Grafix | 1.5x2 | LYA-260222\_15004 | 3/3/28 | 2/15 | On shelf |   |
+| Grafix | 1.5x2 | LYA-260222\_15005 | 3/3/28 | 2/22 | On shelf |   |
 | Grafix | 2x3 | LYA-250868\_23006 | 11/3/27 |   | On shelf |   |
 | Grafix | 2x3 | LYA-250868\_23005 | 11/3/27 |   | On shelf |   |
 | Grafix | 2x3 | LYA-250866\_23007 | 11/3/27 |   | On shelf |   |
@@ -59,16 +59,16 @@
 | Grafix | 2x3 | LYA-260121\_23008 | 1/13/28 |   | On shelf |   |
 | Grafix | 2x3 | LYA-260121\_23009 | 1/13/28 |   | On shelf |   |
 | Grafix | 2x3 | LYA-260121\_23012 | 1/13/28 |   | On shelf |   |
-| Grafix | 3x3 | LYA-260073\_33009 | 11/25/27 | 1/3 | On shelf |   |
-| Grafix | 3x3 | LYA-260073\_33010 | 11/25/27 | 1/10 | On shelf |   |
-| Grafix | 3x3 | LYA-260074\_33003 | 11/25/27 | 1/17 | On shelf |   |
-| Grafix | 3x3 | LYA-260074\_33004 | 11/25/27 | 1/24 | On shelf |   |
-| Grafix | 3x3 | LYA-260074\_33005 | 11/25/27 | 1/31 | On shelf |   |
-| Grafix | 3x4 | LYA-250012\_34013 | 12/18/26 | 1/3 | On shelf | 🔴 Expires before use |
-| Grafix | 3x4 | LYA-250008\_34002 | 12/18/26 | 1/10 | On shelf | 🔴 Expires before use |
-| Grafix | 3x4 | LYA-250726\_34001 | 8/12/27 | 1/17 | On shelf |   |
-| Grafix | 3x4 | LYA-250726\_34002 | 8/12/27 | 1/24 | On shelf |   |
-| Grafix | 3x4 | LYA-250726\_34003 | 8/12/27 | 1/31 | On shelf |   |
+| Grafix | 3x3 | LYA-260073\_33009 | 11/25/27 | 1/4 | On shelf |   |
+| Grafix | 3x3 | LYA-260073\_33010 | 11/25/27 | 1/11 | On shelf |   |
+| Grafix | 3x3 | LYA-260074\_33003 | 11/25/27 | 1/18 | On shelf |   |
+| Grafix | 3x3 | LYA-260074\_33004 | 11/25/27 | 1/25 | On shelf |   |
+| Grafix | 3x3 | LYA-260074\_33005 | 11/25/27 | 2/1 | On shelf |   |
+| Grafix | 3x4 | LYA-250012\_34013 | 12/18/26 | 1/4 | On shelf | 🔴 Expires before use |
+| Grafix | 3x4 | LYA-250008\_34002 | 12/18/26 | 1/11 | On shelf | 🔴 Expires before use |
+| Grafix | 3x4 | LYA-250726\_34001 | 8/12/27 | 1/18 | On shelf |   |
+| Grafix | 3x4 | LYA-250726\_34002 | 8/12/27 | 1/25 | On shelf |   |
+| Grafix | 3x4 | LYA-250726\_34003 | 8/12/27 | 2/1 | On shelf |   |
 | Grafix | 5x5 | LYA-250866\_55015 | 11/3/27 |   | On shelf |   |
 | Grafix | 5x5 | LYA-250866\_55002 | 11/3/27 |   | On shelf |   |
 | Grafix | 5x5 | LYA-250866\_55001 | 11/3/27 |   | On shelf |   |
@@ -134,12 +134,12 @@
 | **** |   | OASIS Boxes |   | — |   |
 | **Lot** | REF | Product Size | Sheets left | — | Flag |
 | **LB1741499** | 8213-1000-33 | OASIS Wound 3x3.5 | 0 | — |   |
-| **LB1732662** | 8213-3000-16 | OASIS Burn 3x3.5 | 2 | 463 |   |
+| **LB1732662** | 8213-3000-16 | OASIS Burn 3x3.5 | 2 | 462 |   |
 | **LB1732663** | 8213-3000-18 | OASIS Burn 3x7 | 0 | — |   |
-| **LB1639811** | 8213-3000-13 | OASIS Burn 5x7 meshed | 1 | 196 |   |
+| **LB1639811** | 8213-3000-13 | OASIS Burn 5x7 meshed | 1 | 195 |   |
 | **LB1754906** | 8213-1000-37 | OASIS Wound 3x7 | 0 | — |   |
 | **LB1745837** | 8213-1000-37 | OASIS Wound 3x7 | 0 | — |   |
-| **LB1704636** | 8213-3000-18 | OASIS Burn 3x7 | 2 | 234 |   |
+| **LB1704636** | 8213-3000-18 | OASIS Burn 3x7 | 2 | 233 |   |
 | **12/1 box (lot to come)** | 8213-1000-37 | OASIS Wound 3x7 | 4 | — |   |
 
 </details>
@@ -250,7 +250,7 @@ OASIS is counted in sheets and bought by the box, so update Sheets left when you
 | **16mm**<br>Grafix | **3** | — | 1 projected use through 12/31 · PO005986967 + PO006025726 + PO006063828 + PO006102148 + PO006130658 + PO006180799 (11/6) + PO006220787 (11/16) + PO006257655 (11/20) + PO006300784 (12/1) + PO006331623 (12/4) + PO006371306 (12/11) + PO006419232 (12/21)<br><sub>Delivered 12/22 (assumed, AJ 12/4: on the shelf the day after the order), count 1 -&gt; 3: 2 invoiced 12/21 on PO006419232 (AJ's SFDC dashboard export 12/23; in D…</sub> |
 | **3x4**<br>Grafix | **3** | — | 1 projected use through 12/31 · PO005986967 + earlier + PO006102148 (10/23) + PO006220787 (11/16) + PO006300784 (12/1)<br><sub>12/17: K.P. used 1 x 3x4 on Thu 12/17 (A11, lateral side, Chi West tap), 4 -&gt; 3; already sold.</sub> |
 | **2x3**<br>Grafix | **3** | — | 0 projected use through 12/31 · PO006130658 (10/29) + PO006371306 (12/11) + PO006419232 (12/21)<br><sub>Delivered 12/22 (assumed, AJ 12/4: on the shelf the day after the order), count 2 -&gt; 3: 1 invoiced 12/21 on PO006419232 (AJ's SFDC dashboard export 12/23; in D…</sub> |
-| **1.5x2**<br>Grafix | **0** | — | 2 projected use through 12/31 · PO006130658 (10/29) + PO006180799 (11/6) + PO006220787 (11/16) + PO006300784 (12/1) + PO006331623 (12/4)<br><sub>12/17: L.D. used a 1.5x2 on Thu 12/17 (A32, Chi West tap) with 0 on this count, so the count stays 0 and is off by at least 1: needs a current Good Sam shelf c…</sub> |
+| **1.5x2**<br>Grafix | **0** | — | 1 projected use through 12/31 · PO006130658 (10/29) + PO006180799 (11/6) + PO006220787 (11/16) + PO006300784 (12/1) + PO006331623 (12/4)<br><sub>12/17: L.D. used a 1.5x2 on Thu 12/17 (A32, Chi West tap) with 0 on this count, so the count stays 0 and is off by at least 1: needs a current Good Sam shelf c…</sub> |
 | **3x3.5**<br>OASIS&nbsp;Wound | **0** sheets | — | box of 10<br><sub>AJ 12/3: the 1 OASIS Wound 3x3.5 is off the Good Sam WCC stock count (not on the shelf in his 10:38 AM photos; AJ said to remove it).</sub> |
 | **7x10 meshed**<br>OASIS&nbsp;Ultra | **6** sheets | — | 2/wk · box of 5<br><sub>L.J. no-show Wed 12/9 and again Wed 12/16 (AJ's taps), so none of the 6 sheets were used: 6 on hand against 2 a visit on Wed 12/23 and 12/30 (4 sheets), 2 left…</sub> |
 
@@ -270,8 +270,8 @@ Wound care center shelf. Bought on Good Sam POs, so it counts as a sale when it 
 | :-- | --: | :-- | :-- |
 | **3x3**<br>Grafix | **1** | — | 1 projected use through 12/31 · 712063022 (10/16) + 712063227 (10/29) + 712063519 (11/10) + 712063889 (12/3) + 712064064 (12/14)<br><sub>12/22: P.H. used one 3x3 on Tue 12/22 (A11, Chi West tap), count 2 -&gt; 1, already sold; it covers P.H.'s 12/29 visit.</sub> |
 | **2x3**<br>Grafix | **4** | — | 0 projected use through 12/31 · 712063226 (10/29) + 712063518 (11/10) + 712063913 (12/4)<br><sub>AJ 12/11 (5:41 PM): "Yes they're at the clinic": the 2 x 2x3 on PO 712063913 (ordered 12/4, in December sales) are on the Elgin shelf, count 2 -&gt; 4, already so…</sub> |
-| **5x5**<br>Grafix | **6** | — | 4 projected use through 12/31 · 712063226 (10/29) + 712063910 (12/4) + 712064063 (12/14)<br><sub>Delivered 12/15 (assumed, AJ 12/4: on the shelf the day after the order), count 1 -&gt; 6: 5 ordered 12/14 on PO 712064063 (AJ's photo of the PO 12/14: 5 x Grafix…</sub> |
-| **3x4**<br>Grafix | **3** | — | 2 projected use through 12/31 · 712063910 (12/4) + 712064063 (12/14)<br><sub>Delivered 12/15 (assumed, AJ 12/4: on the shelf the day after the order), count 1 -&gt; 3: 2 ordered 12/14 on PO 712064063 (AJ's photo of the PO 12/14: 2 x Grafix…</sub> |
+| **5x5**<br>Grafix | **6** | — | 2 projected use through 12/31 · 712063226 (10/29) + 712063910 (12/4) + 712064063 (12/14)<br><sub>Delivered 12/15 (assumed, AJ 12/4: on the shelf the day after the order), count 1 -&gt; 6: 5 ordered 12/14 on PO 712064063 (AJ's photo of the PO 12/14: 5 x Grafix…</sub> |
+| **3x4**<br>Grafix | **3** | — | 1 projected use through 12/31 · 712063910 (12/4) + 712064063 (12/14)<br><sub>Delivered 12/15 (assumed, AJ 12/4: on the shelf the day after the order), count 1 -&gt; 3: 2 ordered 12/14 on PO 712064063 (AJ's photo of the PO 12/14: 2 x Grafix…</sub> |
 
 <details><summary><b>About this shelf</b></summary>
 
