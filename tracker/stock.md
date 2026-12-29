@@ -2,7 +2,7 @@
 
 # Stock
 
-**BIOT Chicago West** · P12 · day 21 of 23 · updated Tue 12/29, 3:01 PM CT
+**BIOT Chicago West** · P12 · day 21 of 23 · updated Tue 12/29, 3:11 PM CT
 
 | [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;28](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | <ins>**📦&nbsp;Stock**</ins> | [👥&nbsp;Patients](../Patients.md) | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
@@ -268,10 +268,10 @@ Wound care center shelf. Bought on Good Sam POs, so it counts as a sale when it 
 
 | Size | On hand | Status | Use and dates |
 | :-- | --: | :-- | :-- |
-| **3x3**<br>Grafix | **2** | — | 0 projected use through 12/31 · 712063022 (10/16) + 712063227 (10/29) + 712063519 (11/10) + 712063889 (12/3) + 712064064 (12/14)<br><sub>AJ's Elgin photo Tue 12/29 (not the whole shelf, AJ: "This isn't all of the grafts currently at st joes WCC"; no count change): on the shelf LYA-260139\_33001, …</sub> |
+| **3x3**<br>Grafix | **2** | — | 0 projected use through 12/31 · 712063022 (10/16) + 712063227 (10/29) + 712063519 (11/10) + 712063889 (12/3) + 712064064 (12/14)<br><sub>12/29 photo (partial, no count change): LYA-260139\_33001, LYA-260139\_33002 (exp 1/13/28).</sub> |
 | **2x3**<br>Grafix | **2** | — | 0 projected use through 12/31 · 712063226 (10/29) + 712063518 (11/10) + 712063913 (12/4)<br><sub>AJ 12/29 correction: P.H. used one 2x3 on Tue 12/22 (A11) and one on Tue 12/29 (A12), count 4 -&gt; 2, already sold; they cover P.H.'s next two weekly 2x3 visits …</sub> |
-| **5x5**<br>Grafix | **6** | — | 2 projected use through 12/31 · 712063226 (10/29) + 712063910 (12/4) + 712064063 (12/14)<br><sub>AJ's Elgin photo Tue 12/29 (not the whole shelf, AJ: "This isn't all of the grafts currently at st joes WCC"; no count change): on the shelf LYA-260529\_55004, …</sub> |
-| **3x4**<br>Grafix | **3** | — | 1 projected use through 12/31 · 712063910 (12/4) + 712064063 (12/14)<br><sub>AJ's Elgin photo Tue 12/29 (not the whole shelf, AJ: "This isn't all of the grafts currently at st joes WCC"; no count change): on the shelf LYA-260019\_34001, …</sub> |
+| **5x5**<br>Grafix | **6** | — | 2 projected use through 12/31 · 712063226 (10/29) + 712063910 (12/4) + 712064063 (12/14)<br><sub>12/29 photo (partial, no count change): LYA-260529\_55004, LYA-260529\_55005, LYA-260529\_55006, LYA-260529\_55007 (exp 6/15/28).</sub> |
+| **3x4**<br>Grafix | **3** | — | 1 projected use through 12/31 · 712063910 (12/4) + 712064063 (12/14)<br><sub>12/29 photo (partial, no count change): LYA-260019\_34001, LYA-260019\_34002 (exp 11/25/27).</sub> |
 
 <details><summary><b>About this shelf</b></summary>
 
