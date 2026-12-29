@@ -14,7 +14,8 @@ company data and the page is shared by link), AJ's private notes or touch text, 
 Usage:
     python3 -I tools/assoc_view.py CW_PATIENTS_JSON OUT_HTML [--targets CW_TARGETS_JSON] [--research CW_RESEARCH_JSON]
 
-CW_TARGETS_JSON / CW_RESEARCH_JSON are Chi West's data/targets and data/research docs. Without --targets the page has
+CW_TARGETS_JSON / CW_RESEARCH_JSON are Chi West's data/targets and data/research docs (targets2.json, the second part of the
+targets data, is read from the same folder; the script stops if it is missing). Without --targets the page has
 no Targets tab, so always pass it when republishing.
 
 CW_PATIENTS_JSON is Chi West's data/patients doc: the chiwest_sync.py output (OUT/data/patients.json) or an
@@ -28,6 +29,7 @@ import json, os, re, sys, datetime as dt
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
+import targets_join  # the targets file is two docs since 12/29: data/targets + data/targets2 (the longer details)
 import patients_join  # the patients file is two docs since 12/15: data/patients + data/patients2 (the patients archive)
 TEMPLATE = os.path.join(HERE, 'assoc_view.html')
 
@@ -177,8 +179,7 @@ def _clean(text, limit=320):
 
 
 def build_targets(tfile, rfile):
-    d = json.load(open(tfile))
-    d = d.get('data', d)
+    d = targets_join.load(tfile)  # both parts, joined: targets2.json is read from the same folder
     briefs = {}
     if rfile and os.path.exists(rfile):
         r = json.load(open(rfile))
