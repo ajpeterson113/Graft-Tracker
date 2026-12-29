@@ -2,7 +2,7 @@
 
 # To do
 
-**BIOT Chicago West** · P12 · day 20 of 23 · updated Mon 12/28, 4:03 PM CT
+**BIOT Chicago West** · P12 · day 20 of 23 · updated Mon 12/28, 8:58 PM CT
 
 | [🏠&nbsp;Home](../README.md) | <ins>**✅&nbsp;To&nbsp;do&nbsp;·&nbsp;28**</ins> | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | [👥&nbsp;Patients](../Patients.md) | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
