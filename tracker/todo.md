@@ -2,9 +2,9 @@
 
 # To do
 
-**BIOT Chicago West** · P12 · day 21 of 23 · updated Tue 12/29, 4:34 PM CT
+**BIOT Chicago West** · P12 · day 21 of 23 · updated Tue 12/29, 5:00 PM CT
 
-| [🏠&nbsp;Home](../README.md) | <ins>**✅&nbsp;To&nbsp;do&nbsp;·&nbsp;17**</ins> | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | [👥&nbsp;Patients](../Patients.md) | [🎯&nbsp;Targets](../Prospects.md) |
+| [🏠&nbsp;Home](../README.md) | <ins>**✅&nbsp;To&nbsp;do&nbsp;·&nbsp;16**</ins> | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | [👥&nbsp;Patients](../Patients.md) | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 
 
@@ -19,7 +19,7 @@
 | 12/24 | [M.C.](../case-sheets/mc-1224.md) | Alexian Ambulatory · Lucas | Stravix 3x6 | 🟠 5 days |   | \$2,469 |
 
 <a name="submitted"></a>
-## 🔵 Submitted, not in SFDC yet · 11 · \$22,507
+## 🔵 Submitted, not in SFDC yet · 12 · \$24,060
 
 Upload an SFDC report in the app and Claude marks what shows up.
 
@@ -29,6 +29,7 @@ Upload an SFDC report in the app and Claude marks what shows up.
 | 11/20 | [J.R.](../case-sheets/jr-1120.md) | St. Joseph Elgin · Bryniczka | Stravix 2x4 | 712064224 | \$1,650 |
 | 12/4 | [M.C.](../case-sheets/mc-1204.md) | Alexian Ambulatory · Lucas | Stravix 3x6 | …290491 | \$2,469 |
 | 12/11 | [M.C.](../case-sheets/mc-1211.md) | Alexian Ambulatory · Lucas | Stravix 3x6 | …290492 | \$2,469 |
+| 12/16 | [E.J.](../case-sheets/ej-1216.md) | Hoffman Surgery Ctr · Liao | Stravix 2x4 | 7379 | \$1,553.10 |
 | 12/16 | [J.S.](../case-sheets/js-1216.md) | Alexian WCC · Joshi | Grafix 16mm | …290255 | \$360 |
 | 12/17 | [V.T.](../case-sheets/vt-1217.md) | Alexian WCC · Halihan | Grafix 16mm | …290387 | \$360 |
 | 12/18 | [C.S.](../case-sheets/cs-1218.md) | Alexian WCC · Lucas | Grafix 3x3 | …290746 | \$1,115.50 |
@@ -38,7 +39,7 @@ Upload an SFDC report in the app and Claude marks what shows up.
 | 12/22 | [D.K.](../case-sheets/dk-1222.md) | Alexian WCC · Lucas | Grafix 16mm | …290743 | \$360 |
 
 <a name="look"></a>
-## 🔴 Needs a look · 13
+## 🔴 Needs a look · 12
 
 | Date | Pt | Account | Graft | Why |
 | :-- | :-- | :-- | :-- | :-- |
@@ -52,7 +53,6 @@ Upload an SFDC report in the app and Claude marks what shows up.
 | 11/25 | [S.G.](../case-sheets/sg-1125.md) | Romano Lombard · Rojas | Grafix 1.5x2 | Romano Lombard · no PO yet |
 | 12/2 | [S.G.](../case-sheets/sg-1202.md) | Romano Lombard · Rojas | Grafix 1.5x2 | Romano Lombard · no PO yet |
 | 12/9 | [S.G.](../case-sheets/sg-1209.md) | Romano Lombard · Rojas | Grafix 16mm | Romano Lombard · no PO yet |
-| 12/16 | [E.J.](../case-sheets/ej-1216.md) | Hoffman Surgery Ctr · Liao | Stravix 2x4 | PO match: Price incorrect |
 | 12/23 | J.S. | Alexian WCC · Joshi | Grafix 16mm | Status unclear, open to check |
 | 12/24 | V.T. | Alexian WCC · Halihan | Grafix 16mm | Status unclear, open to check |
 
