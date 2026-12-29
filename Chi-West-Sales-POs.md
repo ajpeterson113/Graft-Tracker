@@ -2,7 +2,7 @@
 
 # Chi West Sales & POs
 
-**Last updated Tue 12/29, 5:53 PM CT** · P12 · shipping day 21 of 23 · every number checked against Chi West
+**Last updated Tue 12/29, 5:54 PM CT** · P12 · shipping day 21 of 23 · every number checked against Chi West
 
 [Home sales](#home-sales) · [POs to submit (0)](#pos-to-submit) · [Projections](#projections) · [Year](#year)
 
@@ -36,8 +36,6 @@ Rate: 10% on everything. Target reached, \$12,454.95 over.
 | Suburban F&amp;A | \$190 | — | \$19.00 |
 
 **Not counted:** \$720 POs not submitted · \$5,845 waiting on a PO. They count once they're submitted. VERSAJET is outside this number.
-
-**Projected:** \$15K by the end of the period
 
 </details>
 
