@@ -2,14 +2,14 @@
 
 # To do
 
-**BIOT Chicago West** · P12 · day 21 of 23 · updated Tue 12/29, 3:14 PM CT
+**BIOT Chicago West** · P12 · day 21 of 23 · updated Tue 12/29, 3:51 PM CT
 
-| [🏠&nbsp;Home](../README.md) | <ins>**✅&nbsp;To&nbsp;do&nbsp;·&nbsp;28**</ins> | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | [👥&nbsp;Patients](../Patients.md) | [🎯&nbsp;Targets](../Prospects.md) |
+| [🏠&nbsp;Home](../README.md) | <ins>**✅&nbsp;To&nbsp;do&nbsp;·&nbsp;25**</ins> | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | [👥&nbsp;Patients](../Patients.md) | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 
 
 <a name="ready"></a>
-## 🟢 Submit to SFDC · 11 · \$22,507
+## 🟢 Submit to SFDC · 8 · \$10,035
 
 Case sheet and PO matched. Submit, then tap **Submitted** in Chi West (or tell Claude).
 
@@ -21,9 +21,6 @@ Case sheet and PO matched. Submit, then tap **Submitted** in Chi West (or tell C
 | 12/11 | [M.C.](../case-sheets/mc-1211.md) | Alexian Ambulatory · Lucas | Stravix 3x6 | 660040000290492 | \$2,469 |
 | 12/16 | [J.S.](../case-sheets/js-1216.md) | Alexian WCC · Joshi | Grafix 16mm | 660040000290255 | \$360 |
 | 12/17 | [V.T.](../case-sheets/vt-1217.md) | Alexian WCC · Halihan | Grafix 16mm | 660040000290387 | \$360 |
-| 12/18 | [C.S.](../case-sheets/cs-1218.md) | Alexian WCC · Lucas | Grafix 3x3 | 660040000290746 | \$1,115.50 |
-| 12/18 | [G.H.](../case-sheets/gh-1218.md) | Good Sam · Luetkehans | Stravix 2x4 | PO006434554 | \$1,695 |
-| 12/19 | [S.B.](../case-sheets/sb-1219.md) | Good Sam · Luetkehans | Stravix 3x6 ×3, 2x4 ×1 | PO006434546 | \$9,661.50 |
 | 12/21 | [C.P.](../case-sheets/cp-1221.md) | Alexian WCC · Joshi | Grafix 1.5x2 | 660040000290748 | \$600 |
 | 12/22 | [D.K.](../case-sheets/dk-1222.md) | Alexian WCC · Lucas | Grafix 16mm | 660040000290743 | \$360 |
 
@@ -36,6 +33,17 @@ Case sheet and PO matched. Submit, then tap **Submitted** in Chi West (or tell C
 | 12/8 | [D.K.](../case-sheets/dk-1208.md) | Alexian WCC · Lucas | Grafix 16mm | 🔴 21 days | 0003096605 | \$360 |
 | 12/15 | [O.B.](../case-sheets/ob-1215.md) | Sherman · Adam Bryniczka | Stravix 3x6 | 🟠 14 days |   | \$2,655.50 |
 | 12/24 | [M.C.](../case-sheets/mc-1224.md) | Alexian Ambulatory · Lucas | Stravix 3x6 | 🟠 5 days |   | \$2,469 |
+
+<a name="submitted"></a>
+## 🔵 Submitted, not in SFDC yet · 3 · \$12,472
+
+Upload an SFDC report in the app and Claude marks what shows up.
+
+| Date | Pt | Account | Graft | PO | Amount |
+| :-- | :-- | :-- | :-- | :-- | --: |
+| 12/18 | [C.S.](../case-sheets/cs-1218.md) | Alexian WCC · Lucas | Grafix 3x3 | …290746 | \$1,115.50 |
+| 12/18 | [G.H.](../case-sheets/gh-1218.md) | Good Sam · Luetkehans | Stravix 2x4 | PO006434554 | \$1,695 |
+| 12/19 | [S.B.](../case-sheets/sb-1219.md) | Good Sam · Luetkehans | Stravix 3x6 ×3, 2x4 ×1 | PO006434546 | \$9,661.50 |
 
 <a name="look"></a>
 ## 🔴 Needs a look · 13
