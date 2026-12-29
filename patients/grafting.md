@@ -2,16 +2,16 @@
 
 # Grafting
 
-**BIOT Chicago West** · 150 patients · updated Tue 12/29, 10:52 AM CT
+**BIOT Chicago West** · 150 patients · updated Tue 12/29, 2:44 PM CT
 
 | [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;28](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | <ins>**👥&nbsp;Patients**</ins> | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 
 
-| [👥&nbsp;All&nbsp;patients&nbsp;·&nbsp;150](../Patients.md) | [📅&nbsp;This&nbsp;week](../patients/week.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;16](../patients/todo.md) |
+| [👥&nbsp;All&nbsp;patients&nbsp;·&nbsp;150](../Patients.md) | [📅&nbsp;This&nbsp;week](../patients/week.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;17](../patients/todo.md) |
 |:-:|:-:|:-:|
 
-**Grafting 26** · [Potential New Start 2](../patients/potential-new-start.md) · [Pending 5](../patients/pending.md) · [Potential IVR 0](../patients/potential-ivr.md) · [On hold 16](../patients/on-hold.md) · [OR 51](../patients/or.md) · [Done 43](../patients/done.md) · [Denied 7](../patients/denied.md)
+**Grafting 25** · [Potential New Start 2](../patients/potential-new-start.md) · [Pending 5](../patients/pending.md) · [Potential IVR 0](../patients/potential-ivr.md) · [On hold 16](../patients/on-hold.md) · [OR 51](../patients/or.md) · [Done 44](../patients/done.md) · [Denied 7](../patients/denied.md)
 
 <a href="https://github.com/ajpeterson113/Graft-Tracker/new/main/inbox/new-patients?filename=new-patient.md&value=Initials%3A%0AName%3A%0AAccount%3A%0ASurgeon%3A%0AStatus%3A+Pending%0AProduct%3A%0ASuggested+size%3A%0ANext+appointment+%28date+and+time%29%3A%0ANotes%3A%0A"><img src="../view/btn_new.png" width="139" alt="+ New patient"></a> <a href="https://github.com/ajpeterson113/Graft-Tracker/upload/main/inbox/associate-notes"><img src="../view/btn_notes.png" width="92" alt="+ Notes"></a>
 
@@ -28,11 +28,10 @@
 </details>
 
 <a name="alexian-wcc"></a>
-<details open><summary><b>Alexian WCC</b> · 8</summary>
+<details open><summary><b>Alexian WCC</b> · 7</summary>
 
 | Patient | Graft · next visit | Apps | Notes |
 | :-- | :-- | :-- | :-- |
-| **D.K.** | GRAFIX&nbsp;16mm · Weekly · Dr.&nbsp;Lucas<br>**Next&nbsp;Tue&nbsp;12/29&nbsp;11:10&nbsp;AM · Caroline&nbsp;covering** | 🔴 9 of 8 | Switched to Lucas care A2 Thu 10/29 1:15 PM, Dr. Halihan: Grafix 16mm LYA-260220\_16005 from the WCC shelf (case sheet in the app; filed in the tracker 10/29, October row 102). PO 660040000286413 (10/29, bill only) — ready to submit. A1 Thu 10/22 1:15 PM: 16mm LYA-260221\_16012 (PO 660040000285936, in SFDC). Weekly; next assumed Thu 11/5 1:15 PM — verify with the office. Alexian WCC stops at 8. |
 | **E.N.** | OASIS&nbsp;Wound&nbsp;3x3.5 · Weekly · Dr.&nbsp;Turayhi<br>**Next&nbsp;Wed&nbsp;12/30&nbsp;9:00&nbsp;AM · Not&nbsp;covered** | 🟢 5 of 8 | Next assumed Wed 10/28 9:15 AM (same time as the Wed 10/21 visit; AJ 10/25) — verify with the office. Suggest oasis |
 | **J.S.** | GRAFIX&nbsp;16mm · Weekly · Dr.&nbsp;Joshi<br>**Next&nbsp;Wed&nbsp;12/30&nbsp;1:20&nbsp;PM** | 🟢 4 of 8 | IVR case 06735243: covered, Medicare (WPS) primary + AARP secondary; AARP covers the 20% coinsurance only, the patient owes Medicare's annual deductible (AJ 12/20). Potential new start (AJ 12/1): approved, binder filled out. First visit Wed 12/2 1:45 PM with Dr. Joshi, Grafix 16mm. |
 | **V.T.** | GRAFIX&nbsp;16mm · Dr.&nbsp;Halihan<br>**Next&nbsp;Thu&nbsp;12/31&nbsp;1:00&nbsp;PM · Caroline&nbsp;covering** | 🟢 3 of 8 | IVR case 06868691: covered, Medicare (WPS) primary + AARP secondary, no patient responsibility (AJ 12/20). The IVR warns that a Traditional Medicare case for this patient was already processed this calendar year: if this is the same wound, the result does not authorize applications beyond the LCD / IFU allowed amount. |
@@ -57,7 +56,6 @@
 
 | Patient | Graft · next visit | Apps | Notes |
 | :-- | :-- | :-- | :-- |
-| **J.D.** | GRAFIX&nbsp;2x3 · Dr.&nbsp;Hussain<br>**Next&nbsp;Tue&nbsp;12/29&nbsp;9:00&nbsp;AM · Hoffman&nbsp;Estates · Not&nbsp;covered** | 🟢 6 | NWSFA schedule wk of 12/28 (AJ 12/23): Tue 12/29 9:00 AM Dr. H (HE); the 12/21 visit stays on the schedule until it is confirmed (AJ 12/23). AJ 12/14: moving to GRAFIX 2x3 from Mon 12/21 (was 3x4 from the clinic shelf through A6 on 12/14); the 2x3 is a sale order. NWSFA schedule wk of 12/21 (AJ 12/18): Mon 12/21 10:45 AM Dr. H (HE). NWSFA schedule wk of 12/14 (AJ 12/11): Mon 12/14 10:45 AM Dr. H (HE). NWSFA schedule… |
 | **L.W.** | OASIS&nbsp;Ultra&nbsp;3x3.5 · Weekly · Dr.&nbsp;Adelstein<br>**Next&nbsp;Wed&nbsp;12/30&nbsp;12:00&nbsp;PM · Hoffman&nbsp;Estates** | 🔴 12 | NWSFA schedule wk of 12/28 (AJ 12/23): Wed 12/30 12:00 PM Dr. A (HE); the Wed 12/23 visit stays on until it is confirmed. NWSFA schedule wk of 12/21 (AJ 12/18): Wed 12/23 12:00 PM Dr. A (EG). NWSFA schedule wk of 12/14 (AJ 12/11): Thu 12/17 2:15 PM Dr. A (HE). NWSFA schedule wk of 12/7 (AJ 12/4): Thu 12/10 2:30 PM Dr. A (HE). NWSFA schedule wk of 11/30 (AJ 11/29): Thu 12/3 2:45 PM Dr. A (HE). NWSFA schedule wk of 11…<br>[📄 IVR](../ivr/nw-lw.md) |
 | **J.M.** | OASIS&nbsp;Wound&nbsp;3x3.5 · Dr.&nbsp;Adelstein<br>**Next&nbsp;Wed&nbsp;12/30&nbsp;1:00&nbsp;PM · Elk&nbsp;Grove** | 🟢 6 | NWSFA schedule wk of 12/28 (AJ 12/23): Wed 12/30 1:00 PM Dr. A (EG); the Wed 12/23 visit stays on until it is confirmed. NWSFA schedule wk of 12/21 (AJ 12/18): Wed 12/23 1:45 PM Dr. A (EG). NWSFA schedule wk of 12/14 (AJ 12/11): Wed 12/16 12:00 PM Dr. A (EG); the list says the graft was sent with Dr. G to Elk Grove. NWSFA schedule wk of 12/7 (AJ 12/4): Wed 12/9 12:30 PM Dr. A (EG) (3:15 crossed out on the list). NWS… |
 | **D.R.** | GRAFIX&nbsp;2x3 · Weekly · Dr.&nbsp;Goldkind<br>**Next&nbsp;Wed&nbsp;12/30&nbsp;7:00&nbsp;PM · Hoffman&nbsp;Estates** | 🟢 5 | NWSFA schedule wk of 12/28 (AJ 12/23): Wed 12/30 7:00 PM Dr. G (HE). NWSFA schedule wk of 12/21 (AJ 12/18): the list gives Wed 12/30 7:00 PM Dr. G (HE), nothing the week of 12/21. NWSFA schedule wk of 12/14 (AJ 12/11): Wed 12/16 6:00 PM Dr. G (HE). NWSFA schedule wk of 12/7 (AJ 12/4): Wed 12/9 11:15 AM Dr. G (HE). AJ 12/3: NWSFA POs are initials + appointment date. A2 Wed 11/18 (DR111826), A3 Wed 11/25 (DR112526), A… |
@@ -66,6 +64,7 @@
 | **R.E.**<br>🔴&nbsp;No&nbsp;follow-up | OASIS&nbsp;Ultra&nbsp;3x3.5 · Dr.&nbsp;Hussain<br>**Next&nbsp;Mon&nbsp;1/4&nbsp;9:00&nbsp;AM · Hoffman&nbsp;Estates** | 🟢 8 | 🔴 Verify: Assumed weekly (AJ 11/6): Mon 1/4 9:00 AM<br>NWSFA schedule wk of 12/28 (AJ 12/23): Mon 12/28 9:00 AM Dr. H (HE); the 12/21 visit stays on the schedule until it is confirmed (AJ 12/23). NWSFA schedule wk of 12/21 (AJ 12/18): Mon 12/21 10:30 AM Dr. H (HE). NWSFA schedule wk of 12/14 (AJ 12/11): Mon 12/14 10:15 AM Dr. H (HE). NWSFA schedule wk of 12/7 (AJ 12/4): Mon 12/7 10:30 AM Dr. H (HE). NWSFA schedule wk of 11/30 (AJ 11/29): Mon 11/30 10:30 AM Dr. H (HE). N… |
 | **G.K.**<br>🔴&nbsp;No&nbsp;follow-up | OASIS&nbsp;Ultra&nbsp;3x3.5 · Weekly · Dr.&nbsp;Adelstein<br>**Next&nbsp;Mon&nbsp;1/4&nbsp;11:00&nbsp;AM · Hoffman&nbsp;Estates** | 🟡 10 | 🔴 Verify: Assumed weekly (AJ 11/6): Mon 1/4 11:00 AM<br>NWSFA schedule wk of 12/28 (AJ 12/23): Mon 12/28 11:00 AM Dr. A (HE); the 12/21 visit stays on the schedule until it is confirmed (AJ 12/23). AJ 12/20: Mon 12/21 11:00 AM, Dr. Adelstein is planning to start grafting again (not grafted 12/7 and 12/14, infection). Was not on the NWSFA schedule wk of 12/21 (AJ 12/18). NWSFA schedule wk of 12/14 (AJ 12/11): Mon 12/14 11:30 AM Dr. A (HE). NWSFA schedule wk of 12/7 (AJ 12… |
 | **C.C.**<br>🔴&nbsp;No&nbsp;follow-up | OASIS&nbsp;Ultra&nbsp;3x3.5 · Dr.&nbsp;Adelstein<br>**Next&nbsp;Mon&nbsp;1/4&nbsp;11:30&nbsp;AM · Hoffman&nbsp;Estates** | 🔴 20 | 🔴 Verify: NWSFA list: patient cancelled Mon 12/28; assumed Mon 1/4 11:30 AM<br>NWSFA schedule wk of 12/28 (AJ 12/23): Mon 12/28 "Pt cancelled"; next visit assumed Mon 1/4 11:30 AM (HE); the 12/21 visit stays on the schedule until it is confirmed (AJ 12/23). NWSFA schedule wk of 12/21 (AJ 12/18): Mon 12/21 11:30 AM Dr. A (HE). NWSFA schedule wk of 12/14 (AJ 12/11): Mon 12/14 10:30 AM Dr. A (HE). NWSFA schedule wk of 12/7 (AJ 12/4): Mon 12/7 11:45 AM Dr. A (HE). NWSFA schedule wk of 11/30 (AJ 11… |
+| **J.D.**<br>🔴&nbsp;No&nbsp;follow-up | GRAFIX&nbsp;2x3 · Dr.&nbsp;Hussain<br>**Next&nbsp;Tue&nbsp;1/5&nbsp;9:00&nbsp;AM · Hoffman&nbsp;Estates** | 🟢 8 | 🔴 Verify: Assumed weekly (AJ 11/6): Tue 9:00 AM<br>NWSFA schedule wk of 12/28 (AJ 12/23): Tue 12/29 9:00 AM Dr. H (HE); the 12/21 visit stays on the schedule until it is confirmed (AJ 12/23). AJ 12/14: moving to GRAFIX 2x3 from Mon 12/21 (was 3x4 from the clinic shelf through A6 on 12/14); the 2x3 is a sale order. NWSFA schedule wk of 12/21 (AJ 12/18): Mon 12/21 10:45 AM Dr. H (HE). NWSFA schedule wk of 12/14 (AJ 12/11): Mon 12/14 10:45 AM Dr. H (HE). NWSFA schedule… |
 
 </details>
 

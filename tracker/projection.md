@@ -2,7 +2,7 @@
 
 # P12 projection
 
-**BIOT Chicago West** · P12 · day 21 of 23 · updated Tue 12/29, 10:52 AM CT
+**BIOT Chicago West** · P12 · day 21 of 23 · updated Tue 12/29, 2:44 PM CT
 
 | [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;28](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | <ins>**📈&nbsp;Projection**</ins> | [📦&nbsp;Stock](../tracker/stock.md) | [👥&nbsp;Patients](../Patients.md) | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
@@ -127,7 +127,7 @@ Sold so far: **\$28,148** · 46 cases
 | **C.P. · Dr. Joshi** | 1.5x2 · Weekly · 1 visit | \$600 | \$360 | A6 Mon 12/21 1.5x2 is on the December tab (row 111, LYA-260159\_15019, case sheet cp-1221, PO 660040000290748); weekly Mondays from 12/28. |
 | **O.O. · Dr. Vedantham** | Done: A8 Tue 12/8 12:50 PM (16mm LYA-260373\_16013, December row 71, waiting on the PO) is in December sales; marked Done by AJ in Chi West 12/8, nothing more projected \|… | — | — |   |
 | **D.S. · Dr. Joshi** | 12/22: not grafted Tue 12/22 (AJ's Chi West tap, no reason given); still 8 applications; next Tue 12/29 9:30 AM on the schedule (not confirmed with the office yet). | — | — |   |
-| **D.K. · Dr. Lucas** | A9 Tue 12/22 16mm is on the December tab (row 110, LYA-260423\_16012, case sheet dk-1222, PO 660040000290743). | — | — |   |
+| **D.K. · Dr. Lucas** | DONE (AJ 12/29, Chi West Not grafted tap Tue 12/29: Healed, category Done). | — | — |   |
 | **G.H. · Dr. Lucas** | DONE (AJ 12/18, Chi West): not grafted Fri 12/18, healed, status Done, 6 applications, so nothing more is projected (units/visit set to 0). | — | — |   |
 | **C.B. · Dr. Goldkind** | DONE (AJ 12/7, Chi West): healed, not grafted Mon 12/7; total applications 4, so nothing projected (units/visit set to 0). | — | — |   |
 | **E.J. · Dr. Lucas** | Not grafted Fri 12/18 (AJ's Chi West tap, no reason given); still 3 applications; next Fri 12/25 1:40 PM (assumed weekly, Christmas Day, not confirmed with the office ye… | — | — |   |
@@ -245,7 +245,7 @@ Sold so far: **\$4,382** · 12 cases
 | **L.W. · Dr. Adelstein** | A12 Wed 12/23 12:00 PM (AJ's Chi West tap, A# set to 12 by AJ; the log had A9 on 12/17): OASIS 3x3.5 from the clinic's box, no new sale; next Wed 12/30 12:00 PM (assumed… | — | — |   |
 | **R.E. · Dr. Hussain** | Approved in the Patients app 11/2: IVRs received 11/2 (GRAFIX case 06579363, OASIS Wound case 06579505; Wellpoint Federal / BCBS Illinois), determinations pending; next … | — | — |   |
 | **D.R. · Dr. Goldkind** | AJ 12/23: the Wed 12/30 graft is already sold on sale order DR123026 (December row 116, booked), so nothing more is projected in P12; next visit to project Wed 1/6. | — | — |   |
-| **J.D. · Dr. Hussain** | AJ 12/23: the Tue 12/29 graft is already sold on sale order JD122926 (December row 115, booked), so nothing more is projected in P12: start 12/28 -&gt; 1/4. | — | — |   |
+| **J.D. · Dr. Hussain** | 12/29: A7 Mon 12/21 (AJ 12/29, 2x3, sale order JD122126) and A8 Tue 12/29 (his Grafted tap, sale order JD122926) are logged; apps to date 6 -&gt; 8. Start stays 1/4 (nothin… | — | — |   |
 
 **OASIS reorders (estimated)**
 
