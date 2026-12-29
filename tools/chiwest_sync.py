@@ -687,6 +687,9 @@ def build_events(repo_file, intel_file, prev, targets):
     Research briefs are not listed here: the app adds them from data/research. Without the intel file, the web items
     of the last data/events are kept."""
     base = load(repo_file) if repo_file and os.path.isfile(repo_file) else {}
+    # log lines added since the refreshes stopped writing to GitHub (AJ 12/29): {"log": [...]} in the Project files
+    live = load(os.path.join(os.environ.get('CW_LIVE') or '/mnt/project-files/tracker-live', 'territory_events.json')) or {}
+    base = dict(base, log=(base.get('log') or []) + (live.get('log') or []))
     intel = load(intel_file) if intel_file and os.path.isfile(intel_file) else None
     byid = {t['id']: t for t in targets}
     gone = {t['id'] for t in targets if t.get('arch')}  # archived: nothing about them shows anywhere
