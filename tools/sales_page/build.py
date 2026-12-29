@@ -83,8 +83,19 @@ def H(s):
     return str(s).replace('&', '&amp;').replace('<', '&lt;').replace('$', '&#36;')
 
 
+def submitted_only(a):
+    """AJ 12/29: "The commissions should only reflect what has been submitted, not a projected commission", then "Keep the projected
+    commission" (the line on Projections). So the current period's payout is Home's commission (In SFDC + submitted); the figure
+    Chi West's Payouts still works out on everything booked is taken out here, and out of what the check accepts."""
+    a['core']['periods'][-1].pop('commission', None)
+    for r in a['year']['pay']['rows']:
+        if len(r['l']) > 3:
+            r['l'], r['cur'] = r['l'][:2], True
+
+
 class Build:
     def __init__(self, app, repo, live):
+        submitted_only(app)
         self.a, self.repo, self.live = app, repo, live
         self.core, self.copy, self.badlinks, self.pics = app['core'], {}, [], {}
 
@@ -285,9 +296,9 @@ class Build:
         comm = self.a['sheets']['comm']['text'][1]
         P, pay = [], core['periods']
         for r, d in zip(y['pay']['rows'], pay):
-            cur = len(r['l']) > 3
+            cur = r.get('cur')
             P.append([f"**{E(d['p'])}**", E(d['dates']), E(r['l'][1]), E(m2(d['commission'])) if not cur else
-                      E(f"{comm} so far (In SFDC + submitted); {r['l'][3].replace(' so far', '')} on everything booked; projected {r['l'][2]}")])
+                      E(comm + ' so far')])
         o.append(fold('Payouts', table(['Period', 'Dates', 'Payout', 'Commission'], P, (3,)) + '\n' + E(' '.join(y['pay']['foot'])) + '\n', True))
         ms = []
         for i, (m, v) in enumerate(zip(core['months'], y['months'])):
@@ -403,6 +414,7 @@ def check(b, text, cw):
     same('Year: projected, downside', row(yr, 'Projected finish, downside'), Y['projYtdDown'])
     for d in core['periods'][:-1]:
         same(f"Year: {d['p']} payout", row(yr, d['p']), d['commission'], True)
+    same(f"Year: {core['period']['id']} commission so far is Home's", row(yr, core['period']['id']), (sf + sb) * N['comm']['rate'], True)
     # every dollar amount and percent on the page and in its pictures must be one Chi West shows or holds
     ok = set()
     for s in strings({k: v for k, v in a.items() if k != 'core'}):
