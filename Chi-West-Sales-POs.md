@@ -2,7 +2,7 @@
 
 # Chi West Sales & POs
 
-**Last updated Tue 12/29, 5:42 PM CT** · P12 · shipping day 21 of 23 · every number checked against Chi West
+**Last updated Tue 12/29, 5:53 PM CT** · P12 · shipping day 21 of 23 · every number checked against Chi West
 
 [Home sales](#home-sales) · [POs to submit (0)](#pos-to-submit) · [Projections](#projections) · [Year](#year)
 
@@ -338,7 +338,7 @@ On hold or no date: 48 patients, \$0
 | **P9** | Aug 30 - Sep 26 | Paid Fri 11/20 | \$4,582.67 |
 | **P10** | Sep 27 - Oct 31 | Paid Fri 12/18 | \$17,489.58 |
 | **P11** | Nov 1 - Nov 25 | Reports Mon 1/4 · pays Fri 1/29 · in 31 days | \$9,583.97 |
-| **P12** | Nov 26 - Dec 31 | Reports Mon 2/1 · pays Fri 2/26 | \$13,114.90 so far (In SFDC + submitted); \$14,275 on everything booked; projected \$14.7K – \$14.8K |
+| **P12** | Nov 26 - Dec 31 | Reports Mon 2/1 · pays Fri 2/26 | \$13,114.90 so far |
 
 Still to be paid: \$9,584 plus P12.
 
