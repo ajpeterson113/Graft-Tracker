@@ -19,6 +19,11 @@ SPEC.json:
    "items": [{"item": "Stravix PL\n3 x 6 cm", "lot": "LYU-260325\nSN 36002\nExp 1/12/28", "ref": "PS61036", "price": "$2,655.50"}],
                                                        # typed rows, only when AJ asks for a typed sheet (max 3)
    "total": "Total:\n$5,311.00",                       # with items: written in the row under them
+   "typed": [{"lines": [["Stravix PL 3x6 cm", "LYU-261255", "PS61036 / SN 36004"], ...], "note": "..."}],
+                                                       # with stickers: lot / SN typed under them (AJ 12/29), up to 2 blocks
+                                                       # (table rows 2 and 3), one [item, lot, ref] line per piece; "note"
+                                                       # (e.g. a missing sticker) runs under the lines. The Total then
+                                                       # goes in row 3 and the stickers stay inside row 1
    "sig_date": "10-13-26", "email": "ajoseph.peterson@smith-nephew.com"}
 
 Writes OUT_BASENAME.jpg (1200 px wide, for the case-sheets page) and OUT_BASENAME.pdf
@@ -140,6 +145,7 @@ def build(spec, out):
         d.text((900, top + 330), spec['acct'], fill=(25, 25, 25), font=font(SANS, 76))
     for k, y in FIELD_Y.items():
         text_on_line(d, FIELD_X, top + y, spec.get(k, ''), f)
+    typed = (spec.get('typed') or [])[:2] if spec.get('stickers') else []
     # line item: date in column 1, price in column 5, stickers across the middle
     r0, r1 = top + ROWS[0], top + ROWS[1]
     centred(d, (COLS[0], r0, COLS[1], r1), spec.get('dos', ''), f)
@@ -148,8 +154,13 @@ def build(spec, out):
     if len(lines) >= 3:
         # pieces at different prices + a total don't fit one row: the piece prices go in row 1, the last line
         # (the total) in row 2, so no grid line runs through a number
-        centred(d, (COLS[4], r0, COLS[5], r1), '\n'.join(lines[:-1]), f)
-        centred(d, (COLS[4], r1, COLS[5], top + ROWS[2]), lines[-1], f)
+        size = 54                                            # a long piece price must not touch the column lines
+        while typed and size > 36 and max(d.textlength(ln, font=font(SANS, size)) for ln in lines) > COLS[5] - COLS[4] - 36:
+            size -= 1
+        fp = font(SANS, size)
+        centred(d, (COLS[4], r0, COLS[5], r1), '\n'.join(lines[:-1]), fp)
+        t = 2 if len(typed) == 2 else 1                      # Total on the last typed row
+        centred(d, (COLS[4], top + ROWS[t], COLS[5], top + ROWS[t + 1]), lines[-1], fp)
     else:
         centred(d, (COLS[4], r0, COLS[5], r1), price, f)
     stickers = []
@@ -165,8 +176,31 @@ def build(spec, out):
         x = COLS[1] + 20 + (span_w - (w * n + 20 * (n - 1))) // 2
         for im in stickers:
             h = int(im.height * w / im.width)
-            page.paste(im.resize((w, h), Image.LANCZOS), (x, r0 + 14))
+            sw, y = w, r0 + 14
+            if typed:                                        # keep the row line clear for the typed row under it
+                room = r1 - r0 - 14
+                if h > room:
+                    sw, h = int(w * room / h), room
+                y = r0 + 7 + (room - h) // 2
+            page.paste(im.resize((sw, h), Image.LANCZOS), (x + (w - sw) // 2, y))
             x += w + 20
+    for i, blk in enumerate(typed):
+        y0, y1 = top + ROWS[i + 1], top + ROWS[i + 2]
+        rows, note = blk.get('lines') or [], blk.get('note', '')
+        step = (y1 - y0 - 20) / (len(rows) + (1 if note else 0))
+        for j, cells in enumerate(rows):
+            ya = y0 + 10 + step * j
+            for c, cell in enumerate(cells[:3]):
+                size = 42
+                while size > 28 and d.textlength(cell, font=font(SANS, size)) > COLS[c + 2] - COLS[c + 1] - 24:
+                    size -= 1
+                d.text(((COLS[c + 1] + COLS[c + 2]) / 2, ya + step / 2), cell, fill=(25, 25, 25), font=font(SANS, size), anchor='mm')
+        if note:                                             # a box over the column lines, so none runs through it
+            fn = font(BOLD, 36)
+            cx, cy = (COLS[1] + COLS[4]) / 2, y0 + 10 + step * (len(rows) + 0.5)
+            half = d.textlength(note, font=fn) / 2
+            d.rectangle([cx - half - 14, cy - 28, cx + half + 14, cy + 28], fill='white')
+            d.text((cx, cy), note, fill=(25, 25, 25), font=fn, anchor='mm')
     # typed line items (AJ asked for a typed sheet: no sticker photo), one per table row
     items = (spec.get('items') or [])[:3]
     fs = font(SANS, 44)
