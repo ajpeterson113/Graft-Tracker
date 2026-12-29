@@ -2,7 +2,7 @@
 
 # P12 projection
 
-**BIOT Chicago West** · P12 · day 21 of 23 · updated Tue 12/29, 2:56 PM CT
+**BIOT Chicago West** · P12 · day 21 of 23 · updated Tue 12/29, 3:01 PM CT
 
 | [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;28](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | <ins>**📈&nbsp;Projection**</ins> | [📦&nbsp;Stock](../tracker/stock.md) | [👥&nbsp;Patients](../Patients.md) | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
@@ -175,8 +175,8 @@ Sold so far: **\$29,694** · 18 cases
 | :-- | :-- | --: | --: | :-- |
 | **WCC stock** | Grafix 3x3 · 2 on the shelf cover 0 projected · 712063022 (10/16) + 712063227 (10/29) + 712063519 (11/10) + 712063889 (12/3) + 712064064 (12/14) | — | — |   |
 | **WCC stock** | Grafix 2x3 · 2 on the shelf cover 0 projected · 712063226 (10/29) + 712063518 (11/10) + 712063913 (12/4) | — | — |   |
-| **WCC stock** | Grafix 5x5 · 6 on the shelf cover 2 projected · 712063226 (10/29) + 712063910 (12/4) + 712064063 (12/14) | -\$4,840 | -\$4,840 | Delivered 12/15 (assumed, AJ 12/4: on the shelf the day after the order), count 1 -&gt; 6: 5 ordered 12/14 on PO 712064063 (AJ's photo of the PO 12/14: 5 x Grafix 5x5 sale order, \$2,420 each, in December sales rows 85-89; … |
-| **WCC stock** | Grafix 3x4 · 3 on the shelf cover 1 projected · 712063910 (12/4) + 712064063 (12/14) | -\$1,211 | \$0 | Delivered 12/15 (assumed, AJ 12/4: on the shelf the day after the order), count 1 -&gt; 3: 2 ordered 12/14 on PO 712064063 (AJ's photo of the PO 12/14: 2 x Grafix 3x4 sale order, \$1,210.50 each, in December sales rows 90-9… |
+| **WCC stock** | Grafix 5x5 · 6 on the shelf cover 2 projected · 712063226 (10/29) + 712063910 (12/4) + 712064063 (12/14) | -\$4,840 | -\$4,840 | AJ's Elgin photo Tue 12/29 (not the whole shelf, AJ: "This isn't all of the grafts currently at st joes WCC"; no count change): on the shelf LYA-260529\_55004, LYA-260529\_55005, LYA-260529\_55006, LYA-260529\_55007 (exp 6/… |
+| **WCC stock** | Grafix 3x4 · 3 on the shelf cover 1 projected · 712063910 (12/4) + 712064063 (12/14) | -\$1,211 | \$0 | AJ's Elgin photo Tue 12/29 (not the whole shelf, AJ: "This isn't all of the grafts currently at st joes WCC"; no count change): on the shelf LYA-260019\_34001, LYA-260019\_34002 (exp 11/25/27); 2 of the 3 on file seen. |
 
 **Upcoming Stravix**
 
