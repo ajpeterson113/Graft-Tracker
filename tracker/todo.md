@@ -2,7 +2,7 @@
 
 # To do
 
-**BIOT Chicago West** · P12 · day 21 of 23 · updated Tue 12/29, 3:11 PM CT
+**BIOT Chicago West** · P12 · day 21 of 23 · updated Tue 12/29, 3:14 PM CT
 
 | [🏠&nbsp;Home](../README.md) | <ins>**✅&nbsp;To&nbsp;do&nbsp;·&nbsp;28**</ins> | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | [👥&nbsp;Patients](../Patients.md) | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
@@ -36,17 +36,6 @@ Case sheet and PO matched. Submit, then tap **Submitted** in Chi West (or tell C
 | 12/8 | [D.K.](../case-sheets/dk-1208.md) | Alexian WCC · Lucas | Grafix 16mm | 🔴 21 days | 0003096605 | \$360 |
 | 12/15 | [O.B.](../case-sheets/ob-1215.md) | Sherman · Adam Bryniczka | Stravix 3x6 | 🟠 14 days |   | \$2,655.50 |
 | 12/24 | [M.C.](../case-sheets/mc-1224.md) | Alexian Ambulatory · Lucas | Stravix 3x6 | 🟠 5 days |   | \$2,469 |
-
-<a name="submitted"></a>
-## 🔵 Submitted, not in SFDC yet · 3 · \$1,330
-
-Upload an SFDC report in the app and Claude marks what shows up.
-
-| Date | Pt | Account | Graft | PO | Amount |
-| :-- | :-- | :-- | :-- | :-- | --: |
-| 12/29 | J.D. | NW Suburban F&A · Hussain | Grafix 2x3 | JD122926 | \$570 |
-| 12/30 | D.R. | NW Suburban F&A · Goldkind | Grafix 2x3 | DR123026 | \$570 |
-| 12/31 | M.S. | NW Suburban F&A · Goldkind | Grafix 16mm | MS123126 | \$190 |
 
 <a name="look"></a>
 ## 🔴 Needs a look · 13
