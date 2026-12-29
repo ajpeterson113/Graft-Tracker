@@ -2,13 +2,13 @@
 
 # Patients
 
-**BIOT Chicago West** · 150 patients · updated Tue 12/29, 6:52 AM CT
+**BIOT Chicago West** · 150 patients · updated Tue 12/29, 10:52 AM CT
 
 | [🏠&nbsp;Home](README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;28](tracker/todo.md) | [📋&nbsp;Cases](tracker/cases.md) | [📈&nbsp;Projection](tracker/projection.md) | [📦&nbsp;Stock](tracker/stock.md) | <ins>**👥&nbsp;Patients**</ins> | [🎯&nbsp;Targets](Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 
 
-| <ins>**👥&nbsp;All&nbsp;patients&nbsp;·&nbsp;150**</ins> | [📅&nbsp;This&nbsp;week](patients/week.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;17](patients/todo.md) |
+| <ins>**👥&nbsp;All&nbsp;patients&nbsp;·&nbsp;150**</ins> | [📅&nbsp;This&nbsp;week](patients/week.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;16](patients/todo.md) |
 |:-:|:-:|:-:|
 
 [Grafting 26](patients/grafting.md) · [Potential New Start 2](patients/potential-new-start.md) · [Pending 5](patients/pending.md) · [Potential IVR 0](patients/potential-ivr.md) · [On hold 16](patients/on-hold.md) · [OR 51](patients/or.md) · [Done 43](patients/done.md) · [Denied 7](patients/denied.md)
@@ -25,7 +25,7 @@ Click initials to show a name. Apps: 🟢 0–9 · 🟡 10–11 · 🔴 12+ (Ale
 
 | Patient | Graft · next visit | Apps | Notes |
 | :-- | :-- | :-- | :-- |
-| **L.J.**<br>Grafting<br>🔴&nbsp;No&nbsp;follow-up | OASIS&nbsp;Ultra&nbsp;7x10&nbsp;(x2) · Dr.&nbsp;Bach<br>**Next&nbsp;Wed&nbsp;12/30&nbsp;9:15&nbsp;AM** | 🟢 6 | 🔴 Verify: Assumed weekly (AJ 11/6): Wed 12/30 9:15 AM<br>Getting two OASIS Ultra 7x10 a visit (AJ 11/2), so the 5-sheet box arriving 11/3 covers about two visits. Held Wed 10/28; grafting again next week, Wed 11/4 9:45 AM (AJ 10/28). Good Sam to order 1 box OASIS Ultra 7x10 meshed on Fri 10/30 (in the P10 projections). A3 Wed 10/21: last 7x10 Ultra sheet + 2 OASIS Wound 3x3.5. A1 10/7: 2 sheets OASIS Ultra 7x10 from the box of 5 bought 10/2.<br>[📄 IVR](ivr/gs-lj.md) |
+| **L.J.**<br>Grafting | OASIS&nbsp;Ultra&nbsp;7x10&nbsp;(x2) · Dr.&nbsp;Bach<br>**Next&nbsp;Wed&nbsp;12/30&nbsp;9:15&nbsp;AM** | 🟢 6 | Getting two OASIS Ultra 7x10 a visit (AJ 11/2), so the 5-sheet box arriving 11/3 covers about two visits. Held Wed 10/28; grafting again next week, Wed 11/4 9:45 AM (AJ 10/28). Good Sam to order 1 box OASIS Ultra 7x10 meshed on Fri 10/30 (in the P10 projections). A3 Wed 10/21: last 7x10 Ultra sheet + 2 OASIS Wound 3x3.5. A1 10/7: 2 sheets OASIS Ultra 7x10 from the box of 5 bought 10/2.<br>[📄 IVR](ivr/gs-lj.md) |
 | **Upcoming · Dr. Luetkehans**<br>OR | STRAVIX · Dr.&nbsp;Luetkehans<br>**OR&nbsp;Wed&nbsp;12/30 · OR&nbsp;tomorrow** | 🟢 0 | Upcoming OR case Wed 12/30 1:30 PM at Good Sam, OR 03, day surgery, 150 min (Dr. Luetkehans): right heel, removal of bone at the Achilles insertion and of the superior posterior heel bone hypertrophy, reattachment of the Achilles tendon with anchors, application of amniotic graft to the right Achilles. From the OR scheduler's text ("Luetkehans 12/30@1330") and the hospital schedule screen, sent by AJ 12/14. Product… |
 | **C.B.**<br>Grafting<br>🔴&nbsp;No&nbsp;follow-up | GRAFIX&nbsp;16mm · Every&nbsp;2&nbsp;weeks · Dr.&nbsp;Ayesh<br>**Next&nbsp;Thu&nbsp;12/31&nbsp;9:30&nbsp;AM · Caroline&nbsp;covering** | 🟢 7 | 🔴 Verify: Assumed every 2 weeks (AJ 11/6): Thu 12/31 9:30 AM<br>Used another 3x4 on 11/19 for the 5th application Next Thu 11/5 10:45 AM per AJ 10/18 (Dr. Ayesh moved to 11/5). A4 Thu 10/15: GRAFIX 2x3 (AJ confirmed 10/11; the calendar entry said 3x4) |
 | **K.P.**<br>Grafting<br>🔴&nbsp;No&nbsp;follow-up | GRAFIX&nbsp;3x4 · Every&nbsp;2&nbsp;weeks · Dr.&nbsp;Ayesh<br>**Next&nbsp;Thu&nbsp;12/31&nbsp;10:15&nbsp;AM · Caroline&nbsp;covering** | 🟡 11 | 🔴 Verify: Assumed every 2 weeks (AJ 11/6): Thu 12/31 10:15 AM<br>12/3: grafted medial side only using 5x5 Next Thu 11/5 9:15 AM per AJ 10/18 (Dr. Ayesh moved to 11/5). |
@@ -167,7 +167,7 @@ Click initials to show a name. Apps: 🟢 0–9 · 🟡 10–11 · 🔴 12+ (Ale
 
 | Patient | Graft · next visit | Apps | Notes |
 | :-- | :-- | :-- | :-- |
-| **P.H.**<br>Grafting | GRAFIX&nbsp;3x3 · Weekly · Veronica&nbsp;Pappas<br>**Next&nbsp;Tue&nbsp;12/29&nbsp;9:15&nbsp;AM · Elgin** | 🟡 11 | Approved 100% (10/8). A1 10/13: one Grafix 3x3 from the clinic's own stock (bought on an earlier PO, no new sale); 1 x 3x3 left on their shelf, which covers 10/20. One Grafix 3x3 a week going forward (AJ 10/14); the clinic orders on PO. IVR ran 10/5. |
+| **P.H.**<br>Grafting | GRAFIX&nbsp;3x3 · Weekly · Veronica&nbsp;Pappas<br>**Next&nbsp;Tue&nbsp;12/29&nbsp;9:15&nbsp;AM · Elgin** | 🔴 12 | Approved 100% (10/8). A1 10/13: one Grafix 3x3 from the clinic's own stock (bought on an earlier PO, no new sale); 1 x 3x3 left on their shelf, which covers 10/20. One Grafix 3x3 a week going forward (AJ 10/14); the clinic orders on PO. IVR ran 10/5. |
 | **J.D.**<br>Grafting<br>🔴&nbsp;No&nbsp;follow-up | GRAFIX&nbsp;2x&nbsp;5x5&nbsp;+&nbsp;3x4 · Weekly · Dr.&nbsp;Bhagat<br>**Next&nbsp;Thu&nbsp;12/31&nbsp;2:30&nbsp;PM** | 🟢 1 | 🔴 Verify: Possible application 12/24, not confirmed; assumed Thu 12/31 2:30 PM<br>Seen Thu 12/3 2:30 PM with no graft; GRAFIX starts the week of 12/7 (AJ 12/2). PA approved 12/3/26 to 3/2/27 (AJ 12/2). Grafting both wounds, weekly. Starting sizes: two 5x5, one 3x4, one 2x3. Earlier: Confirmed Thu 11/5 2:30 PM (moved from 3:00; St. Joe's text, AJ 11/4): Humana IVR with Dr. Bhagat. Ran on 9/9/26, needs additional clinicals, needs referral |
 | **D.N.**<br>Grafting<br>🔴&nbsp;No&nbsp;follow-up | OASIS&nbsp;Wound&nbsp;Matrix&nbsp;3x3.5 · Weekly · Veronica&nbsp;Pappas<br>**Next&nbsp;Fri&nbsp;1/1&nbsp;1:00&nbsp;PM** | 🟢 9 | 🔴 Verify: Possible application 12/25, not confirmed; assumed Fri 1/1 1:00 PM<br>Confirmed Fri 11/6 1:00 PM (St. Joe's text, AJ 11/4; calendar had 10:00 AM). A1 10/9 confirmed (AJ 10/12): one OASIS Wound 3x3.5. Covered 100% (Aetna Better Health, IVR #06237039 revised). Clinic only has OASIS Wound 3x3.5. R thigh wound 11.5 x 2.7 x 0.3 cm.<br>[📄 IVR](ivr/sj-dn.md) |
 | **K.N.**<br>OR | STRAVIX · Dr.&nbsp;Adam&nbsp;Bryniczka<br>**OR&nbsp;Fri&nbsp;1/8 · OR&nbsp;in&nbsp;10&nbsp;days** | 🟢 0 | Upcoming OR case Fri 1/8/27 7:30 AM at Saint Joseph Hospital - Elgin, Main OR (Dr. Adam Bryniczka): left foot Lapidus bunionectomy, Akin osteotomy, 5th metatarsal osteotomy, excision of micro fracture with application of placental membrane. Office requested STRAVIX PL (eORders case request entered 12/8, sent by AJ 12/8); size not given. "Office will contact reps." Scheduler: Northwest Podiatry Center-Streamwood, 630… |

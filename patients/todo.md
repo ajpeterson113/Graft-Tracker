@@ -2,13 +2,13 @@
 
 # Patient to-do
 
-**BIOT Chicago West** · 150 patients · updated Tue 12/29, 6:52 AM CT
+**BIOT Chicago West** · 150 patients · updated Tue 12/29, 10:52 AM CT
 
 | [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;28](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | <ins>**👥&nbsp;Patients**</ins> | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 
 
-| [👥&nbsp;All&nbsp;patients&nbsp;·&nbsp;150](../Patients.md) | [📅&nbsp;This&nbsp;week](../patients/week.md) | <ins>**✅&nbsp;To&nbsp;do&nbsp;·&nbsp;17**</ins> |
+| [👥&nbsp;All&nbsp;patients&nbsp;·&nbsp;150](../Patients.md) | [📅&nbsp;This&nbsp;week](../patients/week.md) | <ins>**✅&nbsp;To&nbsp;do&nbsp;·&nbsp;16**</ins> |
 |:-:|:-:|:-:|
 
 [Grafting 26](../patients/grafting.md) · [Potential New Start 2](../patients/potential-new-start.md) · [Pending 5](../patients/pending.md) · [Potential IVR 0](../patients/potential-ivr.md) · [On hold 16](../patients/on-hold.md) · [OR 51](../patients/or.md) · [Done 43](../patients/done.md) · [Denied 7](../patients/denied.md)
@@ -29,13 +29,12 @@
 
 <a name="nofu"></a>
 
-## 🔴 No Follow-Up · 11
+## 🔴 No Follow-Up · 10
 
 | Patient | Clinic | Graft | Why |
 | :-- | :-- | :-- | :-- |
 | **C.B.** | Good Sam · Ayesh | GRAFIX 16mm | Verify: Assumed every 2 weeks (AJ 11/6): Thu 12/31 9:30 AM · usually Thu |
 | **K.P.** | Good Sam · Ayesh | GRAFIX 3x4 | Verify: Assumed every 2 weeks (AJ 11/6): Thu 12/31 10:15 AM · usually Thu |
-| **L.J.** | Good Sam · Bach | OASIS Ultra 7x10 (x2) | Verify: Assumed weekly (AJ 11/6): Wed 12/30 9:15 AM · usually Wed |
 | **D.F.** | Good Sam · Luetkehans | GRAFIX 5x5 | Verify: Assumed weekly (AJ 11/6): Thu 11/12 1:00 PM · usually Thu |
 | **L.D.** | Good Sam · Luetkehans | GRAFIX 1.5x2 | Verify: Assumed weekly (AJ 11/6): Thu 12/31 2:45 PM · usually Thu |
 | **M.C.** | Alexian Ambulatory · Lucas | STRAVIX 3x6 | Verify: Not seen the week of 12/28, Dr. Lucas out (AJ 12/28); assumed Thu 1/7 9:45 AM · usually Fri |
