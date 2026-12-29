@@ -57,6 +57,20 @@ def run(what, script, *args, ok=(0,), show=True):
     return r.stdout
 
 
+HEAD = ('<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover">'
+        '<style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}'
+        'html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;'
+        'background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>\n')
+
+
+def whole_page(path):
+    """publish_files sends the file as it is, so the Schedule page needs its own doctype, viewport and safe-area lines
+    (the older Artifact publish added them); without them the phone layout is lost."""
+    html = open(path, encoding='utf-8').read()
+    if not html.lstrip().lower().startswith('<!doctype'):
+        open(path, 'w', encoding='utf-8').write(HEAD + html.rstrip('\n') + '\n</body></html>\n')
+
+
 def main():
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     p.add_argument('work')
@@ -162,6 +176,7 @@ def main():
     page = os.path.join(sched, 'index.html')
     run('Schedule page', 'assoc_view.py', os.path.join(snap, 'patients.json'), page, '--targets', os.path.join(snap, 'targets.json'),
         '--research', os.path.join(snap, 'research.json'))
+    whole_page(page)
 
     # status changes: what graft_app.py marked, plus the routed taps
     held = json.load(open(os.path.join(out, 'status.json'))) if not a.light else []
