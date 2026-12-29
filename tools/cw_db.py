@@ -134,17 +134,18 @@ def payload(work, cw, db, lists):
     rank = lambda c, p: 0 if c in ('files', 'meta', 'months') else 2 if p == 'data/core' else 1 if c == 'data' else 3
     writes.sort(key=lambda x: rank(x[2], x[0]['path']))
     calls, cur, size = [], [], 0
-    pair = {'data/patients', 'data/patients2'}
-    writes.sort(key=lambda x: (rank(x[2], x[0]['path']), x[0]['path'] not in pair))
-    for i, (w, s, _) in enumerate(writes):
-        need = s
-        if w['path'] in pair and not any(x['path'] in pair for x in cur):
-            need = sum(q for x, q, _ in writes if x['path'] in pair)  # the two patients docs never split
-        if cur and (size + need > LIMIT or len(cur) >= MAX_FILES - (1 if w['path'] in pair else 0)):
+    # the two docs of the patients file, and of the targets file, always travel in one call
+    pairs = {'data/patients2': 'data/patients', 'data/targets2': 'data/targets'}
+    groups = {}
+    for w, s, c in writes:
+        groups.setdefault(pairs.get(w['path'], w['path']), []).append((w, s))
+    for g in groups.values():
+        need = sum(s for _, s in g)
+        if cur and (size + need > LIMIT or len(cur) + len(g) > MAX_FILES):
             calls.append(cur)
             cur, size = [], 0
-        cur.append(w)
-        size += s
+        cur += [w for w, _ in g]
+        size += need
     if cur:
         calls.append(cur)
     for i, c in enumerate(calls, 1):

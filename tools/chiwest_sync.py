@@ -772,6 +772,17 @@ def main():
             print('PATIENTS SPLIT FAILED: ' + b)
         sys.exit('STOP: the two parts of the patients file do not join back into the whole file. Nothing was written; fix tools/patients_join.py.')
     docs = {k: v for k0, v0 in docs.items() for k, v in ((('patients', p_main), ('patients2', p_arch)) if k0 == 'patients' else ((k0, v0),))}
+    # AJ 12/29: the targets file is split the same way: data/targets (every target, the basics) and data/targets2 (the
+    # longer details of the same targets, by id). The page and assoc_view.py join them.
+    import targets_join
+    whole_t = json.loads(json.dumps(docs['targets']))
+    t_main, t_more, t_rep = targets_join.split(whole_t)
+    t_bad = targets_join.differences(whole_t, targets_join.join(json.loads(json.dumps(t_main)), json.loads(json.dumps(t_more))))
+    if t_bad or targets_join.join(t_main, t_more) != whole_t:
+        for b in t_bad[:20]:
+            print('TARGETS SPLIT FAILED: ' + b)
+        sys.exit('STOP: the two parts of the targets file do not join back into the whole file. Nothing was written; fix tools/targets_join.py.')
+    docs = {k: v for k0, v0 in docs.items() for k, v in ((('targets', t_main), ('targets2', t_more)) if k0 == 'targets' else ((k0, v0),))}
     # AJ 12/3: every sales figure must add up before anything is published. A mismatch goes into core.checks (Chi West's
     # Home shows a red "Numbers to recheck" line) and this run exits 2 after writing its files, so it can't pass unnoticed.
     sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -782,7 +793,7 @@ def main():
     intel = a.intel or (os.path.join(os.path.dirname(os.path.abspath(a.outreach)), 'intel', 'latest.json') if a.outreach else '')
     prev_ev = load(os.path.join(a.cw, 'data', 'events.json')) if a.cw and os.path.isfile(os.path.join(a.cw, 'data', 'events.json')) else None
     docs['events'] = build_events(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'territory_events.json'), intel, prev_ev,
-                                  docs['targets']['targets'])
+                                  whole_t['targets'])
     if not docs['patients']['names']:
         print('NOTE: no --pdb or --overlay, so patients carry no names, coverage or events', file=sys.stderr)
     stamp = dt.datetime.now(dt.timezone(dt.timedelta(hours=-6))).isoformat(timespec='seconds')
@@ -805,10 +816,13 @@ def main():
             elif old is not None:
                 w['if_version'] = 'VERSION'
             writes.append(w)
-    # the two parts of the patients file always go together, in one batch, so the page never joins an old part to a new one
+    # the two parts of the patients file (and of the targets file) always go together, in one batch, so the page never
+    # joins an old part to a new one
     ids = {w['doc_id'] for w in writes}
-    if ('patients' in ids) != ('patients2' in ids):
-        k = 'patients2' if 'patients' in ids else 'patients'
+    for one, two in (('patients', 'patients2'), ('targets', 'targets2')):
+        if (one in ids) == (two in ids):
+            continue
+        k = two if one in ids else one
         w = {'op': 'set', 'collection': 'data', 'doc_id': k, 'file_path': os.path.abspath(os.path.join(a.out, 'data', k + '.json'))}
         if vers and k in vers:
             w['if_version'] = vers[k]
@@ -820,11 +834,15 @@ def main():
     tot = 0; batch = []; batches = [batch]
     for w in writes:
         s = os.path.getsize(w['file_path'])
-        if batch and tot + s > 900000 and w['doc_id'] != 'patients2':
+        if batch and tot + s > 900000 and w['doc_id'] not in ('patients2', 'targets2'):
             batch = []; batches.append(batch); tot = 0
         batch.append(w); tot += s
     json.dump([b for b in batches if b], open(os.path.join(a.out, 'batches.json'), 'w'), indent=1)
     json.dump(dict(whole, synced=stamp), open(os.path.join(a.out, 'patients_whole.json'), 'w'), separators=(',', ':'))
+    json.dump(dict(whole_t, synced=stamp), open(os.path.join(a.out, 'targets_whole.json'), 'w'), separators=(',', ':'))
+    print(f"TARGETS SPLIT OK: {len(whole_t['targets'])} targets in data/targets, their details in data/targets2"
+          + (f" ({', '.join(t_rep['extra'])} also moved to keep room)" if t_rep['extra'] else '') + f"; the parts join back into the whole file, "
+          f"every field equal. data/targets is at {t_rep['main'] * 100 // 262144}% of the limit, data/targets2 at {t_rep['more'] * 100 // 262144}%.")
     print(f"PATIENTS SPLIT OK: {len(whole['patients'])} patients = {len(p_main['patients'])} open in data/patients + {p_rep['closed']} closed "
           f"(done / denied) in data/patients2, with {p_rep['log']} of {len(whole['log'])} log entries and {p_rep['notes']} of {len(whole['notes'])} day notes"
           + (''.join('; also moved to keep room: ' + x for x in p_rep['extra'])) + f". The parts join back into the whole file, every field "
