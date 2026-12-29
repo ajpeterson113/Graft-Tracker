@@ -3,7 +3,7 @@
 
 It runs the same scripts in the same order the HOWTO gives, on Chicago time, and stops at the first one that fails. It decides
 nothing and sends nothing: reading photos, filing rows, applying taps to records and sending the calls stay with the session that
-runs it. Nothing is written to GitHub or into the clone (AJ 12/29: "Do not include GitHub in the refreshes").
+runs it. Nothing is written to GitHub or into the clone; the GitHub pages come after it (tools/github_pages.py).
 
     python3 -I tools/cw_refresh.py WORK --start
     python3 -I tools/cw_refresh.py WORK MASTER.xlsx [--routed ROUTED.json] [--to-order FILE] [--resume]
