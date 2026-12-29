@@ -2,7 +2,7 @@
 
 # To do
 
-**BIOT Chicago West** · P12 · day 20 of 23 · updated Mon 12/28, 8:58 PM CT
+**BIOT Chicago West** · P12 · day 21 of 23 · updated Tue 12/29, 6:52 AM CT
 
 | [🏠&nbsp;Home](../README.md) | <ins>**✅&nbsp;To&nbsp;do&nbsp;·&nbsp;28**</ins> | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | [👥&nbsp;Patients](../Patients.md) | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
@@ -32,10 +32,10 @@ Case sheet and PO matched. Submit, then tap **Submitted** in Chi West (or tell C
 
 | Date | Pt | Account | Graft | Since the case | Alexian ID | Amount |
 | :-- | :-- | :-- | :-- | :-- | :-- | --: |
-| 12/4 | [E.J.](../case-sheets/ej-1204.md) | Alexian WCC · Lucas | Grafix 16mm | 🔴 24 days | 0003013245 | \$360 |
-| 12/8 | [D.K.](../case-sheets/dk-1208.md) | Alexian WCC · Lucas | Grafix 16mm | 🔴 20 days | 0003096605 | \$360 |
-| 12/15 | [O.B.](../case-sheets/ob-1215.md) | Sherman · Adam Bryniczka | Stravix 3x6 | 🟠 13 days |   | \$2,655.50 |
-| 12/24 | [M.C.](../case-sheets/mc-1224.md) | Alexian Ambulatory · Lucas | Stravix 3x6 | 🟠 4 days |   | \$2,469 |
+| 12/4 | [E.J.](../case-sheets/ej-1204.md) | Alexian WCC · Lucas | Grafix 16mm | 🔴 25 days | 0003013245 | \$360 |
+| 12/8 | [D.K.](../case-sheets/dk-1208.md) | Alexian WCC · Lucas | Grafix 16mm | 🔴 21 days | 0003096605 | \$360 |
+| 12/15 | [O.B.](../case-sheets/ob-1215.md) | Sherman · Adam Bryniczka | Stravix 3x6 | 🟠 14 days |   | \$2,655.50 |
+| 12/24 | [M.C.](../case-sheets/mc-1224.md) | Alexian Ambulatory · Lucas | Stravix 3x6 | 🟠 5 days |   | \$2,469 |
 
 <a name="submitted"></a>
 ## 🔵 Submitted, not in SFDC yet · 3 · \$1,330
@@ -81,7 +81,7 @@ Sale orders already billed. Add the case sheet after the visit so the lot/SN get
 | 12/21 | M.S. | NW Suburban F&A · Goldkind | Grafix 16mm | MS122126 | Seen Mon 12/21 |
 | 12/31 | M.A. | NW Suburban F&A · Goldkind | Grafix 16mm | MA123126 | Coming up Thu 12/31 |
 | 12/21 | J.D. | NW Suburban F&A · Hussain | Grafix 2x3 | JD122126 | Seen Mon 12/21 |
-| 12/29 | J.D. | NW Suburban F&A · Hussain | Grafix 2x3 | JD122926 | Coming up Tue 12/29 |
+| 12/29 | J.D. | NW Suburban F&A · Hussain | Grafix 2x3 | JD122926 | Seen Tue 12/29 |
 | 12/30 | D.R. | NW Suburban F&A · Goldkind | Grafix 2x3 | DR123026 | Coming up Wed 12/30 |
 | 12/31 | M.S. | NW Suburban F&A · Goldkind | Grafix 16mm | MS123126 | Coming up Thu 12/31 |
 | 12/23 | J.S. | Alexian WCC · Joshi | Grafix 16mm | …290865 | Seen Wed 12/23 |
@@ -95,3 +95,8 @@ Sale orders already billed. Add the case sheet after the visit so the lot/SN get
 
 > [!WARNING]
 > - **Stravix 2x4: 3 on the shelf (target 4)** · Restock not counted in the forecast · [St. Alexius OR](stock.md#stalexius)
+
+<a name="patients"></a>
+## 👥 Patients · 17
+
+5 to verify · 11 with no follow-up booked · 1 IVR to follow up → [Patient to-do](../patients/todo.md)

@@ -2,18 +2,44 @@
 
 # Pending
 
-**BIOT Chicago West** · 11 patients · updated Mon 12/28, 8:58 PM CT
+**BIOT Chicago West** · 150 patients · updated Tue 12/29, 6:52 AM CT
 
 | [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;28](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | <ins>**👥&nbsp;Patients**</ins> | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 
 
-| [👥&nbsp;All&nbsp;patients&nbsp;·&nbsp;11](../Patients.md) | [📅&nbsp;This&nbsp;week](../patients/week.md) | [✅&nbsp;To&nbsp;do](../patients/todo.md) |
+| [👥&nbsp;All&nbsp;patients&nbsp;·&nbsp;150](../Patients.md) | [📅&nbsp;This&nbsp;week](../patients/week.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;17](../patients/todo.md) |
 |:-:|:-:|:-:|
 
-[Grafting 0](../patients/grafting.md) · [Potential New Start 0](../patients/potential-new-start.md) · **Pending 0** · [Potential IVR 0](../patients/potential-ivr.md) · [On hold 0](../patients/on-hold.md) · [OR 0](../patients/or.md) · [Done 0](../patients/done.md) · [Denied 0](../patients/denied.md)
+[Grafting 26](../patients/grafting.md) · [Potential New Start 2](../patients/potential-new-start.md) · **Pending 5** · [Potential IVR 0](../patients/potential-ivr.md) · [On hold 16](../patients/on-hold.md) · [OR 51](../patients/or.md) · [Done 43](../patients/done.md) · [Denied 7](../patients/denied.md)
 
 <a href="https://github.com/ajpeterson113/Graft-Tracker/new/main/inbox/new-patients?filename=new-patient.md&value=Initials%3A%0AName%3A%0AAccount%3A%0ASurgeon%3A%0AStatus%3A+Pending%0AProduct%3A%0ASuggested+size%3A%0ANext+appointment+%28date+and+time%29%3A%0ANotes%3A%0A"><img src="../view/btn_new.png" width="139" alt="+ New patient"></a> <a href="https://github.com/ajpeterson113/Graft-Tracker/upload/main/inbox/associate-notes"><img src="../view/btn_notes.png" width="92" alt="+ Notes"></a>
 
+<a name="good-sam"></a>
+<details open><summary><b>Good Sam</b> · 1</summary>
 
-No patients in Pending right now.
+| Patient | Graft · next visit | Apps | Notes |
+| :-- | :-- | :-- | :-- |
+| **K.B.** | OASIS · Dr.&nbsp;Ayesh | 🟢 0 | Denied for GRAFIX with Aetna at the Wellness Center. Dr. Ayesh is having K.B. come to the WCC to get coverage for OASIS (rerun). Emailed Karen 10/6. |
+
+</details>
+
+<a name="sherman"></a>
+<details open><summary><b>Sherman</b> · 3</summary>
+
+| Patient | Graft · next visit | Apps | Notes |
+| :-- | :-- | :-- | :-- |
+| **M.S.** | GRAFIX · Dr.&nbsp;Francis | 🟢 0 | Pending (AJ 12/3): GRAFIX with Dr. Elizabeth Francis at the Advocate Sherman Wound Care Center, Blue Cross Community Health Plan. Prior auth pending; S+N followed up with the payer 12/3 (case 06848214). No size or visit yet. Not the M.S. at NWSFA. |
+| **W.G.** | GRAFIX · Dr.&nbsp;Francis | 🟢 0 | Prior auth started about 12/18 with Blue Cross Community Health Plan - BCBSIL (S+N case 06951583), still pending (AJ 12/20). Pending (AJ 12/15): new IVR for GRAFIX with Dr. Elizabeth Francis at the Advocate Sherman Wound Care Center, Blue Cross Community Health Plan - BCBSIL (S+N case 06951583). Missing info: insurance card copy or 3-letter policy prefix. AJ to email Lindsay 12/16. No size or visit yet. |
+| **O.R.** | GRAFIX&nbsp;16mm · Dr.&nbsp;Perez | 🟢 0 | Pending (AJ 12/28): new IVR, case 07027146 received 12/28 (S+N Chatter screenshot): GRAFIX PL PRIME Q4133, Dr. Perez, Advocate Sherman Hospital Wound Care Center. Clinical received. Primary Humana, no secondary. No outcome yet. Size 16mm (AJ 12/28). No first visit or frequency given.<br>_12/28:_ New IVR, pending (AJ 12/28, Chi West thread; newpatient tap 20261228-newpatient-t1or28). |
+
+</details>
+
+<a name="advocate-podiatry"></a>
+<details open><summary><b>Advocate Podiatry</b> · 1</summary>
+
+| Patient | Graft · next visit | Apps | Notes |
+| :-- | :-- | :-- | :-- |
+| **C.W.** | GRAFIX · Dr.&nbsp;Ayesh | 🟢 0 | Pending (AJ 12/3): GRAFIX with Dr. Ayesh at Advocate Podiatry, BCBS Illinois. Advocate Podiatry is its own account, separate from Good Sam (AJ 12/3; also called the Good Sam Wellness Center). Prior auth pending; S+N followed up with the payer 12/3 (case 06847813). No size or visit yet. A different patient from the C.W. at Good Sam (Dr. Malik's OR case). |
+
+</details>

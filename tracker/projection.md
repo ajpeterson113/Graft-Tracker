@@ -2,7 +2,7 @@
 
 # P12 projection
 
-**BIOT Chicago West** · P12 · day 20 of 23 · updated Mon 12/28, 8:58 PM CT
+**BIOT Chicago West** · P12 · day 21 of 23 · updated Tue 12/29, 6:52 AM CT
 
 | [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;28](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | <ins>**📈&nbsp;Projection**</ins> | [📦&nbsp;Stock](../tracker/stock.md) | [👥&nbsp;Patients](../Patients.md) | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
@@ -165,7 +165,7 @@ Sold so far: **\$29,694** · 18 cases
 
 | Who | Plan | Upside | Downside | Note |
 | :-- | :-- | --: | --: | :-- |
-| **P.H. · Veronica Pappas** | 3x3 · Weekly · 1 visit · from 12/29 | \$1,116 | \$900 | 12/22: A11 Tue 12/22 3x3 from the Elgin shelf (AJ's Chi West tap, no new sale); next Tue 12/29 9:15 AM (assumed weekly), so projected weekly from 12/29. |
+| **P.H. · Veronica Pappas** | 3x3 · Weekly · 1 visit | \$1,116 | \$900 | 12/22: A11 Tue 12/22 3x3 from the Elgin shelf (AJ's Chi West tap, no new sale); next Tue 12/29 9:15 AM (assumed weekly), so projected weekly from 12/29. |
 | **M.B. · Veronica Pappas** | DONE (AJ 12/1, Chi West): not grafted Tue 12/1, wasn't progressing with Grafix, status Done, total applications 4, so nothing projected (units/visit set to 0). | — | — |   |
 | **J.D. · Dr. Bhagat** | 2× 5x5 · Weekly · 1 visit + 3x4 · Weekly · 1 visit | \$6,051 | \$4,840 | Not grafted Thu 12/17 (AJ, Chi West: "Got bigger"), nothing used from the shelf; next Thu 12/24 2:30 PM (assumed weekly, not confirmed), so projected from 12/24. |
 

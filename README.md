@@ -2,7 +2,7 @@
 
 # Graft Tracker
 
-**BIOT Chicago West** · P12 · day 20 of 23 · updated Mon 12/28, 8:58 PM CT
+**BIOT Chicago West** · P12 · day 21 of 23 · updated Tue 12/29, 6:52 AM CT
 
 | <ins>**🏠&nbsp;Home**</ins> | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;28](tracker/todo.md) | [📋&nbsp;Cases](tracker/cases.md) | [📈&nbsp;Projection](tracker/projection.md) | [📦&nbsp;Stock](tracker/stock.md) | [👥&nbsp;Patients](Patients.md) | [🎯&nbsp;Targets](Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
@@ -12,7 +12,7 @@
   <source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="view/home-narrow-dark.png">
   <source media="(max-width: 700px)" srcset="view/home-narrow.png">
   <source media="(prefers-color-scheme: dark)" srcset="view/home-dark.png">
-  <img alt="P12: &#36;107,089 in SFDC + submitted, 90% of the &#36;118,694 target (&#36;142,753 booked). Forecast &#36;146,644 downside to &#36;148,059 upside. Shipping day 20 of 23." src="view/home.png" width="880">
+  <img alt="P12: &#36;107,089 in SFDC + submitted, 90% of the &#36;118,694 target (&#36;142,753 booked). Forecast &#36;146,644 downside to &#36;148,059 upside. Shipping day 21 of 23." src="view/home.png" width="880">
 </picture>
 
 <details><summary><b>Commission so far: &#36;7,496.22</b> · 7% on &#36;107,089 in SFDC + submitted</summary>
@@ -44,12 +44,12 @@
 
 ### This week · Dec 28–Jan 1
 
-| [Mon 12/28 · today](patients/week.md#mon) | [Tue 12/29](patients/week.md#tue) | [Wed 12/30](patients/week.md#wed) | [Thu 12/31](patients/week.md#thu) | [Fri 1/1](patients/week.md#fri) |
+| [Mon 12/28](patients/week.md#mon) | [Tue 12/29 · today](patients/week.md#tue) | [Wed 12/30](patients/week.md#wed) | [Thu 12/31](patients/week.md#thu) | [Fri 1/1](patients/week.md#fri) |
 | :-: | :-: | :-: | :-: | :-: |
-| **1** visit | **0** visits | **0** visits | **0** visits | **0** visits |
+| **2** visits 🔴 | **3** visits | **7** visits | **9** visits 🔴 | **1** visit 🔴 |
 
 
-🟠 to verify · 🔴 no follow-up booked · [Open the schedule →](patients/week.md)
+Covering: Caroline 6 · Not covered 2 · 🟠 to verify · 🔴 no follow-up booked · [Open the schedule →](patients/week.md)
 
 
 ### P12 forecast
@@ -117,7 +117,7 @@ Scheduled visits this week count until they're filed; once a visit is in Decembe
 
 |  | File | Updated |
 | :-: | :-- | :-- |
-| ⬇ | [Graft tracker (Excel)](https://github.com/ajpeterson113/Graft-Tracker/raw/main/Graft_Tracker_BIOT_Chicago_West.xlsx) | Graft Tracker BIOT Chicago West 2026-12-28.xlsx · Mon 12/28, 8:52 PM CT |
+| ⬇ | [Graft tracker (Excel)](https://github.com/ajpeterson113/Graft-Tracker/raw/main/Graft_Tracker_BIOT_Chicago_West.xlsx) | Graft\_Tracker\_BIOT\_Chicago\_West\_2026-12-29.xlsx · Tue 12/29, 6:50 AM CT |
 | ⬇ | [Patient list (Excel)](https://github.com/ajpeterson113/Graft-Tracker/raw/main/Chi_West_Patient_List.xlsx) | from Chi West |
 | ⬇ | [Target workbook (Excel)](https://github.com/ajpeterson113/Graft-Tracker/raw/main/Chi_West_Surgeon_Targets.xlsx) | surgeon targets |
 
