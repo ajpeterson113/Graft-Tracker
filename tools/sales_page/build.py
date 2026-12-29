@@ -86,8 +86,10 @@ def H(s):
 def submitted_only(a):
     """AJ 12/29: "The commissions should only reflect what has been submitted, not a projected commission", then "Keep the projected
     commission" (the line on Projections). So the current period's payout is Home's commission (In SFDC + submitted); the figure
-    Chi West's Payouts still works out on everything booked is taken out here, and out of what the check accepts."""
+    Chi West's Payouts still works out on everything booked is taken out here, and out of what the check accepts. "Projected
+    commission should be on the projections page": the Projected line in Home's Commission sheet is left out too."""
     a['core']['periods'][-1].pop('commission', None)
+    a['sheets']['comm']['dl'][0] = [x for x in a['sheets']['comm']['dl'][0] if x[0] != ['Projected']]
     for r in a['year']['pay']['rows']:
         if len(r['l']) > 3:
             r['l'], r['cur'] = r['l'][:2], True
