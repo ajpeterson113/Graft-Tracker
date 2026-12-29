@@ -2,7 +2,7 @@
 
 # This week
 
-**BIOT Chicago West** · 150 patients · updated Tue 12/29, 2:46 PM CT
+**BIOT Chicago West** · 150 patients · updated Tue 12/29, 2:56 PM CT
 
 | [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;28](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | <ins>**👥&nbsp;Patients**</ins> | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
@@ -50,7 +50,7 @@
 
 | Time | Patient | Visit | Clinic | Status |
 | :-- | :-- | :-- | :-- | :-- |
-| **9:15&nbsp;AM** | **P.H.** | **A12** · GRAFIX 3x3 | St.&nbsp;Joseph&nbsp;Elgin · Elgin<br>Veronica&nbsp;Pappas | ✅ Grafted A12 · Grafted tap in Chi West 12/29. Grafix 3x3 from shelf stock (no new sale) |
+| **9:15&nbsp;AM** | **P.H.** | **A12** · GRAFIX 2x3 | St.&nbsp;Joseph&nbsp;Elgin · Elgin<br>Veronica&nbsp;Pappas | ✅ Grafted A12 · Grafted tap in Chi West 12/29. Grafix 2x3 from shelf stock (no new sale); size corrected from 3x3 (AJ 12/29) |
 | **11:10&nbsp;AM** | **D.K.** | **Done** · GRAFIX 16mm | Alexian&nbsp;WCC<br>Dr.&nbsp;Lucas | ➖&nbsp;Not&nbsp;grafted&nbsp;·&nbsp;Healed |
 | — | **J.D.** | **A8** · GRAFIX 2x3 | NW&nbsp;Suburban&nbsp;F&A<br>Dr.&nbsp;Hussain | ✅ Grafted A8 · Grafted tap in Chi West 12/29. Sale order JD122926 (December row 115). Lot/SN to come |
 
@@ -123,9 +123,9 @@
 | **Good Sam** | – | – | 2 | 3 | – | 5 | OASIS Ultra 7x10 ×2 · GRAFIX 1.5x2 ×1 · GRAFIX 16mm ×1 · GRAFIX 3x4 ×1 · STRAVIX ×1 |
 | **Alexian WCC** | – | 1 | 2 | 1 | – | 4 | GRAFIX 16mm ×2 · OASIS Wound 3x3.5 ×1 |
 | **NW Suburban F&A** | 2 | 1 | 3 | 2 | – | 8 | OASIS Ultra 3x3.5 ×3 · GRAFIX 16mm ×2 · GRAFIX 2x3 ×2 · OASIS Wound 3x3.5 ×1 |
-| **St. Joseph Elgin** | – | 1 | – | 1 | 1 | 3 | GRAFIX 2x 5x5 + 3x4 ×1 · GRAFIX 3x3 ×1 · OASIS Wound Matrix 3x3.5 ×1 |
+| **St. Joseph Elgin** | – | 1 | – | 1 | 1 | 3 | GRAFIX 2x 5x5 + 3x4 ×1 · GRAFIX 2x3 ×1 · OASIS Wound Matrix 3x3.5 ×1 |
 | **Suburban F&A** | – | – | – | 2 | – | 2 | CENTRIO ×1 · GRAFIX 16mm ×1 |
-| **All clinics** | **2** | **3** | **7** | **9** | **1** | **22** | GRAFIX 16mm ×6 · OASIS Ultra 3x3.5 ×3 · GRAFIX 2x3 ×2 · OASIS Ultra 7x10 ×2 · OASIS Wound 3x3.5 ×2 · CENTRIO ×1 · GRAFIX 1.5x2 ×1 · GRAFIX 2x 5x5 + 3x4 ×1 · GRAFIX 3x3 ×1 · GRAFIX 3x4 ×1 · OASIS Wound Matrix 3x3.5 ×1 · STRAVIX ×1 |
+| **All clinics** | **2** | **3** | **7** | **9** | **1** | **22** | GRAFIX 16mm ×6 · GRAFIX 2x3 ×3 · OASIS Ultra 3x3.5 ×3 · OASIS Ultra 7x10 ×2 · OASIS Wound 3x3.5 ×2 · CENTRIO ×1 · GRAFIX 1.5x2 ×1 · GRAFIX 2x 5x5 + 3x4 ×1 · GRAFIX 3x4 ×1 · OASIS Wound Matrix 3x3.5 ×1 · STRAVIX ×1 |
 
 
 **Covering this week:** Caroline 5 · Not covered 1

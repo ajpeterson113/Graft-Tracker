@@ -2,7 +2,7 @@
 
 # P12 projection
 
-**BIOT Chicago West** · P12 · day 21 of 23 · updated Tue 12/29, 2:46 PM CT
+**BIOT Chicago West** · P12 · day 21 of 23 · updated Tue 12/29, 2:56 PM CT
 
 | [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;28](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | <ins>**📈&nbsp;Projection**</ins> | [📦&nbsp;Stock](../tracker/stock.md) | [👥&nbsp;Patients](../Patients.md) | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
@@ -165,7 +165,7 @@ Sold so far: **\$29,694** · 18 cases
 
 | Who | Plan | Upside | Downside | Note |
 | :-- | :-- | --: | --: | :-- |
-| **P.H. · Veronica Pappas** | 3x3 · Weekly · 1 visit | \$1,116 | \$900 | 12/22: A11 Tue 12/22 3x3 from the Elgin shelf (AJ's Chi West tap, no new sale); next Tue 12/29 9:15 AM (assumed weekly), so projected weekly from 12/29. |
+| **P.H. · Veronica Pappas** | AJ 12/29: "PH for Veronica Pappas got a 2x3 on 12/22 and 12/29. | — | — |   |
 | **M.B. · Veronica Pappas** | DONE (AJ 12/1, Chi West): not grafted Tue 12/1, wasn't progressing with Grafix, status Done, total applications 4, so nothing projected (units/visit set to 0). | — | — |   |
 | **J.D. · Dr. Bhagat** | 2× 5x5 · Weekly · 1 visit + 3x4 · Weekly · 1 visit | \$6,051 | \$4,840 | Not grafted Thu 12/17 (AJ, Chi West: "Got bigger"), nothing used from the shelf; next Thu 12/24 2:30 PM (assumed weekly, not confirmed), so projected from 12/24. |
 
@@ -173,8 +173,8 @@ Sold so far: **\$29,694** · 18 cases
 
 | Who | Plan | Upside | Downside | Note |
 | :-- | :-- | --: | --: | :-- |
-| **WCC stock** | Grafix 3x3 · 1 on the shelf cover 1 projected · 712063022 (10/16) + 712063227 (10/29) + 712063519 (11/10) + 712063889 (12/3) + 712064064 (12/14) | -\$1,116 | \$0 | 12/22: P.H. used one 3x3 on Tue 12/22 (A11, Chi West tap), count 2 -&gt; 1, already sold; it covers P.H.'s 12/29 visit. |
-| **WCC stock** | Grafix 2x3 · 4 on the shelf cover 0 projected · 712063226 (10/29) + 712063518 (11/10) + 712063913 (12/4) | \$0 | -\$900 | AJ 12/11 (5:41 PM): "Yes they're at the clinic": the 2 x 2x3 on PO 712063913 (ordered 12/4, in December sales) are on the Elgin shelf, count 2 -&gt; 4, already sold. |
+| **WCC stock** | Grafix 3x3 · 2 on the shelf cover 0 projected · 712063022 (10/16) + 712063227 (10/29) + 712063519 (11/10) + 712063889 (12/3) + 712064064 (12/14) | — | — |   |
+| **WCC stock** | Grafix 2x3 · 2 on the shelf cover 0 projected · 712063226 (10/29) + 712063518 (11/10) + 712063913 (12/4) | — | — |   |
 | **WCC stock** | Grafix 5x5 · 6 on the shelf cover 2 projected · 712063226 (10/29) + 712063910 (12/4) + 712064063 (12/14) | -\$4,840 | -\$4,840 | Delivered 12/15 (assumed, AJ 12/4: on the shelf the day after the order), count 1 -&gt; 6: 5 ordered 12/14 on PO 712064063 (AJ's photo of the PO 12/14: 5 x Grafix 5x5 sale order, \$2,420 each, in December sales rows 85-89; … |
 | **WCC stock** | Grafix 3x4 · 3 on the shelf cover 1 projected · 712063910 (12/4) + 712064063 (12/14) | -\$1,211 | \$0 | Delivered 12/15 (assumed, AJ 12/4: on the shelf the day after the order), count 1 -&gt; 3: 2 ordered 12/14 on PO 712064063 (AJ's photo of the PO 12/14: 2 x Grafix 3x4 sale order, \$1,210.50 each, in December sales rows 90-9… |
 
@@ -359,8 +359,8 @@ Sold so far: **\$190** · 1 case
 
 | Type | Lines | Upside | Downside |
 | :-- | --: | --: | --: |
-| Weekly and biweekly patients | 40 | \$10,902 | \$8,787 |
-| Less Good Sam WCC stock already sold | 9 | -\$8,802 | -\$6,591 |
+| Weekly and biweekly patients | 40 | \$9,787 | \$7,887 |
+| Less Good Sam WCC stock already sold | 9 | -\$7,687 | -\$5,691 |
 | Upcoming Stravix | 9 | \$2,656 | \$1,695 |
 | Potential new starts | 15 | \$550 | \$0 |
 | OASIS reorders (estimated) | 9 | \$0 | \$0 |
