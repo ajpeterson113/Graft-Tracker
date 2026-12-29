@@ -315,7 +315,7 @@ def parse_month(name, wb_v, wb_f, year, cs_dir, used_ids):
             'outstanding': num(g(c_out)) or 0, 'po': txt(g(c_po)), 'match': txt(g(c_match)),
             'submitted': txt(g(c_sub)), 'acctNo': txt(g(c_acct)), 'ref': txt(g(c_ref)),
             'exp': iso(g(c_exp)) or txt(g(c_exp)), 'notes': txt(g(c_notes)),
-            'slug': slug, 'gh': link or '', 'row': r,
+            'slug': slug, 'gh': link if 'github.com' in (link or '') else '', 'row': r,  # a case sheet kept off GitHub has no page to link
         }
         c['status'] = case_status(c)
         flags = []

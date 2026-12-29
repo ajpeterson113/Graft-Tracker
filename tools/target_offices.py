@@ -135,6 +135,10 @@ def overrides():
     if _OVER is None:
         p = os.path.join(HERE, 'target_offices.json')
         _OVER = json.load(open(p, encoding='utf8')) if os.path.exists(p) else {}
+        # entries added since the refreshes stopped writing to GitHub (AJ 12/29): one there wins over the repo's
+        q = os.path.join(os.environ.get('CW_LIVE') or '/mnt/project-files/tracker-live', 'target_offices.json')
+        if os.path.exists(q):
+            _OVER = dict(_OVER, **json.load(open(q, encoding='utf8')))
     return _OVER
 
 
