@@ -693,6 +693,8 @@ def build_events(repo_file, intel_file, prev, targets):
     intel = load(intel_file) if intel_file and os.path.isfile(intel_file) else None
     byid = {t['id']: t for t in targets}
     gone = {t['id'] for t in targets if t.get('arch')}  # archived: nothing about them shows anywhere
+    gone_npi = {str(t['npi']) for t in targets if t.get('arch') and t.get('npi')}
+    gone_nm = {str(t.get('name') or '').lower() for t in targets if t.get('arch')}
     items = []
 
     def add(d, k, h, t, s='', src='', p=3, target='', o='log'):
@@ -724,6 +726,8 @@ def build_events(repo_file, intel_file, prev, targets):
         for d, L in conf.items():
             add(d, 'upd', '', f'{len(L)} target{"" if len(L) == 1 else "s"} checked online, no change', ', '.join(sorted(L)), o='web')
         for n in intel.get('add') or []:
+            if (n.get('npi') and str(n['npi']) in gone_npi) or str(n.get('name') or '').lower() in gone_nm:
+                continue  # found by the web refresh, but AJ archived this surgeon
             add(n.get('d'), 'new', n.get('hosp'), f"New: {n.get('name')}{', ' + n['cred'] if n.get('cred') else ''}",
                 ' · '.join(x for x in (n.get('spec'), n.get('practice'), n.get('why')) if x), n.get('src'), 2, o='web')
     else:
