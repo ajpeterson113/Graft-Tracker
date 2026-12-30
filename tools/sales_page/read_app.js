@@ -118,6 +118,8 @@ const fontCss = [['Barlow Semi Condensed', 'BarlowSC', [500, 600, 700]], ['Sourc
   await open('year'); await shot('year');
   out.year = await p.evaluate(card);
   out.year.months = await p.evaluate(r => { const R = eval(r), n = R.querySelectorAll('#ycols .col').length, out = []; for (let i = 0; i < n; i++) { const c = R.querySelectorAll('#ycols .col')[i], bars = [...c.querySelectorAll('i')].map(x => [x.className, x.style.height]), t = c.querySelector('.t').style.bottom; c.click(); out.push({ bars, t, a: __L(R.querySelector('#yread .a')).join(' '), b: __L(R.querySelector('#yread .b')).join(' ') }); } return out; }, R);
+  /* By quarter (AJ 12/29): the card's two tables as shown */
+  out.year.qtr = await p.evaluate(r => { const c = eval(r).querySelector('#yqtr'); return c ? { note: __L(c.querySelector('.qn'))[0], t: [...c.querySelectorAll('table')].map(t => ({ k: t.dataset.q, lab: __L(t.previousElementSibling)[0], rows: [...t.querySelectorAll('tbody tr')].map(x => [...x.children].map(d => __L(d)[0] || '')) })) } : null; }, R);
   for (const k of ['pay', 'acct', 'prod']) {
     await lens(k); if (k !== 'pay') await shot('year-' + k);
     out.year[k] = await p.evaluate(r => { const l = eval(r).querySelector('#ylist'); return { rows: [...l.querySelectorAll('.pay,.it')].map(e => ({ l: __L(e), cls: e.className, mini: [...e.querySelectorAll('.mini i,.mini u')].map(i => [i.className || i.tagName, i.style.height]) })), stk: [...l.querySelectorAll('.stk')].map(e => ({ l: __L(e), w: e.querySelector('.b').style.width, seg: [...e.querySelectorAll('.b i')].map(i => i.style.width) })), table: [...l.querySelectorAll('table tr')].map(r => [...r.children].map(__L)), foot: __L(l.querySelector('.foot')), text: __L(l) }; }, R);

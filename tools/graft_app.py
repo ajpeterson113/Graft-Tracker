@@ -1179,6 +1179,14 @@ def cmd_build(xlsx, cs_dir, out, opts):
         'months': ymonths, 'periods': periods, 'weekly': weekly,
         'tabs': [{'tab': m['tab'], 'ym': m['ym'], 'period': m['period'], 'n': len(m['cases']), 'sales': m['hdr']['sales'], 'target': m['hdr'].get('quota')} for m in months],
     }
+    # CENTRIO sold by period, for the By quarter tables on Year (AJ 12/29: "Add quarterly breakdowns for me in GitHub and app").
+    # The tracker holds only a year figure, so the periods are kept in tools/sales_page/centrio_sold.json.
+    try:
+        ck = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'sales_page', 'centrio_sold.json'), encoding='utf8'))
+        if str(ck['year']) == str(summary['end'])[:4]:
+            snap['year']['centrio'] = ck['periods']
+    except (OSError, KeyError, ValueError) as e:
+        print(f'NOTE no CENTRIO sales by period ({e}): Year shows quarters for tissue only', file=sys.stderr)
     # VERSAJET in the period (AJ 12/4: "Add my VersaJet PO from ambulatory to projections"): its own line in the
     # projections, measured against the VERSAJET year target (Analytics, "VERSAJET full-year target"), never added to
     # the tissue numbers. `sheet` is the Projections tab's own VERSAJET figure, for tools/reconcile.py.

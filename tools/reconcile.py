@@ -115,6 +115,12 @@ def checks(core, cases, forecast):
         if CT.get('target'):
             same('CENTRIO percent of its year target (upside)', n(CT.get('pctUp')) * 100, round((n(CT.get('ytd')) + n(CT.get('up'))) / n(CT['target']), 4) * 100)
             same('CENTRIO percent of its year target (downside)', n(CT.get('pctDown')) * 100, round((n(CT.get('ytd')) + n(CT.get('down'))) / n(CT['target']), 4) * 100)
+        # by period (the By quarter tables, AJ 12/29) against the tracker's year figure, which takes the current period's kits only once it closes
+        C = Y.get('centrio')
+        if C is not None and CT.get('ytd') is not None:
+            tot = sum(n(v) for v in C.values())
+            if abs(tot - n(CT['ytd'])) > .01:
+                same('CENTRIO sold in closed periods against the CENTRIO year to date', tot - n(C.get(pid)), CT['ytd'])
     M = core.get('months') or []
     for t in core.get('tabs') or []:
         ym = str(t.get('ym') or '')

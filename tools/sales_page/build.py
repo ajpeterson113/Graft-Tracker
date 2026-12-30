@@ -484,6 +484,8 @@ class Build:
         o = ['## Year\n', self.pic('year', lambda c: draw.rng(c0, ['bl', 'mid', 'HATCH'], 'Year', 480, c), f"2026 tissue: {c0['big']}. {c0['sub']} {c0['chip']}. " + ' '.join(f"{low(k['k'])} {k['v']} ({k['s']})." for k in c0['cells']), '2026 against target', 410, True)]
         o += [self.pic('year-buckets', lambda c, k=k: draw.bucket(k, 'VERSAJET and CENTRIO', 480, c), ' '.join(f"{r[0]} {' '.join(r[1:])}." for r in k['rows']), '2026 against target', 410) + '<br>' for k in y['cards'] if k['id'] == 'ybkt']
         o.append(self.pic('months', lambda c: draw.months(y, c), 'Month by month: ' + y['months'][-1]['a'] + ', ' + y['months'][-1]['b'], 'Month by month', 410))
+        if y.get('qtr'):       # its own card, because the table below runs off a phone's screen before the last columns
+            o.append('<br clear="all">\n' + self.pic('quarters', lambda c: draw.quarters(y['qtr'], c), 'By quarter. ' + ' '.join(f"{q['lab']}: " + ' '.join(f"{r[0]} {r[1]} of {r[2]}, {r[3]}, to 100% {r[4]}, to 105% {r[5]}." for r in q['rows']) for q in y['qtr']['t']), 'By quarter', 410))
         o.append('<br clear="all">\n')
         rows = [[f"In SFDC as of {md(Y['sfdcAsOf'])}", E(m0(Y['sfdcYtd']))], ['Submitted, not in SFDC yet', E(m0(Y['submitted']))], ['**Year to date**', f"**{E(m0(Y['ytd']))}**"],
                 ['Year target', E(m0(Y['target']))], ['Left to target', E(m0(Y['remaining']))], ['Booked, not submitted yet', E(m0(Y['booked']))], ['Projected finish, upside', E(f"{m0(Y['projYtdUp'])} · {Y['projPctUp'] * 100:.0f}%")],
@@ -503,6 +505,9 @@ class Build:
         for i, (m, v) in enumerate(zip(core['months'], y['months'])):
             ms.append([f'P{i + 1}', E(m['m']), E(m0(m['sales'])), E(m0(m['target'])), f"{int(m['pct'] * 100 + .5)}%",
                        E(v['b'].split(' · ', 1)[1])])
+        if y.get('qtr'):       # AJ 12/29: "Add quarterly breakdowns for me in GitHub and app"
+            o.append(self.sec('By quarter', '\n'.join(f"**{E(q['lab'])}**\n\n" + table(['Quarter', 'Sales', 'Target', 'Percent', 'Left to 100%', 'Left to 105%'], [[E(x) for x in r] for r in q['rows']], range(1, 6)) for q in y['qtr']['t'])
+                              + f"\n{E(y['qtr']['note'])}. Q1 is P1 to P3, Q2 P4 to P6, Q3 P7 to P9, Q4 P10 to P12.\n", up))
         o.append(self.sec('Month by month', table(['Period', 'Month', 'Sales', 'Target', 'Percent', 'Against target'], ms, (2, 3, 4)), up))
         rows = []
         for r in y['acct']['rows']:
@@ -639,6 +644,25 @@ def check(b, text, cw):
     for d in core['periods'][:-1]:
         same(f"Year: {d['p']} payout", row(yr, d['p']), d['commission'], True)
     same(f"Year: {core['period']['id']} commission so far is Home's", row(yr, core['period']['id']), (sf + sb) * N['comm']['rate'], True)
+    # quarters: the page's rows against the months, the VERSAJET rows, CENTRIO by period and the year targets
+    quarters = []
+    if a['year'].get('qtr'):
+        cur, ce = int(core['period']['id'][1:]), Y.get('centrio') or {}
+        vj = lambda p: sum(c['price'] or 0 for c in every.values() if str(c['prod']).upper().startswith('VERSA') and c['status'] in ('insfdc', 'submitted') and c['period'] == p)
+        parts = yr.split('\n### By quarter')[1].split('\n###')[0].split('\n**')[1:]
+        if len(parts) != (2 if ce else 1):
+            bad.append(f'Year: {len(parts)} quarter tables on the page')
+        for part, extra in zip(parts, (False, True)):
+            for q in range(1, (cur - 1) // 3 + 2):
+                P = range(3 * q - 2, 3 * q + 1)
+                s = sum((sf + sb if p == cur else core['months'][p - 1]['sales']) for p in P if p <= cur) + (sum(ce.get(f'P{p}', 0) + vj(f'P{p}') for p in P) if extra else 0)
+                tg = sum(core['months'][p - 1]['target'] for p in P) + ((F['ct']['target'] + F['vj']['target']) / 4 if extra else 0)
+                lab = f"Year: Q{q} {'total' if extra else 'tissue'}"
+                same(lab, row(part, f'Q{q}', 1), s)
+                same(lab + ' target', row(part, f'Q{q}', 2), tg)
+                for i, m in ((4, 1), (5, 1.05)):
+                    same(f'{lab}, left to {m * 100:.0f}%', row(part, f'Q{q}', i) or 0, max(0, tg * m - s))
+                quarters += [s, tg, max(0, tg - s), max(0, tg * 1.05 - s), f'{s / tg * 100:.1f}%', '105%', '100%']
     for h in re.findall(r'\]\(#([^)]+)\)|href="#([^"]+)"', text):     # every figure and jump link has somewhere to land, once
         n = sum(slug(x) == (h[0] or h[1]) for x in re.findall(r'^#+ (.+)$', t, re.M))
         if n != 1:
@@ -655,7 +679,8 @@ def check(b, text, cw):
     for L in g.values():
         for ac in {c['acct'] for c in L}:
             sums.append(sum(c['price'] for c in L if c['acct'] == ac))
-    for v in sums:
+    ok |= {v for v in quarters if isinstance(v, str)}
+    for v in sums + [v for v in quarters if not isinstance(v, str)]:
         ok |= {m0(v), m2(v)}
     body = re.sub(r'(srcset|src|width)="[^"]*"', '', t)
     for where, s in [('the page', body)] + [(f, ' '.join(plain(x) for x in re.findall(r'data-t="([^"]*)"', x_))) for f, x_ in b.pics.items()]:

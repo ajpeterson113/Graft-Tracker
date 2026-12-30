@@ -1,1 +1,13 @@
-{"period": "P12", "ytd": 5830, "sold": 1440, "why": "The three P12 kits (MH121726, MH121026, MH123126, $480 each) are invoiced per AJ's 12/29 Daily Sales Dashboard. The tracker's Analytics B24 stays at the P4 to P6 figure until P12 closes, because B22 / B23 already count them. Used only while the period and the tracker's figure are these; update it when another kit is submitted."}
+{
+ "year": 2026,
+ "periods": {
+  "P4": 2120,
+  "P5": 2120,
+  "P6": 1590,
+  "P12": 1440
+ },
+ "period": "P12",
+ "ytd": 5830,
+ "sold": 1440,
+ "why": "The three P12 kits (MH121726, MH121026, MH123126, $480 each) are invoiced per AJ's 12/29 Daily Sales Dashboard. The tracker's Analytics B24 stays at the P4 to P6 figure until P12 closes, because B22 / B23 already count them. Used only while the period and the tracker's figure are these; update it when another kit is submitted. `periods` is every CENTRIO sale of the year by the period it was invoiced in (his SFDC history export of 12/14: 11 Office Single Kits at $530, Instep Podiatry; then the three P12 kits); tools/graft_app.py sends it to Chi West as year.centrio for the By quarter tables. Raise `sold` and the period's figure together."
+}
