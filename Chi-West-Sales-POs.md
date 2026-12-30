@@ -2,7 +2,7 @@
 
 # Chi West Sales & POs
 
-**Last updated Tue 12/29, 6:05 PM CT** · P12 · shipping day 21 of 23 · every number checked against Chi West
+**Last updated Tue 12/29, 6:09 PM CT** · P12 · shipping day 21 of 23 · every number checked against Chi West
 
 [Home sales](#home-sales) · [Cases (0)](#cases-0) · [Projections](#projections) · [Year](#year)
 
@@ -464,8 +464,8 @@ On hold or no date: 48 patients, \$0
 
 ## Year
 
-<a href="#2026-against-target"><picture><source media="(prefers-color-scheme: dark)" srcset="view/sales/year-dark-91da483a.svg"><img src="view/sales/year-light-3f0376b6.svg" width="410" align="left" alt="2026 tissue: &#36;1.23M of &#36;1.24M. 99% of the year. Finishing at 100% to 101%. 6 of 11 periods hit target. In SFDC &#36;1.20M (as of 12/29). Submitted &#36;24.1K (not in SFDC yet). Still to come &#36;15.5–16.9K (rest of the P12 projection). Left to target &#36;9.7K (all on P12). Likely short &#36;0–0 (after P12). Next payout &#36;9.6K (P11 · Fri 1/29)."></picture></a>
-<a href="#2026-against-target"><picture><source media="(prefers-color-scheme: dark)" srcset="view/sales/year-buckets-dark-6cdbd3d2.svg"><img src="view/sales/year-buckets-light-f6e1b41a.svg" width="410" alt="VERSAJET &#36;550 of &#36;10,000 · 5.5%. CENTRIO &#36;5,830 of &#36;25,349 · 23%."></picture></a><br>
+<a href="#2026-against-target"><picture><source media="(prefers-color-scheme: dark)" srcset="view/sales/year-dark-9d667a25.svg"><img src="view/sales/year-light-89f41103.svg" width="410" align="left" alt="2026 tissue: &#36;1.23M of &#36;1.24M. 99% of the year. Finishing at 100% to 101%. 6 of 11 periods hit target. In SFDC &#36;1.20M (as of 12/29). Submitted &#36;24.1K (not in SFDC yet). Still to come &#36;15.5–16.9K (rest of the P12 projection). Left to target &#36;9.7K (all on P12). Likely short &#36;0 (after P12). Next payout &#36;9.6K (P11 · Fri 1/29)."></picture></a>
+<a href="#2026-against-target"><picture><source media="(prefers-color-scheme: dark)" srcset="view/sales/year-buckets-dark-164691bd.svg"><img src="view/sales/year-buckets-light-70983756.svg" width="410" alt="VERSAJET &#36;550 of &#36;10,000 · 5.5%. CENTRIO &#36;7,270 of &#36;25,349 · 29%."></picture></a><br>
 <a href="#month-by-month"><picture><source media="(prefers-color-scheme: dark)" srcset="view/sales/months-dark-2f4c6adc.svg"><img src="view/sales/months-light-186545db.svg" width="410" alt="Month by month: &#36;131.1K Dec · P12 so far · 110%, Target &#36;118.7K · over by &#36;12.5K"></picture></a>
 <br clear="all">
 
@@ -482,7 +482,7 @@ On hold or no date: 48 patients, \$0
 | Projected finish, upside | \$1,245,130 · 101% |
 | Projected finish, downside | \$1,243,715 · 100% |
 | VERSAJET | \$550 of \$10,000 · 5.5% |
-| CENTRIO | \$5,830 of \$25,349 · 23% |
+| CENTRIO | \$7,270 of \$25,349 · 29% |
 
 [↑ Year](#year)
 

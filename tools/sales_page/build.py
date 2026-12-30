@@ -156,6 +156,16 @@ def sales_so_far(a, cw):
             x.update(v=kd(lo) if kd(lo) == kd(hi) else f'{kd(lo)[:-1]}–{kd(hi)[1:]}' if kd(lo)[-1] == kd(hi)[-1] == 'K' else f'{kd(lo)}–{kd(hi)[1:]}', s=f'rest of the {pid} projection')
         elif x['k'] == 'LEFT TO TARGET':
             x['v'] = kd(left)
+        elif x['k'] == 'LIKELY SHORT' and re.fullmatch(r'\$0(–0)?', x['v']):
+            x.update(v='$0', c='')
+    # CENTRIO kits sold this period that the tracker's year figure leaves out until the period closes
+    ct, k = core['forecast']['ct'], json.load(open(os.path.join(HERE, 'centrio_sold.json')))
+    if k['period'] == pid and k['ytd'] == ct['ytd']:
+        for card in y['cards']:
+            for r in card['rows'] if card['id'] == 'ybkt' else []:
+                if r[0] == 'CENTRIO':
+                    t = k['ytd'] + k['sold']
+                    r[1:] = [f"{m0(t)} of {m0(ct['target'])} · {t / ct['target'] * 100:.0f}%"]
     # accounts and products, the current period's part
     raw = json.load(open(os.path.join(cw, 'data', 'cases.json')))['cases']
     short = {r['id']: r['short'] for r in raw}
