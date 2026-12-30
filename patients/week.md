@@ -2,7 +2,7 @@
 
 # This week
 
-**BIOT Chicago West** · 151 patients · updated Wed 12/30, 11:46 AM CT
+**BIOT Chicago West** · 151 patients · updated Wed 12/30, 12:51 PM CT
 
 | [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;16](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | <ins>**👥&nbsp;Patients**</ins> | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
@@ -58,13 +58,13 @@
 <a name="wed"></a>
 ### Wednesday, Dec 30 · Today
 
-6 visits · **Grafts:** OASIS Wound 3x3.5 ×2 · GRAFIX 16mm · GRAFIX 2x3 · OASIS Ultra 3x3.5 · STRAVIX · **Covering:** Caroline 1 · Not covered 1
+6 visits · 2 logged · **Grafts:** GRAFIX 16mm · GRAFIX 2x3 · OASIS Wound 3x3.5 · STRAVIX · **Covering:** Caroline 1
 
 | Time | Patient | Visit | Clinic | Status |
 | :-- | :-- | :-- | :-- | :-- |
-| **9:00&nbsp;AM** | **E.N.** | **A6** · OASIS Wound 3x3.5 | Alexian&nbsp;WCC<br>Dr.&nbsp;Turayhi · MA&nbsp;Joe | 👤&nbsp;Not&nbsp;covered |
-| **12:00&nbsp;PM** | **L.W.** | **A13** · OASIS Ultra 3x3.5 | NW&nbsp;Suburban&nbsp;F&A · HE<br>Dr.&nbsp;Adelstein |   |
-| **1:00&nbsp;PM** | **J.M.** | **A7** · OASIS Wound 3x3.5 | NW&nbsp;Suburban&nbsp;F&A · EG<br>Dr.&nbsp;Adelstein |   |
+| **9:00&nbsp;AM** | **E.N.** | **A6** · OASIS Wound 3x3.5 | Alexian&nbsp;WCC<br>Dr.&nbsp;Turayhi · MA&nbsp;Joe |   |
+| **12:00&nbsp;PM** | **L.W.** | **A13** · OASIS Ultra 3x3.5 | NW&nbsp;Suburban&nbsp;F&A · HE<br>Dr.&nbsp;Adelstein | ✅ Grafted A13 · Grafted tap in Chi West 12/30. OASIS Ultra 3x3.5 from the clinic's box (no PO, no new sale) |
+| **1:00&nbsp;PM** | **J.M.** | **A7** · OASIS Wound 3x3.5 | NW&nbsp;Suburban&nbsp;F&A · EG<br>Dr.&nbsp;Adelstein | ✅ Grafted A7 · Grafted tap in Chi West 12/30. OASIS Wound 3x3.5 from the clinic box (no PO, no new sale) |
 | **1:20&nbsp;PM** | **J.S.** | **A5** · GRAFIX 16mm | Alexian&nbsp;WCC<br>Dr.&nbsp;Joshi · MA&nbsp;Donna |   |
 | **1:30&nbsp;PM** | **Upcoming · Dr. Luetkehans** | **OR** · STRAVIX | Good&nbsp;Sam · Good&nbsp;Sam&nbsp;OR<br>Dr.&nbsp;Luetkehans | 👤&nbsp;Caroline&nbsp;covering |
 | **4:00&nbsp;PM** | **D.R.** | **A6** · GRAFIX 2x3 | NW&nbsp;Suburban&nbsp;F&A · HE<br>Dr.&nbsp;Goldkind |   |
@@ -126,10 +126,10 @@
 | **All clinics** | **2** | **3** | **6** | **8** | **1** | **20** | GRAFIX 16mm ×5 · GRAFIX 2x3 ×3 · OASIS Ultra 3x3.5 ×3 · OASIS Ultra 7x10 ×2 · OASIS Wound 3x3.5 ×2 · CENTRIO ×1 · GRAFIX 1.5x2 ×1 · GRAFIX 2x 5x5 + 3x4 ×1 · OASIS Wound Matrix 3x3.5 ×1 · STRAVIX ×1 |
 
 
-**Covering this week:** Caroline 3 · Not covered 1
+**Covering this week:** Caroline 3
 
 
-<details><summary><b>Next week</b> · 13 visits booked so far</summary>
+<details><summary><b>Next week</b> · 12 visits booked so far</summary>
 
 <a name="next-mon"></a>
 ### Monday, Jan 4
@@ -166,11 +166,10 @@
 <a name="next-thu"></a>
 ### Thursday, Jan 7
 
-2 visits · **Grafts:** GRAFIX 16mm · STRAVIX 3x6
+1 visit · **Grafts:** STRAVIX 3x6
 
 | Time | Patient | Visit | Clinic | Status |
 | :-- | :-- | :-- | :-- | :-- |
-| **9:30&nbsp;AM** | **C.B.** | **A8** · GRAFIX 16mm | Good&nbsp;Sam<br>Dr.&nbsp;Ayesh |   |
 | **9:45&nbsp;AM** | **M.C.** | **A18** · STRAVIX 3x6 | Alexian&nbsp;Ambulatory<br>Dr.&nbsp;Lucas |   |
 
 
