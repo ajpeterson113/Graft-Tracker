@@ -2,7 +2,7 @@
 
 # P12 projection
 
-**BIOT Chicago West** · P12 · day 22 of 23 · updated Wed 12/30, 11:46 AM CT
+**BIOT Chicago West** · P12 · day 22 of 23 · updated Wed 12/30, 12:51 PM CT
 
 | [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;16](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | <ins>**📈&nbsp;Projection**</ins> | [📦&nbsp;Stock](../tracker/stock.md) | [👥&nbsp;Patients](../Patients.md) | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
@@ -68,7 +68,7 @@ Sold so far: **\$47,768** · 10 cases
 | **C.H. · Dr. Bach** | ON HOLD 10/6: not on Dr. Bach's 10/7 schedule and no follow-up booked, so nothing projected (upside or downside) until he's rescheduled. | — | — |   |
 | **W.K. · Dr. Ayesh** | DONE 12/17 (AJ, Chi West): taken off hold to Done at 7 applications; nothing projected (units/visit stays 0). | — | — |   |
 | **K.P. · Dr. Ayesh** | A11 Thu 12/17 was one 3x4 (lateral side, AJ's Chi West tap), so the size follows to 3x4 (AJ 12/3 rule) and K.P. is projected on the 3x4 row below; units/visit 0 here. + Next visit moved to Thu 1/14/27 10:15 AM (AJ's Chi West tap 12/30), so nothing is projected in P12. | — | — |   |
-| **C.B. · Dr. Ayesh** | Next visit moved to Thu 1/7/27 9:30 AM (AJ's Chi West tap 12/30), so nothing is projected in P12. | — | — |   |
+| **C.B. · Dr. Ayesh** | Next visit moved to Thu 1/14/27 9:30 AM (AJ's Chi West tap 12/30, 11:47 AM; it had been Thu 1/7), so nothing is projected in P12. | — | — |   |
 | **P.J. · Dr. Luetkehans** | DONE 12/23 (AJ, Chi West): not grafted tap for Thu 12/24 with Done; nothing projected (units/visit 0). | — | — |   |
 | **D.F. · Dr. Luetkehans** | ON HOLD 11/12 (AJ, Chi West): not grafted Thu 11/12 and set On hold, so nothing projected (upside or downside) until she's back on the schedule. | — | — |   |
 | **L.D. · Dr. Luetkehans** | 1.5x2 · Weekly · 1 visit | \$780 | \$426 | A32 Thu 12/17 2:45 PM (AJ's Chi West tap): 1.5x2, no PO, no new sale; next Thu 12/24 2:45 PM (assumed weekly), so projected from 12/24. |
@@ -243,7 +243,7 @@ Sold so far: **\$4,382** · 12 cases
 
 | Who | Plan | Upside | Downside | Note |
 | :-- | :-- | --: | --: | :-- |
-| **L.W. · Dr. Adelstein** | A12 Wed 12/23 12:00 PM (AJ's Chi West tap, A# set to 12 by AJ; the log had A9 on 12/17): OASIS 3x3.5 from the clinic's box, no new sale; next Wed 12/30 12:00 PM (assumed… | — | — |   |
+| **L.W. · Dr. Adelstein** | A13 Wed 12/30 12:00 PM (AJ's Chi West tap): OASIS 3x3.5 from the clinic's box, no new sale. | — | — |   |
 | **R.E. · Dr. Hussain** | Approved in the Patients app 11/2: IVRs received 11/2 (GRAFIX case 06579363, OASIS Wound case 06579505; Wellpoint Federal / BCBS Illinois), determinations pending; next … | — | — |   |
 | **D.R. · Dr. Goldkind** | AJ 12/23: the Wed 12/30 graft is already sold on sale order DR123026 (December row 116, booked), so nothing more is projected in P12; next visit to project Wed 1/6. | — | — |   |
 | **J.D. · Dr. Hussain** | 12/29: A7 Mon 12/21 (AJ 12/29, 2x3, sale order JD122126) and A8 Tue 12/29 (his Grafted tap, sale order JD122926) are logged; apps to date 6 -&gt; 8. Start stays 1/4 (nothin… | — | — |   |
@@ -378,7 +378,7 @@ Sold so far: **\$190** · 1 case
 | **M.I.** | Alexian WCC | Russo | OASIS Wound 3x3.5 | Done | A2 | Done (moved in the app 10/11) |
 | **M.C.** | Alexian Ambulatory | Lucas | Stravix 3x6 | Grafting (Stravix since 11/13) | A17 | Grafted Thu 12/24, A17, Stravix 3x6 LYU-261186\_36001 (AJ 12/28). |
 | **C.C.** | NW Suburban F&A | Adelstein | OASIS Ultra 3x3.5 | Grafting | A12 | A12 Mon 10/19 11:30 AM (HE). |
-| **J.M.** | NW Suburban F&A | Adelstein | OASIS Wound 3x3.5 | Grafting | A4 | A4 Wed 12/9 12:30 PM (EG), Grafted tap in Chi West 12/9; next Wed 12/16 12:30 PM (assumed weekly). |
+| **J.M.** | NW Suburban F&A | Adelstein | OASIS Wound 3x3.5 | Grafting | A7 | A7 Wed 12/30 1:00 PM (EG), Grafted tap in Chi West 12/30, from the clinic's box, no new sale (A5 Wed 12/16, A6 Wed 12/23 were logged too). |
 | **F.A.** | NW Suburban F&A | Adelstein | OASIS Ultra 3x7 | Grafting | A12 | Tue 10/20 11:30 AM (HE) held, not grafted — office running a new IVR (10/16). |
 | **P.M.** | NW Suburban F&A | Adelstein | OASIS Wound 3x3.5 | On hold | A8 | On hold (AJ 12/11; the NWSFA list for the week of 12/14). |
 | **C.T.** | NW Suburban F&A | Adelstein | OASIS Wound 3x3.5 | Grafting | A3 | A3 Thu 10/15 (AJ confirmed 10/18). |
