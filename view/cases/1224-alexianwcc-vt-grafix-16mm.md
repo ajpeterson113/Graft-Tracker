@@ -4,6 +4,11 @@
 
 [‹ Cases, PO in, not ready yet](../../Chi-West-Sales-POs.md#po-in-not-ready-yet)
 
+**PO**
+```
+660040000290956
+```
+
 |  |  |
 | :-- | :-- |
 | **Status** | PO in, not ready yet · Lot / SN to come |
