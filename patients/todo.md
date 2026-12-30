@@ -2,13 +2,13 @@
 
 # Patient to-do
 
-**BIOT Chicago West** · 151 patients · updated Wed 12/30, 1:26 PM CT
+**BIOT Chicago West** · 151 patients · updated Wed 12/30, 1:48 PM CT
 
-| [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;16](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | <ins>**👥&nbsp;Patients**</ins> | [🎯&nbsp;Targets](../Prospects.md) |
+| [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;17](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | <ins>**👥&nbsp;Patients**</ins> | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 
 
-| [👥&nbsp;All&nbsp;patients&nbsp;·&nbsp;151](../Patients.md) | [📅&nbsp;This&nbsp;week](../patients/week.md) | <ins>**✅&nbsp;To&nbsp;do&nbsp;·&nbsp;19**</ins> |
+| [👥&nbsp;All&nbsp;patients&nbsp;·&nbsp;151](../Patients.md) | [📅&nbsp;This&nbsp;week](../patients/week.md) | <ins>**✅&nbsp;To&nbsp;do&nbsp;·&nbsp;18**</ins> |
 |:-:|:-:|:-:|
 
 [Grafting 25](../patients/grafting.md) · [Potential New Start 2](../patients/potential-new-start.md) · [Pending 5](../patients/pending.md) · [Potential IVR 0](../patients/potential-ivr.md) · [On hold 16](../patients/on-hold.md) · [OR 52](../patients/or.md) · [Done 44](../patients/done.md) · [Denied 7](../patients/denied.md)
@@ -24,17 +24,16 @@
 | **S.M.** | Alexian WCC · Goldkind | GRAFIX 16mm | Not seen 12/28, Dr. Goldkind out (AJ 12/28); not confirmed with the office yet: Mon 1/4 1:30 PM |
 | **C.P.** | Alexian WCC · Joshi | GRAFIX 1.5x2 | Not seen 12/28, Dr. Joshi out (AJ 12/28); not confirmed with the office yet: Mon 1/4 1:45 PM |
 | **D.S.** | Alexian WCC · Joshi | GRAFIX 3x4 | Not on the office's schedule for the week of 12/28; not confirmed with the office yet: Tue 1/5 9:30 AM |
-| **C.S.** | Alexian WCC · Lucas | GRAFIX 3x3 | Possible application 12/25, not confirmed; not on the office's schedule for the week of 12/28 (Dr. Lucas out); not confirmed with the office yet: Fri 1/8 12:30 PM |
-| **E.J.** | Alexian WCC · Lucas | GRAFIX 16mm | Possible application 12/25, not confirmed; not on the office's schedule for the week of 12/28 (Dr. Lucas out); not confirmed with the office yet: Fri 1/8 1:40 PM |
+| **C.S.** | Alexian WCC · Lucas | GRAFIX 3x3 | Not on the office's schedule for the week of 12/28 (Dr. Lucas out); not confirmed with the office yet: Fri 1/8 12:30 PM |
+| **E.J.** | Alexian WCC · Lucas | GRAFIX 16mm | Not on the office's schedule for the week of 12/28 (Dr. Lucas out); not confirmed with the office yet: Fri 1/8 1:40 PM |
 
 <a name="nofu"></a>
 
-## 🔴 No Follow-Up · 10
+## 🔴 No Follow-Up · 9
 
 | Patient | Clinic | Graft | Why |
 | :-- | :-- | :-- | :-- |
 | **D.F.** | Good Sam · Luetkehans | GRAFIX 5x5 | Verify: Assumed weekly (AJ 11/6): Thu 11/12 1:00 PM · usually Thu |
-| **L.D.** | Good Sam · Luetkehans | GRAFIX 1.5x2 | Verify: Assumed weekly (AJ 11/6): Thu 12/31 2:45 PM · usually Thu |
 | **M.C.** | Alexian Ambulatory · Lucas | STRAVIX 3x6 | Verify: Not seen the week of 12/28, Dr. Lucas out (AJ 12/28); assumed Thu 1/7 9:45 AM · usually Fri |
 | **C.C.** | NW Suburban F&A · Adelstein | OASIS Ultra 3x3.5 | Verify: NWSFA list: patient cancelled Mon 12/28; assumed Mon 1/4 11:30 AM · usually Mon |
 | **G.K.** | NW Suburban F&A · Adelstein | OASIS Ultra 3x3.5 | Verify: Assumed weekly (AJ 11/6): Mon 1/4 11:00 AM · usually Mon |
