@@ -4,6 +4,13 @@
 
 [‹ Cases, VERSAJET](../../Chi-West-Sales-POs.md#versajet)
 
+<a href="https://github.com/ajpeterson113/Graft-Tracker/raw/main/case-sheets/mc-1106-versajet.pdf"><picture><source media="(prefers-color-scheme: dark)" srcset="../sales/button-download-case-sheet-dark-bc183fd1.svg"><img src="../sales/button-download-case-sheet-light-c593fc03.svg" width="190" alt="Download case sheet"></picture></a>
+
+**PO**
+```
+660040000287570
+```
+
 |  |  |
 | :-- | :-- |
 | **Status** | VERSAJET |

@@ -4,6 +4,16 @@
 
 [‹ Cases, In SFDC](../../Chi-West-Sales-POs.md#in-sfdc)
 
+**Lot/SN**
+```
+A260033_16008
+```
+
+**PO**
+```
+PO006346146
+```
+
 |  |  |
 | :-- | :-- |
 | **Status** | In SFDC |

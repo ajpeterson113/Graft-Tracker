@@ -4,6 +4,16 @@
 
 [‹ Cases, In SFDC](../../Chi-West-Sales-POs.md#in-sfdc)
 
+**Lot/SN**
+```
+LYA-260376_16018
+```
+
+**PO**
+```
+PO006307706
+```
+
 |  |  |
 | :-- | :-- |
 | **Status** | In SFDC |

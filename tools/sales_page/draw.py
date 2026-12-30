@@ -127,6 +127,16 @@ def gauge(h, c):
     return s
 
 
+def button(lab, c):
+    """an outlined button, orange like the app's, with a download arrow"""
+    w = math.ceil(width(lab, 'b6', 15)) + 54
+    s = Svg(w, 40, lab, c)
+    s.rect(1, 1, w - 2, 38, c['surface'], 10, c['orr'])
+    s.path('M22 12 V23 M17 18.5 L22 23.5 L27 18.5 M15 28 H29', stroke=c['orink'], w=2, extra='stroke-linecap="round" stroke-linejoin="round"')
+    s.text(39, 25, lab, 'b6', 15, c['orink'])
+    return s
+
+
 def stat(lab, val, c):
     """one of Home's four buttons"""
     s = Svg(124, 84, lab, c)
