@@ -2,16 +2,16 @@
 
 # Chi West Sales & POs
 
-**Last updated Tue 12/29, 10:10 PM CT** · P12 · shipping day 21 of 23 · every number checked against Chi West
+**Last updated Wed 12/30, 6:51 AM CT** · P12 · shipping day 22 of 23 · every number checked against Chi West
 
 [Home sales](#home-sales) · [Cases (0)](#cases-0) · [Projections](#projections) · [Year](#year)
 
 ## Home sales
 
-<a href="#pace"><picture><source media="(prefers-color-scheme: dark)" srcset="view/sales/gauge-dark-440993b2.svg"><img src="view/sales/gauge-light-e753235f.svg" width="344" align="left" alt="&#36;131,149, 110% of &#36;118,694, in SFDC + submitted. ▲ 20 pts ahead of the calendar."></picture></a>
+<a href="#pace"><picture><source media="(prefers-color-scheme: dark)" srcset="view/sales/gauge-dark-6fae6477.svg"><img src="view/sales/gauge-light-f3069596.svg" width="344" align="left" alt="&#36;131,149, 110% of &#36;118,694, in SFDC + submitted. ▲ 15 pts ahead of the calendar."></picture></a>
 <a href="#booked"><picture><source media="(prefers-color-scheme: dark)" srcset="view/sales/home-booked-dark-8c0e4a1c.svg"><img src="view/sales/home-booked-light-c4835267.svg" width="124" alt="Booked &#36;142,753"></picture></a> <a href="#to-go"><picture><source media="(prefers-color-scheme: dark)" srcset="view/sales/home-to-go-dark-14fa3764.svg"><img src="view/sales/home-to-go-light-8c847926.svg" width="124" alt="To go &#36;0"></picture></a> <a href="#commission-so-far"><picture><source media="(prefers-color-scheme: dark)" srcset="view/sales/home-commission-dark-8b5a07e5.svg"><img src="view/sales/home-commission-light-e5f9aee3.svg" width="124" alt="Commission &#36;13,115"></picture></a> <a href="#year-so-far"><picture><source media="(prefers-color-scheme: dark)" srcset="view/sales/home-year-dark-89d1614c.svg"><img src="view/sales/home-year-light-f719bc1a.svg" width="124" alt="Year 99%"></picture></a><br>
 <a href="#waiting-on-a-po"><picture><source media="(prefers-color-scheme: dark)" srcset="view/sales/pipe-needspo-dark-b6c6c525.svg"><img src="view/sales/pipe-needspo-light-b085acee.svg" width="98" alt="Waiting on PO: 4, &#36;5,844"></picture></a> <a href="#needs-a-look"><picture><source media="(prefers-color-scheme: dark)" srcset="view/sales/pipe-check-dark-b236ff3e.svg"><img src="view/sales/pipe-check-light-59f6e6b1.svg" width="98" alt="Needs a look: 12, &#36;5,760"></picture></a> <a href="#ready-to-submit"><picture><source media="(prefers-color-scheme: dark)" srcset="view/sales/pipe-ready-dark-31a6b35d.svg"><img src="view/sales/pipe-ready-light-e2ab0f97.svg" width="98" alt="Ready to submit: 0, &#36;0"></picture></a> <a href="#submitted-not-in-sfdc-yet"><picture><source media="(prefers-color-scheme: dark)" srcset="view/sales/pipe-submitted-dark-2a3bcdb8.svg"><img src="view/sales/pipe-submitted-light-e1a204a6.svg" width="98" alt="Submitted: 12, &#36;24,060"></picture></a> <a href="#in-sfdc"><picture><source media="(prefers-color-scheme: dark)" srcset="view/sales/pipe-insfdc-dark-a53938e4.svg"><img src="view/sales/pipe-insfdc-light-9638c6ca.svg" width="98" alt="In SFDC: 82, &#36;107,089"></picture></a><br>
-<a href="#accounts"><picture><source media="(prefers-color-scheme: dark)" srcset="view/sales/accounts-dark-f59a7420.svg"><img src="view/sales/accounts-light-1198eee1.svg" width="508" alt="Accounts, last 4 weeks against the 4 before: Good Sam ▲ 78%, St. Joseph Elgin ▲ 142%, Alexian WCC ▼ 11%, Alexian Ambulatory ▼ 35%, NW Suburban F&amp;A ▼ 40%, St. Alexius ▼ 67%"></picture></a><br clear="all">
+<a href="#accounts"><picture><source media="(prefers-color-scheme: dark)" srcset="view/sales/accounts-dark-a7f18dd0.svg"><img src="view/sales/accounts-light-de2802e7.svg" width="508" alt="Accounts, last 4 weeks against the 4 before: Good Sam ▲ 78%, St. Joseph Elgin ▲ 142%, Alexian WCC ▼ 11%, Alexian Ambulatory ▼ 35%, NW Suburban F&amp;A ▼ 40%, St. Alexius ▼ 67%"></picture></a><br clear="all">
 
 ### Commission so far
 
@@ -73,23 +73,23 @@ Of target 120%. Not counted: projections, VERSAJET, clinic stock.
 | :-- | --: |
 | Not counted: waiting on a PO | \$5,845 |
 | Not counted: needs a look | \$5,040 |
-| Per day · 3 shipping days left | \$0 |
+| Per day · 2 shipping days left | \$0 |
 
 [↑ Home sales](#home-sales)
 
 ### Pace
 
-**▲ 20 pts ahead of the calendar**
+**▲ 15 pts ahead of the calendar**
 
-\$142,753 of the \$118,694 target · 29 ahead the month (91%). Day 21 of 23 shipping days = 91% of the month. Each line adds to the one above it.
+\$142,753 of the \$118,694 target · 25 ahead the month (96%). Day 22 of 23 shipping days = 96% of the month. Each line adds to the one above it.
 
 | Total | \$ | % | Vs month |
 | :-- | --: | --: | --: |
-| In SFDC | \$107,089 | 90% | 1 behind |
-| + Submitted | \$131,149 | 110% | 19 ahead |
-| + POs not submitted · POs in hand | \$131,869 | 111% | 20 ahead |
-| + Waiting on PO · adds \$5,844 | \$137,713 | 116% | 25 ahead |
-| + Needs a look · adds \$5,040 · everything booked | \$142,753 | 120% | 29 ahead |
+| In SFDC | \$107,089 | 90% | 5 behind |
+| + Submitted | \$131,149 | 110% | 15 ahead |
+| + POs not submitted · POs in hand | \$131,869 | 111% | 15 ahead |
+| + Waiting on PO · adds \$5,844 | \$137,713 | 116% | 20 ahead |
+| + Needs a look · adds \$5,040 · everything booked | \$142,753 | 120% | 25 ahead |
 | Projected downside · end of period | \$146,644 | 124% | — |
 | Projected upside · end of period | \$148,059 | 125% | — |
 
@@ -184,10 +184,10 @@ The PO is in, but the account is not set up in SFDC yet.
 
 | Date | Initials | Account | Surgeon | Product | Size | Since the case | Lot / SN | Alexian ID | Price | Case sheet |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- | --: | :-- |
-| 12/4 | [E.J.](view/cases/ej-1204.md) | Alexian WCC | Lucas | Grafix PL Prime | 16mm | 25 days | LYA-260373\_16014 | 0003013245 | \$360.00 | [Case&nbsp;sheet](case-sheets/ej-1204.md) |
-| 12/8 | [D.K.](view/cases/dk-1208.md) | Alexian WCC | Lucas | Grafix PL Prime | 16mm | 21 days | LYA-260380\_16003 | 0003096605 | \$360.00 | [Case&nbsp;sheet](case-sheets/dk-1208.md) |
-| 12/15 | [O.B.](view/cases/ob-1215.md) | Sherman | Adam Bryniczka | Stravix PL | 3x6 | 14 days | LYU-261236\_36003 | — | \$2,655.50 | [Case&nbsp;sheet](case-sheets/ob-1215.md) |
-| 12/24 | [M.C.](view/cases/mc-1224.md) | Alexian Ambulatory | Lucas | Stravix PL | 3x6 | 5 days | LYU-261186\_36001 | — | \$2,469.00 | [Case&nbsp;sheet](case-sheets/mc-1224.md) |
+| 12/4 | [E.J.](view/cases/ej-1204.md) | Alexian WCC | Lucas | Grafix PL Prime | 16mm | 26 days | LYA-260373\_16014 | 0003013245 | \$360.00 | [Case&nbsp;sheet](case-sheets/ej-1204.md) |
+| 12/8 | [D.K.](view/cases/dk-1208.md) | Alexian WCC | Lucas | Grafix PL Prime | 16mm | 22 days | LYA-260380\_16003 | 0003096605 | \$360.00 | [Case&nbsp;sheet](case-sheets/dk-1208.md) |
+| 12/15 | [O.B.](view/cases/ob-1215.md) | Sherman | Adam Bryniczka | Stravix PL | 3x6 | 15 days | LYU-261236\_36003 | — | \$2,655.50 | [Case&nbsp;sheet](case-sheets/ob-1215.md) |
+| 12/24 | [M.C.](view/cases/mc-1224.md) | Alexian Ambulatory | Lucas | Stravix PL | 3x6 | 6 days | LYU-261186\_36001 | — | \$2,469.00 | [Case&nbsp;sheet](case-sheets/mc-1224.md) |
 
 [↑ Cases (0)](#cases-0)
 
@@ -494,7 +494,7 @@ On hold or no date: 48 patients, \$0
 | :-- | :-- | :-- | --: |
 | **P9** | Aug 30 - Sep 26 | Paid Fri 11/20 | \$4,582.67 |
 | **P10** | Sep 27 - Oct 31 | Paid Fri 12/18 | \$17,489.58 |
-| **P11** | Nov 1 - Nov 25 | Reports Mon 1/4 · pays Fri 1/29 · in 31 days | \$9,583.97 |
+| **P11** | Nov 1 - Nov 25 | Reports Mon 1/4 · pays Fri 1/29 · in 30 days | \$9,583.97 |
 | **P12** | Nov 26 - Dec 31 | Reports Mon 2/1 · pays Fri 2/26 | \$13,114.90 so far |
 
 Still to be paid: \$9,584 plus P12.

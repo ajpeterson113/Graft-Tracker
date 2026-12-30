@@ -2,7 +2,7 @@
 
 # P12 projection
 
-**BIOT Chicago West** · P12 · day 21 of 23 · updated Tue 12/29, 10:11 PM CT
+**BIOT Chicago West** · P12 · day 22 of 23 · updated Wed 12/30, 6:51 AM CT
 
 | [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;16](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | <ins>**📈&nbsp;Projection**</ins> | [📦&nbsp;Stock](../tracker/stock.md) | [👥&nbsp;Patients](../Patients.md) | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
@@ -131,7 +131,7 @@ Sold so far: **\$28,148** · 46 cases
 | **G.H. · Dr. Lucas** | DONE (AJ 12/18, Chi West): not grafted Fri 12/18, healed, status Done, 6 applications, so nothing more is projected (units/visit set to 0). | — | — |   |
 | **C.B. · Dr. Goldkind** | DONE (AJ 12/7, Chi West): healed, not grafted Mon 12/7; total applications 4, so nothing projected (units/visit set to 0). | — | — |   |
 | **E.J. · Dr. Lucas** | Not grafted Fri 12/18 (AJ's Chi West tap, no reason given); still 3 applications; next Fri 12/25 1:40 PM (assumed weekly, Christmas Day, not confirmed with the office ye… | — | — |   |
-| **J.S. · Dr. Joshi** | 16mm · Weekly · 1 visit · from 12/30 | \$360 | \$360 | A4 Wed 12/23 1:45 PM 16mm filed 12/28 from AJ's say-so with the bill-only PO 660040000290865 (December row 119; settles his 12/23 possible application; lot / SN to come with the case sheet), so 4 applications done; next… |
+| **J.S. · Dr. Joshi** | 16mm · Weekly · 1 visit | \$360 | \$360 | A4 Wed 12/23 1:45 PM 16mm filed 12/28 from AJ's say-so with the bill-only PO 660040000290865 (December row 119; settles his 12/23 possible application; lot / SN to come with the case sheet), so 4 applications done; next… |
 | **C.S. · Dr. Lucas** | A3 Fri 12/18 12:30 PM 3x3 filed 12/18 from AJ's Grafted tap (December row 105, LYA-260067\_33003, case sheet cs-1218, PO 660040000290746), so 3 applications done; next Fr… | — | — |   |
 | **V.T. · Dr. Halihan** | 16mm · Weekly · 1 visit · from 12/31 | \$360 | \$360 | A3 Thu 12/24 2:00 PM 16mm filed 12/28 from AJ's say-so with the bill-only PO 660040000290956 (December row 120; settles his 12/24 possible application; lot / SN to come with the case sheet), so 3 applications done on th… |
 
