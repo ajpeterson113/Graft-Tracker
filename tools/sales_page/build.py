@@ -680,8 +680,11 @@ def main():
     if x.check:
         return
     os.makedirs(os.path.join(repo, PICS), exist_ok=True)
-    for f in glob.glob(os.path.join(repo, PICS, '*.svg')):     # only this script's own pictures, replaced by the new ones
-        if os.path.relpath(f, repo) not in b.pics:
+    # GitHub can serve the page before this one for some minutes after a merge, so the pictures that page names stay until the next update
+    old = os.path.join(repo, PAGE)
+    last = set(re.findall(PICS + r'/[^"\s]+\.svg', open(old, encoding='utf-8').read())) if os.path.exists(old) else set()
+    for f in glob.glob(os.path.join(repo, PICS, '*.svg')):     # only this script's own pictures
+        if os.path.relpath(f, repo) not in b.pics and os.path.relpath(f, repo) not in last:
             os.remove(f)
     os.makedirs(os.path.join(repo, CASES), exist_ok=True)
     for f in glob.glob(os.path.join(repo, CASES, '*.md')):     # the same for its case pages; case sheets are never touched
