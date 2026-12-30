@@ -484,6 +484,8 @@ class Build:
         o = ['## Year\n', self.pic('year', lambda c: draw.rng(c0, ['bl', 'mid', 'HATCH'], 'Year', 480, c), f"2026 tissue: {c0['big']}. {c0['sub']} {c0['chip']}. " + ' '.join(f"{low(k['k'])} {k['v']} ({k['s']})." for k in c0['cells']), '2026 against target', 410, True)]
         o += [self.pic('year-buckets', lambda c, k=k: draw.bucket(k, 'VERSAJET and CENTRIO', 480, c), ' '.join(f"{r[0]} {' '.join(r[1:])}." for r in k['rows']), '2026 against target', 410) + '<br>' for k in y['cards'] if k['id'] == 'ybkt']
         o.append(self.pic('months', lambda c: draw.months(y, c), 'Month by month: ' + y['months'][-1]['a'] + ', ' + y['months'][-1]['b'], 'Month by month', 410))
+        if y.get('qtr'):       # its own card, because the table below runs off a phone's screen before the last columns
+            o.append('<br clear="all">\n' + self.pic('quarters', lambda c: draw.quarters(y['qtr'], c), 'By quarter. ' + ' '.join(f"{q['lab']}: " + ' '.join(f"{r[0]} {r[1]} of {r[2]}, {r[3]}, to 100% {r[4]}, to 105% {r[5]}." for r in q['rows']) for q in y['qtr']['t']), 'By quarter', 410))
         o.append('<br clear="all">\n')
         rows = [[f"In SFDC as of {md(Y['sfdcAsOf'])}", E(m0(Y['sfdcYtd']))], ['Submitted, not in SFDC yet', E(m0(Y['submitted']))], ['**Year to date**', f"**{E(m0(Y['ytd']))}**"],
                 ['Year target', E(m0(Y['target']))], ['Left to target', E(m0(Y['remaining']))], ['Booked, not submitted yet', E(m0(Y['booked']))], ['Projected finish, upside', E(f"{m0(Y['projYtdUp'])} · {Y['projPctUp'] * 100:.0f}%")],

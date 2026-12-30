@@ -294,6 +294,26 @@ def months(yv, c):
     return s
 
 
+def quarters(q, c):
+    """the By quarter card as the app shows it, sized so that every column fits on a phone"""
+    s = Svg(404, 42 + sum(58 + 28 * len(t['rows']) for t in q['t']) + 14, 'By quarter', c)
+    s.card(0, 0, 404, s.h)
+    s.label(18, 30, 'By quarter')
+    X, y = (18, 108, 182, 238, 312, 386), 42
+    for t in q['t']:
+        s.text(18, y + 18, t['lab'], 'b7', 15, c['ink'])
+        for x, h in zip(X[1:], ('Sales', 'Target', '%', 'To 100%', 'To 105%')):
+            s.label(x, y + 42, h, None, 'r', 11)
+        for i, r in enumerate(t['rows']):
+            b = y + 70 + 28 * i
+            s.line(18, b - 19, 386, b - 19, c['rule'])
+            for n, (x, v) in enumerate(zip(X, r)):
+                s.text(x, b, v, 'b7' if n < 2 or v == 'Done' else 'b4', 14, c['good'] if v == 'Done' else c['ink'], 'r' if n else 'l')
+        y += 58 + 28 * len(t['rows'])
+    s.text(18, y + 8, q['note'], 'b4', 13, c['mu'])
+    return s
+
+
 def mix(prod, c):
     s = Svg(980, 34 + 34 * len(prod['stk']) + 14, 'Mix by period', c)
     s.card(0, 0, 980, s.h)
