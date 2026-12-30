@@ -2,15 +2,20 @@
 
 # Chi West Sales & POs
 
-**Last updated Tue 12/29, 5:54 PM CT** · P12 · shipping day 21 of 23 · every number checked against Chi West
+**Last updated Tue 12/29, 6:05 PM CT** · P12 · shipping day 21 of 23 · every number checked against Chi West
 
-[Home sales](#home-sales) · [POs to submit (0)](#pos-to-submit) · [Projections](#projections) · [Year](#year)
+[Home sales](#home-sales) · [Cases (0)](#cases-0) · [Projections](#projections) · [Year](#year)
 
 ## Home sales
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="view/sales/home-dark-0e4fbde8.svg"><img src="view/sales/home-light-b4d17377.svg" width="100%" alt="&#36;131,149, 110% of &#36;118,694, in SFDC + submitted. ▲ 20 pts ahead of the calendar. Booked &#36;142,753. To go &#36;0. Commission &#36;13,115. Year 100%. Waiting on PO: 4, &#36;5,844. Needs a look: 12, &#36;5,760. Ready to submit: 0, &#36;0. Submitted: 12, &#36;24,060. In SFDC: 82, &#36;107,089."></picture>
+<a href="#pace"><picture><source media="(prefers-color-scheme: dark)" srcset="view/sales/gauge-dark-440993b2.svg"><img src="view/sales/gauge-light-e753235f.svg" width="344" align="left" alt="&#36;131,149, 110% of &#36;118,694, in SFDC + submitted. ▲ 20 pts ahead of the calendar."></picture></a>
+<a href="#booked"><picture><source media="(prefers-color-scheme: dark)" srcset="view/sales/home-booked-dark-8c0e4a1c.svg"><img src="view/sales/home-booked-light-c4835267.svg" width="124" alt="Booked &#36;142,753"></picture></a> <a href="#to-go"><picture><source media="(prefers-color-scheme: dark)" srcset="view/sales/home-to-go-dark-14fa3764.svg"><img src="view/sales/home-to-go-light-8c847926.svg" width="124" alt="To go &#36;0"></picture></a> <a href="#commission-so-far"><picture><source media="(prefers-color-scheme: dark)" srcset="view/sales/home-commission-dark-8b5a07e5.svg"><img src="view/sales/home-commission-light-e5f9aee3.svg" width="124" alt="Commission &#36;13,115"></picture></a> <a href="#year-so-far"><picture><source media="(prefers-color-scheme: dark)" srcset="view/sales/home-year-dark-89d1614c.svg"><img src="view/sales/home-year-light-f719bc1a.svg" width="124" alt="Year 99%"></picture></a><br>
+<a href="#waiting-on-a-po"><picture><source media="(prefers-color-scheme: dark)" srcset="view/sales/pipe-needspo-dark-b6c6c525.svg"><img src="view/sales/pipe-needspo-light-b085acee.svg" width="98" alt="Waiting on PO: 4, &#36;5,844"></picture></a> <a href="#needs-a-look"><picture><source media="(prefers-color-scheme: dark)" srcset="view/sales/pipe-check-dark-b236ff3e.svg"><img src="view/sales/pipe-check-light-59f6e6b1.svg" width="98" alt="Needs a look: 12, &#36;5,760"></picture></a> <a href="#ready-to-submit"><picture><source media="(prefers-color-scheme: dark)" srcset="view/sales/pipe-ready-dark-31a6b35d.svg"><img src="view/sales/pipe-ready-light-e2ab0f97.svg" width="98" alt="Ready to submit: 0, &#36;0"></picture></a> <a href="#submitted-not-in-sfdc-yet"><picture><source media="(prefers-color-scheme: dark)" srcset="view/sales/pipe-submitted-dark-2a3bcdb8.svg"><img src="view/sales/pipe-submitted-light-e1a204a6.svg" width="98" alt="Submitted: 12, &#36;24,060"></picture></a> <a href="#in-sfdc"><picture><source media="(prefers-color-scheme: dark)" srcset="view/sales/pipe-insfdc-dark-a53938e4.svg"><img src="view/sales/pipe-insfdc-light-9638c6ca.svg" width="98" alt="In SFDC: 82, &#36;107,089"></picture></a><br>
+<a href="#accounts"><picture><source media="(prefers-color-scheme: dark)" srcset="view/sales/accounts-dark-f59a7420.svg"><img src="view/sales/accounts-light-1198eee1.svg" width="508" alt="Accounts, last 4 weeks against the 4 before: Good Sam ▲ 78%, St. Joseph Elgin ▲ 142%, Alexian WCC ▼ 11%, Alexian Ambulatory ▼ 35%, NW Suburban F&amp;A ▼ 40%, St. Alexius ▼ 67%"></picture></a><br clear="all">
 
-<details open><summary><b>Commission so far: &#36;13,114.90</b> · 10% on &#36;131,148.95 · In SFDC + submitted</summary>
+### Commission so far
+
+**\$13,114.90** · 10% on \$131,148.95 · In SFDC + submitted
 
 | Counted | Sales | Commission |
 | :-- | --: | --: |
@@ -37,9 +42,9 @@ Rate: 10% on everything. Target reached, \$12,454.95 over.
 
 **Not counted:** \$720 POs not submitted · \$5,845 waiting on a PO. They count once they're submitted. VERSAJET is outside this number.
 
-</details>
+[↑ Home sales](#home-sales)
 
-<details><summary><b>Booked: &#36;142,753</b></summary>
+### Booked
 
 |  |  |
 | :-- | --: |
@@ -52,9 +57,9 @@ Rate: 10% on everything. Target reached, \$12,454.95 over.
 
 Of target 120%. Not counted: projections, VERSAJET, clinic stock.
 
-</details>
+[↑ Home sales](#home-sales)
 
-<details><summary><b>To go: &#36;0</b></summary>
+### To go
 
 |  |  |
 | :-- | --: |
@@ -70,9 +75,11 @@ Of target 120%. Not counted: projections, VERSAJET, clinic stock.
 | Not counted: needs a look | \$5,040 |
 | Per day · 3 shipping days left | \$0 |
 
-</details>
+[↑ Home sales](#home-sales)
 
-<details><summary><b>Pace: ▲ 20 pts ahead of the calendar</b></summary>
+### Pace
+
+**▲ 20 pts ahead of the calendar**
 
 \$142,753 of the \$118,694 target · 29 ahead the month (91%). Day 21 of 23 shipping days = 91% of the month. Each line adds to the one above it.
 
@@ -86,21 +93,25 @@ Of target 120%. Not counted: projections, VERSAJET, clinic stock.
 | Projected downside · end of period | \$146,644 | 124% | — |
 | Projected upside · end of period | \$148,059 | 125% | — |
 
-</details>
+[↑ Home sales](#home-sales)
 
-<details><summary><b>Year: 100% of the year's target</b></summary>
+### Year so far
+
+**99% of the year's target**
 
 | Year to date |   |
 | :-- | --: |
 | In SFDC as of 12/29 | \$1,204,160 |
-| In the tracker, not yet in SFDC | \$35,665 |
+| Submitted, not in SFDC yet | \$24,060 |
 | Projected year | 100%–101% |
-| Needed per period (P12, last period of 2026) | \$0 |
-| Left to the year's target | \$0 |
+| Needed per period (P12, last period of 2026) | \$9,673 |
+| Left to the year's target | \$9,673 |
 
-</details>
+[↑ Home sales](#home-sales)
 
-<details><summary><b>Accounts: last 4 weeks against the 4 before</b></summary>
+### Accounts
+
+Last 4 weeks against the 4 before.
 
 | Account | Change |
 | :-- | --: |
@@ -119,17 +130,23 @@ Of target 120%. Not counted: projections, VERSAJET, clinic stock.
 | GlenOaks | ▼ 100% |
 | Alexian Brothers Medical Center | ▼ 100% |
 
-</details>
+[↑ Home sales](#home-sales)
 
-## POs to submit
+## Cases (0)
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="view/sales/pos-dark-c7198fcd.svg"><img src="view/sales/pos-light-e9d1d5ff.svg" width="100%" alt="0 ready to submit, &#36;0. 2 on hold, &#36;1,045. 4 waiting on a PO, &#36;5,845. 12 submitted, not in SFDC yet, &#36;24,060."></picture>
+<a href="#ready-to-submit"><picture><source media="(prefers-color-scheme: dark)" srcset="view/sales/po-ready-dark-24ba4b3c.svg"><img src="view/sales/po-ready-light-48c05792.svg" width="138" alt="0 ready to submit, &#36;0"></picture></a> <a href="#on-hold"><picture><source media="(prefers-color-scheme: dark)" srcset="view/sales/po-hold-dark-3957c7b6.svg"><img src="view/sales/po-hold-light-4cfbb3a3.svg" width="138" alt="2 on hold, &#36;1,045"></picture></a> <a href="#po-in-not-ready-yet"><picture><source media="(prefers-color-scheme: dark)" srcset="view/sales/po-part-dark-9dca8d1d.svg"><img src="view/sales/po-part-light-cfbc08eb.svg" width="138" alt="2 PO in, not ready yet, &#36;720"></picture></a> <a href="#waiting-on-a-po"><picture><source media="(prefers-color-scheme: dark)" srcset="view/sales/po-wait-dark-926ea326.svg"><img src="view/sales/po-wait-light-e60dbd00.svg" width="138" alt="4 waiting on a PO, &#36;5,845"></picture></a> <a href="#submitted-not-in-sfdc-yet"><picture><source media="(prefers-color-scheme: dark)" srcset="view/sales/po-sub-dark-067d8442.svg"><img src="view/sales/po-sub-light-1b780d53.svg" width="138" alt="12 submitted, not in SFDC, &#36;24,060"></picture></a> <a href="#in-sfdc"><picture><source media="(prefers-color-scheme: dark)" srcset="view/sales/po-done-dark-3dc98457.svg"><img src="view/sales/po-done-light-84b18483.svg" width="138" alt="82 in SFDC, &#36;107,089"></picture></a>
 
-### Ready to submit · 0 · \$0.00
+### Ready to submit
+
+**0 · \$0.00**
 
 Nothing to submit right now.
 
-### On hold · 2 · \$1,045.00
+[↑ Cases (0)](#cases-0)
+
+### On hold
+
+**2 · \$1,045.00**
 
 The PO is in, but the account is not set up in SFDC yet.
 
@@ -137,85 +154,211 @@ The PO is in, but the account is not set up in SFDC yet.
 
 | Date | Initials | PO | Product | Size | Lot / SN | Price | Surgeon | Case sheet |
 | :-- | :-- | :-- | :-- | :-- | :-- | --: | :-- | :-- |
-| 10/7 | M.W. | MW100726 | Grafix PL Prime | 16mm | LYA-260007\_16005 | \$190.00 | Rojas | [Case&nbsp;sheet](case-sheets/mw-1007.md)<br>[Transfer&nbsp;log](case-sheets/mw-1007-transport-log.jpg) |
-| 11/4 | S.G. | SG110426 | Grafix PL Prime | 3x3 | LYA-250742\_33004 | \$855.00 | Rojas | [Case&nbsp;sheet](case-sheets/sg-1104.md)<br>[Transfer&nbsp;log](case-sheets/sg-1104-transport-log.jpg) |
+| 10/7 | [M.W.](view/cases/mw-1007.md) | MW100726 | Grafix PL Prime | 16mm | LYA-260007\_16005 | \$190.00 | Rojas | [Case&nbsp;sheet](case-sheets/mw-1007.md)<br>[Transfer&nbsp;log](case-sheets/mw-1007-transport-log.jpg) |
+| 11/4 | [S.G.](view/cases/sg-1104.md) | SG110426 | Grafix PL Prime | 3x3 | LYA-250742\_33004 | \$855.00 | Rojas | [Case&nbsp;sheet](case-sheets/sg-1104.md)<br>[Transfer&nbsp;log](case-sheets/sg-1104-transport-log.jpg) |
 
-### PO in, not ready yet · 2 · \$720.00
+[↑ Cases (0)](#cases-0)
+
+### PO in, not ready yet
+
+**2 · \$720.00**
 
 #### Alexian WCC · 2 · \$720.00
 
 | Date | Initials | PO | Product | Size | Lot / SN | Price | Surgeon | Alexian ID | Case sheet | Waiting on |
 | :-- | :-- | :-- | :-- | :-- | :-- | --: | :-- | :-- | :-- | :-- |
-| 12/23 | J.S. | 660040000290865 | Grafix PL Prime | 16mm | to come | \$360.00 | Joshi | 0003097500 | — | Lot / SN to come |
-| 12/24 | V.T. | 660040000290956 | Grafix PL Prime | 16mm | to come | \$360.00 | Halihan | 0003099658 | — | Lot / SN to come |
+| 12/23 | [J.S.](view/cases/1223-alexianwcc-js-grafix-16mm.md) | 660040000290865 | Grafix PL Prime | 16mm | to come | \$360.00 | Joshi | 0003097500 | — | Lot / SN to come |
+| 12/24 | [V.T.](view/cases/1224-alexianwcc-vt-grafix-16mm.md) | 660040000290956 | Grafix PL Prime | 16mm | to come | \$360.00 | Halihan | 0003099658 | — | Lot / SN to come |
 
-<details><summary><b>Submitted, not in SFDC yet · 12 · &#36;24,060.10</b></summary>
+[↑ Cases (0)](#cases-0)
 
-| Date | Initials | Account | Surgeon | Product | Size | PO | Lot / SN | Price | Case sheet |
-| :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- | --: | :-- |
-| 11/10 | T.P. | Elmhurst | Farhan | Stravix PL | 2x4 | P2386758 | LYU-251109\_24001 | \$1,767.00 | [Case&nbsp;sheet](case-sheets/tp-1110.md) |
-| 11/20 | J.R. | St. Joseph Elgin | Bryniczka | Stravix PL | 2x4 | 712064224 | LYU-260239\_24004 | \$1,650.00 | [Case&nbsp;sheet](case-sheets/jr-1120.md) |
-| 12/4 | M.C. | Alexian Ambulatory | Lucas | Stravix PL | 3x6 | 660040000290491 | LYU-260984\_36001 | \$2,469.00 | [Case&nbsp;sheet](case-sheets/mc-1204.md) |
-| 12/11 | M.C. | Alexian Ambulatory | Lucas | Stravix PL | 3x6 | 660040000290492 | LYU-260984\_36002 | \$2,469.00 | [Case&nbsp;sheet](case-sheets/mc-1211.md) |
-| 12/16 | E.J. | Hoffman Estates Surgery Center | Liao | Stravix PL | 2x4 | 7379 | LYU-261340\_24001 | \$1,553.10 | [Case&nbsp;sheet](case-sheets/ej-1216.md)<br>[Transfer&nbsp;log](case-sheets/ej-1216-transport-log.jpg) |
-| 12/16 | J.S. | Alexian WCC | Joshi | Grafix PL Prime | 16mm | 660040000290255 | LYA-260411\_16017 | \$360.00 | [Case&nbsp;sheet](case-sheets/js-1216.md) |
-| 12/17 | V.T. | Alexian WCC | Halihan | Grafix PL Prime | 16mm | 660040000290387 | LYA-260411\_16019 | \$360.00 | [Case&nbsp;sheet](case-sheets/vt-1217.md) |
-| 12/18 | C.S. | Alexian WCC | Lucas | Grafix PL Prime | 3x3 | 660040000290746 | LYA-260067\_33003 | \$1,115.50 | [Case&nbsp;sheet](case-sheets/cs-1218.md) |
-| 12/18 | G.H. | Good Sam | Luetkehans | Stravix PL | 2x4 | PO006434554 | LYU-260753\_24002 | \$1,695.00 | [Case&nbsp;sheet](case-sheets/gh-1218.md) |
-| 12/19 | S.B. | Good Sam | Luetkehans | Stravix PL | 3x6 (x3), 2x4 (x1) | PO006434546 | LYU-261255\_36004<br>LYU-261237\_36002<br>LYU-261237\_36001<br>LYU-261324\_24002 | \$9,661.50 | [Case&nbsp;sheet](case-sheets/sb-1219.md) |
-| 12/21 | C.P. | Alexian WCC | Joshi | Grafix PL Prime | 1.5x2 | 660040000290748 | LYA-260159\_15019 | \$600.00 | [Case&nbsp;sheet](case-sheets/cp-1221.md) |
-| 12/22 | D.K. | Alexian WCC | Lucas | Grafix PL Prime | 16mm | 660040000290743 | LYA-260423\_16012 | \$360.00 | [Case&nbsp;sheet](case-sheets/dk-1222.md) |
+### Waiting on a PO
 
-</details>
-
-<details><summary><b>Waiting on a PO · 4 · &#36;5,844.50</b></summary>
+**4 · \$5,844.50**
 
 | Date | Initials | Account | Surgeon | Product | Size | Since the case | Lot / SN | Alexian ID | Price | Case sheet |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- | --: | :-- |
-| 12/4 | E.J. | Alexian WCC | Lucas | Grafix PL Prime | 16mm | 25 days | LYA-260373\_16014 | 0003013245 | \$360.00 | [Case&nbsp;sheet](case-sheets/ej-1204.md) |
-| 12/8 | D.K. | Alexian WCC | Lucas | Grafix PL Prime | 16mm | 21 days | LYA-260380\_16003 | 0003096605 | \$360.00 | [Case&nbsp;sheet](case-sheets/dk-1208.md) |
-| 12/15 | O.B. | Sherman | Adam Bryniczka | Stravix PL | 3x6 | 14 days | LYU-261236\_36003 | — | \$2,655.50 | [Case&nbsp;sheet](case-sheets/ob-1215.md) |
-| 12/24 | M.C. | Alexian Ambulatory | Lucas | Stravix PL | 3x6 | 5 days | LYU-261186\_36001 | — | \$2,469.00 | [Case&nbsp;sheet](case-sheets/mc-1224.md) |
+| 12/4 | [E.J.](view/cases/ej-1204.md) | Alexian WCC | Lucas | Grafix PL Prime | 16mm | 25 days | LYA-260373\_16014 | 0003013245 | \$360.00 | [Case&nbsp;sheet](case-sheets/ej-1204.md) |
+| 12/8 | [D.K.](view/cases/dk-1208.md) | Alexian WCC | Lucas | Grafix PL Prime | 16mm | 21 days | LYA-260380\_16003 | 0003096605 | \$360.00 | [Case&nbsp;sheet](case-sheets/dk-1208.md) |
+| 12/15 | [O.B.](view/cases/ob-1215.md) | Sherman | Adam Bryniczka | Stravix PL | 3x6 | 14 days | LYU-261236\_36003 | — | \$2,655.50 | [Case&nbsp;sheet](case-sheets/ob-1215.md) |
+| 12/24 | [M.C.](view/cases/mc-1224.md) | Alexian Ambulatory | Lucas | Stravix PL | 3x6 | 5 days | LYU-261186\_36001 | — | \$2,469.00 | [Case&nbsp;sheet](case-sheets/mc-1224.md) |
 
-</details>
+[↑ Cases (0)](#cases-0)
 
-<details><summary><b>Needs a look, no PO yet · 8 · &#36;3,995.00</b></summary>
+### Needs a look
+
+**12 · \$5,760.00**
+
+[On hold: 2](#on-hold) · [PO in, not ready yet: 2](#po-in-not-ready-yet) · No PO yet: 8
 
 | Date | Initials | Account | Surgeon | Product | Size | Why | Lot / SN | Price | Case sheet |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- | --: | :-- |
-| 9/16 | A.P. | Alexian WCC | Hussain | Grafix PL Prime | 1.5x2 | Waiting on a PO over 30 days | LYA-250733\_15013 | \$600.00 | [Case&nbsp;sheet](case-sheets/ap-0916.md) |
-| 10/9 | R.C. | Central DuPage F&amp;A | Luetkehans | Grafix PL Prime | 3x4 | Waiting on a PO over 30 days | LYA-250008\_34006 | \$1,020.00 | [Case&nbsp;sheet](case-sheets/rc-1009-3x4.md)<br>[Transfer&nbsp;log](case-sheets/rc-1009-transport-log.jpg) |
-| 10/14 | M.W. | Romano Lombard | Rojas | Grafix PL Prime | 16mm | Romano Lombard · no PO yet | LYA-260146\_16009 | \$190.00 | [Case&nbsp;sheet](case-sheets/mw-1014.md)<br>[Transfer&nbsp;log](case-sheets/mw-1014-transport-log.jpg) |
-| 11/11 | S.G. | Romano Lombard | Rojas | Grafix PL Prime | 3x3 | Romano Lombard · no PO yet | LYA-250533\_33005 | \$855.00 | [Case&nbsp;sheet](case-sheets/sg-1111.md)<br>[Transfer&nbsp;log](case-sheets/sg-1111-transport-log.jpg) |
-| 11/18 | S.G. | Romano Lombard | Rojas | Grafix PL Prime | 2x3 | Romano Lombard · no PO yet | LYA-250625\_23005 | \$570.00 | [Case&nbsp;sheet](case-sheets/sg-1118.md)<br>[Transfer&nbsp;log](case-sheets/sg-1118-transport-log.jpg) |
-| 11/25 | S.G. | Romano Lombard | Rojas | Grafix PL Prime | 1.5x2 | Romano Lombard · no PO yet | LYA-260159\_15003 | \$285.00 | [Case&nbsp;sheet](case-sheets/sg-1125.md)<br>[Transfer&nbsp;log](case-sheets/sg-1125-transport-log.jpg) |
-| 12/2 | S.G. | Romano Lombard | Rojas | Grafix PL Prime | 1.5x2 | Romano Lombard · no PO yet | LYA-260222\_15011 | \$285.00 | [Case&nbsp;sheet](case-sheets/sg-1202.md)<br>[Transfer&nbsp;log](case-sheets/sg-1202-transport-log.jpg) |
-| 12/9 | S.G. | Romano Lombard | Rojas | Grafix PL Prime | 16mm | Romano Lombard · no PO yet | LYA-260377\_16012 | \$190.00 | [Case&nbsp;sheet](case-sheets/sg-1209.md)<br>[Transfer&nbsp;log](case-sheets/sg-1209-transport-log.jpg) |
+| 9/16 | [A.P.](view/cases/ap-0916.md) | Alexian WCC | Hussain | Grafix PL Prime | 1.5x2 | Waiting on a PO over 30 days | LYA-250733\_15013 | \$600.00 | [Case&nbsp;sheet](case-sheets/ap-0916.md) |
+| 10/9 | [R.C.](view/cases/rc-1009-3x4.md) | Central DuPage F&amp;A | Luetkehans | Grafix PL Prime | 3x4 | Waiting on a PO over 30 days | LYA-250008\_34006 | \$1,020.00 | [Case&nbsp;sheet](case-sheets/rc-1009-3x4.md)<br>[Transfer&nbsp;log](case-sheets/rc-1009-transport-log.jpg) |
+| 10/14 | [M.W.](view/cases/mw-1014.md) | Romano Lombard | Rojas | Grafix PL Prime | 16mm | Romano Lombard · no PO yet | LYA-260146\_16009 | \$190.00 | [Case&nbsp;sheet](case-sheets/mw-1014.md)<br>[Transfer&nbsp;log](case-sheets/mw-1014-transport-log.jpg) |
+| 11/11 | [S.G.](view/cases/sg-1111.md) | Romano Lombard | Rojas | Grafix PL Prime | 3x3 | Romano Lombard · no PO yet | LYA-250533\_33005 | \$855.00 | [Case&nbsp;sheet](case-sheets/sg-1111.md)<br>[Transfer&nbsp;log](case-sheets/sg-1111-transport-log.jpg) |
+| 11/18 | [S.G.](view/cases/sg-1118.md) | Romano Lombard | Rojas | Grafix PL Prime | 2x3 | Romano Lombard · no PO yet | LYA-250625\_23005 | \$570.00 | [Case&nbsp;sheet](case-sheets/sg-1118.md)<br>[Transfer&nbsp;log](case-sheets/sg-1118-transport-log.jpg) |
+| 11/25 | [S.G.](view/cases/sg-1125.md) | Romano Lombard | Rojas | Grafix PL Prime | 1.5x2 | Romano Lombard · no PO yet | LYA-260159\_15003 | \$285.00 | [Case&nbsp;sheet](case-sheets/sg-1125.md)<br>[Transfer&nbsp;log](case-sheets/sg-1125-transport-log.jpg) |
+| 12/2 | [S.G.](view/cases/sg-1202.md) | Romano Lombard | Rojas | Grafix PL Prime | 1.5x2 | Romano Lombard · no PO yet | LYA-260222\_15011 | \$285.00 | [Case&nbsp;sheet](case-sheets/sg-1202.md)<br>[Transfer&nbsp;log](case-sheets/sg-1202-transport-log.jpg) |
+| 12/9 | [S.G.](view/cases/sg-1209.md) | Romano Lombard | Rojas | Grafix PL Prime | 16mm | Romano Lombard · no PO yet | LYA-260377\_16012 | \$190.00 | [Case&nbsp;sheet](case-sheets/sg-1209.md)<br>[Transfer&nbsp;log](case-sheets/sg-1209-transport-log.jpg) |
 
-</details>
+[↑ Cases (0)](#cases-0)
+
+### Submitted, not in SFDC yet
+
+**12 · \$24,060.10**
+
+| Date | Initials | Account | Surgeon | Product | Size | PO | Lot / SN | Price | Case sheet |
+| :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- | --: | :-- |
+| 11/10 | [T.P.](view/cases/tp-1110.md) | Elmhurst | Farhan | Stravix PL | 2x4 | P2386758 | LYU-251109\_24001 | \$1,767.00 | [Case&nbsp;sheet](case-sheets/tp-1110.md) |
+| 11/20 | [J.R.](view/cases/jr-1120.md) | St. Joseph Elgin | Bryniczka | Stravix PL | 2x4 | 712064224 | LYU-260239\_24004 | \$1,650.00 | [Case&nbsp;sheet](case-sheets/jr-1120.md) |
+| 12/4 | [M.C.](view/cases/mc-1204.md) | Alexian Ambulatory | Lucas | Stravix PL | 3x6 | 660040000290491 | LYU-260984\_36001 | \$2,469.00 | [Case&nbsp;sheet](case-sheets/mc-1204.md) |
+| 12/11 | [M.C.](view/cases/mc-1211.md) | Alexian Ambulatory | Lucas | Stravix PL | 3x6 | 660040000290492 | LYU-260984\_36002 | \$2,469.00 | [Case&nbsp;sheet](case-sheets/mc-1211.md) |
+| 12/16 | [E.J.](view/cases/ej-1216.md) | Hoffman Estates Surgery Center | Liao | Stravix PL | 2x4 | 7379 | LYU-261340\_24001 | \$1,553.10 | [Case&nbsp;sheet](case-sheets/ej-1216.md)<br>[Transfer&nbsp;log](case-sheets/ej-1216-transport-log.jpg) |
+| 12/16 | [J.S.](view/cases/js-1216.md) | Alexian WCC | Joshi | Grafix PL Prime | 16mm | 660040000290255 | LYA-260411\_16017 | \$360.00 | [Case&nbsp;sheet](case-sheets/js-1216.md) |
+| 12/17 | [V.T.](view/cases/vt-1217.md) | Alexian WCC | Halihan | Grafix PL Prime | 16mm | 660040000290387 | LYA-260411\_16019 | \$360.00 | [Case&nbsp;sheet](case-sheets/vt-1217.md) |
+| 12/18 | [C.S.](view/cases/cs-1218.md) | Alexian WCC | Lucas | Grafix PL Prime | 3x3 | 660040000290746 | LYA-260067\_33003 | \$1,115.50 | [Case&nbsp;sheet](case-sheets/cs-1218.md) |
+| 12/18 | [G.H.](view/cases/gh-1218.md) | Good Sam | Luetkehans | Stravix PL | 2x4 | PO006434554 | LYU-260753\_24002 | \$1,695.00 | [Case&nbsp;sheet](case-sheets/gh-1218.md) |
+| 12/19 | [S.B.](view/cases/sb-1219.md) | Good Sam | Luetkehans | Stravix PL | 3x6 (x3), 2x4 (x1) | PO006434546 | LYU-261255\_36004<br>LYU-261237\_36002<br>LYU-261237\_36001<br>LYU-261324\_24002 | \$9,661.50 | [Case&nbsp;sheet](case-sheets/sb-1219.md) |
+| 12/21 | [C.P.](view/cases/cp-1221.md) | Alexian WCC | Joshi | Grafix PL Prime | 1.5x2 | 660040000290748 | LYA-260159\_15019 | \$600.00 | [Case&nbsp;sheet](case-sheets/cp-1221.md) |
+| 12/22 | [D.K.](view/cases/dk-1222.md) | Alexian WCC | Lucas | Grafix PL Prime | 16mm | 660040000290743 | LYA-260423\_16012 | \$360.00 | [Case&nbsp;sheet](case-sheets/dk-1222.md) |
+
+[↑ Cases (0)](#cases-0)
+
+### In SFDC
+
+**82 · \$107,088.85**
+
+| Date | Initials | Account | Surgeon | Product | Size | PO | Lot / SN | Price | Case sheet |
+| :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- | --: | :-- |
+| 12/31 | [M.A.](view/cases/1231-nwsuburbanfa-ma-grafix-16mm.md) | NW Suburban F&amp;A | Goldkind | Grafix PL Prime | 16mm | MA123126 | to come | \$190.00 | — |
+| 12/31 | [M.S.](view/cases/1231-nwsuburbanfa-ms-grafix-16mm.md) | NW Suburban F&amp;A | Goldkind | Grafix PL Prime | 16mm | MS123126 | to come | \$190.00 | — |
+| 12/30 | [D.R.](view/cases/1230-nwsuburbanfa-dr-grafix-2x3.md) | NW Suburban F&amp;A | Goldkind | Grafix PL Prime | 2x3 | DR123026 | to come | \$570.00 | — |
+| 12/29 | [J.D.](view/cases/1229-nwsuburbanfa-jd-grafix-2x3.md) | NW Suburban F&amp;A | Hussain | Grafix PL Prime | 2x3 | JD122926 | to come | \$570.00 | — |
+| 12/22 | [M.A.](view/cases/1222-nwsuburbanfa-ma-grafix-16mm.md) | NW Suburban F&amp;A | Goldkind | Grafix PL Prime | 16mm | MA122226 | to come | \$190.00 | — |
+| 12/21 | [M.S.](view/cases/1221-nwsuburbanfa-ms-grafix-16mm.md) | NW Suburban F&amp;A | Goldkind | Grafix PL Prime | 16mm | MS122126 | to come | \$190.00 | — |
+| 12/21 | [J.D.](view/cases/1221-nwsuburbanfa-jd-grafix-2x3.md) | NW Suburban F&amp;A | Hussain | Grafix PL Prime | 2x3 | JD122126 | to come | \$570.00 | — |
+| 12/21 | [Stock](view/cases/1221-goodsam-grafix-16mmx22x3x1.md) | Good Sam | — | Grafix PL Prime | 16mm (x2), 2x3 (x1) | PO006419232 | — | \$1,831.00 | — |
+| 12/17 | [M.A.](view/cases/1217-nwsuburbanfa-ma-grafix-16mm.md) | NW Suburban F&amp;A | Goldkind | Grafix PL Prime | 16mm | MA121726 | to come | \$190.00 | — |
+| 12/16 | [D.R.](view/cases/1216-nwsuburbanfa-dr-grafix-2x3.md) | NW Suburban F&amp;A | Goldkind | Grafix PL Prime | 2x3 | DR121626 | to come | \$570.00 | — |
+| 12/16 | [I.A.](view/cases/ia-1216.md) | St. Alexius | Adam Bryniczka | Stravix PL | 3x6 | 660080000217209 | LYU-260755\_36002 | \$2,469.00 | [Case&nbsp;sheet](case-sheets/ia-1216.md) |
+| 12/16 | [Stock](view/cases/1216-alexianwcc-oasiswound-3x3510sheets1box.md) | Alexian WCC | — | OASIS Wound Matrix | 3x3.5 (10 sheets = 1 box) | 660040000290254 | — | \$1,104.00 | — |
+| 12/16 | [Stock](view/cases/1216-alexianwcc-oasiswound-3x710sheets1box.md) | Alexian WCC | — | OASIS Wound Matrix | 3x7 (10 sheets = 1 box) | 660040000290254 | — | \$2,206.20 | — |
+| 12/15 | [M.S.](view/cases/1215-nwsuburbanfa-ms-grafix-16mm.md) | NW Suburban F&amp;A | Goldkind | Grafix PL Prime | 16mm | MS121526 | to come | \$190.00 | — |
+| 12/15 | [D.S.](view/cases/ds-1215.md) | Alexian WCC | Joshi | Grafix PL Prime | 3x4 | 660040000290122 | LYA-250008\_34013 | \$1,140.00 | [Case&nbsp;sheet](case-sheets/ds-1215.md) |
+| 12/15 | [D.K.](view/cases/dk-1215.md) | Alexian WCC | Lucas | Grafix PL Prime | 16mm | 660040000290123 | LYA-260411\_16016 | \$360.00 | [Case&nbsp;sheet](case-sheets/dk-1215.md) |
+| 12/14 | [Stock](view/cases/1214-stjosephelgin-grafix-5x5.md) | St. Joseph Elgin | — | Grafix PL Prime | 5x5 | 712064063 | — | \$2,420.00 | — |
+| 12/14 | [Stock](view/cases/1214-stjosephelgin-grafix-5x5-064063.md) | St. Joseph Elgin | — | Grafix PL Prime | 5x5 | 712064063 | — | \$2,420.00 | — |
+| 12/14 | [Stock](view/cases/1214-stjosephelgin-grafix-5x5-2.md) | St. Joseph Elgin | — | Grafix PL Prime | 5x5 | 712064063 | — | \$2,420.00 | — |
+| 12/14 | [Stock](view/cases/1214-stjosephelgin-grafix-5x5-3.md) | St. Joseph Elgin | — | Grafix PL Prime | 5x5 | 712064063 | — | \$2,420.00 | — |
+| 12/14 | [Stock](view/cases/1214-stjosephelgin-grafix-5x5-4.md) | St. Joseph Elgin | — | Grafix PL Prime | 5x5 | 712064063 | — | \$2,420.00 | — |
+| 12/14 | [Stock](view/cases/1214-stjosephelgin-grafix-3x4.md) | St. Joseph Elgin | — | Grafix PL Prime | 3x4 | 712064063 | — | \$1,210.50 | — |
+| 12/14 | [Stock](view/cases/1214-stjosephelgin-grafix-3x4-064063.md) | St. Joseph Elgin | — | Grafix PL Prime | 3x4 | 712064063 | — | \$1,210.50 | — |
+| 12/14 | [Stock](view/cases/1214-stjosephelgin-grafix-3x3.md) | St. Joseph Elgin | — | Grafix PL Prime | 3x3 | 712064064 | — | \$1,115.50 | — |
+| 12/14 | [Stock](view/cases/1214-stjosephelgin-grafix-3x3-064064.md) | St. Joseph Elgin | — | Grafix PL Prime | 3x3 | 712064064 | — | \$1,115.50 | — |
+| 12/14 | [Stock](view/cases/1214-nwsuburbanfa-oasisultra-3x351boxof5.md) | NW Suburban F&amp;A | — | OASIS Ultra | 3x3.5 (1 box of 5) | OasisUltra12/15 | — | \$771.75 | — |
+| 12/11 | [E.J.](view/cases/ej-1211.md) | Alexian WCC | Lucas | Grafix PL Prime | 16mm | 660040000289856 | LYA-260411\_16015 | \$360.00 | [Case&nbsp;sheet](case-sheets/ej-1211.md) |
+| 12/11 | [C.S.](view/cases/cs-1211.md) | Alexian WCC | Lucas | Grafix PL Prime | 3x3 | 660040000289854 | LYA-250742\_33003 | \$1,115.50 | [Case&nbsp;sheet](case-sheets/cs-1211.md) |
+| 12/11 | [G.H.](view/cases/gh-1211.md) | Alexian WCC | Lucas | Grafix PL Prime | 16mm | 660040000289855 | LYA-260380\_16002 | \$360.00 | [Case&nbsp;sheet](case-sheets/gh-1211.md) |
+| 12/11 | [J.H.](view/cases/jh-1211.md) | Good Sam | Luetkehans | Stravix PL | 3x6 (x4), 2x4 (x4) | PO006379780 | LYU-260982\_36004<br>LYU-261181\_36004<br>LYU-260982\_36003<br>LYU-261226\_36001<br>LYU-261230\_24001<br>LYU-261038\_24001<br>LYU-261230\_24003<br>LYU-261038\_24002 | \$17,402.00 | [Case&nbsp;sheet](case-sheets/jh-1211.md) |
+| 12/11 | [Stock](view/cases/1211-goodsam-grafix-16mmx32x3x1.md) | Good Sam | — | Grafix PL Prime | 16mm (x3), 2x3 (x1) | PO006371306 | — | \$2,256.50 | — |
+| 12/10 | [V.T.](view/cases/vt-1210.md) | Alexian WCC | Halihan | Grafix PL Prime | 16mm | 660040000289736 | LYA-260377\_16011 | \$360.00 | [Case&nbsp;sheet](case-sheets/vt-1210.md) |
+| 12/9 | [J.S.](view/cases/js-1209.md) | Alexian WCC | Joshi | Grafix PL Prime | 16mm | 660040000289723 | LYA-260373\_16011 | \$360.00 | [Case&nbsp;sheet](case-sheets/js-1209.md) |
+| 12/8 | [M.S.](view/cases/ms-1208.md) | NW Suburban F&amp;A | Goldkind | Grafix PL Prime | 16mm | MS120826 | LYA-260380\_16001 | \$190.00 | [Case&nbsp;sheet](case-sheets/ms-1208.md)<br>[Transfer&nbsp;log](case-sheets/ms-1208-transport-log.jpg) |
+| 12/8 | [O.O.](view/cases/oo-1208.md) | Alexian WCC | Vedantham | Grafix PL Prime | 16mm | 660040000289493 | LYA-260373\_16013 | \$360.00 | [Case&nbsp;sheet](case-sheets/oo-1208.md) |
+| 12/8 | [C.L.](view/cases/1208-sherman-cl-grafix-16mm.md) | Sherman | Perez | Grafix PL Prime | 16mm | PO006346146 | A260033\_16008 | \$425.50 | — |
+| 12/5 | [J.D.](view/cases/jd-1205.md) | Good Sam | Ayesh | Grafix PL Prime | 5x5 | PO006340170 | LYA-260341\_55006 | \$2,500.00 | [Case&nbsp;sheet](case-sheets/jd-1205.md) |
+| 12/4 | [Stock](view/cases/1204-stjosephelgin-grafix-2x3.md) | St. Joseph Elgin | — | Grafix PL Prime | 2x3 | 712063913 | — | \$900.00 | — |
+| 12/4 | [Stock](view/cases/1204-stjosephelgin-grafix-2x3-063913.md) | St. Joseph Elgin | — | Grafix PL Prime | 2x3 | 712063913 | — | \$900.00 | — |
+| 12/4 | [G.H.](view/cases/gh-1204.md) | Alexian WCC | Lucas | Grafix PL Prime | 16mm | 660040000289445 | LYA-260373\_16015 | \$360.00 | [Case&nbsp;sheet](case-sheets/gh-1204.md) |
+| 12/4 | [C.S.](view/cases/cs-1204.md) | Alexian WCC | Lucas | Grafix PL Prime | 3x3 | 660040000289444 | LYA-250533\_33004 | \$1,115.50 | [Case&nbsp;sheet](case-sheets/cs-1204.md) |
+| 12/4 | [M.D.](view/cases/md-1204.md) | Good Sam | Luetkehans | Grafix PL Prime | 5x5 | PO006338293 | LYA-250872\_55010 | \$2,500.00 | [Case&nbsp;sheet](case-sheets/md-1204.md) |
+| 12/4 | [Stock](view/cases/1204-stjosephelgin-grafix-5x5.md) | St. Joseph Elgin | — | Grafix PL Prime | 5x5 | 712063910 | — | \$2,420.00 | — |
+| 12/4 | [Stock](view/cases/1204-stjosephelgin-grafix-5x5-063910.md) | St. Joseph Elgin | — | Grafix PL Prime | 5x5 | 712063910 | — | \$2,420.00 | — |
+| 12/4 | [Stock](view/cases/1204-stjosephelgin-grafix-3x4.md) | St. Joseph Elgin | — | Grafix PL Prime | 3x4 | 712063910 | — | \$1,210.50 | — |
+| 12/4 | [Stock](view/cases/1204-stjosephelgin-grafix-3x4-063910.md) | St. Joseph Elgin | — | Grafix PL Prime | 3x4 | 712063910 | — | \$1,210.50 | — |
+| 12/4 | [Stock](view/cases/1204-goodsam-grafix-15x2x116mmx2.md) | Good Sam | — | Grafix PL Prime | 1.5x2 (x1), 16mm (x2) | PO006331623 | — | \$1,631.00 | — |
+| 12/4 | [Stock](view/cases/1204-goodsam-oasisultra-7x10meshed1boxof5.md) | Good Sam | — | OASIS Ultra | 7x10 meshed (1 box of 5) | PO006331623 | — | \$4,243.75 | — |
+| 12/3 | [Stock](view/cases/1203-stjosephelgin-grafix-3x3.md) | St. Joseph Elgin | — | Grafix PL Prime | 3x3 | 712063889 | — | \$1,115.50 | — |
+| 12/3 | [Stock](view/cases/1203-stjosephelgin-grafix-3x3-063889.md) | St. Joseph Elgin | — | Grafix PL Prime | 3x3 | 712063889 | — | \$1,115.50 | — |
+| 12/2 | [Stock](view/cases/1202-stalexius-stravix-2x4.md) | St. Alexius | — | Stravix PL | 2x4 | 660080000216106 | — | \$1,553.10 | — |
+| 12/2 | [J.S.](view/cases/js-1202.md) | Alexian WCC | Joshi | Grafix PL Prime | 16mm | 660040000289019 | LYA-260373\_16016 | \$360.00 | [Case&nbsp;sheet](case-sheets/js-1202.md) |
+| 12/1 | [D.S.](view/cases/ds-1201.md) | Alexian WCC | Joshi | Grafix PL Prime | 3x4 | 660040000288887 | LYA-250008\_34012 | \$1,140.00 | [Case&nbsp;sheet](case-sheets/ds-1201.md) |
+| 12/1 | [D.K.](view/cases/dk-1201.md) | Alexian WCC | Lucas | Grafix PL Prime | 16mm | 660040000288889 | LYA-260346\_16009 | \$360.00 | [Case&nbsp;sheet](case-sheets/dk-1201.md) |
+| 12/1 | [O.O.](view/cases/oo-1201.md) | Alexian WCC | Vedantham | Grafix PL Prime | 16mm | 660040000288907 | LYA-260346\_16003 | \$360.00 | [Case&nbsp;sheet](case-sheets/oo-1201.md) |
+| 12/1 | [Stock](view/cases/1201-goodsam-grafix-15x2x216mmx33x4x1.md) | Good Sam | — | Grafix PL Prime | 1.5x2 (x2), 16mm (x3), 3x4 (x1) | PO006300784 | — | \$4,047.00 | — |
+| 12/1 | [C.L.](view/cases/1201-sherman-cl-grafix-16mm.md) | Sherman | Perez | Grafix PL Prime | 16mm | PO006307706 | LYA-260376\_16018 | \$425.50 | — |
+| 12/1 | [Stock](view/cases/1201-alexianwcc-oasiswound-3x710sheets1box.md) | Alexian WCC | — | OASIS Wound Matrix | 3x7 (10 sheets = 1 box) | 660040000288877 | — | \$2,206.20 | — |
+| 12/1 | [M.L.](view/cases/ml-1201.md) | Alexian WCC | Joshi | Grafix PL Prime | 16mm | 660040000288888 | LYA-260344\_16012 | \$360.00 | [Case&nbsp;sheet](case-sheets/ml-1201.md) |
+| 11/30 | [C.P.](view/cases/cp-1130.md) | Alexian WCC | Joshi | Grafix PL Prime | 1.5x2 | 660040000288886 | LYA-260159\_15020 | \$600.00 | [Case&nbsp;sheet](case-sheets/cp-1130.md) |
+| 11/30 | [C.B.](view/cases/cb-1130.md) | Alexian WCC | Goldkind | Grafix PL Prime | 16mm | 660040000288906 | LYA-260344\_16011 | \$360.00 | [Case&nbsp;sheet](case-sheets/cb-1130.md) |
+| 11/27 | [M.C.](view/cases/mc-1127.md) | Alexian Ambulatory | Lucas | Stravix PL | 3x6 | 660040000289002 | LYU-251697\_36004 | \$2,469.00 | [Case&nbsp;sheet](case-sheets/mc-1127.md) |
+| 11/27 | [E.J.](view/cases/ej-1127.md) | Alexian WCC | Lucas | Grafix PL Prime | 16mm | 660040000288884 | LYA-260309\_16006 | \$360.00 | [Case&nbsp;sheet](case-sheets/ej-1127.md) |
+| 11/27 | [G.H.](view/cases/gh-1127.md) | Alexian WCC | Lucas | Grafix PL Prime | 16mm | 660040000288885 | LYA-260344\_16010 | \$360.00 | [Case&nbsp;sheet](case-sheets/gh-1127.md) |
+| 11/25 | [J.B.](view/cases/jb-1125.md) | Alexian WCC | Hussain | Grafix PL Prime | 1.5x2 | 660040000288883 | LYA-260159\_15010 | \$600.00 | [Case&nbsp;sheet](case-sheets/jb-1125.md) |
+| 11/24 | [D.S.](view/cases/ds-1124.md) | Alexian WCC | Joshi | Grafix PL Prime | 3x4 | 660040000288879 | LYA-250012\_34012 | \$1,140.00 | [Case&nbsp;sheet](case-sheets/ds-1124.md) |
+| 11/24 | [J.L.](view/cases/jl-1124.md) | Alexian WCC | Lucas | Grafix PL Prime | 16mm | 660040000288880 | LYA-260309\_16009 | \$360.00 | [Case&nbsp;sheet](case-sheets/jl-1124.md) |
+| 11/24 | [O.O.](view/cases/oo-1124.md) | Alexian WCC | Vedantham | Grafix PL Prime | 16mm | 660040000288882 | LYA-260309\_16007 | \$360.00 | [Case&nbsp;sheet](case-sheets/oo-1124.md) |
+| 11/24 | [D.K.](view/cases/dk-1124.md) | Alexian WCC | Lucas | Grafix PL Prime | 16mm | 660040000288881 | LYA-260309\_16008 | \$360.00 | [Case&nbsp;sheet](case-sheets/dk-1124.md) |
+| 11/23 | [C.B.](view/cases/cb-1123.md) | Alexian WCC | Goldkind | Grafix PL Prime | 16mm | 660040000288878 | LYA-260306\_16030 | \$360.00 | [Case&nbsp;sheet](case-sheets/cb-1123.md) |
+| 11/20 | [M.C.](view/cases/mc-1120.md) | Alexian Ambulatory | Lucas | Stravix PL | 3x6 | 660040000288908 | LYU-251697\_36003 | \$2,469.00 | [Case&nbsp;sheet](case-sheets/mc-1120.md) |
+| 11/19 | [V.T.](view/cases/vt-1119.md) | Alexian WCC | Halihan | Grafix PL Prime | 16mm | 660040000288153 | LYA-260294\_16017 | \$360.00 | [Case&nbsp;sheet](case-sheets/vt-1119.md) |
+| 11/19 | [J.B.](view/cases/jb-1119.md) | Alexian WCC | Adelstein | Grafix PL Prime | 2x3 | 660040000288152 | LYA-250625\_23013 | \$925.35 | [Case&nbsp;sheet](case-sheets/jb-1119.md) |
+| 11/18 | [G.D.](view/cases/gd-1118.md) | St. Alexius | Adam Bryniczka | Stravix PL | 3x6 | 660080000215969 | LYU-260755\_36004 | \$2,469.00 | [Case&nbsp;sheet](case-sheets/gd-1118.md) |
+| 11/18 | [T.A.](view/cases/ta-1118.md) | St. Alexius | Greg Bryniczka | Stravix PL | 3x6 | 660080000215969 | LYU-260668\_36006 | \$2,469.00 | [Case&nbsp;sheet](case-sheets/ta-1118.md) |
+| 11/17 | [D.S.](view/cases/ds-1117.md) | Alexian WCC | Joshi | Grafix PL Prime | 3x4 | 660040000287863 | LYA-250008\_34005 | \$1,140.00 | [Case&nbsp;sheet](case-sheets/ds-1117.md) |
+| 11/17 | [J.L.](view/cases/jl-1117.md) | Alexian WCC | Lucas | Grafix PL Prime | 16mm | 660040000287864 | LYA-260294\_16020 | \$360.00 | [Case&nbsp;sheet](case-sheets/jl-1117.md) |
+| 11/17 | [M.L.](view/cases/ml-1117.md) | Alexian WCC | Joshi | Grafix PL Prime | 16mm | 660040000287960 | LYA-260294\_16019 | \$360.00 | [Case&nbsp;sheet](case-sheets/ml-1117.md) |
+| 11/17 | [D.K.](view/cases/dk-1117.md) | Alexian WCC | Lucas | Grafix PL Prime | 16mm | 660040000287961 | LYA-260294\_16018 | \$360.00 | [Case&nbsp;sheet](case-sheets/dk-1117.md) |
+| 11/16 | [C.B.](view/cases/cb-1116.md) | Alexian WCC | Goldkind | Grafix PL Prime | 1.5x2 | 660040000287798 | LYA-260108\_15005 | \$600.00 | [Case&nbsp;sheet](case-sheets/cb-1116.md) |
+| 11/13 | [G.H.](view/cases/gh-1113.md) | Alexian WCC | Lucas | Grafix PL Prime | 16mm | 660040000287796 | LYA-260294\_16021 | \$360.00 | [Case&nbsp;sheet](case-sheets/gh-1113.md) |
+| 9/29 | [Y.L.](view/cases/yl-0929.md) | Suburban F&amp;A | Grinberg | Grafix PL Prime | 16mm | YL092926 | LYA-260138\_16034 | \$190.00 | [Case&nbsp;sheet](case-sheets/yl-0929.md)<br>[Transfer&nbsp;log](case-sheets/yl-0929-transport-log.jpg) |
+
+[↑ Cases (0)](#cases-0)
+
+### Clinic stock, no new sale
+
+| Date | Initials | Account | Surgeon | Product | Size | PO | Lot / SN | Price | Case sheet |
+| :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- | --: | :-- |
+| 11/12 | [M.A.](view/cases/ma-1112.md) | NW Suburban F&amp;A | Goldkind | Grafix PL Prime | 16mm | MA111226 | LYA-260256\_16017 | no new sale | [Case&nbsp;sheet](case-sheets/ma-1112.md) |
+
+[↑ Cases (0)](#cases-0)
+
+### VERSAJET
+
+| Date | Initials | Account | Surgeon | Product | Size | Status | PO | Lot | Price | Case sheet |
+| :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- | --: | :-- |
+| 11/6 | [M.C.](view/cases/mc-1106-versajet.md) | Alexian Ambulatory | Lucas | VERSAJET II | Exact handpiece 45° 14 mm | in SFDC | 660040000287570 | to come | \$550.00 | [Case&nbsp;sheet](case-sheets/mc-1106-versajet.md) |
+
+[↑ Cases (0)](#cases-0)
 
 <details><summary><b>Case sheets to come · 12</b></summary>
 
 | Date | Initials | Account | Surgeon | Product | Size | PO | Price | Case sheet |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | --: | :-- |
-| 12/15 | M.S. | NW Suburban F&amp;A | Goldkind | Grafix PL Prime | 16mm | MS121526 | \$190.00 | — |
-| 12/16 | D.R. | NW Suburban F&amp;A | Goldkind | Grafix PL Prime | 2x3 | DR121626 | \$570.00 | — |
-| 12/17 | M.A. | NW Suburban F&amp;A | Goldkind | Grafix PL Prime | 16mm | MA121726 | \$190.00 | — |
-| 12/21 | M.S. | NW Suburban F&amp;A | Goldkind | Grafix PL Prime | 16mm | MS122126 | \$190.00 | — |
-| 12/21 | J.D. | NW Suburban F&amp;A | Hussain | Grafix PL Prime | 2x3 | JD122126 | \$570.00 | — |
-| 12/22 | M.A. | NW Suburban F&amp;A | Goldkind | Grafix PL Prime | 16mm | MA122226 | \$190.00 | — |
-| 12/23 | J.S. | Alexian WCC | Joshi | Grafix PL Prime | 16mm | 660040000290865 | \$360.00 | — |
-| 12/24 | V.T. | Alexian WCC | Halihan | Grafix PL Prime | 16mm | 660040000290956 | \$360.00 | — |
-| 12/29 | J.D. | NW Suburban F&amp;A | Hussain | Grafix PL Prime | 2x3 | JD122926 | \$570.00 | — |
-| 12/30 | D.R. | NW Suburban F&amp;A | Goldkind | Grafix PL Prime | 2x3 | DR123026 | \$570.00 | — |
-| 12/31 | M.A. | NW Suburban F&amp;A | Goldkind | Grafix PL Prime | 16mm | MA123126 | \$190.00 | — |
-| 12/31 | M.S. | NW Suburban F&amp;A | Goldkind | Grafix PL Prime | 16mm | MS123126 | \$190.00 | — |
+| 12/15 | [M.S.](view/cases/1215-nwsuburbanfa-ms-grafix-16mm.md) | NW Suburban F&amp;A | Goldkind | Grafix PL Prime | 16mm | MS121526 | \$190.00 | — |
+| 12/16 | [D.R.](view/cases/1216-nwsuburbanfa-dr-grafix-2x3.md) | NW Suburban F&amp;A | Goldkind | Grafix PL Prime | 2x3 | DR121626 | \$570.00 | — |
+| 12/17 | [M.A.](view/cases/1217-nwsuburbanfa-ma-grafix-16mm.md) | NW Suburban F&amp;A | Goldkind | Grafix PL Prime | 16mm | MA121726 | \$190.00 | — |
+| 12/21 | [M.S.](view/cases/1221-nwsuburbanfa-ms-grafix-16mm.md) | NW Suburban F&amp;A | Goldkind | Grafix PL Prime | 16mm | MS122126 | \$190.00 | — |
+| 12/21 | [J.D.](view/cases/1221-nwsuburbanfa-jd-grafix-2x3.md) | NW Suburban F&amp;A | Hussain | Grafix PL Prime | 2x3 | JD122126 | \$570.00 | — |
+| 12/22 | [M.A.](view/cases/1222-nwsuburbanfa-ma-grafix-16mm.md) | NW Suburban F&amp;A | Goldkind | Grafix PL Prime | 16mm | MA122226 | \$190.00 | — |
+| 12/23 | [J.S.](view/cases/1223-alexianwcc-js-grafix-16mm.md) | Alexian WCC | Joshi | Grafix PL Prime | 16mm | 660040000290865 | \$360.00 | — |
+| 12/24 | [V.T.](view/cases/1224-alexianwcc-vt-grafix-16mm.md) | Alexian WCC | Halihan | Grafix PL Prime | 16mm | 660040000290956 | \$360.00 | — |
+| 12/29 | [J.D.](view/cases/1229-nwsuburbanfa-jd-grafix-2x3.md) | NW Suburban F&amp;A | Hussain | Grafix PL Prime | 2x3 | JD122926 | \$570.00 | — |
+| 12/30 | [D.R.](view/cases/1230-nwsuburbanfa-dr-grafix-2x3.md) | NW Suburban F&amp;A | Goldkind | Grafix PL Prime | 2x3 | DR123026 | \$570.00 | — |
+| 12/31 | [M.A.](view/cases/1231-nwsuburbanfa-ma-grafix-16mm.md) | NW Suburban F&amp;A | Goldkind | Grafix PL Prime | 16mm | MA123126 | \$190.00 | — |
+| 12/31 | [M.S.](view/cases/1231-nwsuburbanfa-ms-grafix-16mm.md) | NW Suburban F&amp;A | Goldkind | Grafix PL Prime | 16mm | MS123126 | \$190.00 | — |
 
 </details>
 
 ## Projections
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="view/sales/projections-dark-696f77a6.svg"><img src="view/sales/projections-light-f7193079.svg" width="100%" alt="P12 lands between &#36;146.6K and &#36;148.1K, 124% to 125% of &#36;118.7K · 2 shipping days left. Booked &#36;142.8K (120% of target). Low &#36;146.6K (&#36;27.9K over). High &#36;148.1K (&#36;29.4K over). Commission &#36;14.7K – &#36;14.8K (10% at target). Needed a week &#36;0 (last 4 weeks averaged &#36;29.2K). VERSAJET &#36;550 (&#36;550). CENTRIO &#36;1,440 (&#36;1,440)."></picture>
+<a href="#low-and-high"><picture><source media="(prefers-color-scheme: dark)" srcset="view/sales/range-dark-2aab817a.svg"><img src="view/sales/range-light-9c342367.svg" width="455" align="left" alt="P12 lands between &#36;146.6K and &#36;148.1K, 124% to 125% of &#36;118.7K · 2 shipping days left. Booked &#36;142.8K (120% of target). Low &#36;146.6K (&#36;27.9K over). High &#36;148.1K (&#36;29.4K over). Commission &#36;14.7K – &#36;14.8K (10% at target). Needed a week &#36;0 (last 4 weeks averaged &#36;29.2K)."></picture></a>
+<a href="#versajet-and-centrio"><picture><source media="(prefers-color-scheme: dark)" srcset="view/sales/buckets-dark-e4530bee.svg"><img src="view/sales/buckets-light-94e5a18d.svg" width="372" alt="VERSAJET &#36;550 (&#36;550). CENTRIO &#36;1,440 (&#36;1,440)."></picture></a><br>
+<a href="#biggest-swings"><picture><source media="(prefers-color-scheme: dark)" srcset="view/sales/swing-dark-1aba01cd.svg"><img src="view/sales/swing-light-e9505b5c.svg" width="372" alt="What moves it: OR cases +&#36;961, New starts +&#36;550, OASIS +&#36;0, Weekly +−&#36;96"></picture></a>
+<br clear="all">
+
+### Low and high
 
 |  | Upside (high) | Downside (low) |
 | :-- | --: | --: |
@@ -230,10 +373,16 @@ The PO is in, but the account is not set up in SFDC yet.
 | Against target | over by \$29,365 | over by \$27,950 |
 | Projected commission | \$14,806 | \$14,664 |
 
-**VERSAJET:** \$550 (\$550) upside (downside)  
-**CENTRIO:** \$1,440 (\$1,440) upside (downside)  
+[↑ Projections](#projections)
 
-<details open><summary><b>By account</b></summary>
+### VERSAJET and CENTRIO
+
+**VERSAJET:** \$550 (\$550) upside (downside)  
+**CENTRIO:** \$1,440 (\$1,440) upside (downside)
+
+[↑ Projections](#projections)
+
+### Projected by account
 
 | Account | Cases | Booked | Still to come, upside | Still to come, downside | Upside | Downside |
 | :-- | --: | --: | --: | --: | --: | --: |
@@ -253,9 +402,9 @@ The PO is in, but the account is not set up in SFDC yet.
 
 Nothing booked or projected yet: GlenOaks, Alexian Main OR, Advocate Podiatry
 
-</details>
+[↑ Projections](#projections)
 
-<details><summary><b>Biggest swings</b></summary>
+### Biggest swings
 
 7 things decide the range · top 3 = 74%
 
@@ -269,7 +418,7 @@ Nothing booked or projected yet: GlenOaks, Alexian Main OR, Advocate Podiatry
 | M.L. | Grafix 16mm | Suburban F&amp;A · Dr. Shah | +\$190 | \$0 – \$190 |
 | K.P. | Grafix 5x5 + 3x4 · A11 | Good Sam · Dr. Ayesh | +\$95 | \$1.1K – \$1.2K |
 
-</details>
+[↑ Projections](#projections)
 
 <details><summary><b>Every line in the projection</b></summary>
 
@@ -315,21 +464,29 @@ On hold or no date: 48 patients, \$0
 
 ## Year
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="view/sales/year-dark-9193a1d4.svg"><img src="view/sales/year-light-c31b7901.svg" width="100%" alt="2026 tissue: &#36;1.24M of &#36;1.24M. 100% of the year. Finishing at 100% to 101%. 6 of 11 periods hit target. In SFDC &#36;1.20M (as of 12/29). Not posted &#36;35.7K (P11 + P12 so far). Still to come &#36;3.9–5.3K (P12 projection). Left to target &#36;0 (all on P12). Likely short &#36;0–0 (after P12). Next payout &#36;9.6K (P11 · Fri 1/29). VERSAJET &#36;550 of &#36;10,000 · 5.5%. CENTRIO &#36;5,830 of &#36;25,349 · 23%."></picture>
+<a href="#2026-against-target"><picture><source media="(prefers-color-scheme: dark)" srcset="view/sales/year-dark-91da483a.svg"><img src="view/sales/year-light-3f0376b6.svg" width="410" align="left" alt="2026 tissue: &#36;1.23M of &#36;1.24M. 99% of the year. Finishing at 100% to 101%. 6 of 11 periods hit target. In SFDC &#36;1.20M (as of 12/29). Submitted &#36;24.1K (not in SFDC yet). Still to come &#36;15.5–16.9K (rest of the P12 projection). Left to target &#36;9.7K (all on P12). Likely short &#36;0–0 (after P12). Next payout &#36;9.6K (P11 · Fri 1/29)."></picture></a>
+<a href="#2026-against-target"><picture><source media="(prefers-color-scheme: dark)" srcset="view/sales/year-buckets-dark-6cdbd3d2.svg"><img src="view/sales/year-buckets-light-f6e1b41a.svg" width="410" alt="VERSAJET &#36;550 of &#36;10,000 · 5.5%. CENTRIO &#36;5,830 of &#36;25,349 · 23%."></picture></a><br>
+<a href="#month-by-month"><picture><source media="(prefers-color-scheme: dark)" srcset="view/sales/months-dark-2f4c6adc.svg"><img src="view/sales/months-light-186545db.svg" width="410" alt="Month by month: &#36;131.1K Dec · P12 so far · 110%, Target &#36;118.7K · over by &#36;12.5K"></picture></a>
+<br clear="all">
+
+### 2026 against target
 
 | 2026, tissue |  |
 | :-- | --: |
 | In SFDC as of 12/29 | \$1,204,160 |
-| In the tracker, not in SFDC yet | \$35,665 |
-| **Year to date** | **\$1,239,824** |
+| Submitted, not in SFDC yet | \$24,060 |
+| **Year to date** | **\$1,228,220** |
 | Year target | \$1,237,893 |
-| Left to target | \$0 |
+| Left to target | \$9,673 |
+| Booked, not submitted yet | \$11,605 |
 | Projected finish, upside | \$1,245,130 · 101% |
 | Projected finish, downside | \$1,243,715 · 100% |
 | VERSAJET | \$550 of \$10,000 · 5.5% |
 | CENTRIO | \$5,830 of \$25,349 · 23% |
 
-<details open><summary><b>Payouts</b></summary>
+[↑ Year](#year)
+
+### Payouts
 
 | Period | Dates | Payout | Commission |
 | :-- | :-- | :-- | --: |
@@ -340,9 +497,9 @@ On hold or no date: 48 patients, \$0
 
 Still to be paid: \$9,584 plus P12.
 
-</details>
+[↑ Year](#year)
 
-<details open><summary><b>Month by month</b></summary>
+### Month by month
 
 | Period | Month | Sales | Target | Percent | Against target |
 | :-- | :-- | --: | --: | --: | :-- |
@@ -357,25 +514,25 @@ Still to be paid: \$9,584 plus P12.
 | P9 | Sep | \$65,468 | \$94,819 | 69% | short \$29.4K |
 | P10 | Oct / P10 (final) | \$174,896 | \$129,015 | 136% | over by \$45.9K |
 | P11 | Nov / P11 (final, 103%) | \$95,840 | \$92,891 | 103% | over by \$2.9K |
-| P12 | Dec / P12 (to date, in SFDC) | \$107,089 | \$118,694 | 90% | in SFDC so far; \$142.8K booked. Projected \$146.6K – \$148.1K |
+| P12 | Dec / P12 (so far) | \$131,149 | \$118,694 | 110% | over by \$12.5K |
 
-</details>
+[↑ Year](#year)
 
 <details><summary><b>Accounts since P10</b></summary>
 
 | Account | Total | P10 | P11 | P12 | P12 projected |
 | :-- | --: | --: | --: | --: | --: |
 | Good Sam | \$131.1K | \$56.5K | \$26.8K | \$47.8K | \$50.6K – \$51.2K |
-| Alexian WCC | \$62.2K | \$20.9K | \$13.2K | \$28.1K | \$29.2K – \$29.8K |
+| Alexian WCC | \$60.2K | \$20.9K | \$13.2K | \$26.1K | \$29.2K – \$29.8K |
 | St. Joseph Elgin | \$53.6K | \$13.9K | \$10.0K | \$29.7K | — |
 | St. Alexius | \$51.8K | \$35.5K | \$7.4K | \$9.0K | — |
-| Alexian Ambulatory | \$29.4K | \$9.4K | \$7.6K | \$12.3K | — |
+| Alexian Ambulatory | \$26.9K | \$9.4K | \$7.6K | \$9.9K | — |
 | NW Suburban F&amp;A | \$23.0K | \$6.3K | \$12.4K | \$4.4K | — |
-| Central DuPage | \$20.0K | \$18.8K | \$190 | \$1.0K | — |
+| Central DuPage | \$19.0K | \$18.8K | \$190 | \$0 | — |
 | GlenOaks | \$19.8K | \$7.4K | \$12.3K | \$0 | — |
 | Elmhurst | \$11.1K | \$6.2K | \$3.1K | \$1.8K | — |
-| Sherman | \$3.9K | \$0 | \$426 | \$3.5K | — |
-| Romano Lombard | \$3.4K | \$0 | \$0 | \$3.4K | — |
+| Sherman | \$1.3K | \$0 | \$426 | \$851 | — |
+| Romano Lombard | \$0 | \$0 | \$0 | \$0 | — |
 | Alexian Main OR | \$2.5K | \$0 | \$2.5K | \$0 | — |
 | Hoffman Surgery Ctr | \$1.6K | \$0 | \$0 | \$1.6K | — |
 | Suburban F&amp;A | \$190 | \$0 | \$0 | \$190 | \$190 – \$380 |
@@ -383,14 +540,14 @@ Still to be paid: \$9,584 plus P12.
 
 </details>
 
-<details><summary><b>Products by period</b></summary>
+### Products by period
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="view/sales/mix-dark-fd51231b.svg"><img src="view/sales/mix-light-ea86e1a9.svg" width="100%" alt="Mix by period: P10 &#36;174.9K, P11 &#36;95.8K, P12 &#36;142.8K"></picture>
+<a href="#products-by-period"><picture><source media="(prefers-color-scheme: dark)" srcset="view/sales/mix-dark-39caed29.svg"><img src="view/sales/mix-light-69077f30.svg" width="980" alt="Mix by period: P10 &#36;174.9K, P11 &#36;95.8K, P12 &#36;131.1K"></picture></a>
 
 | Product | P10 | P11 | P12 so far |
 | :-- | --: | --: | --: |
-| Grafix | \$105.3K · 60% | \$32.3K · 34% | \$74.5K · 52% |
-| Stravix | \$51.0K · 29% | \$50.8K · 53% | \$57.7K · 40% |
-| OASIS | \$18.6K · 11% | \$12.7K · 13% | \$10.5K · 7% |
+| Grafix | \$105.3K · 60% | \$32.3K · 34% | \$68.1K · 52% |
+| Stravix | \$51.0K · 29% | \$50.8K · 53% | \$52.6K · 40% |
+| OASIS | \$18.6K · 11% | \$12.7K · 13% | \$10.5K · 8% |
 
-</details>
+[↑ Year](#year)

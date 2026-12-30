@@ -1,6 +1,6 @@
 """SVG pictures for the Chi West Sales & POs page, in the app's colors. Text is drawn as outlines (glyphs.json, made from the
 fonts in tools/site/fonts) because a picture on GitHub can't load a font. Every string drawn is also kept in data-t, so the
-page's number check can read the pictures too. Nothing is worked out here except where a bar or an arc ends."""
+page's number check can read the pictures too. Each figure is its own picture, so each can be a link of its own (AJ 12/29). Nothing is worked out here except where a bar or an arc ends."""
 import html
 import json
 import math
@@ -73,8 +73,8 @@ def pct(s):
     return float(str(s).rstrip('%') or 0) / 100
 
 
-def home(h, c):
-    s = Svg(980, 372, 'Home', c)
+def gauge(h, c):
+    s = Svg(372, 372, 'In SFDC + submitted', c)
     s.card(0, 0, 372, 372)
     g = h['geo']
     T = g['target'] or 1
@@ -124,52 +124,55 @@ def home(h, c):
             s.rect(x, y - 10, 11, 11, k or c['orsoft'], 3, None if k else c['orr'])
             x += 16 + s.text(x + 16, y, t, 'b4', 13, c['mu']) + 16
         y += 24
-    # the four buttons
-    for i, (lab, val) in enumerate(h['stats']):
-        x = 388 + i * 150
-        s.card(x, 0, 142, 92)
-        s.label(x + 14, 32, lab.replace(' ›', ''), c['orink'], size=13)
-        s.text(x + 14, 68, val, 'd7', 29, c['ink'], fit=116)
-    # the pipeline
-    s.card(388, 108, 592, 146)
-    P = h['pipe']
-    n, x0, W, tip = len(P), 402, 564, 15
-    step = (W - tip) / n
-    for i, b in enumerate(P):
-        x, x2, y1, y2 = x0 + i * step, x0 + (i + 1) * step - 3, 124, 238
-        ym = (y1 + y2) / 2
-        s.path(f'M{x:.1f} {y1} L{x2:.1f} {y1} L{x2 + tip:.1f} {ym} L{x2:.1f} {y2} L{x:.1f} {y2}' + (f' L{x + tip:.1f} {ym}' if i else '') + 'Z', STAGE[b['k']] or c['wait'])
-        tx = x + (24 if i else 14)
-        s.text(tx, 164, b['n'], 'd7', 32, '#FFFFFF')
-        w = b['lab'].split(' ')
-        two = [' '.join(w[:-1]), w[-1]] if len(w) > 1 and b['k'] != 'insfdc' else [b['lab']]
-        for j, t in enumerate(two):
-            s.text(tx, 184 + j * 13, t, 'b7', 11.5, '#FFFFFF', track=.2)
-        s.text(tx, 224, b['d'], 'b6', 15, '#FFFFFF', fit=step - 28)
-    # accounts: last 4 weeks against the 4 before
-    s.card(388, 270, 592, 102)
-    s.label(402, 292, 'Accounts')
-    s.text(966, 292, '6 weeks · last 4 vs prior 4', 'b4', 12.5, c['mu'], 'r')
-    for i, a in enumerate([a for a in h['accts']][:6]):
-        x, y = 402 + (i % 3) * 190, 308 + (i // 3) * 32
-        s.text(x, y + 14, a['n'], 'd6', 14.5, c['ink'], fit=94)
-        for j, v in enumerate(a['bars']):
-            bh = max(2, v / 100 * 20)
-            s.rect(x + 98 + j * 6, y + 17 - bh, 4.6, bh, c['orr'] if j == 5 else c['blmid'], 1)
-        s.text(x + 178, y + 14, a['d'], 'b7', 12.5, c['good'] if a['cls'].endswith('up') else c['bad'] if a['cls'].endswith('dn') else c['mu'], 'r')
     return s
 
 
-def strip(cells, c):
-    """count big, label, dollars: the app's 'N ready to submit' line, side by side"""
-    s = Svg(980, 92, 'POs', c)
-    w = (980 - 12 * (len(cells) - 1)) / len(cells)
-    for i, (n, lab, usd, col) in enumerate(cells):
-        x = i * (w + 12)
-        s.card(x, 0, w, 92)
-        nw = s.text(x + 18, 62, n, 'd7', 48, c[col])
-        s.text(x + 30 + nw, 42, lab, 'd6', 18, c['ink'], fit=w - nw - 44)
-        s.text(x + 30 + nw, 64, usd, 'b4', 15, c['mu'])
+def stat(lab, val, c):
+    """one of Home's four buttons"""
+    s = Svg(124, 84, lab, c)
+    s.card(0, 0, 124, 84)
+    s.label(12, 29, lab, c['orink'], size=12.5)
+    s.text(12, 63, val, 'd7', 27, c['ink'], fit=102)
+    return s
+
+
+def stage(b, i, c):
+    """one box of Home's pipeline"""
+    s = Svg(98, 112, b['lab'], c)
+    s.path('M0 0 L86 0 L98 56 L86 112 L0 112' + (' L12 56' if i else '') + 'Z', STAGE[b['k']] or c['wait'])
+    tx = 19 if i else 11
+    s.text(tx, 38, b['n'], 'd7', 30, '#FFFFFF')
+    w = b['lab'].split(' ')
+    two = [' '.join(w[:-1]), w[-1]] if len(w) > 1 and b['k'] != 'insfdc' else [b['lab']]
+    for j, t in enumerate(two):
+        s.text(tx, 57 + j * 12, t, 'b7', 11, '#FFFFFF', fit=90 - tx)
+    s.text(tx, 96, b['d'], 'b6', 14.5, '#FFFFFF', fit=88 - tx)
+    return s
+
+
+def accts(h, c):
+    """accounts: last 4 weeks against the 4 before"""
+    s = Svg(508, 102, 'Accounts', c)
+    s.card(0, 0, 508, 102)
+    s.label(12, 22, 'Accounts')
+    s.text(496, 22, '6 weeks · last 4 vs prior 4', 'b4', 12.5, c['mu'], 'r')
+    for i, a in enumerate(h['accts'][:6]):
+        x, y = 12 + (i % 3) * 164, 38 + (i // 3) * 32
+        s.text(x, y + 14, a['n'], 'd6', 14, c['ink'], fit=74)
+        for j, v in enumerate(a['bars']):
+            bh = max(2, v / 100 * 20)
+            s.rect(x + 78 + j * 5.4, y + 17 - bh, 4.2, bh, c['orr'] if j == 5 else c['blmid'], 1)
+        s.text(x + 156, y + 14, a['d'], 'b7', 12.5, c['good'] if a['cls'].endswith('up') else c['bad'] if a['cls'].endswith('dn') else c['mu'], 'r')
+    return s
+
+
+def count(n, lab, usd, col, c):
+    """count big, dollars, label: the app's 'N ready to submit' line as a card"""
+    s = Svg(155, 92, lab, c)
+    s.card(0, 0, 155, 92)
+    nw = s.text(13, 51, n, 'd7', 42, c[col])
+    s.text(22 + nw, 50, usd, 'b6', 15, c['mu'], fit=122 - nw)
+    s.text(13, 76, lab, 'd6', 15.5, c['ink'], fit=130)
     return s
 
 
@@ -219,51 +222,51 @@ def lines(s, d, x, y, w, c):
     return y + 16 + 26 * len(d['rows'])
 
 
-def proj(p, c):
-    s = Svg(980, 330, 'Projections', c)
-    C = p['cards']
-    rangecard(s, C[0], 0, 560, c, ['bl', 'orr', 'HATCH'])
-    y = 0
-    b = [k for k in C if k['id'] == 'bktcard']
-    if b:
-        y = lines(s, b[0], 576, 0, 404, c) + 14
-    m = [k for k in C if k['mv']]
-    if m:
-        m = m[0]
-        s.card(576, y, 404, 330 - y)
-        s.label(594, y + 30, m['rows'][0][0])
-        s.text(962, y + 30, re.sub(r'LOW TO HIGH', 'low to high', m['rows'][0][1]), 'b6', 13.5, c['mu'], 'r')
-        tot, q, col = sum(max(0, v) for v, _ in m['mv']) or 1, 594, ['orr', 'bl', 'tl', 'mu2']
-        s.rect(594, y + 46, 368, 16, c['track'], 5)
-        for i, (v, _) in enumerate(m['mv']):
-            L = 368 * max(0, v) / tot
-            s.rect(q, y + 46, max(0, L - 2), 16, c[col[i % 4]], 3)
-            q += L
-        cw = 184
-        for i, k in enumerate(m['cells']):
-            kx, ky = 594 + (i % 2) * cw, y + 94 + (i // 2) * 60
-            s.rect(kx, ky - 9, 10, 10, c[col[i % 4]], 3)
-            s.text(kx + 15, ky, k['k'], 'b6', 14, c['mu'])
-            s.text(kx, ky + 26, k['v'].replace('+−', '−'), 'd7', 23, c['ink'])
+def rng(d, dots, title, w, c):
+    """the app's low-to-high card"""
+    s = Svg(w, 330, title, c)
+    rangecard(s, d, 0, w, c, dots)
     return s
 
 
-def year(yv, c):
-    s = Svg(980, 420, 'Year', c)
-    C = yv['cards']
-    rangecard(s, C[0], 0, 480, c, ['bl', 'mid', 'HATCH'])
-    b = [k for k in C if k['id'] == 'ybkt']
-    if b:
-        lines(s, b[0], 0, 346, 480, c)
-    s.card(496, 0, 484, 420)
-    s.label(514, 30, 'Month by month')
+def bucket(d, title, w, c):
+    s = Svg(w, 16 + 26 * len(d['rows']), title, c)
+    lines(s, d, 0, 0, w, c)
+    return s
+
+
+def moves(m, c):
+    h = 94 + 60 * ((len(m['cells']) + 1) // 2) - 12
+    s = Svg(404, h, m['rows'][0][0], c)
+    s.card(0, 0, 404, h)
+    s.label(18, 30, m['rows'][0][0])
+    s.text(386, 30, re.sub(r'LOW TO HIGH', 'low to high', m['rows'][0][1]), 'b6', 13.5, c['mu'], 'r')
+    tot, q, col = sum(max(0, v) for v, _ in m['mv']) or 1, 18, ['orr', 'bl', 'tl', 'mu2']
+    s.rect(18, 46, 368, 16, c['track'], 5)
+    for i, (v, _) in enumerate(m['mv']):
+        L = 368 * max(0, v) / tot
+        s.rect(q, 46, max(0, L - 2), 16, c[col[i % 4]], 3)
+        q += L
+    cw = 184
+    for i, k in enumerate(m['cells']):
+        kx, ky = 18 + (i % 2) * cw, 94 + (i // 2) * 60
+        s.rect(kx, ky - 9, 10, 10, c[col[i % 4]], 3)
+        s.text(kx + 15, ky, k['k'], 'b6', 14, c['mu'])
+        s.text(kx, ky + 26, k['v'].replace('+−', '−'), 'd7', 23, c['ink'])
+    return s
+
+
+def months(yv, c):
+    s = Svg(484, 420, 'Month by month', c)
+    s.card(0, 0, 484, 420)
+    s.label(18, 30, 'Month by month')
     M = yv['months']
-    s.text(514, 60, M[-1]['a'], 'd7', 23, c['ink'], fit=448)
-    s.text(514, 82, M[-1]['b'], 'b4', 14.5, c['mu'], fit=448)
+    s.text(18, 60, M[-1]['a'], 'd7', 23, c['ink'], fit=448)
+    s.text(18, 82, M[-1]['b'], 'b4', 14.5, c['mu'], fit=448)
     base, H, cw = 350, 240, 448 / len(M)
     kind = {'c-hit': c['bl'], 'c-miss': c['mid'], 'c-pend': c['blsoft'], 'c-proj': 'url(#ht)', 'c-hi': c['orsoft'], 'c-cur': c['orr']}
     for i, m in enumerate(M):
-        x, y = 514 + i * cw, base
+        x, y = 18 + i * cw, base
         for k, v in reversed(m['bars']):
             L = H * pct(v)
             y -= L
@@ -271,8 +274,8 @@ def year(yv, c):
         ty = base - H * pct(m['t'])
         s.line(x, ty, x + cw, ty, c['ink'], 2)
         s.text(x + cw / 2, base + 17, f'P{i + 1}', 'b6', 12, c['mu'], 'm')
-    s.line(514, base, 962, base, c['rule'])
-    x = 514
+    s.line(18, base, 466, base, c['rule'])
+    x = 18
     for t, k in (('hit target', c['bl']), ('missed', c['mid']), ('so far', c['orr']), ('projected low', 'url(#ht)'), ('high', c['orsoft'])):
         s.rect(x, 388, 11, 11, k, 3)
         x += 15 + s.text(x + 15, 398, t, 'b4', 13, c['mu']) + 13

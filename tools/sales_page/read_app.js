@@ -85,7 +85,7 @@ const fontCss = [['Barlow Semi Condensed', 'BarlowSC', [500, 600, 700]], ['Sourc
   out.cases = await p.evaluate(() => {
     const raw = {}; ((DATA.cases || {}).cases || []).forEach(c => raw[c.id] = c);
     const inP = c => (c.period || periodOf(c.date)) === PERIOD.id || !!c.tbd;
-    const L = CASES.filter(c => ['ready', 'needspo', 'check', 'submitted'].includes(statusOf(c)) || (raw[c.id] && (raw[c.id].flags || []).includes('nolot') && ['insfdc', 'submitted'].includes(statusOf(c)) && inP(c))).map(c => {
+    const L = CASES.filter(c => inP(c) || ['ready', 'needspo', 'check', 'submitted'].includes(statusOf(c))).map(c => {
       const r = raw[c.id] || {}, m = String(c.match || r.match || '');
       return { id: c.id, st: statusOf(c), cur: inP(c), date: c.date, ini: c.ini || '', acct: sh(c.acct), prov: r.surgeon || c.prov || '', prod: c.prodFull || r.product || c.product || '', size: c.size || '', qty: c.qty || 1,
         price: c.price || 0, po: c.po || '', poDate: r.poDate || '', lots: c.lots || [], aid: c.aid || r.alx || '', match: m, look: lookLabel(c) || '', flags: r.flags || [], tbd: !!c.tbd,
