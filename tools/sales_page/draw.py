@@ -296,7 +296,7 @@ def months(yv, c):
 
 def quarters(q, c):
     """the By quarter card as the app shows it, sized so that every column fits on a phone"""
-    s = Svg(404, 42 + sum(58 + 28 * len(t['rows']) for t in q['t']) + 14, 'By quarter', c)
+    s = Svg(404, 42 + sum(58 + 28 * len(t['rows']) for t in q['t']) + 26, 'By quarter', c)
     s.card(0, 0, 404, s.h)
     s.label(18, 30, 'By quarter')
     X, y = (18, 108, 182, 238, 312, 386), 42
@@ -310,7 +310,7 @@ def quarters(q, c):
             for n, (x, v) in enumerate(zip(X, r)):
                 s.text(x, b, v, 'b7' if n < 2 or v == 'Done' else 'b4', 14, c['good'] if v == 'Done' else c['ink'], 'r' if n else 'l')
         y += 58 + 28 * len(t['rows'])
-    s.text(18, y + 8, q['note'], 'b4', 13, c['mu'])
+    s.text(18, y + 10, q['note'], 'b4', 13, c['mu'])
     return s
 
 
