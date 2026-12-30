@@ -2,7 +2,7 @@
 
 # Patient to-do
 
-**BIOT Chicago West** · 150 patients · updated Tue 12/29, 10:11 PM CT
+**BIOT Chicago West** · 150 patients · updated Wed 12/30, 6:51 AM CT
 
 | [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;16](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | <ins>**👥&nbsp;Patients**</ins> | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
@@ -61,11 +61,11 @@
 
 | Patient | Clinic | IVR | Coverage / notes |
 | :-- | :-- | :-- | :-- |
-| **K.B.** | Good Sam · Ayesh | 🔴 Added 10/6 · 84 days ago · follow up | Denied for GRAFIX (Aetna); rerunning for OASIS · Denied for GRAFIX with Aetna at the Wellness Center. Dr. Ayesh is having K.B. come to the WCC to get coverage for OASIS (rerun). Emailed … |
-| **M.S.** | Sherman · Francis | 🔴 Added 12/3 · 26 days ago · follow up | Pending - Blue Cross Community Health Plan (PA pending) · Pending (AJ 12/3): GRAFIX with Dr. Elizabeth Francis at the Advocate Sherman Wound Care Center, Blue Cross Community Health Plan. Prior a… |
-| **W.G.** | Sherman · Francis | 🔴 IVR sent 12/15 · 14 days ago · follow up | Pending - Blue Cross Community Health Plan (prior auth started 12/18) · Prior auth started about 12/18 with Blue Cross Community Health Plan - BCBSIL (S+N case 06951583), still pending (AJ 12/20). Pending (AJ … |
-| **C.W.** | Advocate Podiatry · Ayesh | 🔴 Added 12/3 · 26 days ago · follow up | Pending - BCBS Illinois (PA pending) · Pending (AJ 12/3): GRAFIX with Dr. Ayesh at Advocate Podiatry, BCBS Illinois. Advocate Podiatry is its own account, separate from Good Sa… |
-| **O.R.** | Sherman · Perez | IVR sent 12/28 · yesterday | Pending - Humana primary, no secondary (IVR received 12/28, no outcome yet) · Pending (AJ 12/28): new IVR, case 07027146 received 12/28 (S+N Chatter screenshot): GRAFIX PL PRIME Q4133, Dr. Perez, Advocate Sherman Ho… |
+| **K.B.** | Good Sam · Ayesh | 🔴 Added 10/6 · 85 days ago · follow up | Denied for GRAFIX (Aetna); rerunning for OASIS · Denied for GRAFIX with Aetna at the Wellness Center. Dr. Ayesh is having K.B. come to the WCC to get coverage for OASIS (rerun). Emailed … |
+| **M.S.** | Sherman · Francis | 🔴 Added 12/3 · 27 days ago · follow up | Pending - Blue Cross Community Health Plan (PA pending) · Pending (AJ 12/3): GRAFIX with Dr. Elizabeth Francis at the Advocate Sherman Wound Care Center, Blue Cross Community Health Plan. Prior a… |
+| **W.G.** | Sherman · Francis | 🔴 IVR sent 12/15 · 15 days ago · follow up | Pending - Blue Cross Community Health Plan (prior auth started 12/18) · Prior auth started about 12/18 with Blue Cross Community Health Plan - BCBSIL (S+N case 06951583), still pending (AJ 12/20). Pending (AJ … |
+| **C.W.** | Advocate Podiatry · Ayesh | 🔴 Added 12/3 · 27 days ago · follow up | Pending - BCBS Illinois (PA pending) · Pending (AJ 12/3): GRAFIX with Dr. Ayesh at Advocate Podiatry, BCBS Illinois. Advocate Podiatry is its own account, separate from Good Sa… |
+| **O.R.** | Sherman · Perez | IVR sent 12/28 · 2 days ago | Pending - Humana primary, no secondary (IVR received 12/28, no outcome yet) · Pending (AJ 12/28): new IVR, case 07027146 received 12/28 (S+N Chatter screenshot): GRAFIX PL PRIME Q4133, Dr. Perez, Advocate Sherman Ho… |
 
 <a name="hold"></a>
 

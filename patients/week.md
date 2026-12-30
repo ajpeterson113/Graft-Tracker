@@ -2,7 +2,7 @@
 
 # This week
 
-**BIOT Chicago West** · 150 patients · updated Tue 12/29, 10:11 PM CT
+**BIOT Chicago West** · 150 patients · updated Wed 12/30, 6:51 AM CT
 
 | [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;16](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | <ins>**👥&nbsp;Patients**</ins> | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
@@ -18,7 +18,7 @@
 
 **This week · Dec 28–Jan 1** · 🟠 to verify · 🔴 no follow-up booked
 
-| [Mon 28](#mon) | [Tue 29 · today](#tue) | [Wed 30](#wed) | [Thu 31](#thu) | [Fri 1](#fri) |
+| [Mon 28](#mon) | [Tue 29](#tue) | [Wed 30 · today](#wed) | [Thu 31](#thu) | [Fri 1](#fri) |
 | :-: | :-: | :-: | :-: | :-: |
 | **2** 🔴 | **3** | **7** | **9** 🔴 | **1** 🔴 |
 
@@ -44,7 +44,7 @@
 
 
 <a name="tue"></a>
-### Tuesday, Dec 29 · Today
+### Tuesday, Dec 29
 
 3 visits · 3 logged
 
@@ -56,7 +56,7 @@
 
 
 <a name="wed"></a>
-### Wednesday, Dec 30
+### Wednesday, Dec 30 · Today
 
 7 visits · **Grafts:** OASIS Ultra 7x10 ×2 · OASIS Wound 3x3.5 ×2 · GRAFIX 16mm · GRAFIX 2x3 · OASIS Ultra 3x3.5 · STRAVIX · **Covering:** Caroline 1 · Not covered 1
 
