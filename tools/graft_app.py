@@ -295,7 +295,9 @@ def parse_month(name, wb_v, wb_f, year, cs_dir, used_ids):
         if mult:
             qty = sum(int(x) for x in mult)
         qty = qty or 1
-        link = wf.cell(r, c_sheet).hyperlink.target if c_sheet and wf.cell(r, c_sheet).hyperlink else ''
+        hl = wf.cell(r, c_sheet).hyperlink if c_sheet else None
+        # The recalculation splits a Chi West link at the '#': the part with the case sheet's name is then in `location`
+        link = '#'.join(x for x in (hl.target, hl.location) if x) if hl else ''
         m = re.search(r'case-sheets/([^/]+)\.md$', link or '')
         slug = m.group(1) if m else ''
         fills = {}
