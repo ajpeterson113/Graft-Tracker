@@ -2,7 +2,7 @@
 
 # Chi West Sales & POs
 
-**Last updated Tue 12/29, 7:50 PM CT** · P12 · shipping day 21 of 23 · every number checked against Chi West
+**Last updated Tue 12/29, 10:10 PM CT** · P12 · shipping day 21 of 23 · every number checked against Chi West
 
 [Home sales](#home-sales) · [Cases (0)](#cases-0) · [Projections](#projections) · [Year](#year)
 
@@ -134,7 +134,7 @@ Last 4 weeks against the 4 before.
 
 ## Cases (0)
 
-<a href="#ready-to-submit"><picture><source media="(prefers-color-scheme: dark)" srcset="view/sales/po-ready-dark-24ba4b3c.svg"><img src="view/sales/po-ready-light-48c05792.svg" width="138" alt="0 ready to submit, &#36;0"></picture></a> <a href="#on-hold"><picture><source media="(prefers-color-scheme: dark)" srcset="view/sales/po-hold-dark-3957c7b6.svg"><img src="view/sales/po-hold-light-4cfbb3a3.svg" width="138" alt="2 on hold, &#36;1,045"></picture></a> <a href="#po-in-not-ready-yet"><picture><source media="(prefers-color-scheme: dark)" srcset="view/sales/po-part-dark-9dca8d1d.svg"><img src="view/sales/po-part-light-cfbc08eb.svg" width="138" alt="2 PO in, not ready yet, &#36;720"></picture></a> <a href="#waiting-on-a-po"><picture><source media="(prefers-color-scheme: dark)" srcset="view/sales/po-wait-dark-926ea326.svg"><img src="view/sales/po-wait-light-e60dbd00.svg" width="138" alt="4 waiting on a PO, &#36;5,845"></picture></a> <a href="#submitted-not-in-sfdc-yet"><picture><source media="(prefers-color-scheme: dark)" srcset="view/sales/po-sub-dark-067d8442.svg"><img src="view/sales/po-sub-light-1b780d53.svg" width="138" alt="12 submitted, not in SFDC, &#36;24,060"></picture></a> <a href="#in-sfdc"><picture><source media="(prefers-color-scheme: dark)" srcset="view/sales/po-done-dark-3dc98457.svg"><img src="view/sales/po-done-light-84b18483.svg" width="138" alt="82 in SFDC, &#36;107,089"></picture></a>
+<a href="#ready-to-submit"><picture><source media="(prefers-color-scheme: dark)" srcset="view/sales/po-ready-dark-24ba4b3c.svg"><img src="view/sales/po-ready-light-48c05792.svg" width="138" alt="0 ready to submit, &#36;0"></picture></a> <a href="#on-hold"><picture><source media="(prefers-color-scheme: dark)" srcset="view/sales/po-hold-dark-db2b8655.svg"><img src="view/sales/po-hold-light-bdf3800f.svg" width="138" alt="8 on hold, &#36;3,420"></picture></a> <a href="#po-in-not-ready-yet"><picture><source media="(prefers-color-scheme: dark)" srcset="view/sales/po-part-dark-9dca8d1d.svg"><img src="view/sales/po-part-light-cfbc08eb.svg" width="138" alt="2 PO in, not ready yet, &#36;720"></picture></a> <a href="#waiting-on-a-po"><picture><source media="(prefers-color-scheme: dark)" srcset="view/sales/po-wait-dark-926ea326.svg"><img src="view/sales/po-wait-light-e60dbd00.svg" width="138" alt="4 waiting on a PO, &#36;5,845"></picture></a> <a href="#submitted-not-in-sfdc-yet"><picture><source media="(prefers-color-scheme: dark)" srcset="view/sales/po-sub-dark-067d8442.svg"><img src="view/sales/po-sub-light-1b780d53.svg" width="138" alt="12 submitted, not in SFDC, &#36;24,060"></picture></a> <a href="#in-sfdc"><picture><source media="(prefers-color-scheme: dark)" srcset="view/sales/po-done-dark-3dc98457.svg"><img src="view/sales/po-done-light-84b18483.svg" width="138" alt="82 in SFDC, &#36;107,089"></picture></a>
 
 ### Ready to submit
 
@@ -146,16 +146,22 @@ Nothing to submit right now.
 
 ### On hold
 
-**2 · \$1,045.00**
+**8 · \$3,420.00**
 
 The PO is in, but the account is not set up in SFDC yet.
 
-#### Romano Lombard · 2 · \$1,045.00
+#### Romano Lombard · 8 · \$3,420.00
 
 | Date | Initials | PO | Product | Size | Lot / SN | Price | Surgeon | Case sheet |
 | :-- | :-- | :-- | :-- | :-- | :-- | --: | :-- | :-- |
 | 10/7 | [M.W.](view/cases/mw-1007.md) | MW100726 | Grafix PL Prime | 16mm | LYA-260007\_16005 | \$190.00 | Rojas | [Case&nbsp;sheet](case-sheets/mw-1007.md)<br>[Transfer&nbsp;log](case-sheets/mw-1007-transport-log.jpg) |
+| 10/14 | [M.W.](view/cases/mw-1014.md) | MW101426 | Grafix PL Prime | 16mm | LYA-260146\_16009 | \$190.00 | Rojas | [Case&nbsp;sheet](case-sheets/mw-1014.md)<br>[Transfer&nbsp;log](case-sheets/mw-1014-transport-log.jpg) |
 | 11/4 | [S.G.](view/cases/sg-1104.md) | SG110426 | Grafix PL Prime | 3x3 | LYA-250742\_33004 | \$855.00 | Rojas | [Case&nbsp;sheet](case-sheets/sg-1104.md)<br>[Transfer&nbsp;log](case-sheets/sg-1104-transport-log.jpg) |
+| 11/11 | [S.G.](view/cases/sg-1111.md) | SG111126 | Grafix PL Prime | 3x3 | LYA-250533\_33005 | \$855.00 | Rojas | [Case&nbsp;sheet](case-sheets/sg-1111.md)<br>[Transfer&nbsp;log](case-sheets/sg-1111-transport-log.jpg) |
+| 11/18 | [S.G.](view/cases/sg-1118.md) | SG111826 | Grafix PL Prime | 2x3 | LYA-250625\_23005 | \$570.00 | Rojas | [Case&nbsp;sheet](case-sheets/sg-1118.md)<br>[Transfer&nbsp;log](case-sheets/sg-1118-transport-log.jpg) |
+| 11/25 | [S.G.](view/cases/sg-1125.md) | SG112526 | Grafix PL Prime | 1.5x2 | LYA-260159\_15003 | \$285.00 | Rojas | [Case&nbsp;sheet](case-sheets/sg-1125.md)<br>[Transfer&nbsp;log](case-sheets/sg-1125-transport-log.jpg) |
+| 12/2 | [S.G.](view/cases/sg-1202.md) | SG120226 | Grafix PL Prime | 1.5x2 | LYA-260222\_15011 | \$285.00 | Rojas | [Case&nbsp;sheet](case-sheets/sg-1202.md)<br>[Transfer&nbsp;log](case-sheets/sg-1202-transport-log.jpg) |
+| 12/9 | [S.G.](view/cases/sg-1209.md) | SG120926 | Grafix PL Prime | 16mm | LYA-260377\_16012 | \$190.00 | Rojas | [Case&nbsp;sheet](case-sheets/sg-1209.md)<br>[Transfer&nbsp;log](case-sheets/sg-1209-transport-log.jpg) |
 
 [↑ Cases (0)](#cases-0)
 
@@ -189,18 +195,12 @@ The PO is in, but the account is not set up in SFDC yet.
 
 **12 · \$5,760.00**
 
-[On hold: 2](#on-hold) · [PO in, not ready yet: 2](#po-in-not-ready-yet) · No PO yet: 8
+[On hold: 8](#on-hold) · [PO in, not ready yet: 2](#po-in-not-ready-yet) · No PO yet: 2
 
 | Date | Initials | Account | Surgeon | Product | Size | Why | Lot / SN | Price | Case sheet |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- | --: | :-- |
 | 9/16 | [A.P.](view/cases/ap-0916.md) | Alexian WCC | Hussain | Grafix PL Prime | 1.5x2 | Waiting on a PO over 30 days | LYA-250733\_15013 | \$600.00 | [Case&nbsp;sheet](case-sheets/ap-0916.md) |
 | 10/9 | [R.C.](view/cases/rc-1009-3x4.md) | Central DuPage F&amp;A | Luetkehans | Grafix PL Prime | 3x4 | Waiting on a PO over 30 days | LYA-250008\_34006 | \$1,020.00 | [Case&nbsp;sheet](case-sheets/rc-1009-3x4.md)<br>[Transfer&nbsp;log](case-sheets/rc-1009-transport-log.jpg) |
-| 10/14 | [M.W.](view/cases/mw-1014.md) | Romano Lombard | Rojas | Grafix PL Prime | 16mm | Romano Lombard · no PO yet | LYA-260146\_16009 | \$190.00 | [Case&nbsp;sheet](case-sheets/mw-1014.md)<br>[Transfer&nbsp;log](case-sheets/mw-1014-transport-log.jpg) |
-| 11/11 | [S.G.](view/cases/sg-1111.md) | Romano Lombard | Rojas | Grafix PL Prime | 3x3 | Romano Lombard · no PO yet | LYA-250533\_33005 | \$855.00 | [Case&nbsp;sheet](case-sheets/sg-1111.md)<br>[Transfer&nbsp;log](case-sheets/sg-1111-transport-log.jpg) |
-| 11/18 | [S.G.](view/cases/sg-1118.md) | Romano Lombard | Rojas | Grafix PL Prime | 2x3 | Romano Lombard · no PO yet | LYA-250625\_23005 | \$570.00 | [Case&nbsp;sheet](case-sheets/sg-1118.md)<br>[Transfer&nbsp;log](case-sheets/sg-1118-transport-log.jpg) |
-| 11/25 | [S.G.](view/cases/sg-1125.md) | Romano Lombard | Rojas | Grafix PL Prime | 1.5x2 | Romano Lombard · no PO yet | LYA-260159\_15003 | \$285.00 | [Case&nbsp;sheet](case-sheets/sg-1125.md)<br>[Transfer&nbsp;log](case-sheets/sg-1125-transport-log.jpg) |
-| 12/2 | [S.G.](view/cases/sg-1202.md) | Romano Lombard | Rojas | Grafix PL Prime | 1.5x2 | Romano Lombard · no PO yet | LYA-260222\_15011 | \$285.00 | [Case&nbsp;sheet](case-sheets/sg-1202.md)<br>[Transfer&nbsp;log](case-sheets/sg-1202-transport-log.jpg) |
-| 12/9 | [S.G.](view/cases/sg-1209.md) | Romano Lombard | Rojas | Grafix PL Prime | 16mm | Romano Lombard · no PO yet | LYA-260377\_16012 | \$190.00 | [Case&nbsp;sheet](case-sheets/sg-1209.md)<br>[Transfer&nbsp;log](case-sheets/sg-1209-transport-log.jpg) |
 
 [↑ Cases (0)](#cases-0)
 
