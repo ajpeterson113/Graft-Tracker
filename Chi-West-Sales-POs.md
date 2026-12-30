@@ -2,7 +2,7 @@
 
 # Chi West Sales & POs
 
-**Last updated Wed 12/30, 10:52 AM CT** · P12 · shipping day 22 of 23 · every number checked against Chi West
+**Last updated Wed 12/30, 11:46 AM CT** · P12 · shipping day 22 of 23 · every number checked against Chi West
 
 [Home sales](#home-sales) · [Cases (0)](#cases-0) · [Projections](#projections) · [Year](#year)
 
@@ -454,7 +454,7 @@ Clinic stock, 3 sizes already sold: −\$5.3K – −\$6.1K
 | Grafix 5x5 | St. Joseph Elgin | −\$4.8K |
 | Grafix 3x4 | St. Joseph Elgin | \$0 – −\$1.2K |
 
-On hold or no date: 50 patients, \$0
+On hold or no date: 51 patients, \$0
 
 </details>
 

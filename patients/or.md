@@ -2,16 +2,16 @@
 
 # OR
 
-**BIOT Chicago West** · 150 patients · updated Wed 12/30, 10:52 AM CT
+**BIOT Chicago West** · 151 patients · updated Wed 12/30, 11:46 AM CT
 
 | [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;16](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | <ins>**👥&nbsp;Patients**</ins> | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 
 
-| [👥&nbsp;All&nbsp;patients&nbsp;·&nbsp;150](../Patients.md) | [📅&nbsp;This&nbsp;week](../patients/week.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;19](../patients/todo.md) |
+| [👥&nbsp;All&nbsp;patients&nbsp;·&nbsp;151](../Patients.md) | [📅&nbsp;This&nbsp;week](../patients/week.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;19](../patients/todo.md) |
 |:-:|:-:|:-:|
 
-[Grafting 25](../patients/grafting.md) · [Potential New Start 2](../patients/potential-new-start.md) · [Pending 5](../patients/pending.md) · [Potential IVR 0](../patients/potential-ivr.md) · [On hold 16](../patients/on-hold.md) · **OR 51** · [Done 44](../patients/done.md) · [Denied 7](../patients/denied.md)
+[Grafting 25](../patients/grafting.md) · [Potential New Start 2](../patients/potential-new-start.md) · [Pending 5](../patients/pending.md) · [Potential IVR 0](../patients/potential-ivr.md) · [On hold 16](../patients/on-hold.md) · **OR 52** · [Done 44](../patients/done.md) · [Denied 7](../patients/denied.md)
 
 <a href="https://github.com/ajpeterson113/Graft-Tracker/new/main/inbox/new-patients?filename=new-patient.md&value=Initials%3A%0AName%3A%0AAccount%3A%0ASurgeon%3A%0AStatus%3A+Pending%0AProduct%3A%0ASuggested+size%3A%0ANext+appointment+%28date+and+time%29%3A%0ANotes%3A%0A"><img src="../view/btn_new.png" width="139" alt="+ New patient"></a> <a href="https://github.com/ajpeterson113/Graft-Tracker/upload/main/inbox/associate-notes"><img src="../view/btn_notes.png" width="92" alt="+ Notes"></a>
 
@@ -64,11 +64,12 @@
 </details>
 
 <a name="st-joseph-elgin"></a>
-<details open><summary><b>St. Joseph Elgin</b> · 6</summary>
+<details open><summary><b>St. Joseph Elgin</b> · 7</summary>
 
 | Patient | Graft · next visit | Apps | Notes |
 | :-- | :-- | :-- | :-- |
 | **K.N.** | STRAVIX · Dr.&nbsp;Adam&nbsp;Bryniczka<br>**OR&nbsp;Fri&nbsp;1/8 · OR&nbsp;in&nbsp;9&nbsp;days** |   | Upcoming OR case Fri 1/8/27 7:30 AM at Saint Joseph Hospital - Elgin, Main OR (Dr. Adam Bryniczka): left foot Lapidus bunionectomy, Akin osteotomy, 5th metatarsal osteotomy, excision of micro fracture with application of placental membrane. Office requested STRAVIX PL (eORders case request entered 12/8, sent by AJ 12/8); size not given. "Office will contact reps." Scheduler: Northwest Podiatry Center-Streamwood, 630-830-2155. Projected 3x6 upside / 2x4 downside at the Elgin rate; the case is in P1 2027, so nothing in P12. |
+| **J.K.** | STRAVIX · Dr.&nbsp;Greg&nbsp;Bryniczka<br>**OR&nbsp;Tue&nbsp;1/12 · OR&nbsp;in&nbsp;13&nbsp;days** |   | Upcoming OR case Tue 1/12/27 7:30 AM at Saint Joseph Hospital - Elgin, Main OR (Dr. Greg Bryniczka): right foot excision of retrocalcaneal exostosis, secondary repair of the Achilles tendon. Office requested STRAVIX PL (eORders case request entered 12/30, sent by AJ 12/30); size not given. The hospital's action on the request was still Pending on 12/30. "Office will contact reps." Scheduler: Northwest Podiatry Center-Streamwood, 630-830-2155. The case is in P1 2027, so nothing in P12. |
 | **J.R.** | STRAVIX&nbsp;2x4 · Dr.&nbsp;Greg&nbsp;Bryniczka<br>**OR&nbsp;Fri&nbsp;11/20 · 5&nbsp;wks&nbsp;5&nbsp;d&nbsp;post-op** |   | Initials corrected from J.B. to J.R. (AJ 12/15). Done Fri 11/20 7:30 AM (J.R.): STRAVIX 2x4 LYU-260239\_24004 (exp 1/12/28), Bill Only Request from AJ 11/20; December row 30, bill-only PO to come. Upcoming OR case Fri 11/20 7:30-8:30 AM at Saint Joseph Hospital - Elgin (Dr. Greg Bryniczka, STRAVIX), confirmed on AJ's Outlook 11/5. Patient and size not given. Projected 3x6 upside / 2x4 downside at the Elgin rate. Same time as Dr. Adam Bryniczka's Sherman case. |
 | **M.C.** | STRAVIX · Dr.&nbsp;Greg&nbsp;Bryniczka<br>**OR&nbsp;Fri&nbsp;11/20 · 5&nbsp;wks&nbsp;5&nbsp;d&nbsp;post-op** |   | CANCELED (AJ 11/20): the Fri 11/20 9:00 AM case did not happen. New OR case Fri 11/20 9:00 AM at St. Joseph Hospital Elgin (Dr. Greg Bryniczka): equipment request from Barb, Northwest Podiatry Center-Streamwood (630-830-2155), 11/9. Need: STRAVIX PL, size not given. Procedures (left foot): bunionectomy with osteotomy, excision of retained hardware, tailor's bunionectomy, arthroplasty 2nd digit, excision of neuroma 2nd interspace, steroid injection sinus tarsi. Barb asked for an email confirmation. Not in projections until a size is given. Dr. Greg Bryniczka also has the 7:30 AM hold at Elgin that morning (AJ's Outlook 11/5), and Dr. Adam Bryniczka is at Sherman at 7:30. |
 | **E.D.** | STRAVIX&nbsp;2x4 · Dr.&nbsp;Bryniczka<br>**OR&nbsp;Fri&nbsp;11/6 · 7&nbsp;wks&nbsp;5&nbsp;d&nbsp;post-op** |   | Upcoming OR case Fri 11/6 7:30–8:30 AM at St. Joseph Elgin (Dr. Greg Bryniczka), on AJ's calendar (11/1). STRAVIX, size not given yet. Pete and Caroline are on the invite. |

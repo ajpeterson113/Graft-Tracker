@@ -2,7 +2,7 @@
 
 # P12 projection
 
-**BIOT Chicago West** · P12 · day 22 of 23 · updated Wed 12/30, 10:52 AM CT
+**BIOT Chicago West** · P12 · day 22 of 23 · updated Wed 12/30, 11:46 AM CT
 
 | [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;16](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | <ins>**📈&nbsp;Projection**</ins> | [📦&nbsp;Stock](../tracker/stock.md) | [👥&nbsp;Patients](../Patients.md) | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
@@ -182,6 +182,7 @@ Sold so far: **\$29,694** · 18 cases
 
 | Who | Plan | Upside | Downside | Note |
 | :-- | :-- | --: | --: | :-- |
+| **J.K. · Dr. Greg Bryniczka** | Stravix 3x6 (assumed) · Tue 1/12 · J.K. | — | — |   |
 | **K.N. · Dr. Adam Bryniczka** | Stravix 3x6 (assumed) · Fri 1/8 · K.N. | — | — |   |
 
 **Potential new starts**
@@ -361,7 +362,7 @@ Sold so far: **\$190** · 1 case
 | :-- | --: | --: | --: |
 | Weekly and biweekly patients | 40 | \$8,151 | \$6,346 |
 | Less Good Sam WCC stock already sold | 9 | -\$6,051 | -\$5,266 |
-| Upcoming Stravix | 9 | \$2,656 | \$1,695 |
+| Upcoming Stravix | 10 | \$2,656 | \$1,695 |
 | Potential new starts | 15 | \$550 | \$0 |
 | OASIS reorders (estimated) | 9 | \$0 | \$0 |
 
