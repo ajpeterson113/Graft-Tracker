@@ -2,7 +2,7 @@
 
 # To do
 
-**BIOT Chicago West** · P12 · day 21 of 23 · updated Tue 12/29, 7:50 PM CT
+**BIOT Chicago West** · P12 · day 21 of 23 · updated Tue 12/29, 10:11 PM CT
 
 | [🏠&nbsp;Home](../README.md) | <ins>**✅&nbsp;To&nbsp;do&nbsp;·&nbsp;16**</ins> | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | [👥&nbsp;Patients](../Patients.md) | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
@@ -46,13 +46,13 @@ Upload an SFDC report in the app and Claude marks what shows up.
 | 9/16 | [A.P.](../case-sheets/ap-0916.md) | Alexian WCC · Hussain | Grafix 1.5x2 | Waiting on a PO over 30 days |
 | 10/7 | [M.W.](../case-sheets/mw-1007.md) | Romano Lombard · Rojas | Grafix 16mm | Account not set up in SFDC yet · can't submit PO MW100726 |
 | 10/9 | [R.C.](../case-sheets/rc-1009-3x4.md) | Central DuPage · Luetkehans | Grafix 3x4 | Waiting on a PO over 30 days |
-| 10/14 | [M.W.](../case-sheets/mw-1014.md) | Romano Lombard · Rojas | Grafix 16mm | Romano Lombard · no PO yet |
+| 10/14 | [M.W.](../case-sheets/mw-1014.md) | Romano Lombard · Rojas | Grafix 16mm | Account not set up in SFDC yet · can't submit PO MW101426 |
 | 11/4 | [S.G.](../case-sheets/sg-1104.md) | Romano Lombard · Rojas | Grafix 3x3 | Account not set up in SFDC yet · can't submit PO SG110426 |
-| 11/11 | [S.G.](../case-sheets/sg-1111.md) | Romano Lombard · Rojas | Grafix 3x3 | Romano Lombard · no PO yet |
-| 11/18 | [S.G.](../case-sheets/sg-1118.md) | Romano Lombard · Rojas | Grafix 2x3 | Romano Lombard · no PO yet |
-| 11/25 | [S.G.](../case-sheets/sg-1125.md) | Romano Lombard · Rojas | Grafix 1.5x2 | Romano Lombard · no PO yet |
-| 12/2 | [S.G.](../case-sheets/sg-1202.md) | Romano Lombard · Rojas | Grafix 1.5x2 | Romano Lombard · no PO yet |
-| 12/9 | [S.G.](../case-sheets/sg-1209.md) | Romano Lombard · Rojas | Grafix 16mm | Romano Lombard · no PO yet |
+| 11/11 | [S.G.](../case-sheets/sg-1111.md) | Romano Lombard · Rojas | Grafix 3x3 | Account not set up in SFDC yet · can't submit PO SG111126 |
+| 11/18 | [S.G.](../case-sheets/sg-1118.md) | Romano Lombard · Rojas | Grafix 2x3 | Account not set up in SFDC yet · can't submit PO SG111826 |
+| 11/25 | [S.G.](../case-sheets/sg-1125.md) | Romano Lombard · Rojas | Grafix 1.5x2 | Account not set up in SFDC yet · can't submit PO SG112526 |
+| 12/2 | [S.G.](../case-sheets/sg-1202.md) | Romano Lombard · Rojas | Grafix 1.5x2 | Account not set up in SFDC yet · can't submit PO SG120226 |
+| 12/9 | [S.G.](../case-sheets/sg-1209.md) | Romano Lombard · Rojas | Grafix 16mm | Account not set up in SFDC yet · can't submit PO SG120926 |
 | 12/23 | J.S. | Alexian WCC · Joshi | Grafix 16mm | Status unclear, open to check |
 | 12/24 | V.T. | Alexian WCC · Halihan | Grafix 16mm | Status unclear, open to check |
 
