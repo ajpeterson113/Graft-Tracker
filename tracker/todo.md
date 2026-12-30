@@ -2,29 +2,32 @@
 
 # To do
 
-**BIOT Chicago West** · P12 · day 22 of 23 · updated Wed 12/30, 1:26 PM CT
+**BIOT Chicago West** · P12 · day 22 of 23 · updated Wed 12/30, 1:48 PM CT
 
-| [🏠&nbsp;Home](../README.md) | <ins>**✅&nbsp;To&nbsp;do&nbsp;·&nbsp;16**</ins> | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | [👥&nbsp;Patients](../Patients.md) | [🎯&nbsp;Targets](../Prospects.md) |
+| [🏠&nbsp;Home](../README.md) | <ins>**✅&nbsp;To&nbsp;do&nbsp;·&nbsp;17**</ins> | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | [👥&nbsp;Patients](../Patients.md) | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 
 
 <a name="ready"></a>
-## 🟢 Submit to SFDC · 1 · \$2,469
+## 🟢 Submit to SFDC · 3 · \$3,189
 
 Case sheet and PO matched. Submit, then tap **Submitted** in Chi West (or tell Claude).
 
 | Date | Pt | Account | Graft | PO | Amount |
 | :-- | :-- | :-- | :-- | :-- | --: |
+| 12/23 | [J.S.](../case-sheets/js-1223.md) | Alexian WCC · Joshi | Grafix 16mm | 660040000290865 | \$360 |
 | 12/24 | [M.C.](../case-sheets/mc-1224.md) | Alexian Ambulatory · Lucas | Stravix 3x6 | 660040000291269 | \$2,469 |
+| 12/24 | [V.T.](../case-sheets/vt-1224.md) | Alexian WCC · Srivastava | Grafix 16mm | 660040000290956 | \$360 |
 
 <a name="needspo"></a>
-## 🟡 Waiting on a PO · 3 · \$3,376
+## 🟡 Waiting on a PO · 4 · \$3,736
 
 | Date | Pt | Account | Graft | Since the case | Alexian ID | Amount |
 | :-- | :-- | :-- | :-- | :-- | :-- | --: |
 | 12/4 | [E.J.](../case-sheets/ej-1204.md) | Alexian WCC · Lucas | Grafix 16mm | 🔴 26 days | 0003013245 | \$360 |
 | 12/8 | [D.K.](../case-sheets/dk-1208.md) | Alexian WCC · Lucas | Grafix 16mm | 🔴 22 days | 0003096605 | \$360 |
 | 12/15 | [O.B.](../case-sheets/ob-1215.md) | Sherman · Adam Bryniczka | Stravix 3x6 | 🔴 15 days |   | \$2,655.50 |
+| 12/30 | [J.S.](../case-sheets/js-1230.md) | Alexian WCC · Srivastava | Grafix 16mm | — | 0003097500 | \$360 |
 
 <a name="submitted"></a>
 ## 🔵 Submitted, not in SFDC yet · 12 · \$24,060
@@ -47,7 +50,7 @@ Upload an SFDC report in the app and Claude marks what shows up.
 | 12/22 | [D.K.](../case-sheets/dk-1222.md) | Alexian WCC · Lucas | Grafix 16mm | …290743 | \$360 |
 
 <a name="look"></a>
-## 🔴 Needs a look · 12
+## 🔴 Needs a look · 10
 
 | Date | Pt | Account | Graft | Why |
 | :-- | :-- | :-- | :-- | :-- |
@@ -61,11 +64,9 @@ Upload an SFDC report in the app and Claude marks what shows up.
 | 11/25 | [S.G.](../case-sheets/sg-1125.md) | Romano Lombard · Rojas | Grafix 1.5x2 | Account not set up in SFDC yet · can't submit PO SG112526 |
 | 12/2 | [S.G.](../case-sheets/sg-1202.md) | Romano Lombard · Rojas | Grafix 1.5x2 | Account not set up in SFDC yet · can't submit PO SG120226 |
 | 12/9 | [S.G.](../case-sheets/sg-1209.md) | Romano Lombard · Rojas | Grafix 16mm | Account not set up in SFDC yet · can't submit PO SG120926 |
-| 12/23 | J.S. | Alexian WCC · Joshi | Grafix 16mm | Status unclear, open to check |
-| 12/24 | V.T. | Alexian WCC · Halihan | Grafix 16mm | Status unclear, open to check |
 
 <a name="sheets"></a>
-## ⏳ Case sheets to come · 12
+## ⏳ Case sheets to come · 10
 
 Sale orders already billed. Add the case sheet after the visit so the lot/SN gets filed.
 
@@ -81,8 +82,6 @@ Sale orders already billed. Add the case sheet after the visit so the lot/SN get
 | 12/29 | J.D. | NW Suburban F&A · Hussain | Grafix 2x3 | JD122926 | Seen Tue 12/29 |
 | 12/30 | D.R. | NW Suburban F&A · Goldkind | Grafix 2x3 | DR123026 | Seen Wed 12/30 |
 | 12/31 | M.S. | NW Suburban F&A · Goldkind | Grafix 16mm | MS123126 | Coming up Thu 12/31 |
-| 12/23 | J.S. | Alexian WCC · Joshi | Grafix 16mm | …290865 | Seen Wed 12/23 |
-| 12/24 | V.T. | Alexian WCC · Halihan | Grafix 16mm | …290956 | Seen Thu 12/24 |
 
 <a name="stock"></a>
 ## 📦 Stock · 2
@@ -94,6 +93,6 @@ Sale orders already billed. Add the case sheet after the visit so the lot/SN get
 > - **Stravix 2x4: 3 on the shelf (target 4)** · Restock not counted in the forecast · [St. Alexius OR](stock.md#stalexius)
 
 <a name="patients"></a>
-## 👥 Patients · 19
+## 👥 Patients · 18
 
-5 to verify · 10 with no follow-up booked · 4 IVRs to follow up → [Patient to-do](../patients/todo.md)
+5 to verify · 9 with no follow-up booked · 4 IVRs to follow up → [Patient to-do](../patients/todo.md)
