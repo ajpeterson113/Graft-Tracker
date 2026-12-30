@@ -2,7 +2,7 @@
 
 # Chi West Sales & POs
 
-**Last updated Wed 12/30, 1:48 PM CT** · P12 · shipping day 22 of 23 · every number checked against Chi West
+**Last updated Wed 12/30, 3:51 PM CT** · P12 · shipping day 22 of 23 · every number checked against Chi West
 
 [Home sales](#home-sales) · [Cases (3)](#cases-3) · [Projections](#projections) · [Year](#year)
 
@@ -349,7 +349,7 @@ The PO is in, but the account is not set up in SFDC yet.
 
 ## Projections
 
-<a href="#low-and-high"><picture><source media="(prefers-color-scheme: dark)" srcset="view/sales/range-dark-e26eaf7c.svg"><img src="view/sales/range-light-6f6e8fc7.svg" width="455" align="left" alt="P12 lands between &#36;145.5K and &#36;148.1K, 123% to 125% of &#36;118.7K · 2 shipping days left. Booked &#36;143.1K (121% of target). Low &#36;145.5K (&#36;26.8K over). High &#36;148.1K (&#36;29.4K over). Commission &#36;14.6K – &#36;14.8K (10% at target). Needed a week &#36;0 (last 4 weeks averaged &#36;29.2K)."></picture></a>
+<a href="#low-and-high"><picture><source media="(prefers-color-scheme: dark)" srcset="view/sales/range-dark-0a141955.svg"><img src="view/sales/range-light-9a1c3715.svg" width="455" align="left" alt="P12 lands between &#36;145.5K and &#36;148.1K, 123% to 125% of &#36;118.7K · 1 shipping day left. Booked &#36;143.1K (121% of target). Low &#36;145.5K (&#36;26.8K over). High &#36;148.1K (&#36;29.4K over). Commission &#36;14.6K – &#36;14.8K (10% at target). Needed a week &#36;0 (last 4 weeks averaged &#36;29.2K)."></picture></a>
 <a href="#versajet-and-centrio"><picture><source media="(prefers-color-scheme: dark)" srcset="view/sales/buckets-dark-e4530bee.svg"><img src="view/sales/buckets-light-94e5a18d.svg" width="372" alt="VERSAJET &#36;550 (&#36;550). CENTRIO &#36;1,440 (&#36;1,440)."></picture></a><br>
 <a href="#biggest-swings"><picture><source media="(prefers-color-scheme: dark)" srcset="view/sales/swing-dark-f32bfc31.svg"><img src="view/sales/swing-light-e81057ee.svg" width="372" alt="What moves it: Weekly +&#36;1.0K, OR cases +&#36;961, New starts +&#36;550, OASIS +&#36;0"></picture></a>
 <br clear="all">

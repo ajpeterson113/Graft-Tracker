@@ -2,13 +2,13 @@
 
 # This week
 
-**BIOT Chicago West** · 151 patients · updated Wed 12/30, 1:48 PM CT
+**BIOT Chicago West** · 151 patients · updated Wed 12/30, 3:51 PM CT
 
 | [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;17](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | <ins>**👥&nbsp;Patients**</ins> | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 
 
-| [👥&nbsp;All&nbsp;patients&nbsp;·&nbsp;151](../Patients.md) | <ins>**📅&nbsp;This&nbsp;week**</ins> | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;18](../patients/todo.md) |
+| [👥&nbsp;All&nbsp;patients&nbsp;·&nbsp;151](../Patients.md) | <ins>**📅&nbsp;This&nbsp;week**</ins> | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;17](../patients/todo.md) |
 |:-:|:-:|:-:|
 
 [Grafting 25](../patients/grafting.md) · [Potential New Start 2](../patients/potential-new-start.md) · [Pending 5](../patients/pending.md) · [Potential IVR 0](../patients/potential-ivr.md) · [On hold 16](../patients/on-hold.md) · [OR 52](../patients/or.md) · [Done 44](../patients/done.md) · [Denied 7](../patients/denied.md)
@@ -58,7 +58,7 @@
 <a name="wed"></a>
 ### Wednesday, Dec 30 · Today
 
-6 visits · 4 logged · **Grafts:** GRAFIX 2x3 · STRAVIX · **Covering:** Caroline 1
+6 visits · 5 logged · **Grafts:** STRAVIX · **Covering:** Caroline 1
 
 | Time | Patient | Visit | Clinic | Status |
 | :-- | :-- | :-- | :-- | :-- |
@@ -67,7 +67,7 @@
 | **1:00&nbsp;PM** | **J.M.** | **A7** · OASIS Wound 3x3.5 | NW&nbsp;Suburban&nbsp;F&A · EG<br>Dr.&nbsp;Adelstein | ✅ Grafted A7 · Grafted tap in Chi West 12/30. OASIS Wound 3x3.5 from the clinic box (no PO, no new sale) |
 | **1:20&nbsp;PM** | **J.S.** | **A5** · GRAFIX 16mm | Alexian&nbsp;WCC<br>Dr.&nbsp;Joshi | ✅ Grafted A5 · Grafted tap in Chi West 12/30. GRAFIX 16mm LYA-260423\_16008 (AJ's case sheet photo with the tap; Dr. Srivastava on the sheet). Bill-only PO to come |
 | **1:30&nbsp;PM** | **Upcoming · Dr. Luetkehans** | **OR** · STRAVIX | Good&nbsp;Sam · Good&nbsp;Sam&nbsp;OR<br>Dr.&nbsp;Luetkehans | 👤&nbsp;Caroline&nbsp;covering |
-| **4:00&nbsp;PM** | **D.R.** | **A6** · GRAFIX 2x3 | NW&nbsp;Suburban&nbsp;F&A · HE<br>Dr.&nbsp;Goldkind |   |
+| **4:00&nbsp;PM** | **D.R.** | **A6** · GRAFIX 2x3 | NW&nbsp;Suburban&nbsp;F&A · HE<br>Dr.&nbsp;Goldkind | ✅ Grafted A6 · Grafted tap in Chi West 12/30. Sale order DR123026 (December row 116). Lot/SN to come. The 12/16 visit (sale order DR121626) is not logged; if it was grafted, this one is A7 |
 
 
 <a name="thu"></a>
@@ -173,13 +173,12 @@
 | **9:45&nbsp;AM** | **M.C.** | **A18** · STRAVIX 3x6 | Alexian&nbsp;Ambulatory<br>Dr.&nbsp;Lucas |   |
 
 
-🔴 **No follow-up · usually seen Thursdays** · 2
+🔴 **No follow-up · usually seen Thursdays** · 1
 
 
 | Patient | Clinic | Graft | Surgeon | Why |
 | :-- | :-- | :-- | :-- | :-- |
 | **D.F.** | Good Sam | GRAFIX 5x5 | Luetkehans | Verify: Assumed weekly (AJ 11/6): Thu 11/12 1:00 PM |
-| **J.D.** | St. Joseph Elgin | GRAFIX 2x 5x5 + 3x4 | Bhagat | Verify: Possible application 12/24, not confirmed; assumed Thu 12/31 2:30 PM |
 
 <a name="next-fri"></a>
 ### Friday, Jan 8
