@@ -2,7 +2,7 @@
 
 # Chi West Sales & POs
 
-**Last updated Tue 12/29, 6:09 PM CT** · P12 · shipping day 21 of 23 · every number checked against Chi West
+**Last updated Tue 12/29, 6:41 PM CT** · P12 · shipping day 21 of 23 · every number checked against Chi West
 
 [Home sales](#home-sales) · [Cases (0)](#cases-0) · [Projections](#projections) · [Year](#year)
 
@@ -496,6 +496,30 @@ On hold or no date: 48 patients, \$0
 | **P12** | Nov 26 - Dec 31 | Reports Mon 2/1 · pays Fri 2/26 | \$13,114.90 so far |
 
 Still to be paid: \$9,584 plus P12.
+
+[↑ Year](#year)
+
+### By quarter
+
+**Tissue**
+
+| Quarter | Sales | Target | Percent | Left to 100% | Left to 105% |
+| :-- | --: | --: | --: | --: | --: |
+| Q1 | \$278,009 | \$260,767 | 106.6% | Done | Done |
+| Q2 | \$318,585 | \$322,125 | 98.9% | \$3,540 | \$19,647 |
+| Q3 | \$229,741 | \$314,400 | 73.1% | \$84,659 | \$100,379 |
+| Q4 | \$401,884 | \$340,600 | 118.0% | Done | Done |
+
+**Tissue + CENTRIO + VERSAJET**
+
+| Quarter | Sales | Target | Percent | Left to 100% | Left to 105% |
+| :-- | --: | --: | --: | --: | --: |
+| Q1 | \$278,009 | \$269,604 | 103.1% | Done | \$5,075 |
+| Q2 | \$324,415 | \$330,962 | 98.0% | \$6,548 | \$23,096 |
+| Q3 | \$229,741 | \$323,237 | 71.1% | \$93,496 | \$109,658 |
+| Q4 | \$403,874 | \$349,437 | 115.6% | Done | Done |
+
+Q4: In SFDC + Submitted. Q1 is P1 to P3, Q2 P4 to P6, Q3 P7 to P9, Q4 P10 to P12.
 
 [↑ Year](#year)
 
