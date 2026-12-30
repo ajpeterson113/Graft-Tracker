@@ -2,13 +2,13 @@
 
 # Chi West Sales & POs
 
-**Last updated Wed 12/30, 7:50 AM CT** · P12 · shipping day 22 of 23 · every number checked against Chi West
+**Last updated Wed 12/30, 10:52 AM CT** · P12 · shipping day 22 of 23 · every number checked against Chi West
 
 [Home sales](#home-sales) · [Cases (0)](#cases-0) · [Projections](#projections) · [Year](#year)
 
 ## Home sales
 
-<a href="#pace"><picture><source media="(prefers-color-scheme: dark)" srcset="view/sales/gauge-dark-6fae6477.svg"><img src="view/sales/gauge-light-f3069596.svg" width="344" align="left" alt="&#36;131,149, 110% of &#36;118,694, in SFDC + submitted. ▲ 15 pts ahead of the calendar."></picture></a>
+<a href="#pace"><picture><source media="(prefers-color-scheme: dark)" srcset="view/sales/gauge-dark-5c3ee405.svg"><img src="view/sales/gauge-light-5c6f4517.svg" width="344" align="left" alt="&#36;131,149, 110% of &#36;118,694, in SFDC + submitted. ▲ 15 pts ahead of the calendar."></picture></a>
 <a href="#booked"><picture><source media="(prefers-color-scheme: dark)" srcset="view/sales/home-booked-dark-8c0e4a1c.svg"><img src="view/sales/home-booked-light-c4835267.svg" width="124" alt="Booked &#36;142,753"></picture></a> <a href="#to-go"><picture><source media="(prefers-color-scheme: dark)" srcset="view/sales/home-to-go-dark-14fa3764.svg"><img src="view/sales/home-to-go-light-8c847926.svg" width="124" alt="To go &#36;0"></picture></a> <a href="#commission-so-far"><picture><source media="(prefers-color-scheme: dark)" srcset="view/sales/home-commission-dark-8b5a07e5.svg"><img src="view/sales/home-commission-light-e5f9aee3.svg" width="124" alt="Commission &#36;13,115"></picture></a> <a href="#year-so-far"><picture><source media="(prefers-color-scheme: dark)" srcset="view/sales/home-year-dark-89d1614c.svg"><img src="view/sales/home-year-light-f719bc1a.svg" width="124" alt="Year 99%"></picture></a><br>
 <a href="#waiting-on-a-po"><picture><source media="(prefers-color-scheme: dark)" srcset="view/sales/pipe-needspo-dark-b6c6c525.svg"><img src="view/sales/pipe-needspo-light-b085acee.svg" width="98" alt="Waiting on PO: 4, &#36;5,844"></picture></a> <a href="#needs-a-look"><picture><source media="(prefers-color-scheme: dark)" srcset="view/sales/pipe-check-dark-b236ff3e.svg"><img src="view/sales/pipe-check-light-59f6e6b1.svg" width="98" alt="Needs a look: 12, &#36;5,760"></picture></a> <a href="#ready-to-submit"><picture><source media="(prefers-color-scheme: dark)" srcset="view/sales/pipe-ready-dark-31a6b35d.svg"><img src="view/sales/pipe-ready-light-e2ab0f97.svg" width="98" alt="Ready to submit: 0, &#36;0"></picture></a> <a href="#submitted-not-in-sfdc-yet"><picture><source media="(prefers-color-scheme: dark)" srcset="view/sales/pipe-submitted-dark-2a3bcdb8.svg"><img src="view/sales/pipe-submitted-light-e1a204a6.svg" width="98" alt="Submitted: 12, &#36;24,060"></picture></a> <a href="#in-sfdc"><picture><source media="(prefers-color-scheme: dark)" srcset="view/sales/pipe-insfdc-dark-a53938e4.svg"><img src="view/sales/pipe-insfdc-light-9638c6ca.svg" width="98" alt="In SFDC: 82, &#36;107,089"></picture></a><br>
 <a href="#accounts"><picture><source media="(prefers-color-scheme: dark)" srcset="view/sales/accounts-dark-a7f18dd0.svg"><img src="view/sales/accounts-light-de2802e7.svg" width="508" alt="Accounts, last 4 weeks against the 4 before: Good Sam ▲ 78%, St. Joseph Elgin ▲ 142%, Alexian WCC ▼ 11%, Alexian Ambulatory ▼ 35%, NW Suburban F&amp;A ▼ 40%, St. Alexius ▼ 67%"></picture></a><br clear="all">
@@ -90,7 +90,7 @@ Of target 120%. Not counted: projections, VERSAJET, clinic stock.
 | + POs not submitted · POs in hand | \$131,869 | 111% | 15 ahead |
 | + Waiting on PO · adds \$5,844 | \$137,713 | 116% | 20 ahead |
 | + Needs a look · adds \$5,040 · everything booked | \$142,753 | 120% | 25 ahead |
-| Projected downside · end of period | \$146,644 | 124% | — |
+| Projected downside · end of period | \$145,528 | 123% | — |
 | Projected upside · end of period | \$148,059 | 125% | — |
 
 [↑ Home sales](#home-sales)
@@ -353,9 +353,9 @@ The PO is in, but the account is not set up in SFDC yet.
 
 ## Projections
 
-<a href="#low-and-high"><picture><source media="(prefers-color-scheme: dark)" srcset="view/sales/range-dark-2aab817a.svg"><img src="view/sales/range-light-9c342367.svg" width="455" align="left" alt="P12 lands between &#36;146.6K and &#36;148.1K, 124% to 125% of &#36;118.7K · 2 shipping days left. Booked &#36;142.8K (120% of target). Low &#36;146.6K (&#36;27.9K over). High &#36;148.1K (&#36;29.4K over). Commission &#36;14.7K – &#36;14.8K (10% at target). Needed a week &#36;0 (last 4 weeks averaged &#36;29.2K)."></picture></a>
+<a href="#low-and-high"><picture><source media="(prefers-color-scheme: dark)" srcset="view/sales/range-dark-d71a2344.svg"><img src="view/sales/range-light-75f0e085.svg" width="455" align="left" alt="P12 lands between &#36;145.5K and &#36;148.1K, 123% to 125% of &#36;118.7K · 2 shipping days left. Booked &#36;142.8K (120% of target). Low &#36;145.5K (&#36;26.8K over). High &#36;148.1K (&#36;29.4K over). Commission &#36;14.6K – &#36;14.8K (10% at target). Needed a week &#36;0 (last 4 weeks averaged &#36;29.2K)."></picture></a>
 <a href="#versajet-and-centrio"><picture><source media="(prefers-color-scheme: dark)" srcset="view/sales/buckets-dark-e4530bee.svg"><img src="view/sales/buckets-light-94e5a18d.svg" width="372" alt="VERSAJET &#36;550 (&#36;550). CENTRIO &#36;1,440 (&#36;1,440)."></picture></a><br>
-<a href="#biggest-swings"><picture><source media="(prefers-color-scheme: dark)" srcset="view/sales/swing-dark-1aba01cd.svg"><img src="view/sales/swing-light-e9505b5c.svg" width="372" alt="What moves it: OR cases +&#36;961, New starts +&#36;550, OASIS +&#36;0, Weekly +−&#36;96"></picture></a>
+<a href="#biggest-swings"><picture><source media="(prefers-color-scheme: dark)" srcset="view/sales/swing-dark-f32bfc31.svg"><img src="view/sales/swing-light-e81057ee.svg" width="372" alt="What moves it: Weekly +&#36;1.0K, OR cases +&#36;961, New starts +&#36;550, OASIS +&#36;0"></picture></a>
 <br clear="all">
 
 ### Low and high
@@ -363,15 +363,15 @@ The PO is in, but the account is not set up in SFDC yet.
 |  | Upside (high) | Downside (low) |
 | :-- | --: | --: |
 | Booked so far | \$142,753 | \$142,753 |
-| \+ Projected Grafix, net of WCC stock | \$2,100 | \$2,196 |
+| \+ Projected Grafix, net of WCC stock | \$2,100 | \$1,080 |
 | \+ Upcoming Stravix | \$2,656 | \$1,695 |
 | \+ Potential new starts | \$550 | \$0 |
 | \+ OASIS reorders (estimated) | \$0 | \$0 |
-| **P12 projection** | **\$148,059** | **\$146,644** |
+| **P12 projection** | **\$148,059** | **\$145,528** |
 | Target | \$118,694 | \$118,694 |
-| Percent of target | 125% | 124% |
-| Against target | over by \$29,365 | over by \$27,950 |
-| Projected commission | \$14,806 | \$14,664 |
+| Percent of target | 125% | 123% |
+| Against target | over by \$29,365 | over by \$26,834 |
+| Projected commission | \$14,806 | \$14,553 |
 
 [↑ Projections](#projections)
 
@@ -386,7 +386,7 @@ The PO is in, but the account is not set up in SFDC yet.
 
 | Account | Cases | Booked | Still to come, upside | Still to come, downside | Upside | Downside |
 | :-- | --: | --: | --: | --: | --: | --: |
-| Good Sam | 10 | \$47,768 | \$3,436 | \$2,811 | **\$51,203** | \$50,578 |
+| Good Sam | 10 | \$47,768 | \$3,436 | \$1,695 | **\$51,203** | \$49,463 |
 | Alexian WCC | 46 | \$28,148 | \$1,680 | \$1,080 | **\$29,828** | \$29,228 |
 | St. Joseph Elgin | 18 | \$29,694 | \$0 | \$0 | **\$29,694** | \$29,694 |
 | Alexian Ambulatory | 5 | \$12,345 | \$0 | \$0 | **\$12,345** | \$12,345 |
@@ -398,7 +398,7 @@ The PO is in, but the account is not set up in SFDC yet.
 | Hoffman Surgery Ctr | 1 | \$1,553 | \$0 | \$0 | **\$1,553** | \$1,553 |
 | Central DuPage | 1 | \$1,020 | \$0 | \$0 | **\$1,020** | \$1,020 |
 | Suburban F&amp;A | 1 | \$190 | \$190 | \$0 | **\$380** | \$190 |
-| **Total** | 110 | **\$142,753** | **\$5,306** | **\$3,891** | **\$148,059** | **\$146,644** |
+| **Total** | 110 | **\$142,753** | **\$5,306** | **\$2,775** | **\$148,059** | **\$145,528** |
 
 Nothing booked or projected yet: GlenOaks, Alexian Main OR, Advocate Podiatry
 
@@ -406,7 +406,7 @@ Nothing booked or projected yet: GlenOaks, Alexian Main OR, Advocate Podiatry
 
 ### Biggest swings
 
-7 things decide the range · top 3 = 74%
+6 things decide the range · top 3 = 76%
 
 | Who | Graft | Account | Swing | Low to high |
 | :-- | :-- | :-- | --: | --: |
@@ -416,21 +416,18 @@ Nothing booked or projected yet: GlenOaks, Alexian Main OR, Advocate Podiatry
 | L.D. | Grafix 1.5x2 · A32 | Good Sam · Dr. Luetkehans | +\$355 | \$426 – \$780 |
 | C.P. | Grafix 1.5x2 · A6 | Alexian WCC · Dr. Joshi | +\$240 | \$360 – \$600 |
 | M.L. | Grafix 16mm | Suburban F&amp;A · Dr. Shah | +\$190 | \$0 – \$190 |
-| K.P. | Grafix 5x5 + 3x4 · A11 | Good Sam · Dr. Ayesh | +\$95 | \$1.1K – \$1.2K |
 
 [↑ Projections](#projections)
 
 <details><summary><b>Every line in the projection</b></summary>
 
-**Weekly patients · 7 · \$7.9K – \$9.8K**
+**Weekly patients · 5 · \$6.3K – \$8.2K**
 
 | Who | Account | Doctor | Graft | Applications | How often | Visits left | Upside | Downside | Why the downside |
 | :-- | :-- | :-- | :-- | --: | :-- | --: | --: | --: | :-- |
 | J.D. | St. Joseph Elgin | Dr. Bhagat | Grafix 5x5 + 3x4 + 2x3 | 1 | Weekly | 1 | \$6,051 | \$4,840 | smaller size |
-| K.P. | Good Sam | Dr. Ayesh | Grafix 5x5 + 3x4 | 11 | Biweekly (3x4 now) | 1 | \$1,211 | \$1,116 | drops to 3x4 |
 | L.D. | Good Sam | Dr. Luetkehans | Grafix 1.5x2 | 32 | Weekly | 1 | \$780 | \$426 | drops to 16mm |
 | C.P. | Alexian WCC | Dr. Joshi | Grafix 1.5x2 | 6 | Weekly | 1 | \$600 | \$360 | drops to 16mm |
-| C.B. | Good Sam | Dr. Ayesh | Grafix 16mm | 7 | Biweekly | 1 | \$426 | \$426 | Same either way |
 | J.S. | Alexian WCC | Dr. Joshi | Grafix 16mm | 4 | Weekly | 1 | \$360 | \$360 | Same either way |
 | V.T. | Alexian WCC | Dr. Halihan | Grafix 16mm | 3 | Weekly | 1 | \$360 | \$360 | Same either way |
 
@@ -449,24 +446,23 @@ Nothing booked or projected yet: GlenOaks, Alexian Main OR, Advocate Podiatry
 
 **Not in the numbers**
 
-Clinic stock, 4 sizes already sold: −\$5.7K – −\$7.7K
+Clinic stock, 3 sizes already sold: −\$5.3K – −\$6.1K
 
 | Already sold to the clinic | Account | Comes off |
 | :-- | :-- | --: |
-| Grafix 16mm | Good Sam | −\$851 – −\$426 |
+| Grafix 16mm | Good Sam | −\$426 – \$0 |
 | Grafix 5x5 | St. Joseph Elgin | −\$4.8K |
-| Grafix 3x4 | Good Sam | \$0 – −\$1.2K |
 | Grafix 3x4 | St. Joseph Elgin | \$0 – −\$1.2K |
 
-On hold or no date: 48 patients, \$0
+On hold or no date: 50 patients, \$0
 
 </details>
 
 ## Year
 
-<a href="#2026-against-target"><picture><source media="(prefers-color-scheme: dark)" srcset="view/sales/year-dark-9d667a25.svg"><img src="view/sales/year-light-89f41103.svg" width="410" align="left" alt="2026 tissue: &#36;1.23M of &#36;1.24M. 99% of the year. Finishing at 100% to 101%. 6 of 11 periods hit target. In SFDC &#36;1.20M (as of 12/29). Submitted &#36;24.1K (not in SFDC yet). Still to come &#36;15.5–16.9K (rest of the P12 projection). Left to target &#36;9.7K (all on P12). Likely short &#36;0 (after P12). Next payout &#36;9.6K (P11 · Fri 1/29)."></picture></a>
+<a href="#2026-against-target"><picture><source media="(prefers-color-scheme: dark)" srcset="view/sales/year-dark-eca316bd.svg"><img src="view/sales/year-light-75fdf197.svg" width="410" align="left" alt="2026 tissue: &#36;1.23M of &#36;1.24M. 99% of the year. Finishing at 100% to 101%. 6 of 11 periods hit target. In SFDC &#36;1.20M (as of 12/29). Submitted &#36;24.1K (not in SFDC yet). Still to come &#36;14.4–16.9K (rest of the P12 projection). Left to target &#36;9.7K (all on P12). Likely short &#36;0 (after P12). Next payout &#36;9.6K (P11 · Fri 1/29)."></picture></a>
 <a href="#2026-against-target"><picture><source media="(prefers-color-scheme: dark)" srcset="view/sales/year-buckets-dark-164691bd.svg"><img src="view/sales/year-buckets-light-70983756.svg" width="410" alt="VERSAJET &#36;550 of &#36;10,000 · 5.5%. CENTRIO &#36;7,270 of &#36;25,349 · 29%."></picture></a><br>
-<a href="#month-by-month"><picture><source media="(prefers-color-scheme: dark)" srcset="view/sales/months-dark-2f4c6adc.svg"><img src="view/sales/months-light-186545db.svg" width="410" alt="Month by month: &#36;131.1K Dec · P12 so far · 110%, Target &#36;118.7K · over by &#36;12.5K"></picture></a>
+<a href="#month-by-month"><picture><source media="(prefers-color-scheme: dark)" srcset="view/sales/months-dark-1a4e5202.svg"><img src="view/sales/months-light-fe9bbfea.svg" width="410" alt="Month by month: &#36;131.1K Dec · P12 so far · 110%, Target &#36;118.7K · over by &#36;12.5K"></picture></a>
 <br clear="all">
 <a href="#by-quarter"><picture><source media="(prefers-color-scheme: dark)" srcset="view/sales/quarters-dark-805853bc.svg"><img src="view/sales/quarters-light-593f221b.svg" width="410" alt="By quarter. Tissue: Q1 &#36;278,009 of &#36;260,767, 106.6%, to 100% Done, to 105% Done. Q2 &#36;318,585 of &#36;322,125, 98.9%, to 100% &#36;3,540, to 105% &#36;19,647. Q3 &#36;229,741 of &#36;314,400, 73.1%, to 100% &#36;84,659, to 105% &#36;100,379. Q4 &#36;401,884 of &#36;340,600, 118.0%, to 100% Done, to 105% Done. Tissue + CENTRIO + VERSAJET: Q1 &#36;278,009 of &#36;269,604, 103.1%, to 100% Done, to 105% &#36;5,075. Q2 &#36;324,415 of &#36;330,962, 98.0%, to 100% &#36;6,548, to 105% &#36;23,096. Q3 &#36;229,741 of &#36;323,237, 71.1%, to 100% &#36;93,496, to 105% &#36;109,658. Q4 &#36;403,874 of &#36;349,437, 115.6%, to 100% Done, to 105% Done."></picture></a>
 <br clear="all">
@@ -482,7 +478,7 @@ On hold or no date: 48 patients, \$0
 | Left to target | \$9,673 |
 | Booked, not submitted yet | \$11,605 |
 | Projected finish, upside | \$1,245,130 · 101% |
-| Projected finish, downside | \$1,243,715 · 100% |
+| Projected finish, downside | \$1,242,599 · 100% |
 | VERSAJET | \$550 of \$10,000 · 5.5% |
 | CENTRIO | \$7,270 of \$25,349 · 29% |
 
@@ -548,7 +544,7 @@ Q4: In SFDC + Submitted. Q1 is P1 to P3, Q2 P4 to P6, Q3 P7 to P9, Q4 P10 to P12
 
 | Account | Total | P10 | P11 | P12 | P12 projected |
 | :-- | --: | --: | --: | --: | --: |
-| Good Sam | \$131.1K | \$56.5K | \$26.8K | \$47.8K | \$50.6K – \$51.2K |
+| Good Sam | \$131.1K | \$56.5K | \$26.8K | \$47.8K | \$49.5K – \$51.2K |
 | Alexian WCC | \$60.2K | \$20.9K | \$13.2K | \$26.1K | \$29.2K – \$29.8K |
 | St. Joseph Elgin | \$53.6K | \$13.9K | \$10.0K | \$29.7K | — |
 | St. Alexius | \$51.8K | \$35.5K | \$7.4K | \$9.0K | — |
