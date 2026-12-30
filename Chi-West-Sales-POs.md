@@ -2,15 +2,15 @@
 
 # Chi West Sales & POs
 
-**Last updated Wed 12/30, 12:51 PM CT** · P12 · shipping day 22 of 23 · every number checked against Chi West
+**Last updated Wed 12/30, 1:26 PM CT** · P12 · shipping day 22 of 23 · every number checked against Chi West
 
-[Home sales](#home-sales) · [Cases (0)](#cases-0) · [Projections](#projections) · [Year](#year)
+[Home sales](#home-sales) · [Cases (1)](#cases-1) · [Projections](#projections) · [Year](#year)
 
 ## Home sales
 
-<a href="#pace"><picture><source media="(prefers-color-scheme: dark)" srcset="view/sales/gauge-dark-5c3ee405.svg"><img src="view/sales/gauge-light-5c6f4517.svg" width="344" align="left" alt="&#36;131,149, 110% of &#36;118,694, in SFDC + submitted. ▲ 15 pts ahead of the calendar."></picture></a>
+<a href="#pace"><picture><source media="(prefers-color-scheme: dark)" srcset="view/sales/gauge-dark-7adb0e20.svg"><img src="view/sales/gauge-light-56545c0c.svg" width="344" align="left" alt="&#36;131,149, 110% of &#36;118,694, in SFDC + submitted. ▲ 18 pts ahead of the calendar."></picture></a>
 <a href="#booked"><picture><source media="(prefers-color-scheme: dark)" srcset="view/sales/home-booked-dark-8c0e4a1c.svg"><img src="view/sales/home-booked-light-c4835267.svg" width="124" alt="Booked &#36;142,753"></picture></a> <a href="#to-go"><picture><source media="(prefers-color-scheme: dark)" srcset="view/sales/home-to-go-dark-14fa3764.svg"><img src="view/sales/home-to-go-light-8c847926.svg" width="124" alt="To go &#36;0"></picture></a> <a href="#commission-so-far"><picture><source media="(prefers-color-scheme: dark)" srcset="view/sales/home-commission-dark-8b5a07e5.svg"><img src="view/sales/home-commission-light-e5f9aee3.svg" width="124" alt="Commission &#36;13,115"></picture></a> <a href="#year-so-far"><picture><source media="(prefers-color-scheme: dark)" srcset="view/sales/home-year-dark-89d1614c.svg"><img src="view/sales/home-year-light-f719bc1a.svg" width="124" alt="Year 99%"></picture></a><br>
-<a href="#waiting-on-a-po"><picture><source media="(prefers-color-scheme: dark)" srcset="view/sales/pipe-needspo-dark-b6c6c525.svg"><img src="view/sales/pipe-needspo-light-b085acee.svg" width="98" alt="Waiting on PO: 4, &#36;5,844"></picture></a> <a href="#needs-a-look"><picture><source media="(prefers-color-scheme: dark)" srcset="view/sales/pipe-check-dark-b236ff3e.svg"><img src="view/sales/pipe-check-light-59f6e6b1.svg" width="98" alt="Needs a look: 12, &#36;5,760"></picture></a> <a href="#ready-to-submit"><picture><source media="(prefers-color-scheme: dark)" srcset="view/sales/pipe-ready-dark-31a6b35d.svg"><img src="view/sales/pipe-ready-light-e2ab0f97.svg" width="98" alt="Ready to submit: 0, &#36;0"></picture></a> <a href="#submitted-not-in-sfdc-yet"><picture><source media="(prefers-color-scheme: dark)" srcset="view/sales/pipe-submitted-dark-2a3bcdb8.svg"><img src="view/sales/pipe-submitted-light-e1a204a6.svg" width="98" alt="Submitted: 12, &#36;24,060"></picture></a> <a href="#in-sfdc"><picture><source media="(prefers-color-scheme: dark)" srcset="view/sales/pipe-insfdc-dark-a53938e4.svg"><img src="view/sales/pipe-insfdc-light-9638c6ca.svg" width="98" alt="In SFDC: 82, &#36;107,089"></picture></a><br>
+<a href="#waiting-on-a-po"><picture><source media="(prefers-color-scheme: dark)" srcset="view/sales/pipe-needspo-dark-5fd456c0.svg"><img src="view/sales/pipe-needspo-light-0be8872c.svg" width="98" alt="Waiting on PO: 3, &#36;3,375"></picture></a> <a href="#needs-a-look"><picture><source media="(prefers-color-scheme: dark)" srcset="view/sales/pipe-check-dark-b236ff3e.svg"><img src="view/sales/pipe-check-light-59f6e6b1.svg" width="98" alt="Needs a look: 12, &#36;5,760"></picture></a> <a href="#ready-to-submit"><picture><source media="(prefers-color-scheme: dark)" srcset="view/sales/pipe-ready-dark-a3e94247.svg"><img src="view/sales/pipe-ready-light-19a6c769.svg" width="98" alt="Ready to submit: 1, &#36;2,469"></picture></a> <a href="#submitted-not-in-sfdc-yet"><picture><source media="(prefers-color-scheme: dark)" srcset="view/sales/pipe-submitted-dark-2a3bcdb8.svg"><img src="view/sales/pipe-submitted-light-e1a204a6.svg" width="98" alt="Submitted: 12, &#36;24,060"></picture></a> <a href="#in-sfdc"><picture><source media="(prefers-color-scheme: dark)" srcset="view/sales/pipe-insfdc-dark-a53938e4.svg"><img src="view/sales/pipe-insfdc-light-9638c6ca.svg" width="98" alt="In SFDC: 82, &#36;107,089"></picture></a><br>
 <a href="#accounts"><picture><source media="(prefers-color-scheme: dark)" srcset="view/sales/accounts-dark-a7f18dd0.svg"><img src="view/sales/accounts-light-de2802e7.svg" width="508" alt="Accounts, last 4 weeks against the 4 before: Good Sam ▲ 78%, St. Joseph Elgin ▲ 142%, Alexian WCC ▼ 11%, Alexian Ambulatory ▼ 35%, NW Suburban F&amp;A ▼ 40%, St. Alexius ▼ 67%"></picture></a><br clear="all">
 
 ### Commission so far
@@ -40,7 +40,7 @@ Rate: 10% on everything. Target reached, \$12,454.95 over.
 | Sherman | \$851 | — | \$85.10 |
 | Suburban F&amp;A | \$190 | — | \$19.00 |
 
-**Not counted:** \$720 POs not submitted · \$5,845 waiting on a PO. They count once they're submitted. VERSAJET is outside this number.
+**Not counted:** \$3,189 POs not submitted · \$3,376 waiting on a PO. They count once they're submitted. VERSAJET is outside this number.
 
 [↑ Home sales](#home-sales)
 
@@ -50,8 +50,8 @@ Rate: 10% on everything. Target reached, \$12,454.95 over.
 | :-- | --: |
 | In SFDC (82) | \$107,089 |
 | Submitted (12) | \$24,060 |
-| PO in hand, not submitted (0) | \$0 |
-| Waiting on a PO (4) | \$5,845 |
+| PO in hand, not submitted (1) | \$2,469 |
+| Waiting on a PO (3) | \$3,376 |
 | Needs a look (12) | \$5,760 |
 | **Booked** | \$142,753 |
 
@@ -66,12 +66,12 @@ Of target 120%. Not counted: projections, VERSAJET, clinic stock.
 | Target | \$118,694 |
 | − In SFDC | \$107,089 |
 | − Submitted | \$24,060 |
-| − PO in hand, not submitted | \$720 |
+| − PO in hand, not submitted | \$3,189 |
 | **To go** | \$0 |
 
 | Also | Amount |
 | :-- | --: |
-| Not counted: waiting on a PO | \$5,845 |
+| Not counted: waiting on a PO | \$3,376 |
 | Not counted: needs a look | \$5,040 |
 | Per day · 2 shipping days left | \$0 |
 
@@ -79,7 +79,7 @@ Of target 120%. Not counted: projections, VERSAJET, clinic stock.
 
 ### Pace
 
-**▲ 15 pts ahead of the calendar**
+**▲ 18 pts ahead of the calendar**
 
 \$142,753 of the \$118,694 target · 25 ahead the month (96%). Day 22 of 23 shipping days = 96% of the month. Each line adds to the one above it.
 
@@ -87,8 +87,8 @@ Of target 120%. Not counted: projections, VERSAJET, clinic stock.
 | :-- | --: | --: | --: |
 | In SFDC | \$107,089 | 90% | 5 behind |
 | + Submitted | \$131,149 | 110% | 15 ahead |
-| + POs not submitted · POs in hand | \$131,869 | 111% | 15 ahead |
-| + Waiting on PO · adds \$5,844 | \$137,713 | 116% | 20 ahead |
+| + POs not submitted · POs in hand | \$134,338 | 113% | 18 ahead |
+| + Waiting on PO · adds \$3,375 | \$137,713 | 116% | 20 ahead |
 | + Needs a look · adds \$5,040 · everything booked | \$142,753 | 120% | 25 ahead |
 | Projected downside · end of period | \$145,528 | 123% | — |
 | Projected upside · end of period | \$148,059 | 125% | — |
@@ -132,17 +132,21 @@ Last 4 weeks against the 4 before.
 
 [↑ Home sales](#home-sales)
 
-## Cases (0)
+## Cases (1)
 
-<a href="#ready-to-submit"><picture><source media="(prefers-color-scheme: dark)" srcset="view/sales/po-ready-dark-24ba4b3c.svg"><img src="view/sales/po-ready-light-48c05792.svg" width="138" alt="0 ready to submit, &#36;0"></picture></a> <a href="#on-hold"><picture><source media="(prefers-color-scheme: dark)" srcset="view/sales/po-hold-dark-db2b8655.svg"><img src="view/sales/po-hold-light-bdf3800f.svg" width="138" alt="8 on hold, &#36;3,420"></picture></a> <a href="#po-in-not-ready-yet"><picture><source media="(prefers-color-scheme: dark)" srcset="view/sales/po-part-dark-9dca8d1d.svg"><img src="view/sales/po-part-light-cfbc08eb.svg" width="138" alt="2 PO in, not ready yet, &#36;720"></picture></a> <a href="#waiting-on-a-po"><picture><source media="(prefers-color-scheme: dark)" srcset="view/sales/po-wait-dark-926ea326.svg"><img src="view/sales/po-wait-light-e60dbd00.svg" width="138" alt="4 waiting on a PO, &#36;5,845"></picture></a> <a href="#submitted-not-in-sfdc-yet"><picture><source media="(prefers-color-scheme: dark)" srcset="view/sales/po-sub-dark-067d8442.svg"><img src="view/sales/po-sub-light-1b780d53.svg" width="138" alt="12 submitted, not in SFDC, &#36;24,060"></picture></a> <a href="#in-sfdc"><picture><source media="(prefers-color-scheme: dark)" srcset="view/sales/po-done-dark-3dc98457.svg"><img src="view/sales/po-done-light-84b18483.svg" width="138" alt="82 in SFDC, &#36;107,089"></picture></a>
+<a href="#ready-to-submit"><picture><source media="(prefers-color-scheme: dark)" srcset="view/sales/po-ready-dark-eb55a0a8.svg"><img src="view/sales/po-ready-light-ba487f39.svg" width="138" alt="1 ready to submit, &#36;2,469"></picture></a> <a href="#on-hold"><picture><source media="(prefers-color-scheme: dark)" srcset="view/sales/po-hold-dark-db2b8655.svg"><img src="view/sales/po-hold-light-bdf3800f.svg" width="138" alt="8 on hold, &#36;3,420"></picture></a> <a href="#po-in-not-ready-yet"><picture><source media="(prefers-color-scheme: dark)" srcset="view/sales/po-part-dark-9dca8d1d.svg"><img src="view/sales/po-part-light-cfbc08eb.svg" width="138" alt="2 PO in, not ready yet, &#36;720"></picture></a> <a href="#waiting-on-a-po"><picture><source media="(prefers-color-scheme: dark)" srcset="view/sales/po-wait-dark-c198b6fa.svg"><img src="view/sales/po-wait-light-d98d86b6.svg" width="138" alt="3 waiting on a PO, &#36;3,376"></picture></a> <a href="#submitted-not-in-sfdc-yet"><picture><source media="(prefers-color-scheme: dark)" srcset="view/sales/po-sub-dark-067d8442.svg"><img src="view/sales/po-sub-light-1b780d53.svg" width="138" alt="12 submitted, not in SFDC, &#36;24,060"></picture></a> <a href="#in-sfdc"><picture><source media="(prefers-color-scheme: dark)" srcset="view/sales/po-done-dark-3dc98457.svg"><img src="view/sales/po-done-light-84b18483.svg" width="138" alt="82 in SFDC, &#36;107,089"></picture></a>
 
 ### Ready to submit
 
-**0 · \$0.00**
+**1 · \$2,469.00**
 
-Nothing to submit right now.
+#### Alexian Ambulatory · 1 · \$2,469.00
 
-[↑ Cases (0)](#cases-0)
+| Date | Initials | PO | Product | Size | Lot / SN | Price | Surgeon | Case sheet |
+| :-- | :-- | :-- | :-- | :-- | :-- | --: | :-- | :-- |
+| 12/24 | [M.C.](view/cases/mc-1224.md) | 660040000291269 | Stravix PL | 3x6 | LYU-261186\_36001 | \$2,469.00 | Lucas | [Case&nbsp;sheet](case-sheets/mc-1224.md) |
+
+[↑ Cases (1)](#cases-1)
 
 ### On hold
 
@@ -163,7 +167,7 @@ The PO is in, but the account is not set up in SFDC yet.
 | 12/2 | [S.G.](view/cases/sg-1202.md) | SG120226 | Grafix PL Prime | 1.5x2 | LYA-260222\_15011 | \$285.00 | Rojas | [Case&nbsp;sheet](case-sheets/sg-1202.md)<br>[Transfer&nbsp;log](case-sheets/sg-1202-transport-log.jpg) |
 | 12/9 | [S.G.](view/cases/sg-1209.md) | SG120926 | Grafix PL Prime | 16mm | LYA-260377\_16012 | \$190.00 | Rojas | [Case&nbsp;sheet](case-sheets/sg-1209.md)<br>[Transfer&nbsp;log](case-sheets/sg-1209-transport-log.jpg) |
 
-[↑ Cases (0)](#cases-0)
+[↑ Cases (1)](#cases-1)
 
 ### PO in, not ready yet
 
@@ -176,20 +180,19 @@ The PO is in, but the account is not set up in SFDC yet.
 | 12/23 | [J.S.](view/cases/1223-alexianwcc-js-grafix-16mm.md) | 660040000290865 | Grafix PL Prime | 16mm | to come | \$360.00 | Joshi | 0003097500 | — | Lot / SN to come |
 | 12/24 | [V.T.](view/cases/1224-alexianwcc-vt-grafix-16mm.md) | 660040000290956 | Grafix PL Prime | 16mm | to come | \$360.00 | Halihan | 0003099658 | — | Lot / SN to come |
 
-[↑ Cases (0)](#cases-0)
+[↑ Cases (1)](#cases-1)
 
 ### Waiting on a PO
 
-**4 · \$5,844.50**
+**3 · \$3,375.50**
 
 | Date | Initials | Account | Surgeon | Product | Size | Since the case | Lot / SN | Alexian ID | Price | Case sheet |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- | --: | :-- |
 | 12/4 | [E.J.](view/cases/ej-1204.md) | Alexian WCC | Lucas | Grafix PL Prime | 16mm | 26 days | LYA-260373\_16014 | 0003013245 | \$360.00 | [Case&nbsp;sheet](case-sheets/ej-1204.md) |
 | 12/8 | [D.K.](view/cases/dk-1208.md) | Alexian WCC | Lucas | Grafix PL Prime | 16mm | 22 days | LYA-260380\_16003 | 0003096605 | \$360.00 | [Case&nbsp;sheet](case-sheets/dk-1208.md) |
 | 12/15 | [O.B.](view/cases/ob-1215.md) | Sherman | Adam Bryniczka | Stravix PL | 3x6 | 15 days | LYU-261236\_36003 | — | \$2,655.50 | [Case&nbsp;sheet](case-sheets/ob-1215.md) |
-| 12/24 | [M.C.](view/cases/mc-1224.md) | Alexian Ambulatory | Lucas | Stravix PL | 3x6 | 6 days | LYU-261186\_36001 | — | \$2,469.00 | [Case&nbsp;sheet](case-sheets/mc-1224.md) |
 
-[↑ Cases (0)](#cases-0)
+[↑ Cases (1)](#cases-1)
 
 ### Needs a look
 
@@ -202,7 +205,7 @@ The PO is in, but the account is not set up in SFDC yet.
 | 9/16 | [A.P.](view/cases/ap-0916.md) | Alexian WCC | Hussain | Grafix PL Prime | 1.5x2 | Waiting on a PO over 30 days | LYA-250733\_15013 | \$600.00 | [Case&nbsp;sheet](case-sheets/ap-0916.md) |
 | 10/9 | [R.C.](view/cases/rc-1009-3x4.md) | Central DuPage F&amp;A | Luetkehans | Grafix PL Prime | 3x4 | Waiting on a PO over 30 days | LYA-250008\_34006 | \$1,020.00 | [Case&nbsp;sheet](case-sheets/rc-1009-3x4.md)<br>[Transfer&nbsp;log](case-sheets/rc-1009-transport-log.jpg) |
 
-[↑ Cases (0)](#cases-0)
+[↑ Cases (1)](#cases-1)
 
 ### Submitted, not in SFDC yet
 
@@ -223,7 +226,7 @@ The PO is in, but the account is not set up in SFDC yet.
 | 12/21 | [C.P.](view/cases/cp-1221.md) | Alexian WCC | Joshi | Grafix PL Prime | 1.5x2 | 660040000290748 | LYA-260159\_15019 | \$600.00 | [Case&nbsp;sheet](case-sheets/cp-1221.md) |
 | 12/22 | [D.K.](view/cases/dk-1222.md) | Alexian WCC | Lucas | Grafix PL Prime | 16mm | 660040000290743 | LYA-260423\_16012 | \$360.00 | [Case&nbsp;sheet](case-sheets/dk-1222.md) |
 
-[↑ Cases (0)](#cases-0)
+[↑ Cases (1)](#cases-1)
 
 ### In SFDC
 
@@ -314,7 +317,7 @@ The PO is in, but the account is not set up in SFDC yet.
 | 11/13 | [G.H.](view/cases/gh-1113.md) | Alexian WCC | Lucas | Grafix PL Prime | 16mm | 660040000287796 | LYA-260294\_16021 | \$360.00 | [Case&nbsp;sheet](case-sheets/gh-1113.md) |
 | 9/29 | [Y.L.](view/cases/yl-0929.md) | Suburban F&amp;A | Grinberg | Grafix PL Prime | 16mm | YL092926 | LYA-260138\_16034 | \$190.00 | [Case&nbsp;sheet](case-sheets/yl-0929.md)<br>[Transfer&nbsp;log](case-sheets/yl-0929-transport-log.jpg) |
 
-[↑ Cases (0)](#cases-0)
+[↑ Cases (1)](#cases-1)
 
 ### Clinic stock, no new sale
 
@@ -322,7 +325,7 @@ The PO is in, but the account is not set up in SFDC yet.
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- | --: | :-- |
 | 11/12 | [M.A.](view/cases/ma-1112.md) | NW Suburban F&amp;A | Goldkind | Grafix PL Prime | 16mm | MA111226 | LYA-260256\_16017 | no new sale | [Case&nbsp;sheet](case-sheets/ma-1112.md) |
 
-[↑ Cases (0)](#cases-0)
+[↑ Cases (1)](#cases-1)
 
 ### VERSAJET
 
@@ -330,7 +333,7 @@ The PO is in, but the account is not set up in SFDC yet.
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- | --: | :-- |
 | 11/6 | [M.C.](view/cases/mc-1106-versajet.md) | Alexian Ambulatory | Lucas | VERSAJET II | Exact handpiece 45° 14 mm | in SFDC | 660040000287570 | to come | \$550.00 | [Case&nbsp;sheet](case-sheets/mc-1106-versajet.md) |
 
-[↑ Cases (0)](#cases-0)
+[↑ Cases (1)](#cases-1)
 
 <details><summary><b>Case sheets to come · 12</b></summary>
 
