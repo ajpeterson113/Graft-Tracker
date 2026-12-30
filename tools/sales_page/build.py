@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Builds the repo page "Chi West Sales & POs" (Chi-West-Sales-POs.md and view/sales/*.svg) from Chi West itself.
+"""Builds the repo page "Chi West Sales & POs" (Chi-West-Sales-POs.md, view/sales/*.svg and a page per case in view/cases/) from Chi West itself.
 
 AJ 12/29: "Use Chi West's data and calculations. Do not write separate formulas." So read_app.js opens the published Chi West
 page with its exported data and writes down what its screens show, and this script lays that out. It adds nothing up except to
@@ -35,6 +35,7 @@ import draw  # noqa: E402
 
 PAGE = 'Chi-West-Sales-POs.md'
 PICS = 'view/sales'
+CASES = 'view/cases'
 WD = ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun']
 
 
@@ -83,6 +84,11 @@ def H(s):
     return str(s).replace('&', '&amp;').replace('<', '&lt;').replace('$', '&#36;')
 
 
+def slug(s):
+    """the anchor GitHub gives a heading"""
+    return re.sub(r'[^\w\- ]', '', s.lower()).replace(' ', '-')
+
+
 def submitted_only(a):
     """AJ 12/29: "The commissions should only reflect what has been submitted, not a projected commission", then "Keep the projected
     commission" (the line on Projections). So the current period's payout is Home's commission (In SFDC + submitted); the figure
@@ -95,22 +101,115 @@ def submitted_only(a):
             r['l'], r['cur'] = r['l'][:2], True
 
 
+def kd(v):
+    """the app's short dollars: $24.1K, $1.23M"""
+    return f'${v / 1e6:.2f}M' if v >= 999950 else f'${v / 1e3:.1f}K' if v >= 1000 else m0(v)
+
+
+def sales_so_far(a, cw):
+    """AJ 12/29: "For P12 (or any current month), the sales should be based on SFDC + Submitted". Chi West's Year screen still shows the
+    current period as In SFDC alone in the table and as everything booked in the chart, the year to date, accounts and products, until
+    AJ has closed P12. So those figures are put on Home's base here: the cases Home counts as In SFDC or Submitted. Closed periods and
+    the projection are left as they are. check() compares each with Chi West's case list."""
+    core, y, geo = a['core'], a['year'], a['home']['geo']
+    pid, Y, M = core['period']['id'], core['year'], core['months'][-1]
+    done = [c for c in a['cases']['L'] if c['st'] in ('insfdc', 'submitted') and not c['vj']]
+    now, T = geo['inS'] + geo['sub'], M['target']
+    # month by month
+    M.update(m=M['m'].split(' (')[0] + ' (so far)', sales=now, pct=now / T)
+    v = y['months'][-1]
+    bars, F = dict(v['bars']), core['forecast']
+    unit = float(bars['c-cur'].rstrip('%')) / F['current'] if F['current'] else 0
+    v['bars'] = [[k, w] for k, w in v['bars'] if k == 'c-hi'] + [['c-proj', f"{max(0, F['down'] - now) * unit}%"], ['c-cur', f'{now * unit}%']]
+    gap = lambda d: ('over by ' if d >= 0 else 'short ') + kd(abs(d))
+    v['a'] = f"{kd(now)} {v['a'].split(' ', 1)[1].replace(' so far', '')} so far · {int(now / T * 100 + .5)}%"
+    v['b'] = f'Target {kd(T)} · {gap(now - T)}'
+    # the year
+    sub = sum(c['price'] for c in done if c['st'] == 'submitted')
+    Y['submitted'], Y['booked'] = sub, Y['pending'] - sub
+    Y['ytd'] = Y['sfdcYtd'] + sub
+    left = Y['remaining'] = max(0, Y['target'] - Y['ytd'])
+    pc = f"{Y['ytd'] / Y['target'] * 100:.0f}%"
+    for st in a['home']['stats']:
+        if st[0].startswith('YEAR'):
+            st[1] = pc
+    S = a['sheets']['year']
+    S['head'][1] = pc
+    n = 13 - int(re.sub(r'\D', '', pid))
+    for r in S['dl'][0]:
+        t = r[0][0]
+        if t.startswith('In the tracker'):
+            r[0], r[1] = ['Submitted, not in SFDC yet'], [m0(sub)]
+        elif t.startswith('Needed per period'):
+            r[1] = [m0(left / n)]
+        elif t.startswith('Left to'):
+            r[1] = [m0(left)]
+    c = y['cards'][0]
+    c['big'], c['sub'] = f"{kd(Y['ytd'])} of {kd(Y['target'])}", pc + ' of the year. ' + c['sub'].split('. ', 1)[1]
+    u = float(c['bar'][0][1].rstrip('%')) / Y['sfdcYtd']
+    c['bar'] = [[k, f'{sub * u}%' if k == 's-mid' else f"{max(0, Y['projYtdDown'] - Y['ytd']) * u}%" if k == 's-dn' else w] for k, w in c['bar']]
+    for x in c['cells']:
+        if x['k'] == 'NOT POSTED':
+            x.update(k='SUBMITTED', v=kd(sub), s='not in SFDC yet')
+        elif x['k'] == 'STILL TO COME':
+            lo, hi = (max(0, Y[k] - Y['ytd']) for k in ('projYtdDown', 'projYtdUp'))
+            x.update(v=kd(lo) if kd(lo) == kd(hi) else f'{kd(lo)[:-1]}–{kd(hi)[1:]}' if kd(lo)[-1] == kd(hi)[-1] == 'K' else f'{kd(lo)}–{kd(hi)[1:]}', s=f'rest of the {pid} projection')
+        elif x['k'] == 'LEFT TO TARGET':
+            x['v'] = kd(left)
+    # accounts and products, the current period's part
+    raw = json.load(open(os.path.join(cw, 'data', 'cases.json')))['cases']
+    short = {r['id']: r['short'] for r in raw}
+    old = [r for r in raw if r['period'] != pid and not str(r['prod']).upper().startswith('VERSA')]
+    a['year']['pp'] = [x for x in y['acct']['text'][1].split(' · ')]
+    names = {r['l'][0] for r in y['acct']['rows']}
+    a['year']['odd'] = sorted({short.get(c['id'], c['acct']) for c in done} - names)
+    for r in y['acct']['rows']:
+        mine = [c['price'] for c in done if c['cur'] and short.get(c['id'], c['acct']) == r['l'][0]]
+        past = [sum(x['price'] or 0 for x in old if x['short'] == r['l'][0] and x['period'] == p) for p in a['year']['pp'][:-1]]
+        cells, _, proj = r['l'][2].partition(' → ')
+        cells = cells.split(' · ')[:-1] + [kd(sum(mine))]
+        r['l'][1], r['l'][2] = kd(sum(past) + sum(mine)), ' · '.join(cells) + (' → ' + proj if proj else '')
+        r['now'] = sum(mine)
+    P = y['prod']
+    tot = {g: sum(c['price'] for c in done if c['cur'] and c['prod'].upper().startswith(g.upper())) for g in (r[0][0] for r in P['table'][1:])}
+    for r in P['table'][1:]:
+        r[-1] = [kd(tot[r[0][0]]), f"{int(tot[r[0][0]] / now * 100 + .5) if now else 0}%"]
+    k = P['stk'][-1]
+    k['w'] = f"{float(k['w'].rstrip('%')) * now / F['current'] if F['current'] else 0}%"
+    k['l'][-1], k['seg'] = kd(now), [f'{t / now * 100 if now else 0}%' for t in tot.values()]
+    P['now'] = tot
+
+
 class Build:
-    def __init__(self, app, repo, live):
+    def __init__(self, app, repo, live, cw):
         submitted_only(app)
         self.a, self.repo, self.live = app, repo, live
-        self.core, self.copy, self.badlinks, self.pics = app['core'], {}, [], {}
+        self.core, self.copy, self.badlinks, self.pics, self.heads = app['core'], {}, [], {}, []
+        self.info = {}
+        for c in app['cases']['L']:
+            c['ini'] = '' if c['ini'] == '—' else c['ini']
+            c['shelf'] = not c['ini'] and c['prov'] in ('', '—') and not c['aid']      # an order for a clinic's shelf: no patient, no case sheet
+        sales_so_far(app, cw)
 
     # ------------------------------------------------------------ pieces
-    def pic(self, name, make, alt):
+    def pic(self, name, make, alt, to=None, width=None, side=False):
+        """one picture, light and dark. to: the heading a tap on it goes to (a picture with no link opens as a bare image file on
+        GitHub). side: what follows sits beside it on a computer and under it on a phone, because every width is in pixels."""
         src = {}
         for th, c in (('light', draw.LIGHT), ('dark', draw.DARK)):
-            t = make(c).out()
+            v = make(c)
+            t = v.out()
             f = f'{PICS}/{name}-{th}-{hashlib.sha256(t.encode()).hexdigest()[:8]}.svg'   # a new name for new content: GitHub caches pictures
             self.pics[f] = t
             src[th] = f
-        return (f'<picture><source media="(prefers-color-scheme: dark)" srcset="{src["dark"]}">'
-                f'<img src="{src["light"]}" width="100%" alt="{H(alt)}"></picture>\n')
+        o = (f'<picture><source media="(prefers-color-scheme: dark)" srcset="{src["dark"]}">'
+             f'<img src="{src["light"]}" width="{width or v.w}"{' align="left"' if side else ''} alt="{H(alt)}"></picture>')
+        return f'<a href="#{slug(to)}">{o}</a>' if to else o
+
+    def sec(self, name, body, back):
+        """a breakdown a figure opens: always showing, because a jump to a closed section would land on nothing"""
+        self.heads.append(name)
+        return f'### {name}\n\n{body.rstrip()}\n\n[↑ {back}](#{slug(back)})\n'
 
     def find(self, name):
         for d in (os.path.join(self.live, 'case-sheets'), os.path.join(self.repo, 'case-sheets')):
@@ -138,18 +237,54 @@ class Build:
             out.append(f'[{"Transfer&nbsp;log" if log else "Case&nbsp;sheet"}](case-sheets/{tgt})')
         return '<br>'.join(dict.fromkeys(out)) or '—'
 
+    def name(self, c):
+        return c['ini'] or ('Stock' if c['shelf'] else 'No initials')
+
+    def who(self, c):
+        """the initials, linked to the case's own page (AJ 12/29: "every case should be listed, and the initials should be a
+        hyperlink to the case information"). A shelf order has no patient, so its link says Stock."""
+        f = re.sub(r'[^A-Za-z0-9-]+', '-', c['id']) + '.md'
+        c['page'] = f
+        return f"[{E(self.name(c))}]({CASES}/{f})"
+
+    def case_page(self, c, sec):
+        """what the app's case details show, less the tracker notes, which stay in the app"""
+        d = c['date']
+        day = f'{int(d[5:7])}/{int(d[8:10])}/{d[2:4]}' if d else 'no date'
+        po = c['poDate']
+        rows = [('Status', E(sec) + (f" · {E(self.why(c))}" if c['st'] == 'check' and self.why(c) else '')), ('Account', E(c['acct'])), ('Patient', 'none, shelf stock' if c['shelf'] else E(c['ini'] or 'initials not on file')),
+                ('Alexian ID', E(c['aid'])), ('Surgeon', self.dr(c)), ('Date', day + (' · period TBD' if c['tbd'] else '')), ('Product', E(c['prod'])), ('Size', self.size(c)),
+                ('Lot / SN', self.lots(c)), ('PO', E(c['po']) or 'none yet'), ('PO date', f'{int(po[5:7])}/{int(po[8:10])}/{po[2:4]}' if po else ''), ('PO match', E(c['match'])), ('Price', self.usd(c))]
+        up = lambda x: x.replace('](case-sheets/', '](../../case-sheets/')
+        o = ['<!-- Generated by tools/sales_page/build.py from Chi West. Edits here are overwritten at the next update. -->\n', f"# {E(self.name(c))} · {day} · {E(c['acct'])}\n",
+             f'[‹ Cases, {E(sec)}](../../{PAGE}#{slug(sec)})\n', table(['', ''], [['**' + a + '**', b] for a, b in rows if b])]
+        link = self.sheets(c)
+        if link != '—':
+            o.append(up(link.replace('<br>', ' · ')) + '\n')
+            for f in c['files']:
+                if re.search(r'\.(jpe?g|png)$', f['f'], re.I) and self.find(f['f']):
+                    if not self.find(f['f']).startswith(self.repo + os.sep):
+                        self.copy[f"case-sheets/{f['f']}"] = self.find(f['f'])
+                    o.append(f"![{E(f['kind'] or 'Case sheet')}](../../case-sheets/{f['f']})\n")
+        elif not c['shelf']:
+            o.append('No case sheet on file.\n')
+        return '\n'.join(o)
+
+    def usd(self, c):
+        return 'no new sale' if c['st'] == 'stock' and not c['price'] else E(m2(c['price']))
+
     def size(self, c):
         return E(c['size']) + (f" ×{c['qty']}" if c['qty'] > 1 and not re.search(r'x\d+\)', c['size']) else '')
 
     def lots(self, c):
-        return '<br>'.join(E(x) for x in c['lots']) or 'to come'
+        return '<br>'.join(E(x) for x in c['lots']) or ('—' if c['shelf'] else 'to come')
 
     def dr(self, c):
         return E(re.sub(r'^Dr\. ', '', c['prov'])) if c['prov'] and c['prov'] != '—' else '—'
 
     def po_table(self, L, why=False):
         head = ['Date', 'Initials', 'PO', 'Product', 'Size', 'Lot / SN', 'Price', 'Surgeon', 'Alexian ID', 'Case sheet']
-        rows = [[md(c['date']) + (' · period TBD' if c['tbd'] else ''), E(c['ini']), E(c['po']), E(c['prod']), self.size(c), self.lots(c), E(m2(c['price'])), self.dr(c), E(c['aid']) or '—',
+        rows = [[md(c['date']) + (' · period TBD' if c['tbd'] else ''), self.who(c), E(c['po']), E(c['prod']), self.size(c), self.lots(c), E(m2(c['price'])), self.dr(c), E(c['aid']) or '—',
                  self.sheets(c)] + ([E(self.why(c))] if why else []) for c in L]
         if not any(c['aid'] for c in L):
             head.pop(8)
@@ -175,20 +310,24 @@ class Build:
     # ------------------------------------------------------------ the four sections
     def home(self):
         h, s = self.a['home'], self.a['sheets']
-        alt = f"{h['num']}, {h['sub'][0]}, in SFDC + submitted. {h['ahead'].replace(' ›', '')}. " + ' '.join(f"{low(a.replace(' ›', ''))} {b}." for a, b in h['stats']) + ' ' + ' '.join(
-            f"{low(p['lab'])}: {p['n']}, {p['d']}." for p in h['pipe'])
-        o = ['## Home sales\n', self.pic('home', lambda c: draw.home(h, c), alt)]
+        up = 'Home sales'
+        jump = {'BOOKED': 'Booked', 'TO GO': 'To go', 'COMMISSION': 'Commission so far', 'YEAR': 'Year so far'}
+        box = {'needspo': 'Waiting on a PO', 'check': 'Needs a look', 'ready': 'Ready to submit', 'submitted': 'Submitted, not in SFDC yet', 'insfdc': 'In SFDC'}
+        o = ['## Home sales\n', self.pic('gauge', lambda c: draw.gauge(h, c), f"{h['num']}, {h['sub'][0]}, in SFDC + submitted. {h['ahead'].replace(' ›', '')}.", 'Pace', 344, True)]
+        o.append(' '.join(self.pic('home-' + slug(a.replace(' ›', '')), lambda c, a=a, b=b: draw.stat(a.replace(' ›', ''), b, c), f"{low(a.replace(' ›', ''))} {b}", jump[a.replace(' ›', '')]) for a, b in h['stats']) + '<br>')
+        o.append(' '.join(self.pic('pipe-' + p['k'], lambda c, i=i, p=p: draw.stage(p, i, c), f"{low(p['lab'])}: {p['n']}, {p['d']}", box[p['k']]) for i, p in enumerate(h['pipe'])) + '<br>')
+        o.append(self.pic('accounts', lambda c: draw.accts(h, c), 'Accounts, last 4 weeks against the 4 before: ' + ', '.join(f"{a['n']} {a['d']}" for a in h['accts'][:6]), 'Accounts') + '<br clear="all">\n')
         c = s['comm']['text']
         rate = next((x for x in c if x.startswith('Rate:')), '')
-        o.append(fold(f"Commission so far: {H(c[1])}</b> · {H(c[2])}", '\n'.join([
+        o.append(self.sec('Commission so far', '\n'.join([f'**{E(c[1])}** · {E(c[2])}\n',
             self.tb(s['comm']['tables'][0]), E(rate) + '\n', '**By account**\n', self.tb(s['comm']['tables'][1]),
-            '\n\n'.join(f'**{E(a[0])}:** {E(re.sub(r"(PO|submitted) (They)", r"\1. \2", " ".join(b)))}' for a, b in s['comm']['dl'][0]) + '\n']), True))
-        o.append(fold(f"Booked: {H(s['booked']['head'][1])}", self.dl(s['booked']['dl'][0]) + '\n' + E(' '.join(s['booked']['dl'][1][0][0] + s['booked']['dl'][1][0][1])) + '. ' + E(s['booked']['dl'][1][1][0][0]) + '.\n'))
-        o.append(fold(f"To go: {H(s['togo']['head'][1])}", self.dl(s['togo']['dl'][0]) + '\n' + self.dl([x for x in s['togo']['dl'][1] if x[1]], ('Also', 'Amount'))))
+            '\n\n'.join(f'**{E(a[0])}:** {E(re.sub(r"(PO|submitted) (They)", r"\1. \2", " ".join(b)))}' for a, b in s['comm']['dl'][0]) + '\n']), up))
+        o.append(self.sec('Booked', self.dl(s['booked']['dl'][0]) + '\n' + E(' '.join(s['booked']['dl'][1][0][0] + s['booked']['dl'][1][0][1])) + '. ' + E(s['booked']['dl'][1][1][0][0]) + '.\n', up))
+        o.append(self.sec('To go', self.dl(s['togo']['dl'][0]) + '\n' + self.dl([x for x in s['togo']['dl'][1] if x[1]], ('Also', 'Amount')), up))
         p = s['pace']
-        o.append(fold(f"Pace: {H(h['ahead'].replace(' ›', ''))}", E(p['text'][2] + '. ' + p['text'][3]) + '\n\n' + self.tb(p['tables'][0])))
-        o.append(fold(f"Year: {H(s['year']['head'][1])} of the year's target", self.dl(s['year']['dl'][0], ('Year to date', ' '))))
-        o.append(fold('Accounts: last 4 weeks against the 4 before', table(['Account', 'Change'], [[E(a['n']), E(a['d'])] for a in h['accts']], (1,))))
+        o.append(self.sec('Pace', f"**{E(h['ahead'].replace(' ›', ''))}**\n\n" + E(p['text'][2] + '. ' + p['text'][3]) + '\n\n' + self.tb(p['tables'][0]), up))
+        o.append(self.sec('Year so far', f"**{E(s['year']['head'][1])} of the year's target**\n\n" + self.dl(s['year']['dl'][0], ('Year to date', ' ')), up))
+        o.append(self.sec('Accounts', 'Last 4 weeks against the 4 before.\n\n' + table(['Account', 'Change'], [[E(a['n']), E(a['d'])] for a in h['accts']], (1,)), up))
         return '\n'.join(o)
 
     def pos(self):
@@ -197,69 +336,84 @@ class Build:
         L = [c for c in C['L']]
         T = lambda st: [c for c in L if c['st'] == st and not c['vj']]
         ready, chk, wait, sub = T('ready'), [c for c in T('check') if c['cur']], [c for c in T('needspo') if c['cur']], T('submitted')
+        stk = [c for c in T('stock') if c['cur']]
+        done = [c for c in T('insfdc') if c['cur']]
         hold = [c for c in chk if c['po'] and c['match'].lower().startswith('account not set up')]
         part = [c for c in chk if c['po'] and c not in hold]
         look = [c for c in chk if not c['po']]
-        vj = [c for c in L if c['vj'] and c['st'] in ('ready', 'needspo', 'check', 'submitted')]
+        vj = [c for c in L if c['vj'] and c['st'] in ('ready', 'needspo', 'check', 'submitted') or c['vj'] and c['cur']]
         come = [c for c in L if 'nolot' in c['flags'] and c['cur'] and not c['vj'] and c['st'] in ('insfdc', 'submitted', 'check')]
-        self.g = dict(ready=ready, hold=hold, part=part, look=look, wait=wait, sub=sub, vj=vj, come=come, chk=chk)
+        self.g = dict(ready=ready, hold=hold, part=part, look=look, wait=wait, sub=sub, vj=vj, come=come, chk=chk, done=done, stk=stk)
         tot = lambda x: sum(c['price'] for c in x)
-        cells = lambda c: draw.strip([(str(len(ready)), 'ready to submit', m0(tot(ready)), 'good'), (str(len(hold)), 'on hold', m0(tot(hold)), 'bad'),
-                                      (str(len(wait)), 'waiting on a PO', m0(tot(wait)), 'mu'), (str(len(sub)), 'submitted, not in SFDC', m0(tot(sub)), 'bl')], c)
-        o = ['## POs to submit\n', self.pic('pos', cells, f'{len(ready)} ready to submit, {m0(tot(ready))}. {len(hold)} on hold, {m0(tot(hold))}. {len(wait)} waiting on a PO, {m0(tot(wait))}. {len(sub)} submitted, not in SFDC yet, {m0(tot(sub))}.'),
-             f'### Ready to submit · {len(ready)} · {E(m2(tot(ready)))}\n']
-        o.append(self.by_acct(ready) if ready else 'Nothing to submit right now.\n')
+        up = self.top = f'Cases ({len(ready)})'      # AJ 12/29: "Change 'POs to submit' to 'Cases (0)'"
+        n_ = lambda x: f'**{len(x)} · {E(m2(tot(x)))}**\n\n'
+        cells = [('ready', ready, 'ready to submit', 'good', 'Ready to submit'), ('hold', hold, 'on hold', 'bad', 'On hold')] + ([('part', part, 'PO in, not ready yet', 'orink', 'PO in, not ready yet')] if part else []) + [
+            ('wait', wait, 'waiting on a PO', 'mu', 'Waiting on a PO'), ('sub', sub, 'submitted, not in SFDC', 'bl', 'Submitted, not in SFDC yet'), ('done', done, 'in SFDC', 'bl', 'In SFDC')]
+        o = [f'## {up}\n', ' '.join(self.pic('po-' + k, lambda c, x=x, lab=lab, col=col: draw.count(str(len(x)), lab, m0(tot(x)), col, c), f'{len(x)} {lab}, {m0(tot(x))}', to, 138) for k, x, lab, col, to in cells) + '\n']
         vr = [c for c in vj if c['st'] == 'ready']
-        if vr:
-            o.append(f'#### VERSAJET · {len(vr)} · {E(m2(tot(vr)))}\n\n' + self.po_table(sorted(vr, key=lambda c: c['date'])))
-        o.append(f'### On hold · {len(hold)} · {E(m2(tot(hold)))}\n\nThe PO is in, but the account is not set up in SFDC yet.\n')
-        o.append(self.by_acct(hold) if hold else 'None.\n')
+        o.append(self.sec('Ready to submit', n_(ready) + (self.by_acct(ready) if ready else 'Nothing to submit right now.\n') +
+                          (f'\n#### VERSAJET · {len(vr)} · {E(m2(tot(vr)))}\n\n' + self.po_table(sorted(vr, key=lambda c: c['date'])) if vr else ''), up))
+        o.append(self.sec('On hold', n_(hold) + 'The PO is in, but the account is not set up in SFDC yet.\n\n' + (self.by_acct(hold) if hold else 'None.\n'), up))
         if part:
-            o.append(f'### PO in, not ready yet · {len(part)} · {E(m2(tot(part)))}\n\n' + self.by_acct(part, True))
-        old = sorted(sub, key=lambda c: c['date'])
-        o.append(fold(f'Submitted, not in SFDC yet · {len(sub)} · {H(m2(tot(sub)))}', self.simple(old, ['PO', 'Lot / SN'], lambda c: [E(c['po']), self.lots(c)])))
+            o.append(self.sec('PO in, not ready yet', n_(part) + self.by_acct(part, True), up))
         today = dt.date.fromisoformat(self.a['now'][:10])
         age = lambda c: (today - dt.date.fromisoformat(c['date'])).days
-        o.append(fold(f'Waiting on a PO · {len(wait)} · {H(m2(tot(wait)))}', self.simple(sorted(wait, key=lambda c: c['date']), ['Since the case', 'Lot / SN', 'Alexian ID'],
-                      lambda c: [f"{age(c)} day{'' if age(c) == 1 else 's'}", self.lots(c), E(c['aid']) or '—'])))
-        if look:
-            o.append(fold(f'Needs a look, no PO yet · {len(look)} · {H(m2(tot(look)))}', self.simple(sorted(look, key=lambda c: c['date']), ['Why', 'Lot / SN'], lambda c: [E(self.why(c)), self.lots(c)])))
+        o.append(self.sec('Waiting on a PO', n_(wait) + self.simple(sorted(wait, key=lambda c: c['date']), ['Since the case', 'Lot / SN', 'Alexian ID'],
+                      lambda c: [f"{age(c)} day{'' if age(c) == 1 else 's'}", self.lots(c), E(c['aid']) or '—']), up))
+        if chk:
+            also = [f'[{t}: {len(x)}](#{slug(t)})' for t, x in (('On hold', hold), ('PO in, not ready yet', part)) if x]
+            o.append(self.sec('Needs a look', n_(chk) + (' · '.join(also + [f'No PO yet: {len(look)}']) + '\n\n' if also else '') +
+                              (self.simple(sorted(look, key=lambda c: c['date']), ['Why', 'Lot / SN'], lambda c: [E(self.why(c)), self.lots(c)]) if look else ''), up))
+        o.append(self.sec('Submitted, not in SFDC yet', n_(sub) + self.simple(sorted(sub, key=lambda c: c['date']), ['PO', 'Lot / SN'], lambda c: [E(c['po']), self.lots(c)]), up))
+        new = lambda x: sorted(x, key=lambda c: c['date'], reverse=True)
+        o.append(self.sec('In SFDC', n_(done) + self.simple(new(done), ['PO', 'Lot / SN'], lambda c: [E(c['po']) or '—', self.lots(c)]), up))
+        if stk:
+            o.append(self.sec('Clinic stock, no new sale', self.simple(new(stk), ['PO', 'Lot / SN'], lambda c: [E(c['po']) or '—', self.lots(c)]), up))
+        if vj:
+            say = {'ready': 'ready to submit', 'needspo': 'waiting on a PO', 'check': 'needs a look', 'submitted': 'submitted', 'insfdc': 'in SFDC'}
+            o.append(self.sec('VERSAJET', self.simple(new(vj), ['Status', 'PO', 'Lot'], lambda c: [say[c['st']], E(c['po']) or 'no PO', self.lots(c)]), up))
         if come:
             o.append(fold(f'Case sheets to come · {len(come)}', self.simple(sorted(come, key=lambda c: c['date']), ['PO'], lambda c: [E(c['po'])])))
-        vs = [c for c in vj if c['st'] != 'ready']
-        if vs:
-            o.append(fold(f'VERSAJET, not in SFDC yet · {len(vs)}', self.simple(vs, ['PO'], lambda c: [E(c['po']) or 'no PO'])))
+        for t, x in (('Ready to submit', ready), ('On hold', hold), ('PO in, not ready yet', part), ('Waiting on a PO', wait), ('Needs a look', look), ('Submitted, not in SFDC yet', sub), ('In SFDC', done), ('Clinic stock, no new sale', stk), ('VERSAJET', vj)):
+            for c in x:
+                self.who(c)
+                self.info[f"{CASES}/{c['page']}"] = self.case_page(c, t)
         return '\n'.join(o)
 
     def simple(self, L, extra, f):
         if not L:
             return 'None.\n'
         return table(['Date', 'Initials', 'Account', 'Surgeon', 'Product', 'Size'] + extra + ['Price', 'Case sheet'],
-                     [[md(c['date']), E(c['ini']), E(c['acct']), self.dr(c), E(c['prod']), self.size(c)] + f(c) + [E(m2(c['price'])), self.sheets(c)] for c in L], (6 + len(extra),))
+                     [[md(c['date']), self.who(c), E(c['acct']), self.dr(c), E(c['prod']), self.size(c)] + f(c) + [self.usd(c), self.sheets(c)] for c in L], (6 + len(extra),))
 
     def projections(self):
         p, F, core = self.a['proj'], self.core['forecast'], self.core
         c0 = p['cards'][0]
-        b = ' '.join(f"{r[0]} {' '.join(r[1:])}." for k in p['cards'] if k['id'] == 'bktcard' for r in k['rows'])
-        o = ['## Projections\n', self.pic('projections', lambda c: draw.proj(p, c), f"{core['period']['id']} lands between {c0['big']}, {c0['sub']}. " + ' '.join(f"{low(k['k'])} {k['v']} ({k['s']})." for k in c0['cells']) + ' ' + b)]
+        up = 'Projections'
+        o = ['## Projections\n', self.pic('range', lambda c: draw.rng(c0, ['bl', 'orr', 'HATCH'], 'Projections', 560, c), f"{core['period']['id']} lands between {c0['big']}, {c0['sub']}. " + ' '.join(f"{low(k['k'])} {k['v']} ({k['s']})." for k in c0['cells']), 'Low and high', 455, True)]
+        bk, mv = next((k for k in p['cards'] if k['id'] == 'bktcard'), None), next((k for k in p['cards'] if k['mv']), None)
+        if bk:
+            o.append(self.pic('buckets', lambda c: draw.bucket(bk, 'VERSAJET and CENTRIO', 404, c), ' '.join(f"{r[0]} {' '.join(r[1:])}." for r in bk['rows']), 'VERSAJET and CENTRIO', 372) + '<br>')
+        if mv:
+            o.append(self.pic('swing', lambda c: draw.moves(mv, c), f"{low(mv['rows'][0][0])}: " + ', '.join(f"{k['k']} {k['v']}" for k in mv['cells']), 'Biggest swings', 372))
+        o.append('<br clear="all">\n')
         gap = lambda v: 'over by ' + m0(v - F['target']) if v >= F['target'] else 'short ' + m0(F['target'] - v)
         rows = [['Booked so far', E(m0(F['current'])), E(m0(F['current']))]] + [['\\+ ' + E(x['label']), E(m0(x['up'])), E(m0(x['down']))] for x in F['parts']]
         rows += [[f"**{core['period']['id']} projection**", f"**{E(m0(F['up']))}**", f"**{E(m0(F['down']))}**"], ['Target', E(m0(F['target'])), E(m0(F['target']))],
                  ['Percent of target', f"{F['pctUp'] * 100:.0f}%", f"{F['pctDown'] * 100:.0f}%"], ['Against target', E(gap(F['up'])), E(gap(F['down']))],
                  ['Projected commission', E(m0(F['commUp'])), E(m0(F['commDown']))]]
-        o.append(table(['', 'Upside (high)', 'Downside (low)'], rows, (1, 2)))
-        for k in p['cards']:
-            if k['id'] == 'bktcard':
-                o.append('\n'.join(f"**{E(r[0])}:** {E(' '.join(r[1:]))} upside (downside)  " for r in k['rows']) + '\n')
+        o.append(self.sec('Low and high', table(['', 'Upside (high)', 'Downside (low)'], rows, (1, 2)), up))
+        if bk:
+            o.append(self.sec('VERSAJET and CENTRIO', '\n'.join(f"**{E(r[0])}:** {E(' '.join(r[1:]))} upside (downside)  " for r in bk['rows']), up))
         A = sorted(core['accounts'], key=lambda a: -a['up'])
         on = [a for a in A if a['up'] or a['sold']]
         body = table(['Account', 'Cases', 'Booked', 'Still to come, upside', 'Still to come, downside', 'Upside', 'Downside'],
                      [[E(a['short']), str(a['cases']), E(m0(a['sold'])), E(m0(a['projUp'])), E(m0(a['projDown'])), f"**{E(m0(a['up']))}**", E(m0(a['down']))] for a in on] +
                      [['**Total**', str(sum(a['cases'] for a in on)), f"**{E(m0(sum(a['sold'] for a in on)))}**", f"**{E(m0(sum(a['projUp'] for a in on)))}**", f"**{E(m0(sum(a['projDown'] for a in on)))}**",
                        f"**{E(m0(sum(a['up'] for a in on)))}**", f"**{E(m0(sum(a['down'] for a in on)))}**"]], range(1, 7))
-        o.append(fold('By account', body + ('\n' + E(' '.join(p['acct']['foot'])) + '\n' if p['acct']['foot'] else ''), True))
+        o.append(self.sec('Projected by account', body + ('\n' + E(' '.join(p['acct']['foot'])) + '\n' if p['acct']['foot'] else ''), up))
         g = p['swing']
-        o.append(fold('Biggest swings', E(low(' · '.join(g['head']))) + '\n\n' + table(['Who', 'Graft', 'Account', 'Swing', 'Low to high'], [[E(r[0]), E(r[1]), E(r[4] if len(r) > 4 else ''), E(r[2]), E(r[3])] for r in g['rows']], (3, 4))))
+        o.append(self.sec('Biggest swings', E(low(' · '.join(g['head']))) + '\n\n' + table(['Who', 'Graft', 'Account', 'Swing', 'Low to high'], [[E(r[0]), E(r[1]), E(r[4] if len(r) > 4 else ''), E(r[2]), E(r[3])] for r in g['rows']], (3, 4)), up))
         body = []
         for grp in p['pat']:
             items = [i for i in grp['items'] if i['grp'] != 'zero']
@@ -286,35 +440,37 @@ class Build:
     def year(self):
         y, core = self.a['year'], self.core
         Y, c0 = core['year'], y['cards'][0]
-        b = ' '.join(f"{r[0]} {' '.join(r[1:])}." for k in y['cards'] if k['id'] == 'ybkt' for r in k['rows'])
-        o = ['## Year\n', self.pic('year', lambda c: draw.year(y, c), f"2026 tissue: {c0['big']}. {c0['sub']} {c0['chip']}. " + ' '.join(f"{low(k['k'])} {k['v']} ({k['s']})." for k in c0['cells']) + ' ' + b)]
-        rows = [[f"In SFDC as of {md(Y['sfdcAsOf'])}", E(m0(Y['sfdcYtd']))], ['In the tracker, not in SFDC yet', E(m0(Y['pending']))], ['**Year to date**', f"**{E(m0(Y['ytd']))}**"],
-                ['Year target', E(m0(Y['target']))], ['Left to target', E(m0(Y['remaining']))], ['Projected finish, upside', E(f"{m0(Y['projYtdUp'])} · {Y['projPctUp'] * 100:.0f}%")],
+        up = 'Year'
+        o = ['## Year\n', self.pic('year', lambda c: draw.rng(c0, ['bl', 'mid', 'HATCH'], 'Year', 480, c), f"2026 tissue: {c0['big']}. {c0['sub']} {c0['chip']}. " + ' '.join(f"{low(k['k'])} {k['v']} ({k['s']})." for k in c0['cells']), '2026 against target', 410, True)]
+        o += [self.pic('year-buckets', lambda c, k=k: draw.bucket(k, 'VERSAJET and CENTRIO', 480, c), ' '.join(f"{r[0]} {' '.join(r[1:])}." for r in k['rows']), '2026 against target', 410) + '<br>' for k in y['cards'] if k['id'] == 'ybkt']
+        o.append(self.pic('months', lambda c: draw.months(y, c), 'Month by month: ' + y['months'][-1]['a'] + ', ' + y['months'][-1]['b'], 'Month by month', 410))
+        o.append('<br clear="all">\n')
+        rows = [[f"In SFDC as of {md(Y['sfdcAsOf'])}", E(m0(Y['sfdcYtd']))], ['Submitted, not in SFDC yet', E(m0(Y['submitted']))], ['**Year to date**', f"**{E(m0(Y['ytd']))}**"],
+                ['Year target', E(m0(Y['target']))], ['Left to target', E(m0(Y['remaining']))], ['Booked, not submitted yet', E(m0(Y['booked']))], ['Projected finish, upside', E(f"{m0(Y['projYtdUp'])} · {Y['projPctUp'] * 100:.0f}%")],
                 ['Projected finish, downside', E(f"{m0(Y['projYtdDown'])} · {Y['projPctDown'] * 100:.0f}%")]]
         for k in y['cards']:
             if k['id'] == 'ybkt':
                 rows += [[E(r[0]), E(' '.join(r[1:]))] for r in k['rows']]
-        o.append(table(['2026, tissue', ''], rows, (1,)))
+        o.append(self.sec('2026 against target', table(['2026, tissue', ''], rows, (1,)), up))
         comm = self.a['sheets']['comm']['text'][1]
         P, pay = [], core['periods']
         for r, d in zip(y['pay']['rows'], pay):
             cur = r.get('cur')
             P.append([f"**{E(d['p'])}**", E(d['dates']), E(r['l'][1]), E(m2(d['commission'])) if not cur else
                       E(comm + ' so far')])
-        o.append(fold('Payouts', table(['Period', 'Dates', 'Payout', 'Commission'], P, (3,)) + '\n' + E(' '.join(y['pay']['foot'])) + '\n', True))
+        o.append(self.sec('Payouts', table(['Period', 'Dates', 'Payout', 'Commission'], P, (3,)) + '\n' + E(' '.join(y['pay']['foot'])) + '\n', up))
         ms = []
         for i, (m, v) in enumerate(zip(core['months'], y['months'])):
-            last = i == len(core['months']) - 1
             ms.append([f'P{i + 1}', E(m['m']), E(m0(m['sales'])), E(m0(m['target'])), f"{int(m['pct'] * 100 + .5)}%",
-                       E(f"in SFDC so far; {v['a'].split(' ')[0]} booked. {v['b'].split(' · ')[0]}" if last else v['b'].split(' · ', 1)[1])])
-        o.append(fold('Month by month', table(['Period', 'Month', 'Sales', 'Target', 'Percent', 'Against target'], ms, (2, 3, 4)), True))
+                       E(v['b'].split(' · ', 1)[1])])
+        o.append(self.sec('Month by month', table(['Period', 'Month', 'Sales', 'Target', 'Percent', 'Against target'], ms, (2, 3, 4)), up))
         rows = []
         for r in y['acct']['rows']:
             n = r['l'][2].split(' → ')
             rows.append([E(r['l'][0]), E(r['l'][1])] + [E(x) for x in n[0].split(' · ')] + [E(n[1]) if len(n) > 1 else '—'])
         ps = y['acct']['text'][1].split(' · ')
         o.append(fold('Accounts since P10', table(['Account', 'Total'] + [E(x) for x in ps] + [f'{E(ps[-1])} projected'], rows, range(1, 6))))
-        o.append(fold('Products by period', self.pic('mix', lambda c: draw.mix(y['prod'], c), 'Mix by period: ' + ', '.join(' '.join(s['l']) for s in y['prod']['stk'])) + '\n' + self.tb(y['prod']['table'])))
+        o.append(self.sec('Products by period', self.pic('mix', lambda c: draw.mix(y['prod'], c), 'Mix by period: ' + ', '.join(' '.join(s['l']) for s in y['prod']['stk']), 'Products by period') + '\n\n' + self.tb(y['prod']['table']), up))
         return '\n'.join(o)
 
     def page(self):
@@ -322,10 +478,9 @@ class Build:
         hr = f"{WD[n.weekday()]} {n.month}/{n.day}, {n.hour % 12 or 12}:{n.minute:02d} {'AM' if n.hour < 12 else 'PM'} CT"
         si = self.a['home']['top'].split(' · ')
         secs = [self.home(), self.pos(), self.projections(), self.year()]
-        r = self.g['ready']
         return '\n'.join(['<!-- Generated by tools/sales_page/build.py from Chi West. Edits here are overwritten at the next update: change the script instead. -->\n',
                           '# Chi West Sales & POs\n', f"**Last updated {hr}** · {si[1]} · {si[2].lower()} · every number checked against Chi West\n",
-                          f"[Home sales](#home-sales) · [POs to submit ({len(r)})](#pos-to-submit) · [Projections](#projections) · [Year](#year)\n", *secs])
+                          f"[Home sales](#home-sales) · [{self.top}](#{slug(self.top)}) · [Projections](#projections) · [Year](#year)\n", *secs])
 
 
 # ---------------------------------------------------------------- the check
@@ -356,7 +511,7 @@ def check(b, text, cw):
     """reads the finished page back; returns (differences, comparison rows)"""
     a, core, bad, cmp_ = b.a, b.core, [], []
     t = plain(text)
-    home, rest = t.split('## POs to submit', 1)
+    home, rest = t.split('\n## Cases (', 1)
     pos, rest = rest.split('\n## Projections', 1)
     proj, yr = rest.split('\n## Year', 1)
 
@@ -394,7 +549,7 @@ def check(b, text, cw):
         same(f'POs: {lab}, count', len([c for c in L if c['cur']]), int(box['n']), True)
         same(f'POs: {lab}, total', sum(c['price'] for c in L if c['cur']), src('x', k), True)
     for title, L in (('Ready to submit', g['ready']), ('On hold', g['hold']), ('PO in, not ready yet', g['part'])):
-        m = re.search(r'### ' + title + r' · (\d+) · (\S+)', pos)
+        m = re.search(r'### ' + title + r'\n\n\*\*(\d+) · (\S+?)\*\*', pos)
         if L or title != 'PO in, not ready yet':
             sec = pos[m.end():].split('\n### ')[0].split('<details')[0].split('#### VERSAJET')[0]
             P = [ln for ln in sec.splitlines() if re.match(r'\| \d+/\d+', ln)]
@@ -402,21 +557,49 @@ def check(b, text, cw):
             same(f'POs: {title}, prices add up', round(sum(money(ln) or 0 for ln in P), 2), money(m[2]), True)
             for c in L:
                 raw = next((x for x in json.load(open(os.path.join(cw, 'data', 'cases.json')))['cases'] if x['id'] == c['id']), None)
-                ln = [x for x in P if f"| {c['ini']} | {c['po']} |" in x and md(c['date']) in x]
+                ln = [x for x in P if f"/{c['page']}) | {c['po']} |" in x and md(c['date']) in x]
                 if not ln or not all(x in ln[0] for x in c['lots']) or (raw and (raw['po'] != c['po'] or raw['price'] != c['price'] or raw['lots'] != c['lots'])):
                     bad.append(f"POs: the row for {c['ini']} {md(c['date'])} (PO {c['po']}) does not match Chi West")
+    # every case of the period is listed once, with a page of its own, and carries the tracker's PO, price and lots
+    every = {c['id']: c for c in json.load(open(os.path.join(cw, 'data', 'cases.json')))['cases']}
+    listed = {c['id']: c for k in ('ready', 'chk', 'wait', 'sub', 'done', 'stk', 'vj') for c in g[k]}
+    period = [c for c in every.values() if c['period'] == core['period']['id']]
+    miss = [c['id'] for c in period if c['id'] not in listed]
+    if miss:
+        bad.append('Cases: not on the page: ' + ', '.join(miss))
+    same('Cases: every case of the period, count', len([c for c in listed.values() if c['cur'] and c['id'] in every]), len(period), True)
+    same('Cases: every tissue case of the period adds up to Booked', sum(c['price'] for c in listed.values() if c['cur'] and not c['vj'] and c['st'] != 'stock'), core['sales']['total'] if not waiting else N['sales']['booked'], not waiting)
+    links = set(re.findall(r'\]\((' + CASES + r'/[^)]+)\)', text))
+    if links != set(b.info) or len(b.info) != len(listed):
+        bad.append(f'Cases: {len(listed)} cases, {len(links)} linked, {len(b.info)} case pages')
+    for c in listed.values():
+        r, pg = every.get(c['id']), plain(b.info.get(f"{CASES}/{c['page']}", ''))
+        if r and not waiting and ((r['po'] or '') != c['po'] or (r['price'] or 0) != c['price'] or r['lots'] != c['lots']):
+            bad.append(f"Cases: {c['ini']} {md(c['date'])} {c['acct']} differs from Chi West's data")
+        if (c['price'] and m2(c['price']) not in pg) or (c['po'] and c['po'] not in pg) or not all(x in pg for x in c['lots']):
+            bad.append(f"Cases: the page for {c['ini']} {md(c['date'])} {c['acct']} is missing its price, PO or lot")
     same('Projections: upside', row(proj, core['period']['id'] + ' projection', 1), F['up'])
     same('Projections: downside', row(proj, core['period']['id'] + ' projection', 2), F['down'])
     same('Projections: parts add to the upside', F['current'] + sum(x['up'] for x in F['parts']), F['up'], True)
     same('Projections: parts add to the downside', F['current'] + sum(x['down'] for x in F['parts']), F['down'], True)
     same('Projections: accounts add to the upside', row(proj, 'Total', 5), F['up'])
     same('Projections: accounts add to the downside', row(proj, 'Total', 6), F['down'])
-    same('Year: year to date', row(yr, 'Year to date'), Y['sfdcYtd'] + Y['pending'])
+    same('Year: year to date', row(yr, 'Year to date'), Y['sfdcYtd'] + sum(c['price'] for c in g['sub']))
+    ms = [x for x in yr.split('\n### Month by month')[1].split('\n###')[0].splitlines() if x.startswith('| P')][1:]
+    same(f"Year: {core['period']['id']} in month by month is Home's In SFDC + submitted", money(ms[-1]), sf + sb)
+    got, want = sum(money(x) for x in ms), Y['sfdcYtd'] + sb       # each month is shown in whole dollars, so up to $8 of rounding
+    same('Year: the months add up to the year to date', want if abs(got - want) <= 8 else got, want, True)
+    same('Year: accounts add up to the same', sum(r['now'] for r in a['year']['acct']['rows']), sf + sb, True)
+    same('Year: products add up to the same', sum(a['year']['prod']['now'].values()), sf + sb, True)
     same('Year: projected, upside', row(yr, 'Projected finish, upside'), Y['projYtdUp'])
     same('Year: projected, downside', row(yr, 'Projected finish, downside'), Y['projYtdDown'])
     for d in core['periods'][:-1]:
         same(f"Year: {d['p']} payout", row(yr, d['p']), d['commission'], True)
     same(f"Year: {core['period']['id']} commission so far is Home's", row(yr, core['period']['id']), (sf + sb) * N['comm']['rate'], True)
+    for h in re.findall(r'\]\(#([^)]+)\)|href="#([^"]+)"', text):     # every figure and jump link has somewhere to land, once
+        n = sum(slug(x) == (h[0] or h[1]) for x in re.findall(r'^#+ (.+)$', t, re.M))
+        if n != 1:
+            bad.append(f'the link to #{h[0] or h[1]} finds {n} headings')
     # every dollar amount and percent on the page and in its pictures must be one Chi West shows or holds
     ok = set()
     for s in strings({k: v for k, v in a.items() if k != 'core'}):
@@ -472,8 +655,8 @@ def main():
     app = json.load(open(out, encoding='utf-8'))
     # his taps and uploads the last sync has not filed yet: the app shows them, the data docs do not
     app['waiting'] = sum(1 for d in ('actions', 'uploads') for f in glob.glob(os.path.join(cw, d, '*.json')) if json.load(open(f)).get('status') == 'new')
-    b = Build(app, repo, x.live)
     try:
+        b = Build(app, repo, x.live, cw)
         text = b.page()
         bad, cmp_ = check(b, text, cw)
     except Exception as e:   # a screen changed shape: keep the last good page rather than guess
@@ -490,6 +673,12 @@ def main():
     for f in glob.glob(os.path.join(repo, PICS, '*.svg')):     # only this script's own pictures, replaced by the new ones
         if os.path.relpath(f, repo) not in b.pics:
             os.remove(f)
+    os.makedirs(os.path.join(repo, CASES), exist_ok=True)
+    for f in glob.glob(os.path.join(repo, CASES, '*.md')):     # the same for its case pages; case sheets are never touched
+        if os.path.relpath(f, repo) not in b.info:
+            os.remove(f)
+    for f, s in b.info.items():
+        open(os.path.join(repo, f), 'w', encoding='utf-8').write(s)
     for f, s in b.pics.items():
         open(os.path.join(repo, f), 'w', encoding='utf-8').write(s)
     for f, q in b.copy.items():
