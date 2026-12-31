@@ -157,8 +157,9 @@ def main():
         '--pdb', cw, '--targets', os.path.join(REPO, 'Chi_West_Surgeon_Targets.xlsx'), '--outreach', os.path.join(cw, 'outreach'),
         '--plans', os.path.join(cw, 'plans'), '--cw', cw, ocw)
     extra = []
-    fo = run('case sheet map', 'chiwest_files.py', os.path.join(gt, 'meta', 'assets.json'), os.path.join(cw, 'data', 'files.json'),
-             os.path.join(ocw, 'files.json'))
+    fo = run('case sheet and PO file map', 'chiwest_files.py', os.path.join(gt, 'meta', 'assets.json'), os.path.join(cw, 'data', 'files.json'),
+             os.path.join(ocw, 'files.json'), '--uploads', os.path.join(cw, 'uploads'), '--cases', os.path.join(ocw, 'data', 'cases.json'),
+             '--was', os.path.join(cw, 'data', 'cases.json'), *(['--status', os.path.join(out, 'status.json')] if not a.light else []))
     if 'unchanged' not in fo:
         extra.append({'op': 'set', 'collection': 'data', 'doc_id': 'files', 'file_path': os.path.join(ocw, 'files.json')})
     lists.append(os.path.join(ocw, 'batches.json'))

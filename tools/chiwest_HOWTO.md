@@ -16,6 +16,7 @@ Chi West (https://claude.ai/artifact/HzjrjSVDB4oF6oAfWUuwDN) is AJ's one app (Ho
 | Monday web refresh | Chi West `intel/latest` |
 | Action items for AJ | Chi West `todos/<id>` |
 | Case sheet images | Chi West's asset store, by file name in `meta/assets`; the page reads `data/files`. The .jpg/.pdf/.md originals are in this repo's case-sheets folder up to 12/29, and in the Project files under tracker-live/case-sheets/ since (one there wins over the repo's) |
+| PO files (PDF or photo, since 12/30) | Chi West's asset store; the `uploads` doc of the PO names them (`asset`, `pages`), and the page reads `data/files` `po`, by PO number |
 | What the page shows | Chi West `data/*`, built by `tools/chiwest_sync.py` |
 | Patient list Excel | Project files, tracker-live/Chi West Patient List.xlsx (the repo's copy stopped on 12/29) |
 | Rules, scripts, targets workbook | this repo |
@@ -203,6 +204,15 @@ AJ 11/4: never change a patient's category (status) unless his own tap says so (
   A `fav` / `assign` tap whose target is "q-<action id>" belongs to that `newtarget` tap: apply it to the matched or added target. If the photos and links don't identify a person or practice, leave the tap "new" and say what's missing. Never store a patient's information from a photo.
 
 `uploads` docs with status "new" (kinds case_sheet, stickers, po, stock, note, sfdc): read the asset (Artifact read, url = Chi West, path = asset id) and file it in refresh step 4; its status becomes "filed" with the data in step 6.
+
+**The PO's file goes on its case (AJ 12/30: "going forward add the file or photo to the case"; rule in .claude/CLAUDE.md).** Every PO, however it came in, ends up as an `uploads` doc of kind `po` in Chi West that holds its file; that doc is what the PO file button is built from. In the run that files the PO, before step 6:
+1. The file is in Chi West's asset store. Uploaded in Chi West: it already is (`asset`). Sent in chat, emailed, or on the Upload PO page: `python3 -I tools/po_file.py FILE OUTDIR` on the file as he sent it, then `upload_asset` on Chi West (`origin` "person") for the files it lists.
+2. A PDF needs its page pictures, also one he uploaded in Chi West (`read_asset` saves the PDF): `po_file.py`, `upload_asset` the page-N.jpg files, and `pages` = their asset ids in order on the upload doc (`db_write` update, pinned).
+3. A PO that did not come through Chi West's uploads gets its doc: `db_write` set `uploads/u<yyyymmdd>-th<PO's last 6>` {kind "po", status "new", uploaded: now (UTC), src "thread", asset, type, size, name (no patient name), pages, po, acct, ini, note}. One doc per file; `po` is the number, or a list when one file holds several POs.
+4. Set `po` on any PO upload whose own number is not the row's (a misread), and on one that fills more than one row (`mark ... -` gives it no case). Otherwise `graft_app.py mark DB upload <id> MASTER.xlsx <case id>` puts the row's PO number on it.
+5. List `uploads` again and unpack. `cw_refresh.py` (a light run too) puts the files into `data/files` `po` by PO number and prints `PO FILE CHECK` lines: a PO filed without its file, a file with no number or on no case, a PDF without page pictures, a new PO on the tracker with no file on file. Fix what can be fixed and run it again; the rest goes in the reply to AJ.
+
+A PO that cannot be matched stays "new" with its file, and the file shows on the case as soon as the PO is filed there. Nothing before `SINCE` in tools/chiwest_files.py (AJ's message, 12/30 7:07 PM CT) is added. PO files never go into the repo, tracker-live/case-sheets/, the GitHub pages or the Schedule page.
 
 **Never delete his input (AJ 12/3).** No step of the refresh deletes an `uploads` doc, an `actions` doc or a stored photo, filed and applied ones included; only their `status` changes. The page keeps every write in an outbox on the phone and re-sends it until it is stored, so a tap or an upload can arrive minutes or hours after its `created` / `uploaded` time: file it when it arrives. An upload made with the Grafted button carries `tapId` (that `grafted` action's id) and the tap carries `photos` (how many were attached). On every run, list for AJ any `grafted` tap whose `photos` is more than the number of uploads (any status) with that `tapId`: the photo did not arrive and he needs to add it again.
 
