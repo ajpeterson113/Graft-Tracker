@@ -2,28 +2,28 @@
 
 # Chi West Sales & POs
 
-**Last updated Wed 12/30, 6:23 PM CT** · P12 · shipping day 22 of 23 · every number checked against Chi West
+**Last updated Wed 12/30, 6:33 PM CT** · P12 · shipping day 22 of 23 · every number checked against Chi West
 
-[Home sales](#home-sales) · [Cases (3)](#cases-3) · [Projections](#projections) · [Year](#year)
+[Home sales](#home-sales) · [Cases (0)](#cases-0) · [Projections](#projections) · [Year](#year)
 
 ## Home sales
 
-<a href="#pace"><picture><source media="(prefers-color-scheme: dark)" srcset="view/sales/gauge-dark-d8c81d05.svg"><img src="view/sales/gauge-light-c1e5d734.svg" width="344" align="left" alt="&#36;131,149, 110% of &#36;118,694, in SFDC + submitted. ▲ 18 pts ahead of the calendar."></picture></a>
-<a href="#booked"><picture><source media="(prefers-color-scheme: dark)" srcset="view/sales/home-booked-dark-0703cf3a.svg"><img src="view/sales/home-booked-light-9cad9652.svg" width="124" alt="Booked &#36;145,769"></picture></a> <a href="#to-go"><picture><source media="(prefers-color-scheme: dark)" srcset="view/sales/home-to-go-dark-14fa3764.svg"><img src="view/sales/home-to-go-light-8c847926.svg" width="124" alt="To go &#36;0"></picture></a> <a href="#commission-so-far"><picture><source media="(prefers-color-scheme: dark)" srcset="view/sales/home-commission-dark-8b5a07e5.svg"><img src="view/sales/home-commission-light-e5f9aee3.svg" width="124" alt="Commission &#36;13,115"></picture></a> <a href="#year-so-far"><picture><source media="(prefers-color-scheme: dark)" srcset="view/sales/home-year-dark-89d1614c.svg"><img src="view/sales/home-year-light-f719bc1a.svg" width="124" alt="Year 99%"></picture></a><br>
-<a href="#waiting-on-a-po"><picture><source media="(prefers-color-scheme: dark)" srcset="view/sales/pipe-needspo-dark-76f25a56.svg"><img src="view/sales/pipe-needspo-light-ae57f4a1.svg" width="98" alt="Waiting on PO: 5, &#36;6,391"></picture></a> <a href="#needs-a-look"><picture><source media="(prefers-color-scheme: dark)" srcset="view/sales/pipe-check-dark-e5cbce19.svg"><img src="view/sales/pipe-check-light-27b725ba.svg" width="98" alt="Needs a look: 10, &#36;5,040"></picture></a> <a href="#ready-to-submit"><picture><source media="(prefers-color-scheme: dark)" srcset="view/sales/pipe-ready-dark-b87c5804.svg"><img src="view/sales/pipe-ready-light-66534f7c.svg" width="98" alt="Ready to submit: 3, &#36;3,189"></picture></a> <a href="#submitted-not-in-sfdc-yet"><picture><source media="(prefers-color-scheme: dark)" srcset="view/sales/pipe-submitted-dark-2a3bcdb8.svg"><img src="view/sales/pipe-submitted-light-e1a204a6.svg" width="98" alt="Submitted: 12, &#36;24,060"></picture></a> <a href="#in-sfdc"><picture><source media="(prefers-color-scheme: dark)" srcset="view/sales/pipe-insfdc-dark-a53938e4.svg"><img src="view/sales/pipe-insfdc-light-9638c6ca.svg" width="98" alt="In SFDC: 82, &#36;107,089"></picture></a><br>
+<a href="#pace"><picture><source media="(prefers-color-scheme: dark)" srcset="view/sales/gauge-dark-6c0e2607.svg"><img src="view/sales/gauge-light-7923b48d.svg" width="344" align="left" alt="&#36;134,338, 113% of &#36;118,694, in SFDC + submitted. ▲ 18 pts ahead of the calendar."></picture></a>
+<a href="#booked"><picture><source media="(prefers-color-scheme: dark)" srcset="view/sales/home-booked-dark-0703cf3a.svg"><img src="view/sales/home-booked-light-9cad9652.svg" width="124" alt="Booked &#36;145,769"></picture></a> <a href="#to-go"><picture><source media="(prefers-color-scheme: dark)" srcset="view/sales/home-to-go-dark-14fa3764.svg"><img src="view/sales/home-to-go-light-8c847926.svg" width="124" alt="To go &#36;0"></picture></a> <a href="#commission-so-far"><picture><source media="(prefers-color-scheme: dark)" srcset="view/sales/home-commission-dark-ed137434.svg"><img src="view/sales/home-commission-light-0595d178.svg" width="124" alt="Commission &#36;13,434"></picture></a> <a href="#year-so-far"><picture><source media="(prefers-color-scheme: dark)" srcset="view/sales/home-year-dark-89d1614c.svg"><img src="view/sales/home-year-light-f719bc1a.svg" width="124" alt="Year 99%"></picture></a><br>
+<a href="#waiting-on-a-po"><picture><source media="(prefers-color-scheme: dark)" srcset="view/sales/pipe-needspo-dark-76f25a56.svg"><img src="view/sales/pipe-needspo-light-ae57f4a1.svg" width="98" alt="Waiting on PO: 5, &#36;6,391"></picture></a> <a href="#needs-a-look"><picture><source media="(prefers-color-scheme: dark)" srcset="view/sales/pipe-check-dark-e5cbce19.svg"><img src="view/sales/pipe-check-light-27b725ba.svg" width="98" alt="Needs a look: 10, &#36;5,040"></picture></a> <a href="#ready-to-submit"><picture><source media="(prefers-color-scheme: dark)" srcset="view/sales/pipe-ready-dark-31a6b35d.svg"><img src="view/sales/pipe-ready-light-e2ab0f97.svg" width="98" alt="Ready to submit: 0, &#36;0"></picture></a> <a href="#submitted-not-in-sfdc-yet"><picture><source media="(prefers-color-scheme: dark)" srcset="view/sales/pipe-submitted-dark-b71b11bc.svg"><img src="view/sales/pipe-submitted-light-b7a2bf24.svg" width="98" alt="Submitted: 15, &#36;27,249"></picture></a> <a href="#in-sfdc"><picture><source media="(prefers-color-scheme: dark)" srcset="view/sales/pipe-insfdc-dark-a53938e4.svg"><img src="view/sales/pipe-insfdc-light-9638c6ca.svg" width="98" alt="In SFDC: 82, &#36;107,089"></picture></a><br>
 <a href="#accounts"><picture><source media="(prefers-color-scheme: dark)" srcset="view/sales/accounts-dark-dada0c35.svg"><img src="view/sales/accounts-light-51ae9100.svg" width="508" alt="Accounts, last 4 weeks against the 4 before: Good Sam ▲ 78%, St. Joseph Elgin ▲ 142%, Alexian WCC ▼ 11%, Alexian Ambulatory ▼ 35%, NW Suburban F&amp;A ▼ 40%, St. Alexius ▼ 67%"></picture></a><br clear="all">
 
 ### Commission so far
 
-**\$13,114.90** · 10% on \$131,148.95 · In SFDC + submitted
+**\$13,433.80** · 10% on \$134,337.95 · In SFDC + submitted
 
 | Counted | Sales | Commission |
 | :-- | --: | --: |
 | In SFDC · 82 entries | \$107,088.85 | \$10,708.89 |
-| Submitted · 12 entries · not in SFDC yet | \$24,060.10 | \$2,406.01 |
-| Total · 110% of the \$118,694 target | \$131,148.95 | \$13,114.90 |
+| Submitted · 15 entries · not in SFDC yet | \$27,249.10 | \$2,724.91 |
+| Total · 113% of the \$118,694 target | \$134,337.95 | \$13,433.80 |
 
-Rate: 10% on everything. Target reached, \$12,454.95 over.
+Rate: 10% on everything. Target reached, \$15,643.95 over.
 
 **By account**
 
@@ -31,8 +31,8 @@ Rate: 10% on everything. Target reached, \$12,454.95 over.
 | :-- | --: | --: | --: |
 | Good Sam | \$36,411 | \$11,357 | \$4,776.78 |
 | St. Joseph Elgin | \$28,044 | \$1,650 | \$2,969.40 |
-| Alexian WCC | \$23,313 | \$2,796 | \$2,610.83 |
-| Alexian Ambulatory | \$4,938 | \$4,938 | \$987.60 |
+| Alexian WCC | \$23,313 | \$3,516 | \$2,682.83 |
+| Alexian Ambulatory | \$4,938 | \$7,407 | \$1,234.50 |
 | St. Alexius | \$8,960 | — | \$896.01 |
 | NW Suburban F&amp;A | \$4,382 | — | \$438.18 |
 | Elmhurst | — | \$1,767 | \$176.70 |
@@ -40,7 +40,7 @@ Rate: 10% on everything. Target reached, \$12,454.95 over.
 | Sherman | \$851 | — | \$85.10 |
 | Suburban F&amp;A | \$190 | — | \$19.00 |
 
-**Not counted:** \$3,189 POs not submitted · \$6,391 waiting on a PO. They count once they're submitted. VERSAJET is outside this number.
+**Not counted:** \$0 POs not submitted · \$6,391 waiting on a PO. They count once they're submitted. VERSAJET is outside this number.
 
 [↑ Home sales](#home-sales)
 
@@ -49,8 +49,8 @@ Rate: 10% on everything. Target reached, \$12,454.95 over.
 |  |  |
 | :-- | --: |
 | In SFDC (82) | \$107,089 |
-| Submitted (12) | \$24,060 |
-| PO in hand, not submitted (3) | \$3,189 |
+| Submitted (15) | \$27,249 |
+| PO in hand, not submitted (0) | \$0 |
 | Waiting on a PO (5) | \$6,391 |
 | Needs a look (10) | \$5,040 |
 | **Booked** | \$145,769 |
@@ -65,8 +65,8 @@ Of target 123%. Not counted: projections, VERSAJET, clinic stock.
 | :-- | --: |
 | Target | \$118,694 |
 | − In SFDC | \$107,089 |
-| − Submitted | \$24,060 |
-| − PO in hand, not submitted | \$3,189 |
+| − Submitted | \$27,249 |
+| − PO in hand, not submitted | \$0 |
 | **To go** | \$0 |
 
 | Also | Amount |
@@ -86,7 +86,7 @@ Of target 123%. Not counted: projections, VERSAJET, clinic stock.
 | Total | \$ | % | Vs month |
 | :-- | --: | --: | --: |
 | In SFDC | \$107,089 | 90% | 5 behind |
-| + Submitted | \$131,149 | 110% | 15 ahead |
+| + Submitted | \$134,338 | 113% | 18 ahead |
 | + POs not submitted · POs in hand | \$134,338 | 113% | 18 ahead |
 | + Waiting on PO · adds \$6,391 | \$140,729 | 119% | 23 ahead |
 | + Needs a look · adds \$5,040 · everything booked | \$145,769 | 123% | 27 ahead |
@@ -102,10 +102,10 @@ Of target 123%. Not counted: projections, VERSAJET, clinic stock.
 | Year to date |   |
 | :-- | --: |
 | In SFDC as of 12/29 | \$1,204,160 |
-| Submitted, not in SFDC yet | \$24,060 |
+| Submitted, not in SFDC yet | \$27,249 |
 | Projected year | 100%–101% |
-| Needed per period (P12, last period of 2026) | \$9,673 |
-| Left to the year's target | \$9,673 |
+| Needed per period (P12, last period of 2026) | \$6,484 |
+| Left to the year's target | \$6,484 |
 
 [↑ Home sales](#home-sales)
 
@@ -132,28 +132,17 @@ Last 4 weeks against the 4 before.
 
 [↑ Home sales](#home-sales)
 
-## Cases (3)
+## Cases (0)
 
-<a href="#ready-to-submit"><picture><source media="(prefers-color-scheme: dark)" srcset="view/sales/po-ready-dark-7cd6ce71.svg"><img src="view/sales/po-ready-light-6d8c133d.svg" width="138" alt="3 ready to submit, &#36;3,189"></picture></a> <a href="#on-hold"><picture><source media="(prefers-color-scheme: dark)" srcset="view/sales/po-hold-dark-db2b8655.svg"><img src="view/sales/po-hold-light-bdf3800f.svg" width="138" alt="8 on hold, &#36;3,420"></picture></a> <a href="#waiting-on-a-po"><picture><source media="(prefers-color-scheme: dark)" srcset="view/sales/po-wait-dark-b4ea0726.svg"><img src="view/sales/po-wait-light-1f5244cd.svg" width="138" alt="5 waiting on a PO, &#36;6,391"></picture></a> <a href="#submitted-not-in-sfdc-yet"><picture><source media="(prefers-color-scheme: dark)" srcset="view/sales/po-sub-dark-067d8442.svg"><img src="view/sales/po-sub-light-1b780d53.svg" width="138" alt="12 submitted, not in SFDC, &#36;24,060"></picture></a> <a href="#in-sfdc"><picture><source media="(prefers-color-scheme: dark)" srcset="view/sales/po-done-dark-3dc98457.svg"><img src="view/sales/po-done-light-84b18483.svg" width="138" alt="82 in SFDC, &#36;107,089"></picture></a>
+<a href="#ready-to-submit"><picture><source media="(prefers-color-scheme: dark)" srcset="view/sales/po-ready-dark-24ba4b3c.svg"><img src="view/sales/po-ready-light-48c05792.svg" width="138" alt="0 ready to submit, &#36;0"></picture></a> <a href="#on-hold"><picture><source media="(prefers-color-scheme: dark)" srcset="view/sales/po-hold-dark-db2b8655.svg"><img src="view/sales/po-hold-light-bdf3800f.svg" width="138" alt="8 on hold, &#36;3,420"></picture></a> <a href="#waiting-on-a-po"><picture><source media="(prefers-color-scheme: dark)" srcset="view/sales/po-wait-dark-b4ea0726.svg"><img src="view/sales/po-wait-light-1f5244cd.svg" width="138" alt="5 waiting on a PO, &#36;6,391"></picture></a> <a href="#submitted-not-in-sfdc-yet"><picture><source media="(prefers-color-scheme: dark)" srcset="view/sales/po-sub-dark-56b062f6.svg"><img src="view/sales/po-sub-light-3cf3f9aa.svg" width="138" alt="15 submitted, not in SFDC, &#36;27,249"></picture></a> <a href="#in-sfdc"><picture><source media="(prefers-color-scheme: dark)" srcset="view/sales/po-done-dark-3dc98457.svg"><img src="view/sales/po-done-light-84b18483.svg" width="138" alt="82 in SFDC, &#36;107,089"></picture></a>
 
 ### Ready to submit
 
-**3 · \$3,189.00**
+**0 · \$0.00**
 
-#### Alexian WCC · 2 · \$720.00
+Nothing to submit right now.
 
-| Date | Initials | PO | Product | Size | Lot / SN | Price | Surgeon | Alexian ID | Case sheet |
-| :-- | :-- | :-- | :-- | :-- | :-- | --: | :-- | :-- | :-- |
-| 12/23 | [J.S.](view/cases/js-1223.md) | 660040000290865 | Grafix PL Prime | 16mm | LYA-260423\_16011 | \$360.00 | Joshi | 0003097500 | [Case&nbsp;sheet](case-sheets/js-1223.md) |
-| 12/24 | [V.T.](view/cases/vt-1224.md) | 660040000290956 | Grafix PL Prime | 16mm | LYA-260423\_16010 | \$360.00 | Srivastava | 0003099658 | [Case&nbsp;sheet](case-sheets/vt-1224.md) |
-
-#### Alexian Ambulatory · 1 · \$2,469.00
-
-| Date | Initials | PO | Product | Size | Lot / SN | Price | Surgeon | Case sheet |
-| :-- | :-- | :-- | :-- | :-- | :-- | --: | :-- | :-- |
-| 12/24 | [M.C.](view/cases/mc-1224.md) | 660040000291269 | Stravix PL | 3x6 | LYU-261186\_36001 | \$2,469.00 | Lucas | [Case&nbsp;sheet](case-sheets/mc-1224.md) |
-
-[↑ Cases (3)](#cases-3)
+[↑ Cases (0)](#cases-0)
 
 ### On hold
 
@@ -174,7 +163,7 @@ The PO is in, but the account is not set up in SFDC yet.
 | 12/2 | [S.G.](view/cases/sg-1202.md) | SG120226 | Grafix PL Prime | 1.5x2 | LYA-260222\_15011 | \$285.00 | Rojas | [Case&nbsp;sheet](case-sheets/sg-1202.md)<br>[Transfer&nbsp;log](case-sheets/sg-1202-transport-log.jpg) |
 | 12/9 | [S.G.](view/cases/sg-1209.md) | SG120926 | Grafix PL Prime | 16mm | LYA-260377\_16012 | \$190.00 | Rojas | [Case&nbsp;sheet](case-sheets/sg-1209.md)<br>[Transfer&nbsp;log](case-sheets/sg-1209-transport-log.jpg) |
 
-[↑ Cases (3)](#cases-3)
+[↑ Cases (0)](#cases-0)
 
 ### Waiting on a PO
 
@@ -188,7 +177,7 @@ The PO is in, but the account is not set up in SFDC yet.
 | 12/30 | [J.S.](view/cases/js-1230.md) | Alexian WCC | Srivastava | Grafix PL Prime | 16mm | 0 days | LYA-260423\_16008 | 0003097500 | \$360.00 | [Case&nbsp;sheet](case-sheets/js-1230.md) |
 | 12/30 | [M.O.](view/cases/mo-1230.md) | Good Sam | Luetkehans | Stravix PL | 3x6 | 0 days | LYU-261324\_36003 | — | \$2,655.50 | [Case&nbsp;sheet](case-sheets/mo-1230.md) |
 
-[↑ Cases (3)](#cases-3)
+[↑ Cases (0)](#cases-0)
 
 ### Needs a look
 
@@ -201,11 +190,11 @@ The PO is in, but the account is not set up in SFDC yet.
 | 9/16 | [A.P.](view/cases/ap-0916.md) | Alexian WCC | Hussain | Grafix PL Prime | 1.5x2 | Waiting on a PO over 30 days | LYA-250733\_15013 | \$600.00 | [Case&nbsp;sheet](case-sheets/ap-0916.md) |
 | 10/9 | [R.C.](view/cases/rc-1009-3x4.md) | Central DuPage F&amp;A | Luetkehans | Grafix PL Prime | 3x4 | Waiting on a PO over 30 days | LYA-250008\_34006 | \$1,020.00 | [Case&nbsp;sheet](case-sheets/rc-1009-3x4.md)<br>[Transfer&nbsp;log](case-sheets/rc-1009-transport-log.jpg) |
 
-[↑ Cases (3)](#cases-3)
+[↑ Cases (0)](#cases-0)
 
 ### Submitted, not in SFDC yet
 
-**12 · \$24,060.10**
+**15 · \$27,249.10**
 
 | Date | Initials | Account | Surgeon | Product | Size | PO | Lot / SN | Price | Case sheet |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- | --: | :-- |
@@ -221,8 +210,11 @@ The PO is in, but the account is not set up in SFDC yet.
 | 12/19 | [S.B.](view/cases/sb-1219.md) | Good Sam | Luetkehans | Stravix PL | 3x6 (x3), 2x4 (x1) | PO006434546 | LYU-261255\_36004<br>LYU-261237\_36002<br>LYU-261237\_36001<br>LYU-261324\_24002 | \$9,661.50 | [Case&nbsp;sheet](case-sheets/sb-1219.md) |
 | 12/21 | [C.P.](view/cases/cp-1221.md) | Alexian WCC | Joshi | Grafix PL Prime | 1.5x2 | 660040000290748 | LYA-260159\_15019 | \$600.00 | [Case&nbsp;sheet](case-sheets/cp-1221.md) |
 | 12/22 | [D.K.](view/cases/dk-1222.md) | Alexian WCC | Lucas | Grafix PL Prime | 16mm | 660040000290743 | LYA-260423\_16012 | \$360.00 | [Case&nbsp;sheet](case-sheets/dk-1222.md) |
+| 12/23 | [J.S.](view/cases/js-1223.md) | Alexian WCC | Joshi | Grafix PL Prime | 16mm | 660040000290865 | LYA-260423\_16011 | \$360.00 | [Case&nbsp;sheet](case-sheets/js-1223.md) |
+| 12/24 | [M.C.](view/cases/mc-1224.md) | Alexian Ambulatory | Lucas | Stravix PL | 3x6 | 660040000291269 | LYU-261186\_36001 | \$2,469.00 | [Case&nbsp;sheet](case-sheets/mc-1224.md) |
+| 12/24 | [V.T.](view/cases/vt-1224.md) | Alexian WCC | Srivastava | Grafix PL Prime | 16mm | 660040000290956 | LYA-260423\_16010 | \$360.00 | [Case&nbsp;sheet](case-sheets/vt-1224.md) |
 
-[↑ Cases (3)](#cases-3)
+[↑ Cases (0)](#cases-0)
 
 ### In SFDC
 
@@ -313,7 +305,7 @@ The PO is in, but the account is not set up in SFDC yet.
 | 11/13 | [G.H.](view/cases/gh-1113.md) | Alexian WCC | Lucas | Grafix PL Prime | 16mm | 660040000287796 | LYA-260294\_16021 | \$360.00 | [Case&nbsp;sheet](case-sheets/gh-1113.md) |
 | 9/29 | [Y.L.](view/cases/yl-0929.md) | Suburban F&amp;A | Grinberg | Grafix PL Prime | 16mm | YL092926 | LYA-260138\_16034 | \$190.00 | [Case&nbsp;sheet](case-sheets/yl-0929.md)<br>[Transfer&nbsp;log](case-sheets/yl-0929-transport-log.jpg) |
 
-[↑ Cases (3)](#cases-3)
+[↑ Cases (0)](#cases-0)
 
 ### Clinic stock, no new sale
 
@@ -321,7 +313,7 @@ The PO is in, but the account is not set up in SFDC yet.
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- | --: | :-- |
 | 11/12 | [M.A.](view/cases/ma-1112.md) | NW Suburban F&amp;A | Goldkind | Grafix PL Prime | 16mm | MA111226 | LYA-260256\_16017 | no new sale | [Case&nbsp;sheet](case-sheets/ma-1112.md) |
 
-[↑ Cases (3)](#cases-3)
+[↑ Cases (0)](#cases-0)
 
 ### VERSAJET
 
@@ -329,7 +321,7 @@ The PO is in, but the account is not set up in SFDC yet.
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- | --: | :-- |
 | 11/6 | [M.C.](view/cases/mc-1106-versajet.md) | Alexian Ambulatory | Lucas | VERSAJET II | Exact handpiece 45° 14 mm | in SFDC | 660040000287570 | to come | \$550.00 | [Case&nbsp;sheet](case-sheets/mc-1106-versajet.md) |
 
-[↑ Cases (3)](#cases-3)
+[↑ Cases (0)](#cases-0)
 
 <details><summary><b>Case sheets to come · 10</b></summary>
 
@@ -449,11 +441,11 @@ On hold or no date: 53 patients, \$0
 
 ## Year
 
-<a href="#2026-against-target"><picture><source media="(prefers-color-scheme: dark)" srcset="view/sales/year-dark-a47641ab.svg"><img src="view/sales/year-light-56cf128b.svg" width="410" align="left" alt="2026 tissue: &#36;1.23M of &#36;1.24M. 99% of the year. Finishing at 100% to 101%. 6 of 11 periods hit target. In SFDC &#36;1.20M (as of 12/29). Submitted &#36;24.1K (not in SFDC yet). Still to come &#36;15.3–16.9K (rest of the P12 projection). Left to target &#36;9.7K (all on P12). Likely short &#36;0 (after P12). Next payout &#36;9.6K (P11 · Fri 1/29)."></picture></a>
+<a href="#2026-against-target"><picture><source media="(prefers-color-scheme: dark)" srcset="view/sales/year-dark-900d243b.svg"><img src="view/sales/year-light-81177680.svg" width="410" align="left" alt="2026 tissue: &#36;1.23M of &#36;1.24M. 99% of the year. Finishing at 100% to 101%. 6 of 11 periods hit target. In SFDC &#36;1.20M (as of 12/29). Submitted &#36;27.2K (not in SFDC yet). Still to come &#36;12.2–13.7K (rest of the P12 projection). Left to target &#36;6.5K (all on P12). Likely short &#36;0 (after P12). Next payout &#36;9.6K (P11 · Fri 1/29)."></picture></a>
 <a href="#2026-against-target"><picture><source media="(prefers-color-scheme: dark)" srcset="view/sales/year-buckets-dark-164691bd.svg"><img src="view/sales/year-buckets-light-70983756.svg" width="410" alt="VERSAJET &#36;550 of &#36;10,000 · 5.5%. CENTRIO &#36;7,270 of &#36;25,349 · 29%."></picture></a><br>
-<a href="#month-by-month"><picture><source media="(prefers-color-scheme: dark)" srcset="view/sales/months-dark-cf7dbcfa.svg"><img src="view/sales/months-light-628eeabf.svg" width="410" alt="Month by month: &#36;131.1K Dec · P12 so far · 110%, Target &#36;118.7K · over by &#36;12.5K"></picture></a>
+<a href="#month-by-month"><picture><source media="(prefers-color-scheme: dark)" srcset="view/sales/months-dark-c603bdb5.svg"><img src="view/sales/months-light-28298108.svg" width="410" alt="Month by month: &#36;134.3K Dec · P12 so far · 113%, Target &#36;118.7K · over by &#36;15.6K"></picture></a>
 <br clear="all">
-<a href="#by-quarter"><picture><source media="(prefers-color-scheme: dark)" srcset="view/sales/quarters-dark-805853bc.svg"><img src="view/sales/quarters-light-593f221b.svg" width="410" alt="By quarter. Tissue: Q1 &#36;278,009 of &#36;260,767, 106.6%, to 100% Done, to 105% Done. Q2 &#36;318,585 of &#36;322,125, 98.9%, to 100% &#36;3,540, to 105% &#36;19,647. Q3 &#36;229,741 of &#36;314,400, 73.1%, to 100% &#36;84,659, to 105% &#36;100,379. Q4 &#36;401,884 of &#36;340,600, 118.0%, to 100% Done, to 105% Done. Tissue + CENTRIO + VERSAJET: Q1 &#36;278,009 of &#36;269,604, 103.1%, to 100% Done, to 105% &#36;5,075. Q2 &#36;324,415 of &#36;330,962, 98.0%, to 100% &#36;6,548, to 105% &#36;23,096. Q3 &#36;229,741 of &#36;323,237, 71.1%, to 100% &#36;93,496, to 105% &#36;109,658. Q4 &#36;403,874 of &#36;349,437, 115.6%, to 100% Done, to 105% Done."></picture></a>
+<a href="#by-quarter"><picture><source media="(prefers-color-scheme: dark)" srcset="view/sales/quarters-dark-c494982d.svg"><img src="view/sales/quarters-light-b577acf1.svg" width="410" alt="By quarter. Tissue: Q1 &#36;278,009 of &#36;260,767, 106.6%, to 100% Done, to 105% Done. Q2 &#36;318,585 of &#36;322,125, 98.9%, to 100% &#36;3,540, to 105% &#36;19,647. Q3 &#36;229,741 of &#36;314,400, 73.1%, to 100% &#36;84,659, to 105% &#36;100,379. Q4 &#36;405,073 of &#36;340,600, 118.9%, to 100% Done, to 105% Done. Year &#36;1,231,409 of &#36;1,237,893, 99.5%, to 100% &#36;6,484, to 105% &#36;68,379. CENTRIO: Q1 &#36;0 of &#36;6,337, 0.0%, to 100% &#36;6,337, to 105% &#36;6,654. Q2 &#36;5,830 of &#36;6,337, 92.0%, to 100% &#36;507, to 105% &#36;824. Q3 &#36;0 of &#36;6,337, 0.0%, to 100% &#36;6,337, to 105% &#36;6,654. Q4 &#36;1,440 of &#36;6,337, 22.7%, to 100% &#36;4,897, to 105% &#36;5,214. Year &#36;7,270 of &#36;25,349, 28.7%, to 100% &#36;18,079, to 105% &#36;19,346. VERSAJET: Q1 &#36;0 of &#36;2,500, 0.0%, to 100% &#36;2,500, to 105% &#36;2,625. Q2 &#36;0 of &#36;2,500, 0.0%, to 100% &#36;2,500, to 105% &#36;2,625. Q3 &#36;0 of &#36;2,500, 0.0%, to 100% &#36;2,500, to 105% &#36;2,625. Q4 &#36;550 of &#36;2,500, 22.0%, to 100% &#36;1,950, to 105% &#36;2,075. Year &#36;550 of &#36;10,000, 5.5%, to 100% &#36;9,450, to 105% &#36;9,950. Total Combined: Q1 &#36;278,009 of &#36;269,604, 103.1%, to 100% Done, to 105% &#36;5,075. Q2 &#36;324,415 of &#36;330,962, 98.0%, to 100% &#36;6,548, to 105% &#36;23,096. Q3 &#36;229,741 of &#36;323,237, 71.1%, to 100% &#36;93,496, to 105% &#36;109,658. Q4 &#36;407,063 of &#36;349,437, 116.5%, to 100% Done, to 105% Done. Year &#36;1,239,229 of &#36;1,273,242, 97.3%, to 100% &#36;34,013, to 105% &#36;97,675."></picture></a>
 <br clear="all">
 
 ### 2026 against target
@@ -461,11 +453,11 @@ On hold or no date: 53 patients, \$0
 | 2026, tissue |  |
 | :-- | --: |
 | In SFDC as of 12/29 | \$1,204,160 |
-| Submitted, not in SFDC yet | \$24,060 |
-| **Year to date** | **\$1,228,220** |
+| Submitted, not in SFDC yet | \$27,249 |
+| **Year to date** | **\$1,231,409** |
 | Year target | \$1,237,893 |
-| Left to target | \$9,673 |
-| Booked, not submitted yet | \$14,620 |
+| Left to target | \$6,484 |
+| Booked, not submitted yet | \$11,431 |
 | Projected finish, upside | \$1,245,130 · 101% |
 | Projected finish, downside | \$1,243,560 · 100% |
 | VERSAJET | \$550 of \$10,000 · 5.5% |
@@ -480,7 +472,7 @@ On hold or no date: 53 patients, \$0
 | **P9** | Aug 30 - Sep 26 | Paid Fri 11/20 | \$4,582.67 |
 | **P10** | Sep 27 - Oct 31 | Paid Fri 12/18 | \$17,489.58 |
 | **P11** | Nov 1 - Nov 25 | Reports Mon 1/4 · pays Fri 1/29 · in 30 days | \$9,583.97 |
-| **P12** | Nov 26 - Dec 31 | Reports Mon 2/1 · pays Fri 2/26 | \$13,114.90 so far |
+| **P12** | Nov 26 - Dec 31 | Reports Mon 2/1 · pays Fri 2/26 | \$13,433.80 so far |
 
 Still to be paid: \$9,584 plus P12.
 
@@ -495,18 +487,40 @@ Still to be paid: \$9,584 plus P12.
 | Q1 | \$278,009 | \$260,767 | 106.6% | Done | Done |
 | Q2 | \$318,585 | \$322,125 | 98.9% | \$3,540 | \$19,647 |
 | Q3 | \$229,741 | \$314,400 | 73.1% | \$84,659 | \$100,379 |
-| Q4 | \$401,884 | \$340,600 | 118.0% | Done | Done |
+| Q4 | \$405,073 | \$340,600 | 118.9% | Done | Done |
+| **Year** | **\$1,231,409** | **\$1,237,893** | **99.5%** | **\$6,484** | **\$68,379** |
 
-**Tissue + CENTRIO + VERSAJET**
+**CENTRIO**
+
+| Quarter | Sales | Target | Percent | Left to 100% | Left to 105% |
+| :-- | --: | --: | --: | --: | --: |
+| Q1 | \$0 | \$6,337 | 0.0% | \$6,337 | \$6,654 |
+| Q2 | \$5,830 | \$6,337 | 92.0% | \$507 | \$824 |
+| Q3 | \$0 | \$6,337 | 0.0% | \$6,337 | \$6,654 |
+| Q4 | \$1,440 | \$6,337 | 22.7% | \$4,897 | \$5,214 |
+| **Year** | **\$7,270** | **\$25,349** | **28.7%** | **\$18,079** | **\$19,346** |
+
+**VERSAJET**
+
+| Quarter | Sales | Target | Percent | Left to 100% | Left to 105% |
+| :-- | --: | --: | --: | --: | --: |
+| Q1 | \$0 | \$2,500 | 0.0% | \$2,500 | \$2,625 |
+| Q2 | \$0 | \$2,500 | 0.0% | \$2,500 | \$2,625 |
+| Q3 | \$0 | \$2,500 | 0.0% | \$2,500 | \$2,625 |
+| Q4 | \$550 | \$2,500 | 22.0% | \$1,950 | \$2,075 |
+| **Year** | **\$550** | **\$10,000** | **5.5%** | **\$9,450** | **\$9,950** |
+
+**Total Combined**
 
 | Quarter | Sales | Target | Percent | Left to 100% | Left to 105% |
 | :-- | --: | --: | --: | --: | --: |
 | Q1 | \$278,009 | \$269,604 | 103.1% | Done | \$5,075 |
 | Q2 | \$324,415 | \$330,962 | 98.0% | \$6,548 | \$23,096 |
 | Q3 | \$229,741 | \$323,237 | 71.1% | \$93,496 | \$109,658 |
-| Q4 | \$403,874 | \$349,437 | 115.6% | Done | Done |
+| Q4 | \$407,063 | \$349,437 | 116.5% | Done | Done |
+| **Year** | **\$1,239,229** | **\$1,273,242** | **97.3%** | **\$34,013** | **\$97,675** |
 
-Q4: In SFDC + Submitted. Q1 is P1 to P3, Q2 P4 to P6, Q3 P7 to P9, Q4 P10 to P12.
+Q4 and Year: In SFDC + Submitted. Q1 is P1 to P3, Q2 P4 to P6, Q3 P7 to P9, Q4 P10 to P12.
 
 [↑ Year](#year)
 
@@ -525,7 +539,7 @@ Q4: In SFDC + Submitted. Q1 is P1 to P3, Q2 P4 to P6, Q3 P7 to P9, Q4 P10 to P12
 | P9 | Sep | \$65,468 | \$94,819 | 69% | short \$29.4K |
 | P10 | Oct / P10 (final) | \$174,896 | \$129,015 | 136% | over by \$45.9K |
 | P11 | Nov / P11 (final, 103%) | \$95,840 | \$92,891 | 103% | over by \$2.9K |
-| P12 | Dec / P12 (so far) | \$131,149 | \$118,694 | 110% | over by \$12.5K |
+| P12 | Dec / P12 (so far) | \$134,338 | \$118,694 | 113% | over by \$15.6K |
 
 [↑ Year](#year)
 
@@ -534,10 +548,10 @@ Q4: In SFDC + Submitted. Q1 is P1 to P3, Q2 P4 to P6, Q3 P7 to P9, Q4 P10 to P12
 | Account | Total | P10 | P11 | P12 | P12 projected |
 | :-- | --: | --: | --: | --: | --: |
 | Good Sam | \$131.1K | \$56.5K | \$26.8K | \$47.8K | \$50.4K – \$51.2K |
-| Alexian WCC | \$60.2K | \$20.9K | \$13.2K | \$26.1K | \$29.2K – \$29.8K |
+| Alexian WCC | \$60.9K | \$20.9K | \$13.2K | \$26.8K | \$29.2K – \$29.8K |
 | St. Joseph Elgin | \$53.6K | \$13.9K | \$10.0K | \$29.7K | — |
 | St. Alexius | \$51.8K | \$35.5K | \$7.4K | \$9.0K | — |
-| Alexian Ambulatory | \$26.9K | \$9.4K | \$7.6K | \$9.9K | — |
+| Alexian Ambulatory | \$29.4K | \$9.4K | \$7.6K | \$12.3K | — |
 | NW Suburban F&amp;A | \$23.0K | \$6.3K | \$12.4K | \$4.4K | — |
 | Central DuPage | \$19.0K | \$18.8K | \$190 | \$0 | — |
 | GlenOaks | \$19.8K | \$7.4K | \$12.3K | \$0 | — |
@@ -554,12 +568,12 @@ Q4: In SFDC + Submitted. Q1 is P1 to P3, Q2 P4 to P6, Q3 P7 to P9, Q4 P10 to P12
 
 ### Products by period
 
-<a href="#products-by-period"><picture><source media="(prefers-color-scheme: dark)" srcset="view/sales/mix-dark-39caed29.svg"><img src="view/sales/mix-light-69077f30.svg" width="980" alt="Mix by period: P10 &#36;174.9K, P11 &#36;95.8K, P12 &#36;131.1K"></picture></a>
+<a href="#products-by-period"><picture><source media="(prefers-color-scheme: dark)" srcset="view/sales/mix-dark-9aef55b3.svg"><img src="view/sales/mix-light-cbdba5b8.svg" width="980" alt="Mix by period: P10 &#36;174.9K, P11 &#36;95.8K, P12 &#36;134.3K"></picture></a>
 
 | Product | P10 | P11 | P12 so far |
 | :-- | --: | --: | --: |
-| Grafix | \$105.3K · 60% | \$32.3K · 34% | \$68.1K · 52% |
-| Stravix | \$51.0K · 29% | \$50.8K · 53% | \$52.6K · 40% |
+| Grafix | \$105.3K · 60% | \$32.3K · 34% | \$68.8K · 51% |
+| Stravix | \$51.0K · 29% | \$50.8K · 53% | \$55.0K · 41% |
 | OASIS | \$18.6K · 11% | \$12.7K · 13% | \$10.5K · 8% |
 
 [↑ Year](#year)
