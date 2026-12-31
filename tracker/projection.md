@@ -2,16 +2,16 @@
 
 # P12 projection
 
-**BIOT Chicago West** · P12 · day 23 of 23 · updated Thu 12/31, 1:48 PM CT
+**BIOT Chicago West** · P12 · day 23 of 23 · updated Thu 12/31, 3:52 PM CT
 
-| [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;15](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | <ins>**📈&nbsp;Projection**</ins> | [📦&nbsp;Stock](../tracker/stock.md) | [👥&nbsp;Patients](../Patients.md) | [🎯&nbsp;Targets](../Prospects.md) |
+| [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;16](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | <ins>**📈&nbsp;Projection**</ins> | [📦&nbsp;Stock](../tracker/stock.md) | [👥&nbsp;Patients](../Patients.md) | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 
 
 |  | Upside | Downside |
 | :-- | --: | --: |
-| Sold so far (December tab) | \$145,769 | \$145,769 |
-| \+ Projected Grafix, net of WCC stock | \$1,740 | \$720 |
+| Sold so far (December tab) | \$146,129 | \$146,129 |
+| \+ Projected Grafix, net of WCC stock | \$1,380 | \$360 |
 | \+ Upcoming Stravix | \$0 | \$0 |
 | \+ Potential new starts | \$360 | \$0 |
 | \+ OASIS reorders (estimated) | \$0 | \$0 |
@@ -37,7 +37,7 @@
 | Account | Sold | To come (up) | To come (down) | Upside | Downside |
 | :-- | --: | --: | --: | --: | --: |
 | [Good Sam](#good-sam) | \$50,423 | \$780 | \$0 | **\$51,203** | **\$50,423** |
-| [Alexian WCC](#alexian-wcc) | \$28,508 | \$1,320 | \$720 | **\$29,828** | **\$29,228** |
+| [Alexian WCC](#alexian-wcc) | \$28,868 | \$960 | \$360 | **\$29,828** | **\$29,228** |
 | [St. Joseph Elgin](#st-joseph-elgin) | \$29,694 | \$0 | \$0 | **\$29,694** | **\$29,694** |
 | [Alexian Ambulatory](#x) | \$12,345 | \$0 | \$0 | **\$12,345** | **\$12,345** |
 | [St. Alexius](#st-alexius) | \$8,960 | \$0 | \$0 | **\$8,960** | **\$8,960** |
@@ -52,7 +52,7 @@
 | Alexian Main OR | — | — | — | — | — |
 | Advocate Podiatry | — | — | — | — | — |
 | InStep Podiatry | — | — | — | — | — |
-| **Total** | **\$145,769** | **\$2,100** | **\$720** | **\$147,869** | **\$146,489** |
+| **Total** | **\$146,129** | **\$1,740** | **\$360** | **\$147,869** | **\$146,489** |
 
 
 ## Account by account
@@ -112,7 +112,7 @@ Sold so far: **\$50,423** · 11 cases
 <a name="alexian-wcc"></a>
 <details><summary><b>Alexian WCC</b> · upside &#36;29,828 · downside &#36;29,228</summary>
 
-Sold so far: **\$28,508** · 47 cases
+Sold so far: **\$28,868** · 48 cases
 
 **Weekly and biweekly patients**
 
@@ -134,7 +134,7 @@ Sold so far: **\$28,508** · 47 cases
 | **E.J. · Dr. Lucas** | Not grafted Fri 12/25 (AJ 12/30, settles the possible application); still 3 applications; next Fri 1/8 1:40 PM (not confirmed with the office), so projected from 1/8 \| N… | — | — |   |
 | **J.S. · Dr. Joshi** | A5 Wed 12/30 1:20 PM 16mm LYA-260423\_16008 filed 12/30 from AJ's case sheet with his Grafted tap (December row 121, waiting on the PO), so 5 applications done; next Wed … | — | — |   |
 | **C.S. · Dr. Lucas** | Not grafted Fri 12/25 (AJ 12/30, settles the possible application); still 3 applications; next Fri 1/8 12:30 PM (not confirmed with the office), so projected from 1/8 \| … | — | — |   |
-| **V.T. · Dr. Halihan** | 16mm · Weekly · 1 visit | \$360 | \$360 | A3 Thu 12/24 2:00 PM 16mm filed 12/28 from AJ's say-so with the bill-only PO 660040000290956 (December row 120; settles his 12/24 possible application; LYA-260423\_16010, case sheet vt-1224), so 3 applications done on th… |
+| **V.T. · Dr. Halihan** | A4 Thu 12/31 1:00 PM 16mm LYA-260423\_16007 filed 12/31 from AJ's case sheet with his Grafted tap (December row 123, waiting on the PO), so 4 applications done on this wo… | — | — |   |
 
 **Potential new starts**
 
@@ -361,7 +361,7 @@ Sold so far: **\$190** · 1 case
 
 | Type | Lines | Upside | Downside |
 | :-- | --: | --: | --: |
-| Weekly and biweekly patients | 40 | \$7,791 | \$5,986 |
+| Weekly and biweekly patients | 40 | \$7,431 | \$5,626 |
 | Less Good Sam WCC stock already sold | 9 | -\$6,051 | -\$5,266 |
 | Upcoming Stravix | 10 | \$0 | \$0 |
 | Potential new starts | 15 | \$360 | \$0 |

@@ -2,9 +2,9 @@
 
 # Patients
 
-**BIOT Chicago West** · 154 patients · updated Thu 12/31, 1:48 PM CT
+**BIOT Chicago West** · 154 patients · updated Thu 12/31, 3:52 PM CT
 
-| [🏠&nbsp;Home](README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;15](tracker/todo.md) | [📋&nbsp;Cases](tracker/cases.md) | [📈&nbsp;Projection](tracker/projection.md) | [📦&nbsp;Stock](tracker/stock.md) | <ins>**👥&nbsp;Patients**</ins> | [🎯&nbsp;Targets](Prospects.md) |
+| [🏠&nbsp;Home](README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;16](tracker/todo.md) | [📋&nbsp;Cases](tracker/cases.md) | [📈&nbsp;Projection](tracker/projection.md) | [📦&nbsp;Stock](tracker/stock.md) | <ins>**👥&nbsp;Patients**</ins> | [🎯&nbsp;Targets](Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 
 
@@ -74,7 +74,7 @@ Click initials to show a name. Apps: 🟢 0–9 · 🟡 10–11 · 🔴 12+ (Ale
 
 | Patient | Graft · next visit | Apps | Notes |
 | :-- | :-- | :-- | :-- |
-| **V.T.**<br>Grafting | GRAFIX&nbsp;16mm · Dr.&nbsp;Halihan<br>**Next&nbsp;Thu&nbsp;12/31&nbsp;1:00&nbsp;PM** | 🟢 3 of 8 | IVR case 06868691: covered, Medicare (WPS) primary + AARP secondary, no patient responsibility (AJ 12/20). The IVR warns that a Traditional Medicare case for this patient was already processed this calendar year: if this is the same wound, the result does not authorize applications beyond the LCD / IFU allowed amount. |
+| **V.T.**<br>Grafting | GRAFIX&nbsp;16mm · Dr.&nbsp;Halihan<br>**Next&nbsp;Thu&nbsp;12/31&nbsp;1:00&nbsp;PM** | 🟢 4 of 8 | IVR case 06868691: covered, Medicare (WPS) primary + AARP secondary, no patient responsibility (AJ 12/20). The IVR warns that a Traditional Medicare case for this patient was already processed this calendar year: if this is the same wound, the result does not authorize applications beyond the LCD / IFU allowed amount. |
 | **S.M.**<br>Potential&nbsp;New&nbsp;Start<br>🟠&nbsp;Verify | GRAFIX&nbsp;16mm&nbsp;suggested · Weekly · Dr.&nbsp;Goldkind<br>**Next&nbsp;Mon&nbsp;1/4&nbsp;1:30&nbsp;PM** | 🟢 0 of 8 | 🟠 **Verify:** Not seen 12/28, Dr. Goldkind out (AJ 12/28); not confirmed with the office yet: Mon 1/4 1:30 PM<br>Potential new start (AJ 12/1): approved, binder filled out. First visit Mon 12/7 1:30 PM with Dr. Goldkind, Grafix 16mm. |
 | **C.P.**<br>Grafting<br>🟠&nbsp;Verify | GRAFIX&nbsp;1.5x2 · Weekly · Dr.&nbsp;Joshi<br>**Next&nbsp;Mon&nbsp;1/4&nbsp;1:45&nbsp;PM** | 🟢 6 of 8 | 🟠 **Verify:** Not seen 12/28, Dr. Joshi out (AJ 12/28); not confirmed with the office yet: Mon 1/4 1:45 PM<br>IVR case 06435474: covered, Medicare (WPS) primary + BCBS Illinois secondary, no patient responsibility (AJ 12/20). The IVR flags: T81.89XA does not report a wound, so the payer may want a wound code; a radiation code (L59.8) was submitted and GRAFIX is not intended for use during active cancer therapy; a case was already processed for this patient this calendar year, so for the same wound the approval does not authorize applications beyond the LCD / IFU allowed amount. A4 Mon 11/16, Dr. Joshi (Caroline covered): GRAFIX 1.5x2, LYA-250733\_15011 from the WCC shelf (case sheet from AJ 11/24; PO 660040000287797; November row 64). A3 Mon 11/9 1:15 PM, Dr. Joshi: GRAFIX 1.5x2 LYA-250668\_15009 from the WCC shelf (AJ's case sheet photo in Chi West 11/9; November row 37; bill-only PO to come). A2 Mon 11/2 1:15 PM, Dr. Joshi: GRAFIX 1.5x2 LYA-260068\_15005 from the WCC shelf (case sheet uploaded 11/2; filed in the tracker 11/2, November row 17; bill-only PO to come). A1 Mon 10/26: 1.5x2 LYA-260068\_15002 (PO 660040000286148, in SFDC). Weekly; next Mon 11/9 1:15 PM. Alexian WCC stops at 8. |
 | **D.S.**<br>Grafting<br>🟠&nbsp;Verify | GRAFIX&nbsp;3x4 · Weekly · Dr.&nbsp;Joshi<br>**Next&nbsp;Tue&nbsp;1/5&nbsp;9:30&nbsp;AM** | 🔴 8 of 8 | 🟠 **Verify:** Not on the office's schedule for the week of 12/28; not confirmed with the office yet: Tue 1/5 9:30 AM<br>A2 Tue 10/27 9:15 AM: Grafix 5x5 LYA-250866\_55013 from the WCC shelf (case sheet photo 10/27, PO to come). A1 Tue 10/20: 5x5 LYA-250866\_55009. Weekly. |
