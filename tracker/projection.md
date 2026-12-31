@@ -2,7 +2,7 @@
 
 # P12 projection
 
-**BIOT Chicago West** · P12 · day 22 of 23 · updated Wed 12/30, 7:51 PM CT
+**BIOT Chicago West** · P12 · day 23 of 23 · updated Thu 12/31, 6:51 AM CT
 
 | [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;15](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | <ins>**📈&nbsp;Projection**</ins> | [📦&nbsp;Stock](../tracker/stock.md) | [👥&nbsp;Patients](../Patients.md) | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
@@ -134,7 +134,7 @@ Sold so far: **\$28,508** · 47 cases
 | **E.J. · Dr. Lucas** | Not grafted Fri 12/25 (AJ 12/30, settles the possible application); still 3 applications; next Fri 1/8 1:40 PM (not confirmed with the office), so projected from 1/8 \| N… | — | — |   |
 | **J.S. · Dr. Joshi** | A5 Wed 12/30 1:20 PM 16mm LYA-260423\_16008 filed 12/30 from AJ's case sheet with his Grafted tap (December row 121, waiting on the PO), so 5 applications done; next Wed … | — | — |   |
 | **C.S. · Dr. Lucas** | Not grafted Fri 12/25 (AJ 12/30, settles the possible application); still 3 applications; next Fri 1/8 12:30 PM (not confirmed with the office), so projected from 1/8 \| … | — | — |   |
-| **V.T. · Dr. Halihan** | 16mm · Weekly · 1 visit · from 12/31 | \$360 | \$360 | A3 Thu 12/24 2:00 PM 16mm filed 12/28 from AJ's say-so with the bill-only PO 660040000290956 (December row 120; settles his 12/24 possible application; LYA-260423\_16010, case sheet vt-1224), so 3 applications done on th… |
+| **V.T. · Dr. Halihan** | 16mm · Weekly · 1 visit | \$360 | \$360 | A3 Thu 12/24 2:00 PM 16mm filed 12/28 from AJ's say-so with the bill-only PO 660040000290956 (December row 120; settles his 12/24 possible application; LYA-260423\_16010, case sheet vt-1224), so 3 applications done on th… |
 
 **Potential new starts**
 
