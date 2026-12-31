@@ -2,25 +2,26 @@
 
 # Pending
 
-**BIOT Chicago West** · 151 patients · updated Wed 12/30, 3:51 PM CT
+**BIOT Chicago West** · 154 patients · updated Wed 12/30, 6:23 PM CT
 
-| [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;17](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | <ins>**👥&nbsp;Patients**</ins> | [🎯&nbsp;Targets](../Prospects.md) |
+| [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;18](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | <ins>**👥&nbsp;Patients**</ins> | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 
 
-| [👥&nbsp;All&nbsp;patients&nbsp;·&nbsp;151](../Patients.md) | [📅&nbsp;This&nbsp;week](../patients/week.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;17](../patients/todo.md) |
+| [👥&nbsp;All&nbsp;patients&nbsp;·&nbsp;154](../Patients.md) | [📅&nbsp;This&nbsp;week](../patients/week.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;17](../patients/todo.md) |
 |:-:|:-:|:-:|
 
-[Grafting 25](../patients/grafting.md) · [Potential New Start 2](../patients/potential-new-start.md) · **Pending 5** · [Potential IVR 0](../patients/potential-ivr.md) · [On hold 16](../patients/on-hold.md) · [OR 52](../patients/or.md) · [Done 44](../patients/done.md) · [Denied 7](../patients/denied.md)
+[Grafting 25](../patients/grafting.md) · [Potential New Start 2](../patients/potential-new-start.md) · **Pending 7** · [Potential IVR 1](../patients/potential-ivr.md) · [On hold 16](../patients/on-hold.md) · [OR 52](../patients/or.md) · [Done 44](../patients/done.md) · [Denied 7](../patients/denied.md)
 
 <a href="https://github.com/ajpeterson113/Graft-Tracker/new/main/inbox/new-patients?filename=new-patient.md&value=Initials%3A%0AName%3A%0AAccount%3A%0ASurgeon%3A%0AStatus%3A+Pending%0AProduct%3A%0ASuggested+size%3A%0ANext+appointment+%28date+and+time%29%3A%0ANotes%3A%0A"><img src="../view/btn_new.png" width="139" alt="+ New patient"></a> <a href="https://github.com/ajpeterson113/Graft-Tracker/upload/main/inbox/associate-notes"><img src="../view/btn_notes.png" width="92" alt="+ Notes"></a>
 
 <a name="good-sam"></a>
-<details open><summary><b>Good Sam</b> · 1</summary>
+<details open><summary><b>Good Sam</b> · 2</summary>
 
 | Patient | Graft · next visit | Apps | Notes |
 | :-- | :-- | :-- | :-- |
 | **K.B.** | OASIS · Dr.&nbsp;Ayesh |   | Denied for GRAFIX with Aetna at the Wellness Center. Dr. Ayesh is having K.B. come to the WCC to get coverage for OASIS (rerun). Emailed Karen 10/6. |
+| **I** | Dr.&nbsp;Luetkehans | 🟢 0 | Pending (AJ 12/30): new IVR run 12/30 at the Good Sam wound care center with Dr. Luetkehans. First name only so far: last initial, product, size and insurance to come. No first visit given. |
 
 </details>
 
@@ -41,5 +42,14 @@
 | Patient | Graft · next visit | Apps | Notes |
 | :-- | :-- | :-- | :-- |
 | **C.W.** | GRAFIX · Dr.&nbsp;Ayesh |   | Pending (AJ 12/3): GRAFIX with Dr. Ayesh at Advocate Podiatry, BCBS Illinois. Advocate Podiatry is its own account, separate from Good Sam (AJ 12/3; also called the Good Sam Wellness Center). Prior auth pending; S+N followed up with the payer 12/3 (case 06847813). No size or visit yet. A different patient from the C.W. at Good Sam (Dr. Malik's OR case). |
+
+</details>
+
+<a name="instep-podiatry"></a>
+<details open><summary><b>InStep Podiatry</b> · 1</summary>
+
+| Patient | Graft · next visit | Apps | Notes |
+| :-- | :-- | :-- | :-- |
+| **Upcoming · Dr. Russo** | CENTRIO · Dr.&nbsp;Russo | 🟢 0 | Pending (AJ 12/30): CENTRIO IVR with Dr. Russo at InStep Podiatry, Wheaton (new account). Initials, IVR date, insurance, kit and first visit to come. CENTRIO is its own bucket: never in the tissue projections; nothing projected until AJ gives the kit and how often. |
 
 </details>

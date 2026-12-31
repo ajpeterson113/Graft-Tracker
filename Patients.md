@@ -2,34 +2,34 @@
 
 # Patients
 
-**BIOT Chicago West** · 151 patients · updated Wed 12/30, 3:51 PM CT
+**BIOT Chicago West** · 154 patients · updated Wed 12/30, 6:23 PM CT
 
-| [🏠&nbsp;Home](README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;17](tracker/todo.md) | [📋&nbsp;Cases](tracker/cases.md) | [📈&nbsp;Projection](tracker/projection.md) | [📦&nbsp;Stock](tracker/stock.md) | <ins>**👥&nbsp;Patients**</ins> | [🎯&nbsp;Targets](Prospects.md) |
+| [🏠&nbsp;Home](README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;18](tracker/todo.md) | [📋&nbsp;Cases](tracker/cases.md) | [📈&nbsp;Projection](tracker/projection.md) | [📦&nbsp;Stock](tracker/stock.md) | <ins>**👥&nbsp;Patients**</ins> | [🎯&nbsp;Targets](Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 
 
-| <ins>**👥&nbsp;All&nbsp;patients&nbsp;·&nbsp;151**</ins> | [📅&nbsp;This&nbsp;week](patients/week.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;17](patients/todo.md) |
+| <ins>**👥&nbsp;All&nbsp;patients&nbsp;·&nbsp;154**</ins> | [📅&nbsp;This&nbsp;week](patients/week.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;17](patients/todo.md) |
 |:-:|:-:|:-:|
 
-[Grafting 25](patients/grafting.md) · [Potential New Start 2](patients/potential-new-start.md) · [Pending 5](patients/pending.md) · [Potential IVR 0](patients/potential-ivr.md) · [On hold 16](patients/on-hold.md) · [OR 52](patients/or.md) · [Done 44](patients/done.md) · [Denied 7](patients/denied.md)
+[Grafting 25](patients/grafting.md) · [Potential New Start 2](patients/potential-new-start.md) · [Pending 7](patients/pending.md) · [Potential IVR 1](patients/potential-ivr.md) · [On hold 16](patients/on-hold.md) · [OR 52](patients/or.md) · [Done 44](patients/done.md) · [Denied 7](patients/denied.md)
 
 <a href="https://github.com/ajpeterson113/Graft-Tracker/new/main/inbox/new-patients?filename=new-patient.md&value=Initials%3A%0AName%3A%0AAccount%3A%0ASurgeon%3A%0AStatus%3A+Pending%0AProduct%3A%0ASuggested+size%3A%0ANext+appointment+%28date+and+time%29%3A%0ANotes%3A%0A"><img src="view/btn_new.png" width="139" alt="+ New patient"></a> <a href="https://github.com/ajpeterson113/Graft-Tracker/upload/main/inbox/associate-notes"><img src="view/btn_notes.png" width="92" alt="+ Notes"></a>
 
 
-**Accounts:** [Good Sam 40](#good-sam) · [Alexian WCC 36](#alexian-wcc) · [Alexian Ambulatory 3](#alexian-ambulatory) · [Alexian Main OR 1](#alexian-main-or) · [NW Suburban F&A 22](#nw-suburban-f-a) · [St. Joseph Elgin 12](#st-joseph-elgin) · [Sherman 8](#sherman) · [St. Alexius 10](#st-alexius) · [Central DuPage 2](#central-dupage) · [Elmhurst 2](#elmhurst) · [GlenOaks 5](#glenoaks) · [Suburban F&A 4](#suburban-f-a) · [Romano Lombard 3](#romano-lombard) · [Hoffman Surgery Ctr 1](#hoffman-surgery-ctr) · [Advocate Podiatry 1](#advocate-podiatry)
+**Accounts:** [Good Sam 41](#good-sam) · [Alexian WCC 36](#alexian-wcc) · [Alexian Ambulatory 3](#alexian-ambulatory) · [Alexian Main OR 1](#alexian-main-or) · [NW Suburban F&A 22](#nw-suburban-f-a) · [St. Joseph Elgin 12](#st-joseph-elgin) · [Sherman 8](#sherman) · [St. Alexius 10](#st-alexius) · [Central DuPage 3](#central-dupage) · [Elmhurst 2](#elmhurst) · [GlenOaks 5](#glenoaks) · [Suburban F&A 4](#suburban-f-a) · [Romano Lombard 3](#romano-lombard) · [Hoffman Surgery Ctr 1](#hoffman-surgery-ctr) · [Advocate Podiatry 1](#advocate-podiatry) · [InStep Podiatry 1](#instep-podiatry)
 
 Click initials to show a name. Apps: 🟢 0–9 · 🟡 10–11 · 🔴 12+ (Alexian WCC stops at 8: 🟡 7 · 🔴 8). Each clinic lists upcoming visits first, then pending, denied, on hold and done.
 
 <a name="good-sam"></a>
-<details open><summary><b>Good Sam</b> · 4 grafting · 40 total</summary>
+<details open><summary><b>Good Sam</b> · 4 grafting · 41 total</summary>
 
 | Patient | Graft · next visit | Apps | Notes |
 | :-- | :-- | :-- | :-- |
-| **Upcoming · Dr. Luetkehans**<br>OR | STRAVIX · Dr.&nbsp;Luetkehans<br>**OR&nbsp;Wed&nbsp;12/30 · OR&nbsp;today** |   | Upcoming OR case Wed 12/30 1:30 PM at Good Sam, OR 03, day surgery, 150 min (Dr. Luetkehans): right heel, removal of bone at the Achilles insertion and of the superior posterior heel bone hypertrophy, reattachment of the Achilles tendon with anchors, application of amniotic graft to the right Achilles. From the OR scheduler's text ("Luetkehans 12/30@1330") and the hospital schedule screen, sent by AJ 12/14. Product and size not stated (the screen says "amniotic graft"); STRAVIX assumed until AJ or the implant record says otherwise. Initials to confirm with AJ (the name was covered on the photo). Bill only: PO + implant record. Projected 3x6 upside / 2x4 downside at the Good Sam rates (P12). |
 | **L.J.**<br>Grafting | OASIS&nbsp;Ultra&nbsp;7x10&nbsp;(x2) · Dr.&nbsp;Bach<br>**Next&nbsp;Thu&nbsp;12/31&nbsp;12:30&nbsp;PM · Caroline&nbsp;covering** | 🟢 6 | Getting two OASIS Ultra 7x10 a visit (AJ 11/2), so the 5-sheet box arriving 11/3 covers about two visits. Held Wed 10/28; grafting again next week, Wed 11/4 9:45 AM (AJ 10/28). Good Sam to order 1 box OASIS Ultra 7x10 meshed on Fri 10/30 (in the P10 projections). A3 Wed 10/21: last 7x10 Ultra sheet + 2 OASIS Wound 3x3.5. A1 10/7: 2 sheets OASIS Ultra 7x10 from the box of 5 bought 10/2.<br>[📄 IVR](ivr/gs-lj.md) |
 | **L.D.**<br>Grafting | GRAFIX&nbsp;1.5x2 · Weekly · Dr.&nbsp;Luetkehans<br>**Next&nbsp;Thu&nbsp;12/31&nbsp;2:45&nbsp;PM · Caroline&nbsp;covering** | 🔴 33 | Done 10/8 after A23 (1.5x2): no more grafting recommended. |
 | **C.B.**<br>Grafting | GRAFIX&nbsp;16mm · Every&nbsp;2&nbsp;weeks · Dr.&nbsp;Ayesh<br>**Next&nbsp;Thu&nbsp;1/14&nbsp;9:30&nbsp;AM** | 🟢 7 | Used another 3x4 on 11/19 for the 5th application Next Thu 11/5 10:45 AM per AJ 10/18 (Dr. Ayesh moved to 11/5). A4 Thu 10/15: GRAFIX 2x3 (AJ confirmed 10/11; the calendar entry said 3x4) |
 | **K.P.**<br>Grafting | GRAFIX&nbsp;3x4 · Every&nbsp;2&nbsp;weeks · Dr.&nbsp;Ayesh<br>**Next&nbsp;Thu&nbsp;1/14&nbsp;10:15&nbsp;AM** | 🟡 11 | 12/3: grafted medial side only using 5x5 Next Thu 11/5 9:15 AM per AJ 10/18 (Dr. Ayesh moved to 11/5). |
+| **M.O.**<br>OR | STRAVIX&nbsp;3x6 · Dr.&nbsp;Luetkehans<br>**OR&nbsp;Wed&nbsp;12/30 · OR&nbsp;today** |   | OR case Wed 12/30 at Good Sam (Dr. Luetkehans), right heel / Achilles: STRAVIX 3x6 LYU-261324\_36003 (exp 6/15/28). December row 122; Owens & Minor PO to come. AJ's Grafted tap said 2x4; the sticker on the recall sheet reads 3x6. The unit is not on the Good Sam OR shelf list (12/14 count): source to confirm. Case sheet mo-1230. |
 | **S.B.**<br>OR | STRAVIX&nbsp;3x6&nbsp;(x3)&nbsp;+&nbsp;2x4 · Dr.&nbsp;Luetkehans<br>**OR&nbsp;Sat&nbsp;12/19 · 1&nbsp;wk&nbsp;4&nbsp;d&nbsp;post-op** |   | OR case Sat 12/19 at Good Sam (Dr. Luetkehans): 3 x STRAVIX 3x6 + 1 x STRAVIX 2x4 from the OR consignment shelf (AJ 12/22 corrected the count). December row 107; PO006434546 (AJ 12/23), ready to submit. Case sheet sb-1219. |
 | **G.H.**<br>OR | STRAVIX&nbsp;2x4 · Dr.&nbsp;Luetkehans<br>**OR&nbsp;Fri&nbsp;12/18 · 1&nbsp;wk&nbsp;5&nbsp;d&nbsp;post-op** |   | OR case Fri 12/18 at Good Sam (Dr. Luetkehans): STRAVIX 2x4 LYU-260753\_24002 (exp 3/16/28) from the OR consignment shelf (on the 12/14 shelf count). December row 106; PO006434554 (AJ 12/23), ready to submit. Case sheet gh-1218. A different patient from the Alexian WCC G.H. |
 | **J.H.**<br>OR | STRAVIX&nbsp;3x6&nbsp;(x4)&nbsp;+&nbsp;2x4&nbsp;(x4) · Dr.&nbsp;Luetkehans<br>**OR&nbsp;Fri&nbsp;12/11 · 2&nbsp;wks&nbsp;5&nbsp;d&nbsp;post-op** |   | OR case Fri 12/11 at Good Sam (Dr. Luetkehans): 4 x STRAVIX 3x6 + 4 x STRAVIX 2x4. December row 84; Owens & Minor PO to come. Four units were on the Good Sam OR shelf in AJ's 12/8 count; the other four came from the consignment restock he sent in after it (AJ 12/11). Case sheet jh-1211. |
@@ -52,6 +52,7 @@ Click initials to show a name. Apps: 🟢 0–9 · 🟡 10–11 · 🔴 12+ (Ale
 | **L.B.**<br>OR | STRAVIX · Dr.&nbsp;Luetkehans<br>**OR&nbsp;Fri&nbsp;8/21 · 18&nbsp;wks&nbsp;5&nbsp;d&nbsp;post-op** |   |   |
 | **W.L.**<br>OR | STRAVIX&nbsp;3x6 · Dr.&nbsp;Luetkehans<br>**OR&nbsp;Thu&nbsp;8/20 · 18&nbsp;wks&nbsp;6&nbsp;d&nbsp;post-op** |   |   |
 | **K.B.**<br>Pending | OASIS · Dr.&nbsp;Ayesh |   | Denied for GRAFIX with Aetna at the Wellness Center. Dr. Ayesh is having K.B. come to the WCC to get coverage for OASIS (rerun). Emailed Karen 10/6. |
+| **I**<br>Pending | Dr.&nbsp;Luetkehans | 🟢 0 | Pending (AJ 12/30): new IVR run 12/30 at the Good Sam wound care center with Dr. Luetkehans. First name only so far: last initial, product, size and insurance to come. No first visit given. |
 | **R.T.**<br>Denied | Dr.&nbsp;Raigaga |   | Mentioned taking this patient to the operating room |
 | **C.H.**<br>On&nbsp;hold | GRAFIX&nbsp;5x5 · Weekly · Dr.&nbsp;Bach | 🟢 0 | ON HOLD 10/6: not on Dr. Bach's 10/7 schedule and no follow-up booked. 100% approved for GRAFIX (was set to start 5x5 on 10/7). |
 | **D.F.**<br>On&nbsp;hold<br>🔴&nbsp;No&nbsp;follow-up | GRAFIX&nbsp;5x5 · Weekly · Dr.&nbsp;Luetkehans<br>**Was&nbsp;due&nbsp;Thu&nbsp;11/12&nbsp;1:00&nbsp;PM** | 🟢 6 | 🔴 Verify: Assumed weekly (AJ 11/6): Thu 11/12 1:00 PM<br>AJ 12/3: the log goes from A4 (10/22) to A6 (11/5) and nothing on file shows an A5: no visit is logged for 10/15 or 10/29 (on hold that week), and the number was set to 6 in the app on 11/5 before the Grafted tap (the calendar line said A7). Count left at 6; AJ said to note it and close it. Back on AJ's calendar Thu 11/5 2:00 PM (A7, GRAFIX 5x5 or 3x4; checked 11/2) — verify with the office. Was on hold 10/29. A4 Thu 10/22: 5x5 from the Good Sam shelf (stayed on 5x5, did not move down to 3x4). A3 10/8: 5x5 (Good Sam ordered it on PO006001505). Stravix on 9/10. |
@@ -217,10 +218,11 @@ Click initials to show a name. Apps: 🟢 0–9 · 🟡 10–11 · 🔴 12+ (Ale
 </details>
 
 <a name="central-dupage"></a>
-<details open><summary><b>Central DuPage</b> · 0 grafting · 2 total</summary>
+<details open><summary><b>Central DuPage</b> · 0 grafting · 3 total</summary>
 
 | Patient | Graft · next visit | Apps | Notes |
 | :-- | :-- | :-- | :-- |
+| **Upcoming · Dr. Luetkehans**<br>Potential&nbsp;IVR | Graft&nbsp;+&nbsp;CENTRIO · Dr.&nbsp;Luetkehans | 🟢 0 | Possible IVR (AJ 12/30), not run yet: Medicare Advantage plan, to be run for both grafts and CENTRIO. Dr. Luetkehans at Central DuPage Foot and Ankle. Initials, graft product and size to come. |
 | **R.C.**<br>Done | GRAFIX&nbsp;2x&nbsp;5x5&nbsp;+&nbsp;3x4 · Weekly · Dr.&nbsp;Luetkehans<br>**Last&nbsp;graft&nbsp;10/9** | 🟢 2 | STOPPED (AJ 10/29): patient admitted, grafting stopped — no more 5x5 orders. Still owed by the office: the PO for the WFNU 5x5 used 10/16 and the PO for the 10/9 3x4. A2 10/9: 2 x 5x5 (LYA-260337\_55005, LYA-260335\_55004, billed on RC100926) + 1 x 3x4 (LYA-250008\_34006, PO to come). 10/16: the 3rd 5x5 from RC100926 + the WFNU 5x5 (bill on a new PO) + a 3x4 on RC101626. 10/23: 2 x 5x5 on RC102326. Case sheets on file. |
 | **A.S.**<br>Done | GRAFIX&nbsp;16mm · Weekly · Dr.&nbsp;Luetkehans<br>**Was&nbsp;due&nbsp;Fri&nbsp;11/13&nbsp;12:00&nbsp;PM · CDFA** | 🟢 5 | A4 Fri 10/30 12:00 PM: 16mm LYA-260256\_16016 (AS103026) — app count corrected from 2 to 4 on 10/31 (A1 10/9 AS100926, A2 10/16 AS101626, A3 10/23 AS102326 are all on the tracker; AJ to confirm). Next Fri 11/6 12:00 PM — verify with the office. Weekly 16mm. |
 
@@ -287,6 +289,15 @@ Click initials to show a name. Apps: 🟢 0–9 · 🟡 10–11 · 🔴 12+ (Ale
 | Patient | Graft · next visit | Apps | Notes |
 | :-- | :-- | :-- | :-- |
 | **C.W.**<br>Pending | GRAFIX · Dr.&nbsp;Ayesh |   | Pending (AJ 12/3): GRAFIX with Dr. Ayesh at Advocate Podiatry, BCBS Illinois. Advocate Podiatry is its own account, separate from Good Sam (AJ 12/3; also called the Good Sam Wellness Center). Prior auth pending; S+N followed up with the payer 12/3 (case 06847813). No size or visit yet. A different patient from the C.W. at Good Sam (Dr. Malik's OR case). |
+
+</details>
+
+<a name="instep-podiatry"></a>
+<details open><summary><b>InStep Podiatry</b> · 0 grafting · 1 total</summary>
+
+| Patient | Graft · next visit | Apps | Notes |
+| :-- | :-- | :-- | :-- |
+| **Upcoming · Dr. Russo**<br>Pending | CENTRIO · Dr.&nbsp;Russo | 🟢 0 | Pending (AJ 12/30): CENTRIO IVR with Dr. Russo at InStep Podiatry, Wheaton (new account). Initials, IVR date, insurance, kit and first visit to come. CENTRIO is its own bucket: never in the tissue projections; nothing projected until AJ gives the kit and how often. |
 
 </details>
 

@@ -2,16 +2,16 @@
 
 # Patient to-do
 
-**BIOT Chicago West** · 151 patients · updated Wed 12/30, 3:51 PM CT
+**BIOT Chicago West** · 154 patients · updated Wed 12/30, 6:23 PM CT
 
-| [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;17](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | <ins>**👥&nbsp;Patients**</ins> | [🎯&nbsp;Targets](../Prospects.md) |
+| [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;18](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | <ins>**👥&nbsp;Patients**</ins> | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 
 
-| [👥&nbsp;All&nbsp;patients&nbsp;·&nbsp;151](../Patients.md) | [📅&nbsp;This&nbsp;week](../patients/week.md) | <ins>**✅&nbsp;To&nbsp;do&nbsp;·&nbsp;17**</ins> |
+| [👥&nbsp;All&nbsp;patients&nbsp;·&nbsp;154](../Patients.md) | [📅&nbsp;This&nbsp;week](../patients/week.md) | <ins>**✅&nbsp;To&nbsp;do&nbsp;·&nbsp;17**</ins> |
 |:-:|:-:|:-:|
 
-[Grafting 25](../patients/grafting.md) · [Potential New Start 2](../patients/potential-new-start.md) · [Pending 5](../patients/pending.md) · [Potential IVR 0](../patients/potential-ivr.md) · [On hold 16](../patients/on-hold.md) · [OR 52](../patients/or.md) · [Done 44](../patients/done.md) · [Denied 7](../patients/denied.md)
+[Grafting 25](../patients/grafting.md) · [Potential New Start 2](../patients/potential-new-start.md) · [Pending 7](../patients/pending.md) · [Potential IVR 1](../patients/potential-ivr.md) · [On hold 16](../patients/on-hold.md) · [OR 52](../patients/or.md) · [Done 44](../patients/done.md) · [Denied 7](../patients/denied.md)
 
 <a href="https://github.com/ajpeterson113/Graft-Tracker/new/main/inbox/new-patients?filename=new-patient.md&value=Initials%3A%0AName%3A%0AAccount%3A%0ASurgeon%3A%0AStatus%3A+Pending%0AProduct%3A%0ASuggested+size%3A%0ANext+appointment+%28date+and+time%29%3A%0ANotes%3A%0A"><img src="../view/btn_new.png" width="139" alt="+ New patient"></a> <a href="https://github.com/ajpeterson113/Graft-Tracker/upload/main/inbox/associate-notes"><img src="../view/btn_notes.png" width="92" alt="+ Notes"></a>
 
@@ -53,7 +53,7 @@
 
 <a name="pending"></a>
 
-## 🟠 Pending IVRs · 5 · 4 to follow up
+## 🟠 Pending IVRs · 7 · 4 to follow up
 
 | Patient | Clinic | IVR | Coverage / notes |
 | :-- | :-- | :-- | :-- |
@@ -61,7 +61,17 @@
 | **M.S.** | Sherman · Francis | 🔴 Added 12/3 · 27 days ago · follow up | Pending - Blue Cross Community Health Plan (PA pending) · Pending (AJ 12/3): GRAFIX with Dr. Elizabeth Francis at the Advocate Sherman Wound Care Center, Blue Cross Community Health Plan. Prior a… |
 | **W.G.** | Sherman · Francis | 🔴 IVR sent 12/15 · 15 days ago · follow up | Pending - Blue Cross Community Health Plan (prior auth started 12/18) · Prior auth started about 12/18 with Blue Cross Community Health Plan - BCBSIL (S+N case 06951583), still pending (AJ 12/20). Pending (AJ … |
 | **C.W.** | Advocate Podiatry · Ayesh | 🔴 Added 12/3 · 27 days ago · follow up | Pending - BCBS Illinois (PA pending) · Pending (AJ 12/3): GRAFIX with Dr. Ayesh at Advocate Podiatry, BCBS Illinois. Advocate Podiatry is its own account, separate from Good Sa… |
+| **I** | Good Sam · Luetkehans | IVR sent 12/30 · today | Pending (IVR run 12/30, no outcome yet) · Pending (AJ 12/30): new IVR run 12/30 at the Good Sam wound care center with Dr. Luetkehans. First name only so far: last initial, produc… |
 | **O.R.** | Sherman · Perez | IVR sent 12/28 · 2 days ago | Pending - Humana primary, no secondary (IVR received 12/28, no outcome yet) · Pending (AJ 12/28): new IVR, case 07027146 received 12/28 (S+N Chatter screenshot): GRAFIX PL PRIME Q4133, Dr. Perez, Advocate Sherman Ho… |
+| **Upcoming · Dr. Russo** | InStep Podiatry · Russo | Added 12/30 · today | Pending (CENTRIO IVR, no outcome yet) · Pending (AJ 12/30): CENTRIO IVR with Dr. Russo at InStep Podiatry, Wheaton (new account). Initials, IVR date, insurance, kit and first vi… |
+
+<a name="potential"></a>
+
+## ⚪ Potential IVRs · 1
+
+| Patient | Clinic | Notes |
+| :-- | :-- | :-- |
+| **Upcoming · Dr. Luetkehans** | Central DuPage · Luetkehans | Possible IVR (AJ 12/30), not run yet: Medicare Advantage plan, to be run for both grafts and CENTRIO. Dr. Luetkehans at Central DuPage Fo… |
 
 <a name="hold"></a>
 
