@@ -2,9 +2,9 @@
 
 # This week
 
-**BIOT Chicago West** · 154 patients · updated Wed 12/30, 6:23 PM CT
+**BIOT Chicago West** · 154 patients · updated Wed 12/30, 7:51 PM CT
 
-| [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;18](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | <ins>**👥&nbsp;Patients**</ins> | [🎯&nbsp;Targets](../Prospects.md) |
+| [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;15](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | <ins>**👥&nbsp;Patients**</ins> | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 
 
@@ -73,16 +73,16 @@
 <a name="thu"></a>
 ### Thursday, Dec 31
 
-8 visits · **Grafts:** GRAFIX 16mm ×4 · OASIS Ultra 7x10 ×2 · CENTRIO · GRAFIX 1.5x2 · GRAFIX 2x 5x5 + 3x4 · **Covering:** Caroline 2
+8 visits · **Grafts:** GRAFIX 16mm ×4 · OASIS Ultra 7x10 ×2 · CENTRIO · GRAFIX 1.5x2 · GRAFIX 2x 5x5 + 3x4 · **Covering:** Not covered 2
 
 | Time | Patient | Visit | Clinic | Status |
 | :-- | :-- | :-- | :-- | :-- |
 | **8:30&nbsp;AM** | **M.S.** | **A4** · GRAFIX 16mm | NW&nbsp;Suburban&nbsp;F&A · EG<br>Dr.&nbsp;Goldkind |   |
 | **8:45&nbsp;AM** | **M.A.** | **A10** · GRAFIX 16mm | NW&nbsp;Suburban&nbsp;F&A · EG<br>Dr.&nbsp;Goldkind |   |
-| **12:30&nbsp;PM** | **L.J.** | **A7** · OASIS Ultra 7x10 (x2) | Good&nbsp;Sam<br>Dr.&nbsp;Bach | 👤&nbsp;Caroline&nbsp;covering |
-| **1:00&nbsp;PM** | **V.T.** | **A4** · GRAFIX 16mm | Alexian&nbsp;WCC<br>Dr.&nbsp;Halihan |   |
+| **12:30&nbsp;PM** | **L.J.** | **A7** · OASIS Ultra 7x10 (x2) | Good&nbsp;Sam<br>Dr.&nbsp;Bach |   |
+| **1:00&nbsp;PM** | **V.T.** | **A4** · GRAFIX 16mm | Alexian&nbsp;WCC<br>Dr.&nbsp;Halihan | 👤&nbsp;Not&nbsp;covered |
 | **2:30&nbsp;PM** | **J.D.** | **A2** · GRAFIX 2x 5x5 + 3x4 | St.&nbsp;Joseph&nbsp;Elgin<br>Dr.&nbsp;Bhagat |   |
-| **2:45&nbsp;PM** | **L.D.** | **A34** · GRAFIX 1.5x2 | Good&nbsp;Sam<br>Dr.&nbsp;Luetkehans | 👤&nbsp;Caroline&nbsp;covering |
+| **2:45&nbsp;PM** | **L.D.** | **A34** · GRAFIX 1.5x2 | Good&nbsp;Sam<br>Dr.&nbsp;Luetkehans | 👤&nbsp;Not&nbsp;covered |
 | **4:30&nbsp;PM** | **M.H.** | **A3** · CENTRIO | Suburban&nbsp;F&A<br>Dr.&nbsp;Shah |   |
 | **5:15&nbsp;PM** | **M.L.** | **A1 · New start** · GRAFIX 16mm | Suburban&nbsp;F&A<br>Dr.&nbsp;Shah |   |
 
@@ -126,7 +126,7 @@
 | **All clinics** | **2** | **3** | **6** | **8** | **1** | **20** | GRAFIX 16mm ×5 · GRAFIX 2x3 ×3 · OASIS Ultra 3x3.5 ×3 · OASIS Ultra 7x10 ×2 · CENTRIO ×1 · GRAFIX 1.5x2 ×1 · GRAFIX 2x 5x5 + 3x4 ×1 · OASIS Wound 3x3.5 ×1 · OASIS Wound Matrix 3x3.5 ×1 · STRAVIX 3x6 ×1 |
 
 
-**Covering this week:** Caroline 2
+**Covering this week:** Not covered 2
 
 
 <details><summary><b>Next week</b> · 12 visits booked so far</summary>
