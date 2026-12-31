@@ -2,7 +2,7 @@
 
 # Patient to-do
 
-**BIOT Chicago West** · 154 patients · updated Thu 12/31, 10:50 AM CT
+**BIOT Chicago West** · 154 patients · updated Thu 12/31, 12:51 PM CT
 
 | [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;15](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | <ins>**👥&nbsp;Patients**</ins> | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
@@ -62,7 +62,7 @@
 | Patient | Clinic | Graft | Start |
 | :-- | :-- | :-- | :-- |
 | **S.M.** | Alexian WCC · Goldkind | GRAFIX 16mm suggested | A1 Mon 1/4 1:30 PM |
-| **M.L.** | Suburban F&A · Shah | GRAFIX 16mm suggested | A1 Thu 12/31 5:15 PM |
+| **M.L.** | Suburban F&A · Shah | GRAFIX 16mm suggested | A1 Thu 12/31 4:00 PM |
 
 <a name="pending"></a>
 
