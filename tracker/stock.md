@@ -2,15 +2,15 @@
 
 # Stock
 
-**BIOT Chicago West** · P12 · day 23 of 23 · updated Thu 12/31, 1:18 PM CT
+**BIOT Chicago West** · P12 · day 23 of 23 · updated Thu 12/31, 1:48 PM CT
 
 | [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;15](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | <ins>**📦&nbsp;Stock**</ins> | [👥&nbsp;Patients](../Patients.md) | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 
 
-| [Alexian WCC 🔴](#alexian) | [Good Sam WCC](#goodsamwcc) | [St. Joe Elgin](#stjoeelgin) | [St. Alexius OR 🟠](#stalexius) | [Good Sam OR](#goodsamor) | [GlenOaks OR](#glenoaks) | [Elmhurst OR](#elmhurst) |
-| :-: | :-: | :-: | :-: | :-: | :-: | :-: |
-| Consignment shelf | Clinic stock (already sold) | Clinic stock | Bill & replace | Consigned | Consigned, Bill Only | Consigned + bought on PO |
+| [Alexian WCC 🔴](#alexian) | [Good Sam WCC](#goodsamwcc) | [St. Joe Elgin](#stjoeelgin) | [St. Alexius OR 🟠](#stalexius) | [Good Sam OR](#goodsamor) | [GlenOaks OR](#glenoaks) | [Elmhurst OR](#elmhurst) | [Suburban F&A](#suburban) |
+| :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
+| Consignment shelf | Clinic stock (already sold) | Clinic stock | Bill & replace | Consigned | Consigned, Bill Only | Consigned + bought on PO | Transferred in, a sale when used |
 
 <a name="alexian"></a>
 
@@ -527,5 +527,29 @@ Consigned on the OR shelf at UChicago Medicine AdventHealth GlenOaks. Each unit 
 <details><summary><b>About this shelf</b></summary>
 
 Stravix on the OR shelf at Elmhurst Memorial Hospital (acct 187019). Customer consignment per the BIOT Chicago district consignment report (10/11): Stravix 3x6 LYU-250920\_36004, \_36005, \_36006 (exp 4/15/27) and Stravix 2x4 LYU-251109\_24001 (exp 6/9/27). A consigned unit used in a case is billed on its own Elmhurst PO, so it counts as a sale when used. LYU-250920\_36005 was used 10/26 (P.C., Dr. McGann). LYU-251109\_24001 (the 2x4) was used 11/10 (T.P., Dr. Farhan), \$1,767 at the Elmhurst contract price. Elmhurst also bought 1 Stravix 3x6 on PO P2350677 (standalone sales order 10/27, FedEx Priority): a sale when it ships (October), so a case that uses that unit adds no new sale.
+
+</details>
+
+<a name="suburban"></a>
+
+## Suburban F&A
+
+**Transferred in, a sale when used** · counted 12/31/26 · 1 graft
+
+| Size | On hand | Status | Use and dates |
+| :-- | --: | :-- | :-- |
+| **16mm**<br>Grafix | **1** | — | next exp 5/20/28 |
+
+<details><summary><b>Units on the shelf</b> · 1</summary>
+
+| Product | Size | Lot / SN | Expiry | Est. use | Status | Flag |
+| :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| Grafix | 16mm | LYA-260411\_16018 | 5/20/28 |   | On shelf |   |
+
+</details>
+
+<details><summary><b>About this shelf</b></summary>
+
+Units moved to a Suburban office from another shelf. A unit counts as a sale when it is used, so nothing here comes off a projection. Never assigned to a patient.
 
 </details>

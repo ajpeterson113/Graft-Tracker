@@ -33,7 +33,7 @@ import datetime as dt
 import re
 import sys
 
-UNIT_TABS = ['St Alexius Stock', 'Good Sam OR Stock', 'GlenOaks OR Stock', 'Elmhurst OR Stock', 'Alexian Ambulatory Stock']
+UNIT_TABS = ['St Alexius Stock', 'Good Sam OR Stock', 'GlenOaks OR Stock', 'Elmhurst OR Stock', 'Alexian Ambulatory Stock', 'Suburban Stock']
 RULE = 'AJ 12/4: on the shelf the day after the order'
 
 
