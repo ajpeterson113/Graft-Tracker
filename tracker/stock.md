@@ -2,7 +2,7 @@
 
 # Stock
 
-**BIOT Chicago West** · P12 · day 23 of 23 · updated Thu 12/31, 12:51 PM CT
+**BIOT Chicago West** · P12 · day 23 of 23 · updated Thu 12/31, 1:05 PM CT
 
 | [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;15](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | <ins>**📦&nbsp;Stock**</ins> | [👥&nbsp;Patients](../Patients.md) | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
@@ -25,7 +25,7 @@
 
 | Size | On hand | Status | Use and dates |
 | :-- | --: | :-- | :-- |
-| **16mm**<br>Grafix | **6**<br>target&nbsp;5⁠–⁠15 | 🟢 OK | 4/wk · 1.5 wks left · out week of 1/4<br><sub>On order: 6 left of the 10 shipped the week of 12/14 and on 12/17 (landed by 12/21), all counted in On hand.</sub> |
+| **16mm**<br>Grafix | **6**<br>target&nbsp;5⁠–⁠15 | 🟢 OK | 4/wk · 1.5 wks left · out week of 1/4 · next exp 5/20/28<br><sub>12/31 shelf count (AJ's photo, 1:02 PM): 6 on the shelf, matched by lot / SN: LYA-260423\_16007 and LYA-260476\_16004, 16006, 16007, 16008, 16019 (exp 5/20/28).</sub> |
 | **1.5x2**<br>Grafix | **8**<br>target&nbsp;5⁠–⁠10 | 🟢 OK | 1/wk · 8.0 wks left · out week of 2/22 · next exp 1/13/28<br><sub>12/2 shelf count (AJ's photos): 9 on the shelf; 7 came in with the 12/1 restock (LYA-260214 x5, LYA-260222 x2, exp 3/3/28).</sub> |
 | **2x3**<br>Grafix | **10**<br>target&nbsp;5⁠–⁠10 | No patients on it | next exp 11/3/27<br><sub>12/2 shelf count (AJ's photos): 10 on the shelf; 5 came in with the 12/1 restock (LYA-260121 x4, LYA-260123 x1, exp 1/13/28).</sub> |
 | **3x3**<br>Grafix | **5**<br>target&nbsp;5⁠–⁠10 | 🟢 OK | 1/wk · 5.0 wks left · out week of 2/1 · next exp 11/25/27<br><sub>12/18: 1 unit used on C.S. (A3, AJ's Grafted tap) with no photo, so its lot / SN is not known and it is still in the count: the shelf really holds 1 fewer than…</sub> |
@@ -37,7 +37,7 @@
 | **3x7**<br>OASIS&nbsp;Burn | **2** sheets | No patients on it | box of 5 · next exp 8/18/27<br><sub>Box price from the 9/17 Alexian Ambulatory order</sub> |
 | **5x7 meshed**<br>OASIS&nbsp;Burn | **1** sheet | No patients on it | box of 5 · next exp 7/11/27 |
 
-<details><summary><b>Units on the shelf</b> · 37</summary>
+<details><summary><b>Units on the shelf</b> · 43</summary>
 
 | Product | Size | Lot / SN | Expiry | Est. use | Status | Flag |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
@@ -49,6 +49,12 @@
 | Grafix | 1.5x2 | LYA-260214\_15010 | 3/3/28 | 2/11 | On shelf |   |
 | Grafix | 1.5x2 | LYA-260222\_15004 | 3/3/28 | 2/18 | On shelf |   |
 | Grafix | 1.5x2 | LYA-260222\_15005 | 3/3/28 | 2/25 | On shelf |   |
+| Grafix | 16mm | LYA-260423\_16007 | 5/20/28 | 1/1 | On shelf |   |
+| Grafix | 16mm | LYA-260476\_16004 | 5/20/28 | 1/3 | On shelf |   |
+| Grafix | 16mm | LYA-260476\_16006 | 5/20/28 | 1/5 | On shelf |   |
+| Grafix | 16mm | LYA-260476\_16007 | 5/20/28 | 1/7 | On shelf |   |
+| Grafix | 16mm | LYA-260476\_16008 | 5/20/28 | 1/8 | On shelf |   |
+| Grafix | 16mm | LYA-260476\_16019 | 5/20/28 | 1/10 | On shelf |   |
 | Grafix | 2x3 | LYA-250868\_23006 | 11/3/27 |   | On shelf |   |
 | Grafix | 2x3 | LYA-250868\_23005 | 11/3/27 |   | On shelf |   |
 | Grafix | 2x3 | LYA-250866\_23007 | 11/3/27 |   | On shelf |   |
@@ -144,7 +150,7 @@
 
 </details>
 
-<details><summary><b>Used since the count</b> · 75</summary>
+<details><summary><b>Used since the count</b> · 79</summary>
 
 | Lot / SN | Graft | Status |
 | :-- | :-- | :-- |
@@ -223,12 +229,16 @@
 | LYA-260380\_16002 | Grafix 16mm | Used Dec |
 | LYA-260380\_16003 | Grafix 16mm | Used Dec |
 | LYA-260373\_16016 | Grafix 16mm | Used Dec |
+| LYA-260423\_16008 | Grafix 16mm | Used Dec |
+| LYA-260423\_16010 | Grafix 16mm | Used Dec |
+| LYA-260423\_16011 | Grafix 16mm | Used Dec |
+| LYA-260423\_16012 | Grafix 16mm | Used Dec |
 
 </details>
 
 <details><summary><b>About this shelf</b></summary>
 
-Alexian Brothers Wound Center shelf. Grafix on hand updates itself as Alexian cases are filed (lot + SN); use per week comes from the patient list below. 10/5: 10 x 16mm restock shipped. 10/14: 10 more 16mm received (LYA-260221 x9, LYA-260220 x1, exp 3/3/28). 16mm recounted 10/14 1:45 PM: 14 on the shelf. 10/26: 3x3 LYA-250533\_33002 transferred out to Dr. George (another rep's territory). 11/9: the restock shipped 11/6 landed (AJ's photos): 5 x 16mm LYA-260294 (SN 16017-16021, exp 3/20/28) and 5 x 3x3 (LYA-260073 SN 33009, 33010; LYA-260074 SN 33003-33005; exp 11/25/27), all on the shelf list; the OASIS Wound 3x7 box ordered 11/4 came in too (lot LB1754906, exp 9/24/28). 12/2: AJ's shelf photos (3x4, 2x3, 1.5x2, 16mm) show the restock delivered 12/1: 23 new units added to the box list by lot/SN (8 x 16mm, 7 x 1.5x2, 5 x 2x3, 3 x 3x4); 4 listed units were not in the photos and are flagged in the box list. Every Alexian Grafix unit filed since 12/2 is accounted for in the box list.
+Alexian Brothers Wound Center shelf. Grafix on hand updates itself as Alexian cases are filed (lot + SN); use per week comes from the patient list below. 10/5: 10 x 16mm restock shipped. 10/14: 10 more 16mm received (LYA-260221 x9, LYA-260220 x1, exp 3/3/28). 16mm recounted 10/14 1:45 PM: 14 on the shelf. 10/26: 3x3 LYA-250533\_33002 transferred out to Dr. George (another rep's territory). 11/9: the restock shipped 11/6 landed (AJ's photos): 5 x 16mm LYA-260294 (SN 16017-16021, exp 3/20/28) and 5 x 3x3 (LYA-260073 SN 33009, 33010; LYA-260074 SN 33003-33005; exp 11/25/27), all on the shelf list; the OASIS Wound 3x7 box ordered 11/4 came in too (lot LB1754906, exp 9/24/28). 12/2: AJ's shelf photos (3x4, 2x3, 1.5x2, 16mm) show the restock delivered 12/1: 23 new units added to the box list by lot/SN (8 x 16mm, 7 x 1.5x2, 5 x 2x3, 3 x 3x4); 4 listed units were not in the photos and are flagged in the box list. 12/31: 16mm recounted from AJ's photo: 6 on the shelf; the 10 units of the two mid-December restocks added to the box list by lot/SN (LYA-260423 x5, LYA-260476 x5, exp 5/20/28). Every Alexian Grafix unit filed since 12/2 is accounted for in the box list.
 
 Grafix: Reorder now = on hand is below your target min (16mm 5-15 (AJ 11/6), other sizes 5-10). The order fills back up to the max; a few over the max is fine. OASIS: Reorder now = under 2 weeks of stock at the current use; the order fills back to 4 weeks. On order (column U) with its order date (column V): AJ 12/4, an order is on the shelf the day after it is placed, so from that day column W moves it into On hand (status, weeks left and reorder all count it). On the order day itself the size shows On order instead of a reorder (AJ 11/6). When a shelf count comes in after the delivery day the count wins: list the units by lot/SN and clear U and V.
 
