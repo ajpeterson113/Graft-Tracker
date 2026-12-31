@@ -2,7 +2,7 @@
 
 # P12 projection
 
-**BIOT Chicago West** · P12 · day 23 of 23 · updated Thu 12/31, 10:50 AM CT
+**BIOT Chicago West** · P12 · day 23 of 23 · updated Thu 12/31, 12:51 PM CT
 
 | [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;15](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | <ins>**📈&nbsp;Projection**</ins> | [📦&nbsp;Stock](../tracker/stock.md) | [👥&nbsp;Patients](../Patients.md) | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
@@ -13,13 +13,13 @@
 | Sold so far (December tab) | \$145,769 | \$145,769 |
 | \+ Projected Grafix, net of WCC stock | \$1,740 | \$720 |
 | \+ Upcoming Stravix | \$0 | \$0 |
-| \+ Potential new starts | \$550 | \$0 |
+| \+ Potential new starts | \$360 | \$0 |
 | \+ OASIS reorders (estimated) | \$0 | \$0 |
-| **P12 forecast** | **\$148,059** | **\$146,489** |
+| **P12 forecast** | **\$147,869** | **\$146,489** |
 | P12 target | \$118,694 | \$118,694 |
 | % of target | 125% | 123% |
-| Gap to target | ✅ over by \$29,365 | ✅ over by \$27,795 |
-| **Projected commission** | **\$14,806** | **\$14,649** |
+| Gap to target | ✅ over by \$29,175 | ✅ over by \$27,795 |
+| **Projected commission** | **\$14,787** | **\$14,649** |
 
 
 **VERSAJET in P12: \$550** (1 In SFDC), 5.5% of the \$10,000 VERSAJET year target. It has its own target and is not in the numbers above.
@@ -47,12 +47,12 @@
 | [Elmhurst](#elmhurst) | \$1,767 | \$0 | \$0 | **\$1,767** | **\$1,767** |
 | [Hoffman Surgery Ctr](#hoffman-surgery-ctr) | \$1,553 | \$0 | \$0 | **\$1,553** | **\$1,553** |
 | [Central DuPage](#central-dupage) | \$1,020 | \$0 | \$0 | **\$1,020** | **\$1,020** |
-| [Suburban F&A](#suburban-f-a) | \$190 | \$190 | \$0 | **\$380** | **\$190** |
+| [Suburban F&A](#suburban-f-a) | \$190 | \$0 | \$0 | **\$190** | **\$190** |
 | GlenOaks | — | — | — | — | — |
 | Alexian Main OR | — | — | — | — | — |
 | Advocate Podiatry | — | — | — | — | — |
 | InStep Podiatry | — | — | — | — | — |
-| **Total** | **\$145,769** | **\$2,290** | **\$720** | **\$148,059** | **\$146,489** |
+| **Total** | **\$145,769** | **\$2,100** | **\$720** | **\$147,869** | **\$146,489** |
 
 
 ## Account by account
@@ -236,9 +236,9 @@ Sold so far: **\$4,382** · 12 cases
 
 | Who | Plan | Upside | Downside | Note |
 | :-- | :-- | --: | --: | :-- |
-| **M.A. · Dr. Goldkind** | 12/23: sale order MA123126 for Thu 12/31 is on AJ's SFDC dashboard (invoiced 12/22) and in December sales (row 112, booked), so the 12/31 visit is not projected again: s… | — | — |   |
+| **M.A. · Dr. Goldkind** | 12/31: A10 Thu 12/31 (AJ's Chi West tap) on sale order MA123126, no new sale; apps to date 9 -&gt; 10. \| 12/23: sale order MA123126 for Thu 12/31 is on AJ's SFDC dashboard … | — | — |   |
 | **P.S. · Dr. Goldkind** | DONE (AJ 11/9, Chi West): healed Mon 11/9, total applications 4, so nothing projected (units/visit set to 0). | — | — |   |
-| **M.S. · Dr. Goldkind** | AJ 12/23: the Thu 12/31 graft is already sold on sale order MS123126 (December row 117, booked), so nothing more is projected in P12; next visit to project Thu 1/7. | — | — |   |
+| **M.S. · Dr. Goldkind** | 12/31: A4 Thu 12/31 (AJ's Chi West tap) on sale order MS123126, no new sale; apps to date 3 -&gt; 4. \| AJ 12/23: the Thu 12/31 graft is already sold on sale order MS123126 … | — | — |   |
 
 **Potential new starts**
 
@@ -327,7 +327,7 @@ Sold so far: **\$1,020** · 1 case
 </details>
 
 <a name="suburban-f-a"></a>
-<details><summary><b>Suburban F&amp;A</b> · upside &#36;380 · downside &#36;190</summary>
+<details><summary><b>Suburban F&amp;A</b> · upside &#36;190 · downside &#36;190</summary>
 
 Sold so far: **\$190** · 1 case
 
@@ -341,7 +341,7 @@ Sold so far: **\$190** · 1 case
 
 | Who | Plan | Upside | Downside | Note |
 | :-- | :-- | --: | --: | :-- |
-| **M.L. · Dr. Shah** | 16mm · Weekly · 1 visit | \$190 | \$0 | Not grafted Thu 12/17 (AJ, Chi West); first visit now Thu 12/24 5:15 PM (assumed weekly, not confirmed), so upside from 12/24 and downside two weeks later. |
+| **M.L. · Dr. Shah** | 12/31: not grafted Thu 12/31, rescheduled (AJ, Chi West), no new date given; first visit now assumed Thu 1/7, so nothing is projected in P12 (upside was \$190). | — | — |   |
 
 </details>
 
@@ -364,7 +364,7 @@ Sold so far: **\$190** · 1 case
 | Weekly and biweekly patients | 40 | \$7,791 | \$5,986 |
 | Less Good Sam WCC stock already sold | 9 | -\$6,051 | -\$5,266 |
 | Upcoming Stravix | 10 | \$0 | \$0 |
-| Potential new starts | 15 | \$550 | \$0 |
+| Potential new starts | 15 | \$360 | \$0 |
 | OASIS reorders (estimated) | 9 | \$0 | \$0 |
 
 
