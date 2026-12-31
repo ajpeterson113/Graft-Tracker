@@ -2,7 +2,7 @@
 
 # Cases
 
-**BIOT Chicago West** · P12 · day 23 of 23 · updated Thu 12/31, 1:18 PM CT
+**BIOT Chicago West** · P12 · day 23 of 23 · updated Thu 12/31, 1:48 PM CT
 
 | [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;15](../tracker/todo.md) | <ins>**📋&nbsp;Cases**</ins> | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | [👥&nbsp;Patients](../Patients.md) | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
@@ -368,6 +368,7 @@ Grafts used at one account while consigned to another. Each has a typed transpor
 
 | Used | Pt | Graft | Lot / SN | From (consignment) | To | Surgeon |  |
 | :-- | :-- | :-- | :-- | :-- | :-- | :-- | :-- |
+| 12/17 |   | Grafix PL Prime 16mm disc | LYA-260411\_16018 | Alexian Brothers Wound Center (WCC shelf) (253985) | Suburban Foot and Ankle Center (Bloomingdale) (310948) | Dr. Shah |   |
 | 12/16 | E.J. | Stravix PL 2x4 | LYU-261340\_24001 | Advocate Sherman Hospital (210494) | Hoffman Estates Surgery Center (202505) | Dr. Liao | [log](../case-sheets/ej-1216-transport-log.jpg) · [case sheet](../case-sheets/ej-1216.md) |
 | 12/9 | S.G. | Grafix PL Prime 16mm disc | LYA-260377\_16012 | Alexian Brothers Wound Center (WCC shelf) (253985) | Romano Orthopaedics - Lombard | Dr. Rojas | [log](../case-sheets/sg-1209-transport-log.jpg) · [case sheet](../case-sheets/sg-1209.md) |
 | 12/8 | M.S. | Grafix PL Prime 16mm disc | LYA-260380\_16001 | Alexian Brothers Wound Center (WCC shelf) (253985) | Northwest Suburban Foot and Ankle Clinic (Hoffman Estates) (251965) | Dr. Goldkind | [log](../case-sheets/ms-1208-transport-log.jpg) · [case sheet](../case-sheets/ms-1208.md) |

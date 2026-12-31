@@ -659,6 +659,7 @@ def parse_stock(wb_v, items, today):
         ('Good Sam OR Stock', 'goodsamor', 'Good Sam OR', 'Advocate Good Samaritan Hospital', 'Consigned'),
         ('GlenOaks OR Stock', 'glenoaks', 'GlenOaks OR', 'UChicago Medicine AdventHealth GlenOaks', 'Consigned, Bill Only'),
         ('Elmhurst OR Stock', 'elmhurst', 'Elmhurst OR', 'Elmhurst Hospital', 'Consigned + bought on PO'),
+        ('Suburban Stock', 'suburban', 'Suburban F&A', 'Suburban Foot and Ankle Center', 'Transferred in, a sale when used'),
     ]:
         if sheet not in wb_v.sheetnames:
             continue
