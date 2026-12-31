@@ -46,6 +46,7 @@ SHORT = {
     'Alexian Brothers Medical Center': 'Alexian Main OR',  # the hospital's main OR, its own account (AJ 11/9)
     'Hoffman Estates Surgery Center': 'Hoffman Surgery Ctr',  # S+N acct 202505 (AJ 11/30)
     'Advocate Podiatry': 'Advocate Podiatry',  # Dr. Ayesh's office, its own account, not Good Sam (AJ 12/3)
+    'InStep Podiatry': 'InStep Podiatry',  # Dr. Russo, Wheaton, S+N acct 256369 (AJ 12/30)
 }
 CANON_ACCT = {'Alexian Brothers - Ambulatory': 'Alexian Ambulatory', 'Advocate Sherman Hospital': 'Sherman'}
 # target-list hospital (Contacts tab) -> account it belongs to in the tracker

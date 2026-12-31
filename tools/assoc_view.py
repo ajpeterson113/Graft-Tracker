@@ -42,7 +42,8 @@ SHORT = {'Alexian Brothers Wound Center': 'Alexian WCC', 'Advocate Good Samarita
          'Alexian Brothers - Ambulatory': 'Alexian Ambulatory', 'Sherman': 'Sherman',
          'Alexian Brothers Medical Center': 'Alexian Main OR',
          'Hoffman Estates Surgery Center': 'Hoffman Surgery Ctr',
-         'Advocate Podiatry': 'Advocate Podiatry'}  # Dr. Ayesh's office, its own account (AJ 12/3)
+         'Advocate Podiatry': 'Advocate Podiatry',  # Dr. Ayesh's office, its own account (AJ 12/3)
+         'InStep Podiatry': 'InStep Podiatry'}  # Dr. Russo, Wheaton, S+N acct 256369 (AJ 12/30)
 # same account order (and so the same account colors) as Chi West
 ORDER = ['Advocate Good Samaritan Hospital', 'Alexian Brothers Wound Center', 'Alexian Ambulatory', 'Northwest Suburban Foot and Ankle Clinic',
          'Saint Joseph Hospital - Elgin', 'Sherman', 'Ascension Saint Alexius', 'Central DuPage Foot and Ankle', 'Elmhurst Hospital',
