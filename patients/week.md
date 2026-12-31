@@ -2,9 +2,9 @@
 
 # This week
 
-**BIOT Chicago West** · 154 patients · updated Thu 12/31, 1:48 PM CT
+**BIOT Chicago West** · 154 patients · updated Thu 12/31, 3:52 PM CT
 
-| [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;15](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | <ins>**👥&nbsp;Patients**</ins> | [🎯&nbsp;Targets](../Prospects.md) |
+| [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;16](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | <ins>**👥&nbsp;Patients**</ins> | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 
 
@@ -73,14 +73,14 @@
 <a name="thu"></a>
 ### Thursday, Dec 31 · Today
 
-8 visits · 4 logged · **Grafts:** OASIS Ultra 7x10 ×2 · GRAFIX 1.5x2 · GRAFIX 16mm · GRAFIX 2x 5x5 + 3x4 · **Covering:** Not covered 1
+8 visits · 5 logged · **Grafts:** OASIS Ultra 7x10 ×2 · GRAFIX 1.5x2 · GRAFIX 2x 5x5 + 3x4 · **Covering:** Not covered 1
 
 | Time | Patient | Visit | Clinic | Status |
 | :-- | :-- | :-- | :-- | :-- |
 | **8:30&nbsp;AM** | **M.S.** | **A4** · GRAFIX 16mm | NW&nbsp;Suburban&nbsp;F&A · EG<br>Dr.&nbsp;Goldkind | ✅ Grafted A4 · Grafted tap in Chi West 12/31. Sale order MS123126 (already filed), no new sale. Lot/SN to come with the case sheet or sticker |
 | **8:45&nbsp;AM** | **M.A.** | **A10** · GRAFIX 16mm | NW&nbsp;Suburban&nbsp;F&A · EG<br>Dr.&nbsp;Goldkind | ✅ Grafted A10 · Grafted tap in Chi West 12/31. Sale order MA123126 (already filed), no new sale. Lot/SN to come with the case sheet or sticker |
 | **12:30&nbsp;PM** | **L.J.** | **A7** · OASIS Ultra 7x10 (x2) | Good&nbsp;Sam<br>Dr.&nbsp;Bach |   |
-| **1:00&nbsp;PM** | **V.T.** | **A4** · GRAFIX 16mm | Alexian&nbsp;WCC<br>Dr.&nbsp;Halihan |   |
+| **1:00&nbsp;PM** | **V.T.** | **A4** · GRAFIX 16mm | Alexian&nbsp;WCC<br>Dr.&nbsp;Halihan | ✅ Grafted A4 · Grafted tap in Chi West 12/31. GRAFIX 16mm LYA-260423\_16007 (AJ's case sheet photo with the tap; case sheet vt-1231). Bill-only PO to come |
 | **2:30&nbsp;PM** | **J.D.** | **A2** · GRAFIX 2x 5x5 + 3x4 | St.&nbsp;Joseph&nbsp;Elgin<br>Dr.&nbsp;Bhagat |   |
 | **2:45&nbsp;PM** | **L.D.** | **A34** · GRAFIX 1.5x2 | Good&nbsp;Sam<br>Dr.&nbsp;Luetkehans | 👤&nbsp;Not&nbsp;covered |
 | **4:00&nbsp;PM** | **M.L.** | GRAFIX 16mm | Suburban&nbsp;F&A<br>Dr.&nbsp;Shah | ➖&nbsp;Not&nbsp;grafted&nbsp;·&nbsp;Rescheduled |
