@@ -2,22 +2,11 @@
 
 # To do
 
-**BIOT Chicago West** · P12 · day 22 of 23 · updated Wed 12/30, 6:23 PM CT
+**BIOT Chicago West** · P12 · day 22 of 23 · updated Wed 12/30, 7:51 PM CT
 
-| [🏠&nbsp;Home](../README.md) | <ins>**✅&nbsp;To&nbsp;do&nbsp;·&nbsp;18**</ins> | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | [👥&nbsp;Patients](../Patients.md) | [🎯&nbsp;Targets](../Prospects.md) |
+| [🏠&nbsp;Home](../README.md) | <ins>**✅&nbsp;To&nbsp;do&nbsp;·&nbsp;15**</ins> | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | [👥&nbsp;Patients](../Patients.md) | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 
-
-<a name="ready"></a>
-## 🟢 Submit to SFDC · 3 · \$3,189
-
-Case sheet and PO matched. Submit, then tap **Submitted** in Chi West (or tell Claude).
-
-| Date | Pt | Account | Graft | PO | Amount |
-| :-- | :-- | :-- | :-- | :-- | --: |
-| 12/23 | [J.S.](../case-sheets/js-1223.md) | Alexian WCC · Joshi | Grafix 16mm | 660040000290865 | \$360 |
-| 12/24 | [M.C.](../case-sheets/mc-1224.md) | Alexian Ambulatory · Lucas | Stravix 3x6 | 660040000291269 | \$2,469 |
-| 12/24 | [V.T.](../case-sheets/vt-1224.md) | Alexian WCC · Srivastava | Grafix 16mm | 660040000290956 | \$360 |
 
 <a name="needspo"></a>
 ## 🟡 Waiting on a PO · 5 · \$6,391
@@ -31,7 +20,7 @@ Case sheet and PO matched. Submit, then tap **Submitted** in Chi West (or tell C
 | 12/30 | [M.O.](../case-sheets/mo-1230.md) | Good Sam · Luetkehans | Stravix 3x6 | — |   | \$2,655.50 |
 
 <a name="submitted"></a>
-## 🔵 Submitted, not in SFDC yet · 12 · \$24,060
+## 🔵 Submitted, not in SFDC yet · 15 · \$27,249
 
 Upload an SFDC report in the app and Claude marks what shows up.
 
@@ -49,6 +38,9 @@ Upload an SFDC report in the app and Claude marks what shows up.
 | 12/19 | [S.B.](../case-sheets/sb-1219.md) | Good Sam · Luetkehans | Stravix 3x6 ×3, 2x4 ×1 | PO006434546 | \$9,661.50 |
 | 12/21 | [C.P.](../case-sheets/cp-1221.md) | Alexian WCC · Joshi | Grafix 1.5x2 | …290748 | \$600 |
 | 12/22 | [D.K.](../case-sheets/dk-1222.md) | Alexian WCC · Lucas | Grafix 16mm | …290743 | \$360 |
+| 12/23 | [J.S.](../case-sheets/js-1223.md) | Alexian WCC · Joshi | Grafix 16mm | …290865 | \$360 |
+| 12/24 | [M.C.](../case-sheets/mc-1224.md) | Alexian Ambulatory · Lucas | Stravix 3x6 | …291269 | \$2,469 |
+| 12/24 | [V.T.](../case-sheets/vt-1224.md) | Alexian WCC · Srivastava | Grafix 16mm | …290956 | \$360 |
 
 <a name="look"></a>
 ## 🔴 Needs a look · 10
