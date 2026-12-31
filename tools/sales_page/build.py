@@ -506,7 +506,7 @@ class Build:
             ms.append([f'P{i + 1}', E(m['m']), E(m0(m['sales'])), E(m0(m['target'])), f"{int(m['pct'] * 100 + .5)}%",
                        E(v['b'].split(' · ', 1)[1])])
         if y.get('qtr'):       # AJ 12/29: "Add quarterly breakdowns for me in GitHub and app"
-            o.append(self.sec('By quarter', '\n'.join(f"**{E(q['lab'])}**\n\n" + table(['Quarter', 'Sales', 'Target', 'Percent', 'Left to 100%', 'Left to 105%'], [[E(x) for x in r] for r in q['rows']], range(1, 6)) for q in y['qtr']['t'])
+            o.append(self.sec('By quarter', '\n'.join(f"**{E(q['lab'])}**\n\n" + table(['Quarter', 'Sales', 'Target', 'Percent', 'Left to 100%', 'Left to 105%'], [[f'**{E(x)}**' if r[0] == 'Year' else E(x) for x in r] for r in q['rows']], range(1, 6)) for q in y['qtr']['t'])
                               + f"\n{E(y['qtr']['note'])}. Q1 is P1 to P3, Q2 P4 to P6, Q3 P7 to P9, Q4 P10 to P12.\n", up))
         o.append(self.sec('Month by month', table(['Period', 'Month', 'Sales', 'Target', 'Percent', 'Against target'], ms, (2, 3, 4)), up))
         rows = []
@@ -650,18 +650,25 @@ def check(b, text, cw):
         cur, ce = int(core['period']['id'][1:]), Y.get('centrio') or {}
         vj = lambda p: sum(c['price'] or 0 for c in every.values() if str(c['prod']).upper().startswith('VERSA') and c['status'] in ('insfdc', 'submitted') and c['period'] == p)
         parts = yr.split('\n### By quarter')[1].split('\n###')[0].split('\n**')[1:]
-        if len(parts) != (2 if ce else 1):
-            bad.append(f'Year: {len(parts)} quarter tables on the page')
-        for part, extra in zip(parts, (False, True)):
-            for q in range(1, (cur - 1) // 3 + 2):
-                P = range(3 * q - 2, 3 * q + 1)
-                s = sum((sf + sb if p == cur else core['months'][p - 1]['sales']) for p in P if p <= cur) + (sum(ce.get(f'P{p}', 0) + vj(f'P{p}') for p in P) if extra else 0)
-                tg = sum(core['months'][p - 1]['target'] for p in P) + ((F['ct']['target'] + F['vj']['target']) / 4 if extra else 0)
-                lab = f"Year: Q{q} {'total' if extra else 'tissue'}"
-                same(lab, row(part, f'Q{q}', 1), s)
-                same(lab + ' target', row(part, f'Q{q}', 2), tg)
+        ctT, vjT = F['ct']['target'], F['vj']['target']
+        # each section's sales in a period and full-year target; a quarter of the CENTRIO and VERSAJET targets is a fourth (AJ 12/29)
+        T = lambda p: sf + sb if p == cur else core['months'][p - 1]['sales']
+        B = [('Tissue', T, Y['target'], 0), ('CENTRIO', lambda p: ce.get(f'P{p}', 0), ctT, ctT), ('VERSAJET', lambda p: vj(f'P{p}'), vjT, vjT),
+             ('Total Combined', lambda p: T(p) + ce.get(f'P{p}', 0) + vj(f'P{p}'), Y['target'] + ctT + vjT, ctT + vjT)]
+        B = B if ce else B[:1]
+        if [x.split('**')[0] for x in parts] != [f'{b[0]}' for b in B]:
+            bad.append(f"Year: the quarter sections on the page are {[x.split('**')[0] for x in parts]}")
+        for part, (nm, sales, full, even) in zip(parts, B):
+            for q in [*range(1, (cur - 1) // 3 + 2), 0]:       # 0 = the full-year row (AJ 12/30)
+                P = range(3 * q - 2, 3 * q + 1) if q else range(1, 13)
+                r = f'Q{q}' if q else 'Year'
+                s = sum(sales(p) for p in P if p <= cur)
+                tg = full if not q else even / 4 + (sum(core['months'][p - 1]['target'] for p in P) if nm in ('Tissue', 'Total Combined') else 0)
+                lab = f'Year: {r} {nm}'
+                same(lab, row(part, r, 1), s)
+                same(lab + ' target', row(part, r, 2), tg)
                 for i, m in ((4, 1), (5, 1.05)):
-                    same(f'{lab}, left to {m * 100:.0f}%', row(part, f'Q{q}', i) or 0, max(0, tg * m - s))
+                    same(f'{lab}, left to {m * 100:.0f}%', row(part, r, i) or 0, max(0, tg * m - s))
                 quarters += [s, tg, max(0, tg - s), max(0, tg * 1.05 - s), f'{s / tg * 100:.1f}%', '105%', '100%']
     for h in re.findall(r'\]\(#([^)]+)\)|href="#([^"]+)"', text):     # every figure and jump link has somewhere to land, once
         n = sum(slug(x) == (h[0] or h[1]) for x in re.findall(r'^#+ (.+)$', t, re.M))
