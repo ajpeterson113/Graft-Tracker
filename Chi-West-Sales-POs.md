@@ -2,7 +2,7 @@
 
 # Chi West Sales & POs
 
-**Last updated Fri 1/1, 12:50 PM CT** · P12 · shipping day 23 of 23 · every number checked against Chi West
+**Last updated Fri 1/1, 3:50 PM CT** · P12 · shipping day 23 of 23 · every number checked against Chi West
 
 [Home sales](#home-sales) · [Cases (0)](#cases-0) · [Projections](#projections) · [Year](#year)
 
