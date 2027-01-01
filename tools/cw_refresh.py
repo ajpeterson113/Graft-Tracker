@@ -145,6 +145,7 @@ def main():
             print(open(up).read())
             sys.exit(3)
         run('Chi West files / meta / months', 'graft_app.py', 'writes', out, db, '--hold-status', show=False)
+        run('records beside the Excel', 'side_by_side.py', w)
         lists.append(os.path.join(out, 'writes.json'))
         gt = out
     else:

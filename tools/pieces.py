@@ -14,7 +14,7 @@ other case's pieces are written again from its rows: the grafts from the size te
 equally when it is one size, else from that account's own prices, which must add up to the row to the cent), the lot / SN by
 the size its serial starts with. Pieces with no case left are removed. A row without a price (stock already sold to the
 clinic) and OASIS and VERSAJET rows have no pieces. A row it cannot split prints a CHECK line and is left out, and then
-Analytics says so beside the tables. It changes the Pieces tab only, never a month tab.
+Analytics says so beside the tables. It changes the Pieces tab only (and one Analytics count rule, once), never a month tab.
 """
 import collections
 import copy
@@ -79,6 +79,20 @@ def month_rows(wb):
                 yield {'tab': name, 'row': r, 'date': a, 'ini': g('Initials') or None, 'loc': g('Location'), 'sur': g('Surgeon'), 'prod': prod,
                        'size': str(g('Size (cm)') or '').strip(), 'price': g('Price'), 'po': g('PO Number'),
                        'lots': lots_of(g('Lot'), g('Unit (SN)'), getattr(g('Lot/SN'), 'text', g('Lot/SN')))}
+
+
+def fix_not_recorded(wb):
+    """Analytics, By surgeon, "Not recorded": LibreOffice counts these conditions short (49 where 55 rows have
+    no surgeon, found 1/1/27), so each row is tested by itself. Done once; True when it changed."""
+    ws = wb['Analytics']
+    for r in range(1, ws.max_row + 1):
+        f = ws.cell(r, 3).value
+        if str(ws.cell(r, 1).value or '').startswith('Not recorded') and isinstance(f, str):
+            new = re.sub(r'COUNTIFS\(([^(),]+),"",([^(),]+),"<>",([^(),]+),"<>OASIS\*",\3,"<>"\)',
+                         r'SUMPRODUCT((\1="")*(\2<>"")*(\3<>"")*(LEFT(\3,5)<>"OASIS"))', f)
+            ws.cell(r, 3).value = new
+            return new != f
+    return False
 
 
 def main(path, dry=False):
@@ -167,7 +181,13 @@ def main(path, dry=False):
     print(f"PIECES {len(lines)} grafts, ${sum(v[8] or 0 for v in lines):,.2f}: {kept} cases kept, {len(made)} written from their rows, {len(gone)} removed, {bad} to check")
     if len(lines) > 1990:
         sys.exit('STOP: more pieces than the Analytics formulas read (row 2000)')
-    if dry or not (made or gone):
+    fixed = fix_not_recorded(wb)
+    if fixed:
+        print('FIXED Analytics, By surgeon, Not recorded: the count rule')
+    if dry or not (made or gone or fixed):
+        return
+    if not (made or gone):
+        wb.save(path)
         return
     fmt = [(c.number_format, copy.copy(c.font), copy.copy(c.alignment), copy.copy(c.border)) for c in ws[2][:10]]
     top = ws.max_row
