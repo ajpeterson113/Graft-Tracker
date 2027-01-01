@@ -2,13 +2,13 @@
 
 # This week
 
-**BIOT Chicago West** · 154 patients · updated Thu 12/31, 7:50 PM CT
+**BIOT Chicago West** · 154 patients · updated Fri 1/1, 6:52 AM CT
 
 | [🏠&nbsp;Home](../README.md) | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;16](../tracker/todo.md) | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | <ins>**👥&nbsp;Patients**</ins> | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 
 
-| [👥&nbsp;All&nbsp;patients&nbsp;·&nbsp;154](../Patients.md) | <ins>**📅&nbsp;This&nbsp;week**</ins> | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;22](../patients/todo.md) |
+| [👥&nbsp;All&nbsp;patients&nbsp;·&nbsp;154](../Patients.md) | <ins>**📅&nbsp;This&nbsp;week**</ins> | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;30](../patients/todo.md) |
 |:-:|:-:|:-:|
 
 [Grafting 25](../patients/grafting.md) · [Potential New Start 2](../patients/potential-new-start.md) · [Pending 7](../patients/pending.md) · [Potential IVR 1](../patients/potential-ivr.md) · [On hold 16](../patients/on-hold.md) · [OR 52](../patients/or.md) · [Done 44](../patients/done.md) · [Denied 7](../patients/denied.md)
@@ -18,9 +18,9 @@
 
 **This week · Dec 28–Jan 1** · 🟠 to verify · 🔴 no follow-up booked
 
-| [Mon 28](#mon) | [Tue 29](#tue) | [Wed 30](#wed) | [Thu 31 · today](#thu) | [Fri 1](#fri) |
+| [Mon 28](#mon) | [Tue 29](#tue) | [Wed 30](#wed) | [Thu 31](#thu) | [Fri 1 · today](#fri) |
 | :-: | :-: | :-: | :-: | :-: |
-| **2** 🔴 | **3** | **6** | **8** 🔴 | **1** 🔴 |
+| **2** 🔴 | **3** | **6** 🔴 | **5** 🔴 | **1** 🔴 |
 
 
 <a name="mon"></a>
@@ -70,34 +70,41 @@
 | — | **M.O.** | **OR** · STRAVIX 3x6 | Good&nbsp;Sam<br>Dr.&nbsp;Luetkehans | ✅ Grafted · OR case at Good Sam (Dr. Luetkehans): STRAVIX 3x6 LYU-261324\_36003, implanted; AJ's medical recall sheet photo 12/30. His Grafted tap said 2x4; the sticker reads 3x6. |
 
 
-<a name="thu"></a>
-### Thursday, Dec 31 · Today
+🔴 **No follow-up · usually seen Wednesdays** · 1
 
-8 visits · 5 logged · **Grafts:** OASIS Ultra 7x10 ×2 · GRAFIX 1.5x2 · GRAFIX 2x 5x5 + 3x4 · **Covering:** Not covered 1
+
+| Patient | Clinic | Graft | Surgeon | Why |
+| :-- | :-- | :-- | :-- | :-- |
+| **L.J.** | Good Sam | OASIS Ultra 7x10 (x2) | Bach | Verify: Wed 1/6 per AJ (12/30), time not given: 9:15 AM is the last Wednesday visit's time. Possible application 12/31, not confirmed |
+
+
+<a name="thu"></a>
+### Thursday, Dec 31
+
+5 visits · 5 logged
 
 | Time | Patient | Visit | Clinic | Status |
 | :-- | :-- | :-- | :-- | :-- |
 | **8:30&nbsp;AM** | **M.S.** | **A4** · GRAFIX 16mm | NW&nbsp;Suburban&nbsp;F&A · EG<br>Dr.&nbsp;Goldkind | ✅ Grafted A4 · Grafted tap in Chi West 12/31. Sale order MS123126 (already filed), no new sale. Lot/SN to come with the case sheet or sticker |
 | **8:45&nbsp;AM** | **M.A.** | **A10** · GRAFIX 16mm | NW&nbsp;Suburban&nbsp;F&A · EG<br>Dr.&nbsp;Goldkind | ✅ Grafted A10 · Grafted tap in Chi West 12/31. Sale order MA123126 (already filed), no new sale. Lot/SN to come with the case sheet or sticker |
-| **12:30&nbsp;PM** | **L.J.** | **A7** · OASIS Ultra 7x10 (x2) | Good&nbsp;Sam<br>Dr.&nbsp;Bach |   |
 | **1:00&nbsp;PM** | **V.T.** | **A4** · GRAFIX 16mm | Alexian&nbsp;WCC<br>Dr.&nbsp;Halihan | ✅ Grafted A4 · Grafted tap in Chi West 12/31. GRAFIX 16mm LYA-260423\_16007 (AJ's case sheet photo with the tap; case sheet vt-1231). Bill-only PO to come |
-| **2:30&nbsp;PM** | **J.D.** | **A2** · GRAFIX 2x 5x5 + 3x4 | St.&nbsp;Joseph&nbsp;Elgin<br>Dr.&nbsp;Bhagat |   |
-| **2:45&nbsp;PM** | **L.D.** | **A34** · GRAFIX 1.5x2 | Good&nbsp;Sam<br>Dr.&nbsp;Luetkehans | 👤&nbsp;Not&nbsp;covered |
 | **4:00&nbsp;PM** | **M.L.** | GRAFIX 16mm | Suburban&nbsp;F&A<br>Dr.&nbsp;Shah | ➖&nbsp;Not&nbsp;grafted&nbsp;·&nbsp;Rescheduled |
 | **4:30&nbsp;PM** | **M.H.** | CENTRIO | Suburban&nbsp;F&A<br>Dr.&nbsp;Shah | ➖&nbsp;Not&nbsp;grafted&nbsp;·&nbsp;Rescheduled |
 
 
-🔴 **No follow-up · usually seen Thursdays** · 2
+🔴 **No follow-up · usually seen Thursdays** · 4
 
 
 | Patient | Clinic | Graft | Surgeon | Why |
 | :-- | :-- | :-- | :-- | :-- |
 | **D.F.** | Good Sam | GRAFIX 5x5 | Luetkehans | Verify: Assumed weekly (AJ 11/6): Thu 11/12 1:00 PM |
+| **L.D.** | Good Sam | GRAFIX 1.5x2 | Luetkehans | Verify: Possible application 12/31, not confirmed; assumed Thu 1/7 2:45 PM |
 | **L.W.** | NW Suburban F&A | OASIS Ultra 3x3.5 | Adelstein | Verify: Assumed weekly (AJ 11/6): Wed 1/6 12:00 PM |
+| **J.D.** | St. Joseph Elgin | GRAFIX 2x 5x5 + 3x4 | Bhagat | Verify: Possible applications 12/24 and 12/31, not confirmed; assumed Thu 1/7 2:30 PM |
 
 
 <a name="fri"></a>
-### Friday, Jan 1
+### Friday, Jan 1 · Today
 
 1 visit · **Grafts:** OASIS Wound Matrix 3x3.5
 
@@ -119,18 +126,15 @@
 
 | Clinic | Mon 12/28 | Tue 12/29 | Wed 12/30 | Thu 12/31 | Fri 1/1 | Visits | Grafts |
 | :-- | :-: | :-: | :-: | :-: | :-: | :-: | :-- |
-| **Good Sam** | – | – | 1 | 2 | – | 3 | OASIS Ultra 7x10 ×2 · GRAFIX 1.5x2 ×1 · STRAVIX 3x6 ×1 |
+| **Good Sam** | – | – | 1 | – | – | 1 | STRAVIX 3x6 ×1 |
 | **Alexian WCC** | – | 1 | 2 | 1 | – | 4 | GRAFIX 16mm ×2 |
 | **NW Suburban F&A** | 2 | 1 | 3 | 2 | – | 8 | OASIS Ultra 3x3.5 ×3 · GRAFIX 16mm ×2 · GRAFIX 2x3 ×2 · OASIS Wound 3x3.5 ×1 |
-| **St. Joseph Elgin** | – | 1 | – | 1 | 1 | 3 | GRAFIX 2x 5x5 + 3x4 ×1 · GRAFIX 2x3 ×1 · OASIS Wound Matrix 3x3.5 ×1 |
+| **St. Joseph Elgin** | – | 1 | – | – | 1 | 2 | GRAFIX 2x3 ×1 · OASIS Wound Matrix 3x3.5 ×1 |
 | **Suburban F&A** | – | – | – | 2 | – | 2 |   |
-| **All clinics** | **2** | **3** | **6** | **8** | **1** | **20** | GRAFIX 16mm ×4 · GRAFIX 2x3 ×3 · OASIS Ultra 3x3.5 ×3 · OASIS Ultra 7x10 ×2 · GRAFIX 1.5x2 ×1 · GRAFIX 2x 5x5 + 3x4 ×1 · OASIS Wound 3x3.5 ×1 · OASIS Wound Matrix 3x3.5 ×1 · STRAVIX 3x6 ×1 |
+| **All clinics** | **2** | **3** | **6** | **5** | **1** | **17** | GRAFIX 16mm ×4 · GRAFIX 2x3 ×3 · OASIS Ultra 3x3.5 ×3 · OASIS Wound 3x3.5 ×1 · OASIS Wound Matrix 3x3.5 ×1 · STRAVIX 3x6 ×1 |
 
 
-**Covering this week:** Not covered 1
-
-
-<details><summary><b>Next week</b> · 17 visits booked so far</summary>
+<details><summary><b>Next week</b> · 25 visits booked so far</summary>
 
 <a name="next-mon"></a>
 ### Monday, Jan 4
@@ -167,11 +171,12 @@
 <a name="next-wed"></a>
 ### Wednesday, Jan 6
 
-5 visits · **Grafts:** OASIS Wound 3x3.5 ×2 · GRAFIX 16mm · GRAFIX 2x3 · OASIS Ultra 3x3.5
+6 visits · **Grafts:** OASIS Ultra 7x10 ×2 · OASIS Wound 3x3.5 ×2 · GRAFIX 16mm · GRAFIX 2x3 · OASIS Ultra 3x3.5
 
 | Time | Patient | Visit | Clinic | Status |
 | :-- | :-- | :-- | :-- | :-- |
 | **9:00&nbsp;AM** | **E.N.** | **A6** · OASIS Wound 3x3.5 | Alexian&nbsp;WCC<br>Dr.&nbsp;Turayhi · MA&nbsp;Joe | 🟠 Verify: Not confirmed with the office yet: Wed 1/6 9:00 AM |
+| **9:15&nbsp;AM** | **L.J.** | **A7** · OASIS Ultra 7x10 (x2) | Good&nbsp;Sam<br>Dr.&nbsp;Bach |   |
 | **12:00&nbsp;PM** | **L.W.** | **A14** · OASIS Ultra 3x3.5 | NW&nbsp;Suburban&nbsp;F&A · HE<br>Dr.&nbsp;Adelstein |   |
 | **1:00&nbsp;PM** | **J.M.** | **A8** · OASIS Wound 3x3.5 | NW&nbsp;Suburban&nbsp;F&A · EG<br>Dr.&nbsp;Adelstein |   |
 | **1:20&nbsp;PM** | **J.S.** | **A6** · GRAFIX 16mm | Alexian&nbsp;WCC<br>Dr.&nbsp;Joshi · MA&nbsp;Donna | 🟠 Verify: Not confirmed with the office yet: Wed 1/6 1:20 PM |
@@ -180,11 +185,18 @@
 <a name="next-thu"></a>
 ### Thursday, Jan 7
 
-1 visit · **Grafts:** STRAVIX 3x6
+8 visits · **Grafts:** GRAFIX 16mm ×4 · CENTRIO · GRAFIX 1.5x2 · GRAFIX 2x 5x5 + 3x4 · STRAVIX 3x6
 
 | Time | Patient | Visit | Clinic | Status |
 | :-- | :-- | :-- | :-- | :-- |
+| **8:30&nbsp;AM** | **M.S.** | **A5** · GRAFIX 16mm | NW&nbsp;Suburban&nbsp;F&A · EG<br>Dr.&nbsp;Goldkind |   |
+| **8:45&nbsp;AM** | **M.A.** | **A11** · GRAFIX 16mm | NW&nbsp;Suburban&nbsp;F&A · EG<br>Dr.&nbsp;Goldkind |   |
 | **9:45&nbsp;AM** | **M.C.** | **A18** · STRAVIX 3x6 | Alexian&nbsp;Ambulatory<br>Dr.&nbsp;Lucas |   |
+| **1:00&nbsp;PM** | **V.T.** | **A5** · GRAFIX 16mm | Alexian&nbsp;WCC<br>Dr.&nbsp;Halihan | 🟠 Verify: Not confirmed with the office yet: Thu 1/7 1:00 PM |
+| **2:30&nbsp;PM** | **J.D.** | **A2** · GRAFIX 2x 5x5 + 3x4 | St.&nbsp;Joseph&nbsp;Elgin<br>Dr.&nbsp;Bhagat |   |
+| **2:45&nbsp;PM** | **L.D.** | **A34** · GRAFIX 1.5x2 | Good&nbsp;Sam<br>Dr.&nbsp;Luetkehans |   |
+| **4:00&nbsp;PM** | **M.L.** | **A1 · New start** · GRAFIX 16mm | Suburban&nbsp;F&A<br>Dr.&nbsp;Shah |   |
+| **4:30&nbsp;PM** | **M.H.** | **A3** · CENTRIO | Suburban&nbsp;F&A<br>Dr.&nbsp;Shah |   |
 
 
 🔴 **No follow-up · usually seen Thursdays** · 2
