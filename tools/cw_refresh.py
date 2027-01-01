@@ -134,6 +134,7 @@ def main():
                 os.symlink(os.path.join(src, f), t)
         if not a.resume:
             run('stock orders', 'stock_orders.py', m)
+            run('grafts one by one (Analytics by product and size)', 'pieces.py', m)
             run('recalculate', 'recalc.py', m)
             shutil.rmtree(out, ignore_errors=True)
             run('tracker build', 'graft_app.py', 'build', m, sheets, out, f'--prev={db}',

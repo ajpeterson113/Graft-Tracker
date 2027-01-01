@@ -124,6 +124,8 @@ def checks(core, cases, forecast):
     M = core.get('months') or []
     for t in core.get('tabs') or []:
         ym = str(t.get('ym') or '')
+        if ym[:4] != str(P.get('end') or ym)[:4]:
+            continue          # last year's tabs stay in the tracker after the new year starts; the chart shows one year
         if t.get('target') and len(ym) == 7 and ym[5:].isdigit() and int(ym[5:]) <= len(M):
             m = M[int(ym[5:]) - 1]
             same(f"{t.get('period')} target in the month by month chart against the {t.get('tab')} tab's target", m.get('target'), t.get('target'))

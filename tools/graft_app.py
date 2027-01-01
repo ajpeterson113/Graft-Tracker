@@ -195,6 +195,16 @@ def case_sheet_files(slug, cs_dir):
 
 
 # ---------------------------------------------------------------- month tabs
+def tab_year(name, today):
+    """The year a month tab belongs to. The tabs carry no year, and September to December 2026 stay in the tracker
+    when 2027 starts, so the year is not simply today's: a tab is this month, one of the ten before it, or next month's
+    (a period's tab is made a few days early: P12 began 11/26)."""
+    y, m = int(today[:4]), int(today[5:7])
+    ahead = (MONTHS.index(name) + 1 - m) % 12
+    k = y * 12 + m - 1 + (ahead if ahead <= 1 else ahead - 12)
+    return k // 12
+
+
 def month_sheets(wb_v):
     out = []
     for name in MONTHS:
@@ -735,7 +745,7 @@ def period_calendar(periods, pid, start, end, today):
     ("Nov 1 - Nov 25"), then Projections B4/B5 for the current period. A period whose dates changed loses the company's
     shipping-day count, so the days are counted from its dates."""
     cal = [['P10', '2026-09-27', '2026-10-31', 25], ['P11', '2026-11-01', '2026-11-28', None], ['P12', '2026-11-29', '2026-12-31', None]]
-    year = int((start or today)[:4])
+    last, pn = int((end or start or today)[:4]), int((re.search(r'\d+', pid or '') or ['0'])[0])
     mon = {m[:3]: i + 1 for i, m in enumerate(MONTHS)}
 
     def put(p, s, e):
@@ -748,7 +758,10 @@ def period_calendar(periods, pid, start, end, today):
     for p in periods or []:
         m = re.fullmatch(r'([A-Z][a-z]{2})[a-z]*\.? (\d{1,2})\s*[-–]\s*([A-Z][a-z]{2})[a-z]*\.? (\d{1,2})', (p.get('dates') or '').strip())
         if m and m.group(1) in mon and m.group(3) in mon and p.get('p'):
-            put(p['p'], f'{year}-{mon[m.group(1)]:02d}-{int(m.group(2)):02d}', f'{year}-{mon[m.group(3)]:02d}-{int(m.group(4)):02d}')
+            n = int((re.search(r'\d+', p['p']) or ['0'])[0])
+            ye = last - 1 if pn and n > pn + 6 else last          # in P1 2027 the table's P10 to P12 are still 2026's
+            ys = ye - 1 if mon[m.group(1)] > mon[m.group(3)] else ye
+            put(p['p'], f'{ys}-{mon[m.group(1)]:02d}-{int(m.group(2)):02d}', f'{ye}-{mon[m.group(3)]:02d}-{int(m.group(4)):02d}')
     if pid and start and end:
         put(pid, start[:10], end[:10])
     cal.sort(key=lambda c: c[1])
@@ -828,11 +841,12 @@ def load_dir(path):
     return out
 
 
-def load_tracker(xlsx, cs_dir, year):
+def load_tracker(xlsx, cs_dir, today):
     wb_v = openpyxl.load_workbook(xlsx, data_only=True)
     wb_f = openpyxl.load_workbook(xlsx)
     used = set()
-    months = [parse_month(n, wb_v, wb_f, year, cs_dir, used) for n in month_sheets(wb_v)]
+    tabs = sorted(((tab_year(n, today), MONTHS.index(n), n) for n in month_sheets(wb_v)))   # oldest first, across a year end too
+    months = [parse_month(n, wb_v, wb_f, y, cs_dir, used) for y, _, n in tabs]
     return wb_v, wb_f, months
 
 
@@ -935,7 +949,7 @@ def cmd_xlsx(db_files, out):
 
 # ---------------------------------------------------------------- ids
 def cmd_ids(xlsx):
-    _, _, months = load_tracker(xlsx, '', now_chi().year)
+    _, _, months = load_tracker(xlsx, '', now_chi().date().isoformat())
     print('tab\trow\tcase id\tdate\tinitials\taccount\tproduct\tPO\tSubmitted\tstatus')
     for m in months:
         for c in m['cases']:
@@ -953,7 +967,7 @@ def cmd_apply(xlsx, db, dry):
         print('No new taps or notes in the app.')
         print('RESULT ' + json.dumps(res))
         return
-    _, wb_f, months = load_tracker(xlsx, '', now_chi().year)
+    _, wb_f, months = load_tracker(xlsx, '', now_chi().date().isoformat())
     byid = {c['id']: (m, c) for m in months for c in m['cases']}
     current, changed = {}, 0
     for a in acts:
@@ -1027,7 +1041,7 @@ def cmd_mark(db, kind, doc_id, rest):
         sys.exit(f'STOP: no upload {doc_id} in {db}/uploads')
     data = {'status': 'filed', 'filedAt': when}
     if case_id != '-':
-        _, _, months = load_tracker(xlsx, '', now_chi().year)
+        _, _, months = load_tracker(xlsx, '', now_chi().date().isoformat())
         hit = next(((m, c) for m in months for c in m['cases'] if c['id'] == case_id), None)
         if not hit:
             sys.exit(f'STOP: no row with case id {case_id} in {xlsx} (graft_app.py ids lists them)')
@@ -1070,9 +1084,8 @@ def cmd_build(xlsx, cs_dir, out, opts):
     now = now_chi()
     updated = opts.get('updated') or now.isoformat(timespec='seconds')
     today = opts.get('today') or now.date().isoformat()
-    year = int(today[:4])
     have_repo = os.path.isdir(cs_dir)
-    wb_v, wb_f, months = load_tracker(xlsx, cs_dir if have_repo else '', year)
+    wb_v, wb_f, months = load_tracker(xlsx, cs_dir if have_repo else '', today)
     check_calculated(wb_v, wb_f, months, xlsx)
     months = [m for m in months if m['cases'] or m['hdr']['sales']]
     for m in months:   # Needs a look (AJ 12/11): waiting on a PO over 30 days (not at Romano Lombard, AJ 12/16)
