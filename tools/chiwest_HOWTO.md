@@ -128,7 +128,10 @@ Starting the Chi West sync by hand (`fire_trigger`) is only for when a thread ca
 | Chi West sync | 6:47, 7:47, 10:47 AM, 12:47, 3:47, 7:47 PM | trig_01F3R3pv2sPD132fWAcpv8c9 |
 | Targets web refresh | Mondays 5:40 AM | trig_01GipgjnmGimhCYgfTjMtdKh |
 | Clear weekly coverage | Fridays 8:55 PM | trig_01SQJvvCcWHndgCTNrbvet1Q |
+| Weekly tracker Excel | Sundays 8:30 AM, first 1/3/27 (AJ picked the time 12/29) | trig_016b8QJYqiUxHeM1XvH3kXzw |
 | Chi West research on tap | only when the app starts it | in Chi West `settings/research_task` |
+
+Weekly tracker Excel (AJ 12/29: "I want the excel file to be exported once a week on Sunday to me for my records"): the task lists `data`, `meta`, `months` and `files`, unpacks them and runs `python3 -I tools/weekly_export.py WORK`, which saves the full tracker (every tab, working formulas) in the Project files under tracker/weekly/ and compares it with Chi West. It writes nothing to Chi West or the repo. It comes on top of the copy sent after a tracker change, until AJ says otherwise.
 
 Year labels (12/31): the month tabs carry no year, so `tab_year()` in tools/graft_app.py gives each tab its own: this month, one of the ten before it, or next month's. September to December stay 2026 after New Year, and a January tab is 2027.
 
