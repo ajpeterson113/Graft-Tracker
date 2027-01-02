@@ -65,7 +65,7 @@ def main(work):
     same = run('tracker_store.py', 'same', master, book, ok=(0, 2)).strip().splitlines()
     bad = ['cell ' + x for x in same[:-1]]
     args = [a for a in (os.path.join(w, 'case-sheets'),) if os.path.isdir(a)] or [os.path.join(w, 'no-case-sheets')]
-    run('graft_app.py', 'build', book, args[0], out2, f"--prev={os.path.join(w, 'DB')}", '--name=x.xlsx', f"--today={snap['today']}")
+    run('graft_app.py', 'build', book, args[0], out2, f"--prev={os.path.join(w, 'DB')}", f"--name={snap['file']['name']}", f"--today={snap['today']}")
     n = [0]
     for c in ('meta', 'months'):
         have = {f for d in (out, out2) for f in os.listdir(os.path.join(d, c)) if f.endswith('.json')}
