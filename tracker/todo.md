@@ -2,7 +2,7 @@
 
 # To do
 
-**BIOT Chicago West** · P12 · day 23 of 23 · updated Fri 1/1, 7:50 PM CT
+**BIOT Chicago West** · P12 · day 23 of 23 · updated Sat 1/2, 6:51 AM CT
 
 | [🏠&nbsp;Home](../README.md) | <ins>**✅&nbsp;To&nbsp;do&nbsp;·&nbsp;16**</ins> | [📋&nbsp;Cases](../tracker/cases.md) | [📈&nbsp;Projection](../tracker/projection.md) | [📦&nbsp;Stock](../tracker/stock.md) | [👥&nbsp;Patients](../Patients.md) | [🎯&nbsp;Targets](../Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
@@ -13,12 +13,12 @@
 
 | Date | Pt | Account | Graft | Since the case | Alexian ID | Amount |
 | :-- | :-- | :-- | :-- | :-- | :-- | --: |
-| 12/4 | [E.J.](../case-sheets/ej-1204.md) | Alexian WCC · Lucas | Grafix 16mm | 🔴 28 days | 0003013245 | \$360 |
-| 12/8 | [D.K.](../case-sheets/dk-1208.md) | Alexian WCC · Lucas | Grafix 16mm | 🔴 24 days | 0003096605 | \$360 |
-| 12/15 | [O.B.](../case-sheets/ob-1215.md) | Sherman · Adam Bryniczka | Stravix 3x6 | 🔴 17 days |   | \$2,655.50 |
-| 12/30 | [J.S.](../case-sheets/js-1230.md) | Alexian WCC · Srivastava | Grafix 16mm | 🟠 2 days | 0003097500 | \$360 |
-| 12/30 | [M.O.](../case-sheets/mo-1230.md) | Good Sam · Luetkehans | Stravix 3x6 | 🟠 2 days |   | \$2,655.50 |
-| 12/31 | [V.T.](../case-sheets/vt-1231.md) | Alexian WCC · Halihan | Grafix 16mm | 🟠 1 day | 0003099658 | \$360 |
+| 12/4 | [E.J.](../case-sheets/ej-1204.md) | Alexian WCC · Lucas | Grafix 16mm | 🔴 29 days | 0003013245 | \$360 |
+| 12/8 | [D.K.](../case-sheets/dk-1208.md) | Alexian WCC · Lucas | Grafix 16mm | 🔴 25 days | 0003096605 | \$360 |
+| 12/15 | [O.B.](../case-sheets/ob-1215.md) | Sherman · Adam Bryniczka | Stravix 3x6 | 🔴 18 days |   | \$2,655.50 |
+| 12/30 | [J.S.](../case-sheets/js-1230.md) | Alexian WCC · Srivastava | Grafix 16mm | 🟠 3 days | 0003097500 | \$360 |
+| 12/30 | [M.O.](../case-sheets/mo-1230.md) | Good Sam · Luetkehans | Stravix 3x6 | 🟠 3 days |   | \$2,655.50 |
+| 12/31 | [V.T.](../case-sheets/vt-1231.md) | Alexian WCC · Halihan | Grafix 16mm | 🟠 2 days | 0003099658 | \$360 |
 
 <a name="submitted"></a>
 ## 🔵 Submitted, not in SFDC yet · 15 · \$27,249

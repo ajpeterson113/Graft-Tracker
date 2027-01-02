@@ -2,7 +2,7 @@
 
 # Graft Tracker
 
-**BIOT Chicago West** · P12 · day 23 of 23 · updated Fri 1/1, 7:50 PM CT
+**BIOT Chicago West** · P12 · day 23 of 23 · updated Sat 1/2, 6:51 AM CT
 
 | <ins>**🏠&nbsp;Home**</ins> | [✅&nbsp;To&nbsp;do&nbsp;·&nbsp;16](tracker/todo.md) | [📋&nbsp;Cases](tracker/cases.md) | [📈&nbsp;Projection](tracker/projection.md) | [📦&nbsp;Stock](tracker/stock.md) | [👥&nbsp;Patients](Patients.md) | [🎯&nbsp;Targets](Prospects.md) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
@@ -42,11 +42,11 @@
 </table>
 
 
-### This week · Dec 28–Jan 1
+### Next week · Jan 4–8
 
-| [Mon 12/28](patients/week.md#mon) | [Tue 12/29](patients/week.md#tue) | [Wed 12/30](patients/week.md#wed) | [Thu 12/31](patients/week.md#thu) | [Fri 1/1 · today](patients/week.md#fri) |
+| [Mon 1/4](patients/week.md#mon) | [Tue 1/5](patients/week.md#tue) | [Wed 1/6](patients/week.md#wed) | [Thu 1/7](patients/week.md#thu) | [Fri 1/8](patients/week.md#fri) |
 | :-: | :-: | :-: | :-: | :-: |
-| **2** visits 🔴 | **3** visits | **6** visits 🔴 | **5** visits 🔴 | **1** visit 🔴 |
+| **5** visits 🟠 🔴 | **3** visits 🟠 | **6** visits 🟠 | **8** visits 🟠 🔴 | **4** visits 🟠 🔴 |
 
 
 🟠 to verify · 🔴 no follow-up booked · [Open the schedule →](patients/week.md)
@@ -118,7 +118,7 @@ Scheduled visits this week count until they're filed; once a visit is in Decembe
 
 |  | File | Updated |
 | :-: | :-- | :-- |
-| ⬇ | [Graft tracker (Excel)](https://github.com/ajpeterson113/Graft-Tracker/raw/main/Graft_Tracker_BIOT_Chicago_West.xlsx) | Graft\_Tracker\_BIOT\_Chicago\_West\_2027-01-01.xlsx · Fri 1/1, 6:50 AM CT |
+| ⬇ | [Graft tracker (Excel)](https://github.com/ajpeterson113/Graft-Tracker/raw/main/Graft_Tracker_BIOT_Chicago_West.xlsx) | Graft\_Tracker\_BIOT\_Chicago\_West\_2027-01-02.xlsx · Sat 1/2, 6:50 AM CT |
 | ⬇ | [Patient list (Excel)](https://github.com/ajpeterson113/Graft-Tracker/raw/main/Chi_West_Patient_List.xlsx) | from Chi West |
 | ⬇ | [Target workbook (Excel)](https://github.com/ajpeterson113/Graft-Tracker/raw/main/Chi_West_Surgeon_Targets.xlsx) | surgeon targets |
 
